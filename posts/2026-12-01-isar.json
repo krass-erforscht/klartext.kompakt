@@ -36,29 +36,29 @@
   },
   "video": {
     "headline": "Start-up aus Bayern plant **Rakete mit über 100 Metern** 🚀",
-    "voiceSpeed": 1.2,
+    "voiceSpeed": 1.25,
     "voice": [
       "Ein Start-up aus Bayern will eine Rakete bauen, die über hundert Meter hoch ist.",
-      "Die Firma Isar Aerospace will damit dem Starship von SpaceX Konkurrenz machen.",
-      "Die neue Rakete soll fünfzig Tonnen ins All bringen, fünfzigmal so viel wie die bisherige.",
+      "Damit will Isar Aerospace dem Starship von SpaceX Konkurrenz machen.",
+      "Sie soll fünfzig Tonnen ins All bringen, fünfzigmal so viel wie bisher.",
       "Was heißt das für dich?",
-      "Jeder Satellit braucht eine Rakete, auch die für Navi, Wetter und Internet.",
-      "Bisher fliegen viele europäische Satelliten mit SpaceX, das dieses Jahr schon über hundertdreißig Raketen gestartet hat.",
-      "Isar Aerospace muss gerade neun von zehn Anfragen absagen, so groß ist die Nachfrage.",
-      "In einer neuen Fabrik bei München sollen bald vierzig kleinere Raketen pro Jahr entstehen.",
-      "Der erste Testflug der Riesenrakete ist in den nächsten fünf Jahren geplant.",
+      "Jeder Satellit, auch für Navi und Wetter, braucht eine Rakete.",
+      "Europäische Satelliten fliegen oft mit SpaceX, das dieses Jahr über hundertdreißig Raketen gestartet hat.",
+      "Isar Aerospace muss gerade neun von zehn Anfragen absagen.",
+      "Eine neue Fabrik bei München soll vierzig kleinere Raketen pro Jahr bauen.",
+      "Der erste Testflug ist in den nächsten fünf Jahren geplant.",
       "Ein Start-up aus Bayern will eine Rakete bauen, die über hundert Meter hoch ist."
     ],
     "voiceText": [
       "Ein Start-up aus Bayern will eine Rakete bauen, die über 100 Meter hoch ist.",
-      "Die Firma Isar Aerospace will damit dem Starship von SpaceX Konkurrenz machen.",
-      "Die neue Rakete soll 50 Tonnen ins All bringen, 50-mal so viel wie die bisherige.",
+      "Damit will Isar Aerospace dem Starship von SpaceX Konkurrenz machen.",
+      "Sie soll 50 Tonnen ins All bringen, 50-mal so viel wie bisher.",
       "Was heißt das für dich?",
-      "Jeder Satellit braucht eine Rakete, auch die für Navi, Wetter und Internet.",
-      "Bisher fliegen viele europäische Satelliten mit SpaceX, das dieses Jahr schon über 130 Raketen gestartet hat.",
-      "Isar Aerospace muss gerade 9 von 10 Anfragen absagen, so groß ist die Nachfrage.",
-      "In einer neuen Fabrik bei München sollen bald 40 kleinere Raketen pro Jahr entstehen.",
-      "Der erste Testflug der Riesenrakete ist in den nächsten 5 Jahren geplant.",
+      "Jeder Satellit, auch für Navi und Wetter, braucht eine Rakete.",
+      "Europäische Satelliten fliegen oft mit SpaceX, das dieses Jahr über 130 Raketen gestartet hat.",
+      "Isar Aerospace muss gerade 9 von 10 Anfragen absagen.",
+      "Eine neue Fabrik bei München soll 40 kleinere Raketen pro Jahr bauen.",
+      "Der erste Testflug ist in den nächsten 5 Jahren geplant.",
       "Ein Start-up aus Bayern will eine Rakete bauen, die über 100 Meter hoch ist."
     ],
     "szene": [
@@ -80,8 +80,16 @@
       {
         "typ": "balken",
         "werte": [
-          { "name": "Spectrum (heute)", "wert": 1, "text": "bis 1 t" },
-          { "name": "Super Heavy (Plan)", "wert": 50, "text": "50 t" }
+          {
+            "name": "Spectrum (heute)",
+            "wert": 1,
+            "text": "bis 1 t"
+          },
+          {
+            "name": "Super Heavy (Plan)",
+            "wert": 50,
+            "text": "50 t"
+          }
         ],
         "hervor": 1,
         "big": "50-mal",
@@ -127,9 +135,18 @@
       {
         "typ": "zeitstrahl",
         "punkte": [
-          { "jahr": "2018", "text": "Gründung" },
-          { "jahr": "2026", "text": "erstmals im Orbit" },
-          { "jahr": "bis 2031", "text": "Testflug geplant" }
+          {
+            "jahr": "2018",
+            "text": "Gründung"
+          },
+          {
+            "jahr": "2026",
+            "text": "erstmals im Orbit"
+          },
+          {
+            "jahr": "bis 2031",
+            "text": "Testflug geplant"
+          }
         ],
         "aktiv": 2,
         "big": "≤ 5 Jahre",
@@ -142,7 +159,11 @@
         "big": "101 Meter",
         "sub": "Europas Antwort auf SpaceX?"
       }
-    ]
+    ],
+    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Foto: Starship von SpaceX: Hotel Pika, CC BY-SA 2.0",
+    "license": "eigene Erstellung",
+    "duration": 42.3,
+    "file": "out/2026-12-01-isar/video-reel.mp4"
   },
   "caption": "Isar Aerospace: Das Raketen-Start-up aus Bayern will eine 101 Meter hohe Schwerlastrakete bauen. Die „Spectrum Super Heavy“ soll bis zu 50 Tonnen ins All bringen, wiederverwendbar sein und dem Starship von SpaceX Konkurrenz machen. Der erste Testflug ist laut Firmenchef Daniel Metzler innerhalb der nächsten fünf Jahre geplant, die Entwicklung soll mehrere Milliarden Euro kosten. Am Montag eröffnete die Firma in Parsdorf bei München eine neue Fabrik für bis zu 40 kleinere Raketen pro Jahr. Die Nachfrage ist groß: Bis 2028 ist Isar Aerospace nach eigenen Angaben ausgebucht.\n\nSchafft Europa den Anschluss an SpaceX – ja oder nein? 🚀 Schick das jemandem, der Raumfahrt liebt.\n\nQuellen: n-tv/dpa, ZDFheute, MDR Wissen, t3n · Text und Stimme mit KI erstellt\nBilder: Starship von SpaceX (Symbolbild) Hotel Pika, CC BY-SA 2.0, via Wikimedia Commons; Erdbild NASA Blue Marble, Public Domain; eigene 3D-Visualisierung\n#nachrichten #raumfahrt #isaraerospace #rakete #spacex"
 }

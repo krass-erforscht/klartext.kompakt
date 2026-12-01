@@ -38,6 +38,9 @@ def norm(s):
     s = s.lower().replace('.', ' ')
     s = re.sub(r'(\d+)\s*,\s*(\d+)', lambda m: zahl(int(m.group(1))) + ' komma ' + ' '.join(zahl(int(d)) for d in m.group(2)), s)
     s = re.sub(r'\d+', lambda m: zahl(int(m.group(0))), s)
+    # „fünfzigmal“ = „50 mal“, „einhundert“ = „hundert“ (sonst gilt die Zahl fälschlich als falsch gesprochen)
+    s = re.sub(r'(zig|ßig|hundert|tausend|zehn|eins|zwei|drei|vier|fünf|sechs|sieben|acht|neun|elf|zwölf)mal\b', r'\1 mal', s)
+    s = re.sub(r'\bein(hundert|tausend)', r'\1', s)
     return re.findall(r'[a-zäöüß]+', s)
 
 def words(s):

@@ -1,0 +1,352 @@
+{
+ "duration": 42.31,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "zahl",
+   "wert": "101",
+   "einheit": "Meter hoch",
+   "big": "101 Meter",
+   "sub": "soll die „Spectrum Super Heavy“ messen",
+   "start": 0,
+   "end": 4.79
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-01-isar.jpg",
+   "symbolbild": true,
+   "credit": "Starship von SpaceX: Hotel Pika, CC BY-SA 2.0",
+   "big": "",
+   "sub": "",
+   "start": 4.79,
+   "end": 9.342
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Spectrum (heute)",
+     "wert": 1,
+     "text": "bis 1 t"
+    },
+    {
+     "name": "Super Heavy (Plan)",
+     "wert": 50,
+     "text": "50 t"
+    }
+   ],
+   "hervor": 1,
+   "big": "50-mal",
+   "sub": "so viel Nutzlast wie die bisherige Rakete",
+   "start": 9.342,
+   "end": 13.542
+  },
+  {
+   "typ": "erde",
+   "lat": 50.5,
+   "lon": 10.5,
+   "ort": "Europa",
+   "big": "",
+   "sub": "",
+   "start": 13.542,
+   "end": 15.278
+  },
+  {
+   "typ": "anteil",
+   "prozent": 100,
+   "text": "100 %",
+   "big": "Jeder Satellit",
+   "sub": "kommt nur mit einer Rakete ins All",
+   "start": 15.278,
+   "end": 19.334
+  },
+  {
+   "typ": "zahl",
+   "wert": "131",
+   "einheit": "SpaceX-Starts 2026",
+   "big": "131",
+   "sub": "Starts von SpaceX in diesem Jahr (Firmenangabe)",
+   "start": 19.334,
+   "end": 25.662
+  },
+  {
+   "typ": "menge",
+   "von": 10,
+   "markiert": 9,
+   "big": "9 von 10",
+   "sub": "Startanfragen muss Isar Aerospace absagen",
+   "start": 25.662,
+   "end": 29.622000000000003
+  },
+  {
+   "typ": "erde",
+   "lat": 48.15,
+   "lon": 11.8,
+   "ort": "Parsdorf bei München",
+   "big": "40 pro Jahr",
+   "sub": "kleinere Spectrum-Raketen sollen hier entstehen",
+   "start": 29.622000000000003,
+   "end": 33.821999999999996
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "2018",
+     "text": "Gründung"
+    },
+    {
+     "jahr": "2026",
+     "text": "erstmals im Orbit"
+    },
+    {
+     "jahr": "bis 2031",
+     "text": "Testflug geplant"
+    }
+   ],
+   "aktiv": 2,
+   "big": "≤ 5 Jahre",
+   "sub": "bis zum ersten Testflug (Plan)",
+   "start": 33.821999999999996,
+   "end": 37.44599999999999
+  },
+  {
+   "typ": "zahl",
+   "wert": "101",
+   "einheit": "Meter hoch",
+   "big": "101 Meter",
+   "sub": "Europas Antwort auf SpaceX?",
+   "start": 37.44599999999999,
+   "end": 42.31
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 4.79,
+   "big": "101 Meter",
+   "sub": "soll die „Spectrum Super Heavy“ messen"
+  },
+  {
+   "start": 9.542,
+   "end": 13.542,
+   "big": "50-mal",
+   "sub": "so viel Nutzlast wie die bisherige Rakete"
+  },
+  {
+   "start": 15.478,
+   "end": 19.334,
+   "big": "Jeder Satellit",
+   "sub": "kommt nur mit einer Rakete ins All"
+  },
+  {
+   "start": 19.534,
+   "end": 25.662,
+   "big": "131",
+   "sub": "Starts von SpaceX in diesem Jahr (Firmenangabe)"
+  },
+  {
+   "start": 25.862,
+   "end": 29.622000000000003,
+   "big": "9 von 10",
+   "sub": "Startanfragen muss Isar Aerospace absagen"
+  },
+  {
+   "start": 29.822000000000003,
+   "end": 33.821999999999996,
+   "big": "40 pro Jahr",
+   "sub": "kleinere Spectrum-Raketen sollen hier entstehen"
+  },
+  {
+   "start": 34.022,
+   "end": 37.44599999999999,
+   "big": "≤ 5 Jahre",
+   "sub": "bis zum ersten Testflug (Plan)"
+  },
+  {
+   "start": 37.645999999999994,
+   "end": 42.31,
+   "big": "101 Meter",
+   "sub": "Europas Antwort auf SpaceX?"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Ein Start-up aus Bayern",
+   "start": 0.15,
+   "end": 1.5615068493150683
+  },
+  {
+   "text": "will eine Rakete bauen,",
+   "start": 1.5615068493150683,
+   "end": 2.9730136986301368
+  },
+  {
+   "text": "die über 100 Meter",
+   "start": 2.9730136986301368,
+   "end": 4.077671232876712
+  },
+  {
+   "text": "hoch ist.",
+   "start": 4.077671232876712,
+   "end": 4.63
+  },
+  {
+   "text": "Damit will Isar Aerospace",
+   "start": 4.99,
+   "end": 6.577878787878788
+  },
+  {
+   "text": "dem Starship von SpaceX",
+   "start": 6.577878787878788,
+   "end": 8.038727272727273
+  },
+  {
+   "text": "Konkurrenz machen.",
+   "start": 8.038727272727273,
+   "end": 9.182
+  },
+  {
+   "text": "Sie soll 50 Tonnen",
+   "start": 9.542,
+   "end": 10.713525423728814
+  },
+  {
+   "text": "ins All bringen,",
+   "start": 10.713525423728814,
+   "end": 11.754881355932204
+  },
+  {
+   "text": "50-mal so viel wie",
+   "start": 11.754881355932204,
+   "end": 12.926406779661018
+  },
+  {
+   "text": "bisher.",
+   "start": 12.926406779661018,
+   "end": 13.382000000000001
+  },
+  {
+   "text": "Was heißt das für",
+   "start": 13.741999999999999,
+   "end": 14.805272727272728
+  },
+  {
+   "text": "dich?",
+   "start": 14.805272727272728,
+   "end": 15.118
+  },
+  {
+   "text": "Jeder Satellit,",
+   "start": 15.478,
+   "end": 16.417661016949154
+  },
+  {
+   "text": "auch für Navi und",
+   "start": 16.417661016949154,
+   "end": 17.482610169491526
+  },
+  {
+   "text": "Wetter,",
+   "start": 17.482610169491526,
+   "end": 17.921118644067796
+  },
+  {
+   "text": "braucht eine Rakete.",
+   "start": 17.921118644067796,
+   "end": 19.174
+  },
+  {
+   "text": "Europäische Satelliten fliegen oft",
+   "start": 19.534,
+   "end": 21.763802197802196
+  },
+  {
+   "text": "mit SpaceX,",
+   "start": 21.763802197802196,
+   "end": 22.48520879120879
+  },
+  {
+   "text": "das dieses Jahr über",
+   "start": 22.48520879120879,
+   "end": 23.796857142857142
+  },
+  {
+   "text": "130 Raketen gestartet hat.",
+   "start": 23.796857142857142,
+   "end": 25.502
+  },
+  {
+   "text": "Isar Aerospace muss gerade",
+   "start": 25.862,
+   "end": 27.697294117647058
+  },
+  {
+   "text": "9 von 10 Anfragen",
+   "start": 27.697294117647058,
+   "end": 28.897294117647057
+  },
+  {
+   "text": "absagen.",
+   "start": 28.897294117647057,
+   "end": 29.462
+  },
+  {
+   "text": "Eine neue Fabrik bei",
+   "start": 29.822000000000003,
+   "end": 30.96826865671642
+  },
+  {
+   "text": "München soll 40 kleinere",
+   "start": 30.96826865671642,
+   "end": 32.34379104477612
+  },
+  {
+   "text": "Raketen pro Jahr bauen.",
+   "start": 32.34379104477612,
+   "end": 33.662
+  },
+  {
+   "text": "Der erste Testflug ist",
+   "start": 34.022,
+   "end": 35.35177777777778
+  },
+  {
+   "text": "in den nächsten 5",
+   "start": 35.35177777777778,
+   "end": 36.379333333333335
+  },
+  {
+   "text": "Jahren geplant.",
+   "start": 36.379333333333335,
+   "end": 37.286
+  },
+  {
+   "text": "Ein Start-up aus Bayern",
+   "start": 37.645999999999994,
+   "end": 38.92643835616438
+  },
+  {
+   "text": "will eine Rakete bauen,",
+   "start": 38.92643835616438,
+   "end": 40.20687671232877
+  },
+  {
+   "text": "die über 100 Meter",
+   "start": 40.20687671232877,
+   "end": 41.20895890410959
+  },
+  {
+   "text": "hoch ist.",
+   "start": 41.20895890410959,
+   "end": 41.71000000000001
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: n-tv, ZDFheute, MDR Wissen, t3n"
+}
