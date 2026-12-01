@@ -23,7 +23,9 @@ const byFormat = {};
 for (const p of posts()) (byFormat[fmt(p)] ||= []).push(p.stats.reach);
 const relative = p => p.stats.reach / Math.max(median(byFormat[fmt(p)]), 1);
 
-const names = Object.keys(SLOTS);
+// Seit 2026-12-01 nur noch 3 Läufe am Tag (Wunsch des Nutzers): „abends“ fällt weg, es hatte die schwächste Reichweite (0,83×).
+const AKTIV = ['morgens', 'mittags', 'spaet'];
+const names = Object.keys(SLOTS).filter(n => AKTIV.includes(n));
 const first = choose(names, slotOf, 'uhrzeit', relative);
 const second = choose(names.filter(n => n !== first.pick), slotOf, 'uhrzeit2', relative);
 const chosen = [first, second].slice(0, POSTS_PER_DAY);
