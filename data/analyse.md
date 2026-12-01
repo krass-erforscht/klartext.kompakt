@@ -1,20 +1,19 @@
-# Algorithmus-Analyse (2026-11-26)
+# Algorithmus-Analyse (2026-12-01)
 
-48 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-22: -1).
-Gesamtreichweite: 5.412 Konten, Median pro Post: 111.
+51 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
+Gesamtreichweite: 5.692 Konten, Median pro Post: 110.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
-- Thema: „sport“ erreicht im Mittel 137,5 Konten, „alltag“ nur 25 (14 bzw. 5 Posts).
+- Thema: „sport“ erreicht im Mittel 137 Konten, „alltag“ nur 29,5 (15 bzw. 6 Posts).
 - Uhrzeit: „7 Uhr“ erreicht im Mittel 137 Konten, „18 Uhr“ nur 52,5 (17 bzw. 8 Posts).
-- Wochentag: „So“ erreicht im Mittel 145 Konten, „Mi“ nur 57 (8 bzw. 6 Posts).
-- Frage oder Aussage: „Aussage“ erreicht im Mittel 115 Konten, „Frage“ nur 34 (45 bzw. 3 Posts).
-- Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 132 Konten, „kurz-video“ nur 75 (7 bzw. 2 Posts).
-- Zuschau-Anteil und Reichweite: Rangkorrelation 0,5 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
+- Wochentag: „So“ erreicht im Mittel 145 Konten, „Mi“ nur 70 (8 bzw. 8 Posts).
+- Frage oder Aussage: „Aussage“ erreicht im Mittel 111,5 Konten, „Frage“ nur 34 (48 bzw. 3 Posts).
+- Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
 ## Top 3
 
-- **So sieht ein Touchdown im Stadion aus** (2026-11-16, zusammen, sport/sachlich, 7 Uhr): 393 Konten, 5 Likes, 0 Shares, 1 Saves, Ø 5,2 s geschaut
+- **So sieht ein Touchdown im Stadion aus** (2026-11-16, zusammen, sport/sachlich, 7 Uhr): 393 Konten, 5 Likes, 0 Shares, 1 Saves, Ø 5,1 s geschaut
 - **Zverev gegen Alcaraz: Heute Abend geht es um die Tennis-Krone 🎾** (2026-11-22, video, sport/sachlich, 6 Uhr): 364 Konten, 2 Likes, 0 Shares, 0 Saves, Ø 11,9 s geschaut
 - **Wetter zum Wochenende: Nebel, Wolken und kühler** (2026-10-30, video, umwelt/sachlich, 7 Uhr): 207 Konten, 4 Likes, 0 Shares, 0 Saves, Ø 3,6 s geschaut
 
@@ -32,36 +31,36 @@ Gesamtreichweite: 5.412 Konten, Median pro Post: 111.
 |---|---|---|---|---|---|
 | zusammen | 3 | 144 | 14,8 | 1,9 | 5,3 |
 | bilder | 32 | 111 | 26,9 | 1 | 3,3 |
-| video | 13 | 109 | 7,8 | 1,1 | 5,9 |
+| video | 16 | 109 | 6,8 | 1 | 5,8 |
 
 ### Thema
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sport | 14 | 137,5 | 14,7 | 0,9 | 3,6 |
-| welt | 5 | 132 | 20,7 | 2,1 | 5,6 |
+| sport | 15 | 137 | 14,1 | 0,8 | 3,6 |
+| welt | 6 | 122 | 16,8 | 1,7 | 5,9 |
 | umwelt | 11 | 115 | 18 | 0,8 | 5 |
 | digital | 9 | 109 | 18,8 | 2,1 | 4,1 |
 | geld | 4 | 61,5 | 38,6 | 0 | 2,8 |
-| alltag | 5 | 25 | 59,8 | 0 | 3,4 |
+| alltag | 6 | 29,5 | 45,1 | 0 | 3,4 |
 
 ### Ton
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sachlich | 29 | 127 | 15,9 | 1,3 | 3,9 |
-| locker | 5 | 116 | 31 | 2,2 | 3,4 |
-| ueberraschend | 14 | 98 | 26,1 | 0 | 3,9 |
+| sachlich | 30 | 123 | 15,4 | 1,3 | 4,1 |
+| locker | 6 | 110,5 | 25,1 | 1,8 | 3,5 |
+| ueberraschend | 15 | 87 | 24,8 | 0 | 3,9 |
 
 ### Uhrzeit
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | 7 Uhr | 17 | 137 | 18,2 | 0,9 | 3,6 |
-| 20 Uhr | 5 | 135 | 9,2 | 1,5 | 5,9 |
-| 11 Uhr | 1 | 132 | 0 | 0 | 11,1 |
-| 6 Uhr | 4 | 118,5 | 3,2 | 0 | 5,3 |
+| 11 Uhr | 1 | 133 | 0 | 0 | 11 |
+| 20 Uhr | 6 | 122 | 7,9 | 1,3 | 5,8 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
+| 6 Uhr | 6 | 106,5 | 2,5 | 0 | 4,9 |
 | 16 Uhr | 2 | 104,5 | 9,6 | 4,8 | 5,3 |
 | 18 Uhr | 8 | 52,5 | 43 | 4,1 | 2,7 |
 
@@ -70,56 +69,56 @@ Gesamtreichweite: 5.412 Konten, Median pro Post: 111.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | So | 8 | 145 | 14,9 | 0,8 | 3,9 |
-| Mo | 8 | 135 | 13,6 | 2,6 | 4,4 |
-| Do | 7 | 115 | 24,9 | 0 | 3,9 |
+| Mo | 8 | 135,5 | 13,6 | 2,6 | 4,4 |
+| Do | 8 | 113,5 | 21,9 | 0 | 4,4 |
 | Fr | 6 | 113,5 | 21 | 0 | 3,3 |
 | Sa | 6 | 109,5 | 25,3 | 4,2 | 2,4 |
 | Di | 7 | 107 | 10,8 | 0 | 5,6 |
-| Mi | 6 | 57 | 43,4 | 0 | 2,8 |
+| Mi | 8 | 70 | 30,5 | 0 | 3,2 |
 
 ### Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| lang (>45 Zeichen) | 36 | 113,5 | 16,7 | 1,2 | 3,9 |
+| lang (>45 Zeichen) | 39 | 111 | 15,6 | 1,1 | 4 |
 | kurz (≤45 Zeichen) | 12 | 107,5 | 28,4 | 0,8 | 2,9 |
 
 ### Zahl in der Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| ohne Zahl | 26 | 115,5 | 17,4 | 1,2 | 3,5 |
-| mit Zahl | 22 | 108 | 22,5 | 0,9 | 4,8 |
+| ohne Zahl | 28 | 111,5 | 16,5 | 1,2 | 3,5 |
+| mit Zahl | 23 | 107 | 21,4 | 0,9 | 4,7 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 45 | 115 | 18,6 | 1,1 | 3,8 |
+| Aussage | 48 | 111,5 | 17,7 | 1,1 | 3,9 |
 | Frage | 3 | 34 | 60 | 0 | 3,4 |
 
 ### Videolänge
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| bis 15 s | 1 | 393 | 12,7 | 2,5 | 5,2 |
+| bis 15 s | 1 | 393 | 12,7 | 2,5 | 5,1 |
 | 16–25 s | 3 | 144 | 15,2 | 0 | 5,4 |
-| über 25 s | 12 | 108 | 6,8 | 1,4 | 5,9 |
+| über 25 s | 15 | 107 | 5,7 | 1,1 | 5,8 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| echtes Video | 1 | 150 | 6,7 | 6,7 | 8,1 |
-| Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,7 |
+| Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
+| echtes Video | 4 | 108 | 2,3 | 2,3 | 5,4 |
 
 ### Getestete Regel (Feld „test“ im Post)
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| teilen-anreiz | 7 | 132 | 5,7 | 2,3 | 6,1 |
-| aussage-titel | 3 | 107 | 8,7 | 0 | 5,9 |
-| kurz-video | 2 | 75 | 0 | 0 | 3,2 |
+| teilen-anreiz | 8 | 121 | 5,1 | 2 | 6 |
+| aussage-titel | 3 | 107 | 8,7 | 0 | 5,8 |
+| kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
 
 ## Alle Posts
 
@@ -160,19 +159,22 @@ Gesamtreichweite: 5.412 Konten, Median pro Post: 111.
 | 2026-11-14 | DHL: Päckchen und Pakete sollen ab Januar teu | bilder | 128 | 4 | 1 | 0 | 0 | 0 | 2,8 s | – |
 | 2026-11-15 | Ski alpin: Emma Aicher gewinnt zum ersten Mal | bilder | 138 | 8 | 2 | 0 | 0 | 0 | 3,7 s | – |
 | 2026-11-15 | So sieht ein Starship-Start aus dem All aus | zusammen | 144 | 4 | 2 | 0 | 0 | 0 | 5,4 s | – |
-| 2026-11-16 | So sieht ein Touchdown im Stadion aus | zusammen | 393 | 2 | 5 | 0 | 1 | 0 | 5,2 s | – |
+| 2026-11-16 | So sieht ein Touchdown im Stadion aus | zusammen | 393 | 2 | 5 | 0 | 1 | 0 | 5,1 s | – |
 | 2026-11-16 | Rakete versagt: Amazon verliert 40 Satelliten | bilder | 135 | 5 | 1 | 0 | 0 | 0 | 4,9 s | – |
-| 2026-11-17 | Robotaxis aus Brandenburg: Tesla will 3 Milli | video | 107 | 114 | 1 | 0 | 0 | – | 5,5 s | 14 % |
+| 2026-11-17 | Robotaxis aus Brandenburg: Tesla will 3 Milli | video | 107 | 114 | 1 | 0 | 0 | – | 5,4 s | 14 % |
 | 2026-11-17 | 5:0 gegen die Niederlande: Die DFB-Elf spielt | video | 150 | 161 | 1 | 0 | 0 | – | 5,8 s | 15 % |
-| 2026-11-18 | Solarstrom wächst 30-mal stärker als vorherge | video | 106 | 119 | 2 | 0 | 0 | – | 5,9 s | 14 % |
-| 2026-11-19 | Stromsteuer soll fast ganz wegfallen – so vie | video | 102 | 111 | 0 | 0 | 0 | – | 7,2 s | 17 % |
+| 2026-11-18 | Solarstrom wächst 30-mal stärker als vorherge | video | 107 | 121 | 2 | 0 | 0 | – | 5,8 s | 14 % |
+| 2026-11-19 | Stromsteuer soll fast ganz wegfallen – so vie | video | 102 | 111 | 0 | 0 | 0 | – | 7,1 s | 17 % |
 | 2026-11-21 | KI soll 167 Jahre altes Mathe-Rätsel gelöst h | video | 109 | 116 | 1 | 0 | 0 | – | 6,1 s | 14 % |
 | 2026-11-22 | Zverev gegen Alcaraz: Heute Abend geht es um  | video | 364 | 420 | 2 | 0 | 0 | – | 11,9 s | 30 % |
-| 2026-11-22 | Nach 8 Jahren im All: Europas Sonde ist am Me | video | 150 | 169 | 1 | 1 | 0 | – | 8,1 s | 19 % |
-| 2026-11-23 | Bayern verliert die Spitze: Dortmund ist neue | video | 135 | 138 | 0 | 0 | 0 | – | 3 s | 9 % |
+| 2026-11-22 | Nach 8 Jahren im All: Europas Sonde ist am Me | video | 151 | 169 | 1 | 1 | 0 | – | 8,1 s | 19 % |
+| 2026-11-23 | Bayern verliert die Spitze: Dortmund ist neue | video | 136 | 139 | 0 | 0 | 0 | – | 3 s | 9 % |
 | 2026-11-23 | Klimagipfel ohne Einigung: Kohle, Öl und Gas  | video | 102 | 110 | 1 | 0 | 1 | – | 5,2 s | 12 % |
-| 2026-11-24 | Black Friday: Viele Rabatte sind kleiner, als | video | 15 | 21 | 0 | 0 | 0 | – | 3,5 s | 11 % |
-| 2026-11-24 | Die Schaltsekunde wird abgeschafft – das ände | video | 132 | 145 | 0 | 0 | 0 | – | 11,1 s | 29 % |
+| 2026-11-24 | Black Friday: Viele Rabatte sind kleiner, als | video | 15 | 21 | 0 | 0 | 0 | – | 3,3 s | 11 % |
+| 2026-11-24 | Die Schaltsekunde wird abgeschafft – das ände | video | 133 | 147 | 0 | 0 | 0 | – | 11 s | 29 % |
+| 2026-11-25 | Führerschein aufs Handy: Ende November soll e | video | 60 | 66 | 0 | 0 | 0 | – | 3,5 s | 10 % |
+| 2026-11-25 | Senegal ist wieder Afrikameister – 10 Monate  | video | 105 | 111 | 0 | 0 | 0 | – | 4,6 s | 11 % |
+| 2026-11-26 | Neue Bilder: Sonde schlug stadiongroßen Krate | video | 111 | 115 | 0 | 0 | 0 | – | 6,2 s | 16 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.

@@ -38,17 +38,21 @@ Aus der YouTube-Auswertung von krass.erforscht (240 meistgesehene deutsche Wisse
    Posts mit echtem Video im Mittel 158 Konten (2 Posts), reine Bilder 95 (31 Posts); bei krass.erforscht gleiche Erfahrung.
 3. **Aussage statt Frage in der Überschrift** – bestätigt (2026-11-23): Aussagen 112 Konten (39 Posts), Fragen 34 (3 Posts, alle klar schwächer).
    Titelfolie und Video-Überschrift als klare Aussage mit der wichtigsten Tatsache (Frage-Einstieg im gesprochenen Text bleibt erlaubt).
-4. **Zum Teilen bringen** – im Test (seit 2026-11-16): Teilen + Speichern liegt fast immer bei 0.
-   Letzte Folie / Caption mit konkretem Anlass („Schick das jemandem, der … / Speichern für …“). Test-Kurzname: `teilen-anreiz`.
-   Stand 2026-11-23: mit 122 Konten (4 Posts), ohne 106,5 (2 Posts), Teilen aber in beiden Gruppen 0 – weiter im Test, abwechselnd.
-5. **Kürzeres Video (25–30 s statt 35–45 s)** – im Test (seit 2026-11-23): Videos 16–25 s erreichen im Median 144 Konten (3 Posts),
-   über 25 s nur 106,5 (6 Posts); geschaut werden ohnehin nur ~6 s. Innerhalb der Vorgabe 25–45 s das kurze Ende testen. Test-Kurzname: `kurz-video`.
+4. **Zum Teilen bringen** – bestätigt (2026-12-01, knapp): Posts mit konkretem Teil-Anlass erreichen im Median 121 Konten (8 Posts),
+   die Vergleichsposts ohne (`kurz-video`, `aussage-titel`) 85,5 bzw. 107 (7 Posts); Teilen+Speichern 2 je 1000 Erreichte gegen 0.
+   Immer anwenden: Caption (oder letzte Einstellung) mit konkretem Anlass („Schick das jemandem, der … / Speichern für …“).
+5. **Kürzeres Video (25–30 s statt 35–45 s)** – verworfen (2026-12-01): die 4 Posts mit `kurz-video` erreichten im Median nur 85,5 Konten
+   und wurden nicht länger geschaut (Ø 3,4 s gegen 6 s bei den längeren `teilen-anreiz`-Posts). Videolänge wieder frei innerhalb 30–45 s.
+6. **Schleife: letzter Satz = erster Satz** – im Test (seit 2026-12-01): Der Zuschau-Anteil hängt deutlich mit der Reichweite zusammen
+   (Rangkorrelation 0,6). Endet das Video mit dem Einstiegssatz, laufen Zuschauer eher in eine zweite Runde. Test-Kurzname: `schleife`
+   (abwechselnd mit einer A-oder-B-Frage als letztem Satz).
 
 ## Uhrzeit Instagram
 - Seit 2026-11-16 vier Fenster: 7:15, 12:15, 18:15 und neu 20:45 Uhr (bei krass.erforscht inzwischen das beste Fenster).
 - Verglichen wird die Reichweite im Verhältnis zum Median des Formats. Stand 2026-11-16: morgens 1,2×, mittags 0,89×, abends 0,48×, spät noch ungetestet.
 
 ## Verlauf
+- 2026-12-01 (morgens, Vorbereitung für mittags): `teilen-anreiz` **bestätigt** (121 vs. 85,5/107 Konten, Teilen+Speichern 2 vs. 0 je 1000), `kurz-video` **verworfen** (85,5 Konten, Ø 3,4 s geschaut). Neu im Test: `schleife`. Isar-Aerospace-Post (Digital/Raumfahrt statt Sport: im Sport nur Vorberichte; n-tv/dpa, ZDFheute, MDR, t3n) mit `schleife`, ~40 s, Teil-Anlass in der Caption.
 - 2026-11-26 (morgens): Keine Regeländerung (Afrika-Cup-Post noch keine 24 h alt, `kurz-video` weiter mit zu wenigen Zahlen). Hera/Dimorphos-Post (Welt/Weltraum statt Digital: starke Geschichte, 6 Redaktionen + ESA; Digital-Kandidaten schwach) mit `kurz-video` im Test (~30 s, ohne Teil-Aufforderung; letzter Post hatte `teilen-anreiz`).
 - 2026-11-25 (mittags, Vorbereitung für spät): Keine Regeländerung (Führerschein-Post noch keine 24 h alt). Afrika-Cup-Post (Sport, laut schwerpunkt.js beste Reichweite; CAS gibt Senegal den Titel zurück, Sportschau + ZDFheute + DW) mit `teilen-anreiz` im Test, ~38 s statt kurz (Morgen-Post hatte `kurz-video`).
 - 2026-11-25 (morgens): Keine Regeländerung (`kurz-video` erst 1 Post mit Zahlen, `teilen-anreiz` ohne messbares Teilen). Erster Post im neuen 3D-Format: digitaler Führerschein (Alltag, laut schwerpunkt.js zum Weiterlernen dran; ZDFheute + ADAC, Start „soll“ Ende November), ~30 s mit `kurz-video` im Test, ohne Teil-Aufforderung (letzter Post hatte `teilen-anreiz`).
