@@ -1644,5 +1644,20 @@
       "ig_reels_video_view_total_time": 689985
     },
     "statsAt": "2026-12-01T05:17:23.144Z"
+  },
+  {
+    "id": "2026-12-01-isar",
+    "postedAt": "2026-12-01T10:00:55.689Z",
+    "topic": "digital",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.n-tv.de/wirtschaft/Isar-Aerospace-will-Schwerlast-Rakete-bauen-id31594807.html",
+    "sourceUrls": [
+      "https://www.n-tv.de/wirtschaft/Isar-Aerospace-will-Schwerlast-Rakete-bauen-id31594807.html",
+      "https://www.zdfheute.de/wirtschaft/raketen-produktion-isar-aerospace-fabrik-muenchen-100.html",
+      "https://www.mdr.de/wissen/astronomie-raumfahrt/deutsche-antwort-auf-spacex-schwerlastrakete-super-heavy-launcher-,super-rakete-100.html",
+      "https://t3n.de/news/starship-konkurrenz-deutschland-isar-aerospace-riesenrakete-100-meter-1776068/"
+    ],
+    "mediaId": "17959098024329087",
+    "format": "video"
   }
 ]
