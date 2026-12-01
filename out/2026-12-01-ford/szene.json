@@ -1,0 +1,332 @@
+{
+ "duration": 45.880434782608695,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "erde",
+   "lat": 50.94,
+   "lon": 6.96,
+   "ort": "Köln",
+   "big": "~100 Jahre",
+   "sub": "baut Ford Autos in Deutschland",
+   "start": 0,
+   "end": 4.984782608695653
+  },
+  {
+   "typ": "zahl",
+   "wert": "2028",
+   "einheit": "letztes Auto aus Köln",
+   "big": "Mitte 2028",
+   "sub": "Ende der Autoproduktion in Köln-Niehl",
+   "start": 4.984782608695653,
+   "end": 11.045652173913044
+  },
+  {
+   "typ": "zahl",
+   "wert": "2.300",
+   "einheit": "Stellen",
+   "big": "2.300 Jobs",
+   "sub": "fallen laut Ford weg",
+   "start": 11.045652173913044,
+   "end": 14.063043478260871
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "vor 10 Jahren",
+     "wert": 20000,
+     "text": "knapp 20.000"
+    },
+    {
+     "name": "heute",
+     "wert": 10000,
+     "text": "ca. 10.000"
+    }
+   ],
+   "hervor": 1,
+   "big": "Halbiert",
+   "sub": "Beschäftigte bei Ford in Köln",
+   "start": 14.063043478260871,
+   "end": 19.60217391304348
+  },
+  {
+   "typ": "zahl",
+   "wert": "250.000",
+   "einheit": "Autos pro Jahr",
+   "big": "250.000",
+   "sub": "Autos im Jahr: dafür ist das Werk ausgelegt",
+   "start": 19.60217391304348,
+   "end": 24.932608695652174
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "möglich",
+     "wert": 250000,
+     "text": "250.000"
+    },
+    {
+     "name": "zugelassen",
+     "wert": 15000,
+     "text": "15.000"
+    }
+   ],
+   "hervor": 1,
+   "big": "15.000",
+   "sub": "Capri und Explorer, in Deutschland zugelassen (2025)",
+   "start": 24.932608695652174,
+   "end": 30.94130434782609
+  },
+  {
+   "typ": "zahl",
+   "wert": "10.000",
+   "einheit": "Euro pro Auto günstiger",
+   "big": "10.000 €",
+   "sub": "Kostenvorteil chinesischer Hersteller, laut Ford",
+   "start": 30.94130434782609,
+   "end": 36.77608695652174
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "1976",
+     "text": "erster Fiesta"
+    },
+    {
+     "jahr": "2023",
+     "text": "letzter Fiesta"
+    },
+    {
+     "jahr": "2028",
+     "text": "Produktionsende"
+    }
+   ],
+   "aktiv": 1,
+   "big": "47 Jahre",
+   "sub": "lief der Fiesta in Köln vom Band",
+   "start": 36.77608695652174,
+   "end": 40.87173913043478
+  },
+  {
+   "typ": "zahl",
+   "wert": "?",
+   "einheit": "ja oder nein?",
+   "big": "",
+   "sub": "",
+   "start": 40.87173913043478,
+   "end": 45.880434782608695
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 4.984782608695653,
+   "big": "~100 Jahre",
+   "sub": "baut Ford Autos in Deutschland"
+  },
+  {
+   "start": 5.184782608695653,
+   "end": 11.045652173913044,
+   "big": "Mitte 2028",
+   "sub": "Ende der Autoproduktion in Köln-Niehl"
+  },
+  {
+   "start": 11.245652173913044,
+   "end": 14.063043478260871,
+   "big": "2.300 Jobs",
+   "sub": "fallen laut Ford weg"
+  },
+  {
+   "start": 14.26304347826087,
+   "end": 19.60217391304348,
+   "big": "Halbiert",
+   "sub": "Beschäftigte bei Ford in Köln"
+  },
+  {
+   "start": 19.80217391304348,
+   "end": 24.932608695652174,
+   "big": "250.000",
+   "sub": "Autos im Jahr: dafür ist das Werk ausgelegt"
+  },
+  {
+   "start": 25.132608695652173,
+   "end": 30.94130434782609,
+   "big": "15.000",
+   "sub": "Capri und Explorer, in Deutschland zugelassen (2025)"
+  },
+  {
+   "start": 31.14130434782609,
+   "end": 36.77608695652174,
+   "big": "10.000 €",
+   "sub": "Kostenvorteil chinesischer Hersteller, laut Ford"
+  },
+  {
+   "start": 36.97608695652174,
+   "end": 40.87173913043478,
+   "big": "47 Jahre",
+   "sub": "lief der Fiesta in Köln vom Band"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Seit rund 100 Jahren",
+   "start": 0.15,
+   "end": 1.422185824895771
+  },
+  {
+   "text": "baut Ford Autos in",
+   "start": 1.422185824895771,
+   "end": 2.567153067301965
+  },
+  {
+   "text": "Deutschland.",
+   "start": 2.567153067301965,
+   "end": 3.330464562239428
+  },
+  {
+   "text": "Jetzt ist bald Schluss.",
+   "start": 3.330464562239428,
+   "end": 4.7934782608695645
+  },
+  {
+   "text": "Mitte 2028 soll in",
+   "start": 5.184782608695653,
+   "end": 6.914480471628593
+  },
+  {
+   "text": "Köln das letzte Ford-Auto",
+   "start": 6.914480471628593,
+   "end": 9.31683861459101
+  },
+  {
+   "text": "vom Band rollen.",
+   "start": 9.31683861459101,
+   "end": 10.854347826086958
+  },
+  {
+   "text": "Rund 2.300 Jobs fallen",
+   "start": 11.245652173913044,
+   "end": 13.467725752508361
+  },
+  {
+   "text": "weg.",
+   "start": 13.467725752508361,
+   "end": 13.871739130434783
+  },
+  {
+   "text": "Vor 10 Jahren arbeiteten",
+   "start": 14.26304347826087,
+   "end": 16.05359168241966
+  },
+  {
+   "text": "hier knapp 20.000 Menschen,",
+   "start": 16.05359168241966,
+   "end": 18.0679584120983
+  },
+  {
+   "text": "heute etwa 10.000.",
+   "start": 18.0679584120983,
+   "end": 19.410869565217393
+  },
+  {
+   "text": "Der Grund:",
+   "start": 19.80217391304348,
+   "end": 20.71682769726248
+  },
+  {
+   "text": "Das Werk ist für",
+   "start": 20.71682769726248,
+   "end": 22.180273752012884
+  },
+  {
+   "text": "250.000 Autos im Jahr",
+   "start": 22.180273752012884,
+   "end": 24.101046698872786
+  },
+  {
+   "text": "gebaut.",
+   "start": 24.101046698872786,
+   "end": 24.741304347826087
+  },
+  {
+   "text": "Von Capri und Explorer",
+   "start": 25.132608695652173,
+   "end": 26.639713679745494
+  },
+  {
+   "text": "wurden letztes Jahr in",
+   "start": 26.639713679745494,
+   "end": 28.146818663838815
+  },
+  {
+   "text": "Deutschland aber nur 15.000",
+   "start": 28.146818663838815,
+   "end": 29.99644750795334
+  },
+  {
+   "text": "zugelassen.",
+   "start": 29.99644750795334,
+   "end": 30.75
+  },
+  {
+   "text": "Und chinesische Hersteller bauen",
+   "start": 31.14130434782609,
+   "end": 33.43329519450801
+  },
+  {
+   "text": "laut Ford rund 10.000",
+   "start": 33.43329519450801,
+   "end": 34.93741418764302
+  },
+  {
+   "text": "Euro billiger pro Auto.",
+   "start": 34.93741418764302,
+   "end": 36.584782608695654
+  },
+  {
+   "text": "Der Fiesta lief hier",
+   "start": 36.97608695652174,
+   "end": 38.740062111801244
+  },
+  {
+   "text": "47 Jahre lang vom",
+   "start": 38.740062111801244,
+   "end": 40.239440993788826
+  },
+  {
+   "text": "Band.",
+   "start": 40.239440993788826,
+   "end": 40.6804347826087
+  },
+  {
+   "text": "Und du:",
+   "start": 41.071739130434786,
+   "end": 41.571075902726605
+  },
+  {
+   "text": "Bist du schon mal",
+   "start": 41.571075902726605,
+   "end": 42.7837509211496
+  },
+  {
+   "text": "einen Fiesta gefahren,",
+   "start": 42.7837509211496,
+   "end": 44.353095062638175
+  },
+  {
+   "text": "ja oder nein?",
+   "start": 44.353095062638175,
+   "end": 45.280434782608694
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: tagesschau, ZDFheute, Deutschlandfunk"
+}
