@@ -1,18 +1,18 @@
 {
-  "aktualisiert": "2026-12-01T09:41:12.218Z",
+  "aktualisiert": "2026-12-01T18:36:21.611Z",
   "ranking": [
-    {
-      "gruppe": "thema:digital",
-      "posts": 9,
-      "punkte": 3.62,
-      "reichweite": 106,
-      "follower": 0
-    },
     {
       "gruppe": "uhrzeit:18",
       "posts": 4,
       "punkte": 3.58,
       "reichweite": 103,
+      "follower": 0
+    },
+    {
+      "gruppe": "thema:digital",
+      "posts": 10,
+      "punkte": 3.34,
+      "reichweite": 108,
       "follower": 0
     },
     {
@@ -73,9 +73,9 @@
     },
     {
       "gruppe": "ton:sachlich",
-      "posts": 27,
-      "punkte": 2.02,
-      "reichweite": 143,
+      "posts": 28,
+      "punkte": 1.97,
+      "reichweite": 142,
       "follower": 0
     },
     {
@@ -108,9 +108,16 @@
     },
     {
       "gruppe": "format:video",
-      "posts": 15,
-      "punkte": 1.11,
-      "reichweite": 137,
+      "posts": 16,
+      "punkte": 1.09,
+      "reichweite": 136,
+      "follower": 0
+    },
+    {
+      "gruppe": "uhrzeit:11",
+      "posts": 2,
+      "punkte": 0.41,
+      "reichweite": 128,
       "follower": 0
     },
     {
@@ -125,13 +132,6 @@
       "posts": 5,
       "punkte": 0.11,
       "reichweite": 155,
-      "follower": 0
-    },
-    {
-      "gruppe": "uhrzeit:11",
-      "posts": 1,
-      "punkte": 0,
-      "reichweite": 133,
       "follower": 0
     }
   ]
