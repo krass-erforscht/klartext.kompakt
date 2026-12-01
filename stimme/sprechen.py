@@ -35,6 +35,8 @@ def zahl(n):
     return str(n)
 
 def norm(s):
+    # Tausenderpunkte („20.000“, Whisper schreibt auch „20 .000“) gehören zur Zahl, sonst wird daraus „zwanzig null“
+    while re.search(r'(\d)\s?\.(\d{3})(?!\d)', s): s = re.sub(r'(\d)\s?\.(\d{3})(?!\d)', r'\1\2', s)
     s = s.lower().replace('.', ' ')
     s = re.sub(r'(\d+)\s*,\s*(\d+)', lambda m: zahl(int(m.group(1))) + ' komma ' + ' '.join(zahl(int(d)) for d in m.group(2)), s)
     s = re.sub(r'\d+', lambda m: zahl(int(m.group(0))), s)

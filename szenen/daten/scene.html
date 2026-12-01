@@ -118,7 +118,7 @@ const BUILD = {
   // Große 3D-Zahl, zählt hoch. { wert: "25,9", einheit: "Milliarden km" }
   zahl(p) {
     const g = new THREE.Group(), mat = metal(C.mark, C.mark);
-    const num = parseNum(p.wert), size = 1.6;
+    const num = /^(19|20)\d\d$/.test(String(p.wert)) ? null : parseNum(p.wert), size = 1.6; // Jahreszahlen nicht hochzählen
     let mesh = null, last = null;
     const setText = s => { if (s === last) return; last = s; if (mesh) { g.remove(mesh); mesh.geometry.dispose(); } mesh = FONT_OK(s) ? text3d(s, size, mat) : label(s, { size: 120, color: C.mark, height: size }); g.add(mesh); };
     setText(String(p.wert));

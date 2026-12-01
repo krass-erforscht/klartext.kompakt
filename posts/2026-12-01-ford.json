@@ -112,8 +112,8 @@
       },
       {
         "typ": "zahl",
-        "wert": "10.000 €",
-        "einheit": "pro Auto günstiger",
+        "wert": "10.000",
+        "einheit": "Euro pro Auto günstiger",
         "big": "10.000 €",
         "sub": "Kostenvorteil chinesischer Hersteller, laut Ford"
       },
@@ -140,11 +140,15 @@
       {
         "typ": "zahl",
         "wert": "?",
-        "einheit": "Fiesta gefahren: ja oder nein?",
+        "einheit": "ja oder nein?",
         "big": "",
         "sub": ""
       }
-    ]
+    ],
+    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain)",
+    "license": "eigene Erstellung",
+    "duration": 45.9,
+    "file": "out/2026-12-01-ford/video-reel.mp4"
   },
   "caption": "Ford beendet die Autoproduktion in Köln: Mitte 2028 soll das letzte Auto vom Band rollen, rund 2.300 Jobs fallen weg. 🚗\n\nFord nennt hohe Kosten, schwache Nachfrage und günstigere Konkurrenz aus China als Gründe. Entwicklung, Ersatzteile und Verwaltung sollen in Köln bleiben.\n\nBist du schon mal einen Ford Fiesta gefahren? Ja oder nein? 👇\n\nQuellen: tagesschau, ZDFheute, Deutschlandfunk (1.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt, Erdbild: NASA Blue Marble (gemeinfrei).\n\n#nachrichten #ford #köln #autoindustrie #arbeitsplätze"
 }
