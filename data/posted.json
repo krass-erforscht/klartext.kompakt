@@ -1710,6 +1710,17 @@
       "https://www.sportschau.de/fussball/dfbpokal/kiel-erlebt-grossen-pokalabend-gegen-koeln,spielbericht-dfb-pokal-hoelstein-kiel-fc-koeln-100.html"
     ],
     "mediaId": "17985561957133686",
-    "format": "video"
+    "format": "video",
+    "stats": {
+      "reach": 118,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 130,
+      "ig_reels_avg_watch_time": 6423,
+      "ig_reels_video_view_total_time": 764453
+    },
+    "statsAt": "2026-12-02T09:41:52.437Z"
   }
 ]
