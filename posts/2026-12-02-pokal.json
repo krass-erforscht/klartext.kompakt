@@ -1,0 +1,119 @@
+{
+  "id": "2026-12-02-pokal",
+  "date": "2026-12-01T21:40:00Z",
+  "category": "Sport",
+  "topic": "sport",
+  "tone": "sachlich",
+  "test": "schleife",
+  "format": "video",
+  "sources": [
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-holstein-kiel-fc-koeln-100.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/sport/fussball/SV-Darmstadt-98-ueberrumpelt-Bundesliga-Schlusslicht-Gladbach-id31600365.html"
+    },
+    {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/darmstadt-schlaegt-moenchengladbach-kiel-wirft-koeln-raus-108.html"
+    },
+    {
+      "name": "ZDFheute (Bayern – Hertha)",
+      "url": "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-fc-bayern-muenchen-hertha-bsc-tore-ergebnis-100.html"
+    },
+    {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/fussball/dfbpokal/kiel-erlebt-grossen-pokalabend-gegen-koeln,spielbericht-dfb-pokal-hoelstein-kiel-fc-koeln-100.html"
+    }
+  ],
+  "video": {
+    "headline": "Zweitliga-Kellerkinder werfen Köln und Gladbach aus dem Pokal ⚽",
+    "voice": [
+      "Der Vorletzte der zweiten Liga schießt einen Bundesligisten mit fünf zu zwei aus dem Pokal.",
+      "Ein Kieler trifft dreimal, es sind seine ersten Tore für Holstein.",
+      "Dabei hatte Köln am Wochenende in der Bundesliga noch fünf zu null gewonnen.",
+      "Am selben Abend verliert Gladbach zu Hause gegen Darmstadt, eins zu zwei.",
+      "Darmstadt steht in der zweiten Liga auf einem Abstiegsplatz und holt auswärts keinen Punkt.",
+      "Und der Tabellenführer der zweiten Liga? Hertha verliert in München eins zu sechs.",
+      "Am dreizehnten Dezember wird das Viertelfinale ausgelost.",
+      "Der Vorletzte der zweiten Liga schießt einen Bundesligisten mit fünf zu zwei aus dem Pokal."
+    ],
+    "voiceText": [
+      "Der Vorletzte der 2. Liga schießt einen Bundesligisten mit 5:2 aus dem Pokal.",
+      "Ein Kieler trifft dreimal, es sind seine ersten Tore für Holstein.",
+      "Dabei hatte Köln am Wochenende in der Bundesliga noch 5:0 gewonnen.",
+      "Am selben Abend verliert Gladbach zu Hause gegen Darmstadt, 1:2.",
+      "Darmstadt steht in der 2. Liga auf einem Abstiegsplatz und holt auswärts keinen Punkt.",
+      "Und der Tabellenführer der 2. Liga? Hertha verliert in München 1:6.",
+      "Am 13. Dezember wird das Viertelfinale ausgelost.",
+      "Der Vorletzte der 2. Liga schießt einen Bundesligisten mit 5:2 aus dem Pokal."
+    ],
+    "voiceSpeed": 1.15,
+    "szene": [
+      {
+        "typ": "zahl",
+        "wert": "5:2",
+        "einheit": "Kiel – Köln",
+        "big": "5:2",
+        "sub": "Holstein Kiel (Zweitliga-Vorletzter) wirft Köln raus"
+      },
+      {
+        "typ": "zahl",
+        "wert": "3",
+        "einheit": "Tore",
+        "big": "3 Tore",
+        "sub": "Gyan de Regt – seine ersten für Kiel"
+      },
+      {
+        "typ": "zahl",
+        "wert": "5:0",
+        "einheit": "Köln – Elversberg",
+        "big": "5:0",
+        "sub": "Kölns Bundesliga-Sieg am Wochenende"
+      },
+      {
+        "typ": "zahl",
+        "wert": "1:2",
+        "einheit": "Gladbach – Darmstadt",
+        "big": "1:2",
+        "sub": "Heimpleite für den Bundesliga-Letzten"
+      },
+      {
+        "typ": "zahl",
+        "wert": "0",
+        "einheit": "Punkte auswärts",
+        "big": "0 Punkte",
+        "sub": "Darmstadt auswärts in der 2. Liga (6 Spiele, 1:17 Tore)"
+      },
+      {
+        "typ": "zahl",
+        "wert": "1:6",
+        "einheit": "Bayern – Hertha",
+        "big": "1:6",
+        "sub": "Erste Saisonniederlage für den Zweitliga-Ersten"
+      },
+      {
+        "typ": "datum",
+        "tag": "13",
+        "monat": "Dezember",
+        "jahr": "2026",
+        "big": "",
+        "sub": "Auslosung des Viertelfinales"
+      },
+      {
+        "typ": "zahl",
+        "wert": "5:2",
+        "einheit": "Kiel – Köln",
+        "big": "5:2",
+        "sub": "Zweitliga-Vorletzter wirft Bundesligist raus"
+      }
+    ],
+    "credit": "eigene 3D-Visualisierung",
+    "license": "eigene Erstellung",
+    "duration": 41.3,
+    "file": "out/2026-12-02-pokal/video-reel.mp4"
+  },
+  "caption": "DFB-Pokal verkehrt: Holstein Kiel, Vorletzter der 2. Liga, schlägt Köln 5:2 – und Darmstadt gewinnt 2:1 in Gladbach. ⚽\n\nGyan de Regt trifft dreimal für Kiel. Darmstadt steht erst zum zweiten Mal im Viertelfinale. Und ausgerechnet Zweitliga-Spitzenreiter Hertha verliert 1:6 in München. Ausgelost wird am 13. Dezember.\n\nSchick das jemandem, der Köln- oder Gladbach-Fan ist. 😉\nWer kommt als Nächstes überraschend weiter? 👇\n\nQuellen: ZDFheute, n-tv, Deutschlandfunk, Sportschau (1./2.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt, Erdbild: NASA Blue Marble (gemeinfrei).\n\n#nachrichten #dfbpokal #holsteinkiel #darmstadt98 #fussball"
+}

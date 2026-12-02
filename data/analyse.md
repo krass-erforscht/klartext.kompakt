@@ -1,7 +1,7 @@
-# Algorithmus-Analyse (2026-12-01)
+# Algorithmus-Analyse (2026-12-02)
 
 51 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 5.692 Konten, Median pro Post: 110.
+Gesamtreichweite: 5.693 Konten, Median pro Post: 110.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
@@ -38,7 +38,7 @@ Gesamtreichweite: 5.692 Konten, Median pro Post: 110.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | sport | 15 | 137 | 14,1 | 0,8 | 3,6 |
-| welt | 6 | 122 | 16,8 | 1,7 | 5,9 |
+| welt | 6 | 122,5 | 16,8 | 1,7 | 5,9 |
 | umwelt | 11 | 115 | 18 | 0,8 | 5 |
 | digital | 9 | 109 | 18,8 | 2,1 | 4,1 |
 | geld | 4 | 61,5 | 38,6 | 0 | 2,8 |
@@ -57,10 +57,10 @@ Gesamtreichweite: 5.692 Konten, Median pro Post: 110.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | 7 Uhr | 17 | 137 | 18,2 | 0,9 | 3,6 |
-| 11 Uhr | 1 | 133 | 0 | 0 | 11 |
+| 11 Uhr | 1 | 134 | 0 | 0 | 11 |
 | 20 Uhr | 6 | 122 | 7,9 | 1,3 | 5,8 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
-| 6 Uhr | 6 | 106,5 | 2,5 | 0 | 4,9 |
+| 6 Uhr | 6 | 106,5 | 2,5 | 0 | 4,8 |
 | 16 Uhr | 2 | 104,5 | 9,6 | 4,8 | 5,3 |
 | 18 Uhr | 8 | 52,5 | 43 | 4,1 | 2,7 |
 
@@ -116,7 +116,7 @@ Gesamtreichweite: 5.692 Konten, Median pro Post: 110.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| teilen-anreiz | 8 | 121 | 5,1 | 2 | 6 |
+| teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6 |
 | aussage-titel | 3 | 107 | 8,7 | 0 | 5,8 |
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
 
@@ -167,14 +167,14 @@ Gesamtreichweite: 5.692 Konten, Median pro Post: 110.
 | 2026-11-19 | Stromsteuer soll fast ganz wegfallen – so vie | video | 102 | 111 | 0 | 0 | 0 | – | 7,1 s | 17 % |
 | 2026-11-21 | KI soll 167 Jahre altes Mathe-Rätsel gelöst h | video | 109 | 116 | 1 | 0 | 0 | – | 6,1 s | 14 % |
 | 2026-11-22 | Zverev gegen Alcaraz: Heute Abend geht es um  | video | 364 | 420 | 2 | 0 | 0 | – | 11,9 s | 30 % |
-| 2026-11-22 | Nach 8 Jahren im All: Europas Sonde ist am Me | video | 151 | 169 | 1 | 1 | 0 | – | 8,1 s | 19 % |
+| 2026-11-22 | Nach 8 Jahren im All: Europas Sonde ist am Me | video | 151 | 171 | 1 | 1 | 0 | – | 8,2 s | 19 % |
 | 2026-11-23 | Bayern verliert die Spitze: Dortmund ist neue | video | 136 | 139 | 0 | 0 | 0 | – | 3 s | 9 % |
 | 2026-11-23 | Klimagipfel ohne Einigung: Kohle, Öl und Gas  | video | 102 | 110 | 1 | 0 | 1 | – | 5,2 s | 12 % |
 | 2026-11-24 | Black Friday: Viele Rabatte sind kleiner, als | video | 15 | 21 | 0 | 0 | 0 | – | 3,3 s | 11 % |
-| 2026-11-24 | Die Schaltsekunde wird abgeschafft – das ände | video | 133 | 147 | 0 | 0 | 0 | – | 11 s | 29 % |
+| 2026-11-24 | Die Schaltsekunde wird abgeschafft – das ände | video | 134 | 148 | 0 | 0 | 0 | – | 11 s | 29 % |
 | 2026-11-25 | Führerschein aufs Handy: Ende November soll e | video | 60 | 66 | 0 | 0 | 0 | – | 3,5 s | 10 % |
 | 2026-11-25 | Senegal ist wieder Afrikameister – 10 Monate  | video | 105 | 111 | 0 | 0 | 0 | – | 4,6 s | 11 % |
-| 2026-11-26 | Neue Bilder: Sonde schlug stadiongroßen Krate | video | 111 | 115 | 0 | 0 | 0 | – | 6,2 s | 16 % |
+| 2026-11-26 | Neue Bilder: Sonde schlug stadiongroßen Krate | video | 111 | 115 | 0 | 0 | 0 | – | 6,2 s | 15 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.

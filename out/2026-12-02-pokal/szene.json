@@ -1,0 +1,287 @@
+{
+ "duration": 41.2804347826087,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "zahl",
+   "wert": "5:2",
+   "einheit": "Kiel – Köln",
+   "big": "5:2",
+   "sub": "Holstein Kiel (Zweitliga-Vorletzter) wirft Köln raus",
+   "start": 0,
+   "end": 5.97608695652174
+  },
+  {
+   "typ": "zahl",
+   "wert": "3",
+   "einheit": "Tore",
+   "big": "3 Tore",
+   "sub": "Gyan de Regt – seine ersten für Kiel",
+   "start": 5.97608695652174,
+   "end": 10.558695652173915
+  },
+  {
+   "typ": "zahl",
+   "wert": "5:0",
+   "einheit": "Köln – Elversberg",
+   "big": "5:0",
+   "sub": "Kölns Bundesliga-Sieg am Wochenende",
+   "start": 10.558695652173915,
+   "end": 15.471739130434786
+  },
+  {
+   "typ": "zahl",
+   "wert": "1:2",
+   "einheit": "Gladbach – Darmstadt",
+   "big": "1:2",
+   "sub": "Heimpleite für den Bundesliga-Letzten",
+   "start": 15.471739130434786,
+   "end": 20.210869565217394
+  },
+  {
+   "typ": "zahl",
+   "wert": "0",
+   "einheit": "Punkte auswärts",
+   "big": "0 Punkte",
+   "sub": "Darmstadt auswärts in der 2. Liga (6 Spiele, 1:17 Tore)",
+   "start": 20.210869565217394,
+   "end": 25.836956521739133
+  },
+  {
+   "typ": "zahl",
+   "wert": "1:6",
+   "einheit": "Bayern – Hertha",
+   "big": "1:6",
+   "sub": "Erste Saisonniederlage für den Zweitliga-Ersten",
+   "start": 25.836956521739133,
+   "end": 30.889130434782608
+  },
+  {
+   "typ": "datum",
+   "tag": "13",
+   "monat": "Dezember",
+   "jahr": "2026",
+   "big": "",
+   "sub": "Auslosung des Viertelfinales",
+   "start": 30.889130434782608,
+   "end": 34.949999999999996
+  },
+  {
+   "typ": "zahl",
+   "wert": "5:2",
+   "einheit": "Kiel – Köln",
+   "big": "5:2",
+   "sub": "Zweitliga-Vorletzter wirft Bundesligist raus",
+   "start": 34.949999999999996,
+   "end": 41.2804347826087
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 5.97608695652174,
+   "big": "5:2",
+   "sub": "Holstein Kiel (Zweitliga-Vorletzter) wirft Köln raus"
+  },
+  {
+   "start": 6.17608695652174,
+   "end": 10.558695652173915,
+   "big": "3 Tore",
+   "sub": "Gyan de Regt – seine ersten für Kiel"
+  },
+  {
+   "start": 10.758695652173914,
+   "end": 15.471739130434786,
+   "big": "5:0",
+   "sub": "Kölns Bundesliga-Sieg am Wochenende"
+  },
+  {
+   "start": 15.671739130434785,
+   "end": 20.210869565217394,
+   "big": "1:2",
+   "sub": "Heimpleite für den Bundesliga-Letzten"
+  },
+  {
+   "start": 20.410869565217393,
+   "end": 25.836956521739133,
+   "big": "0 Punkte",
+   "sub": "Darmstadt auswärts in der 2. Liga (6 Spiele, 1:17 Tore)"
+  },
+  {
+   "start": 26.036956521739132,
+   "end": 30.889130434782608,
+   "big": "1:6",
+   "sub": "Erste Saisonniederlage für den Zweitliga-Ersten"
+  },
+  {
+   "start": 35.15,
+   "end": 41.2804347826087,
+   "big": "5:2",
+   "sub": "Zweitliga-Vorletzter wirft Bundesligist raus"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Der Vorletzte der 2.",
+   "start": 0.15,
+   "end": 1.6729142185663926
+  },
+  {
+   "text": "Liga schießt einen Bundesligisten",
+   "start": 1.6729142185663926,
+   "end": 4.185722679200941
+  },
+  {
+   "text": "mit 5:2 aus dem",
+   "start": 4.185722679200941,
+   "end": 5.327908343125736
+  },
+  {
+   "text": "Pokal.",
+   "start": 5.327908343125736,
+   "end": 5.784782608695654
+  },
+  {
+   "text": "Ein Kieler trifft dreimal,",
+   "start": 6.17608695652174,
+   "end": 7.878804347826088
+  },
+  {
+   "text": "es sind seine ersten",
+   "start": 7.878804347826088,
+   "end": 9.188586956521739
+  },
+  {
+   "text": "Tore für Holstein.",
+   "start": 9.188586956521739,
+   "end": 10.367391304347827
+  },
+  {
+   "text": "Dabei hatte Köln am",
+   "start": 10.758695652173914,
+   "end": 12.080434782608696
+  },
+  {
+   "text": "Wochenende in der Bundesliga",
+   "start": 12.080434782608696,
+   "end": 14.028260869565218
+  },
+  {
+   "text": "noch 5:0 gewonnen.",
+   "start": 14.028260869565218,
+   "end": 15.280434782608696
+  },
+  {
+   "text": "Am selben Abend verliert",
+   "start": 15.671739130434785,
+   "end": 17.382359230220956
+  },
+  {
+   "text": "Gladbach zu Hause gegen",
+   "start": 17.382359230220956,
+   "end": 19.02170349251604
+  },
+  {
+   "text": "Darmstadt,",
+   "start": 19.02170349251604,
+   "end": 19.734461867426944
+  },
+  {
+   "text": "1:2.",
+   "start": 19.734461867426944,
+   "end": 20.019565217391307
+  },
+  {
+   "text": "Darmstadt steht in der",
+   "start": 20.410869565217393,
+   "end": 21.815323435843055
+  },
+  {
+   "text": "2.",
+   "start": 21.815323435843055,
+   "end": 21.94300106044539
+  },
+  {
+   "text": "Liga auf einem Abstiegsplatz",
+   "start": 21.94300106044539,
+   "end": 23.730487804878052
+  },
+  {
+   "text": "und holt auswärts keinen",
+   "start": 23.730487804878052,
+   "end": 25.26261930010605
+  },
+  {
+   "text": "Punkt.",
+   "start": 25.26261930010605,
+   "end": 25.64565217391305
+  },
+  {
+   "text": "Und der Tabellenführer der",
+   "start": 26.036956521739132,
+   "end": 27.96048999309869
+  },
+  {
+   "text": "2.",
+   "start": 27.96048999309869,
+   "end": 28.108454106280195
+  },
+  {
+   "text": "Liga?",
+   "start": 28.108454106280195,
+   "end": 28.478364389233956
+  },
+  {
+   "text": "Hertha verliert in München",
+   "start": 28.478364389233956,
+   "end": 30.401897860593515
+  },
+  {
+   "text": "1:6.",
+   "start": 30.401897860593515,
+   "end": 30.697826086956525
+  },
+  {
+   "text": "Am 13.",
+   "start": 31.089130434782607,
+   "end": 31.557585568917666
+  },
+  {
+   "text": "Dezember wird das Viertelfinale",
+   "start": 31.557585568917666,
+   "end": 33.977937095282144
+  },
+  {
+   "text": "ausgelost.",
+   "start": 33.977937095282144,
+   "end": 34.75869565217391
+  },
+  {
+   "text": "Der Vorletzte der 2.",
+   "start": 35.15,
+   "end": 36.644712103407755
+  },
+  {
+   "text": "Liga schießt einen Bundesligisten",
+   "start": 36.644712103407755,
+   "end": 39.110987074030554
+  },
+  {
+   "text": "mit 5:2 aus dem",
+   "start": 39.110987074030554,
+   "end": 40.23202115158637
+  },
+  {
+   "text": "Pokal.",
+   "start": 40.23202115158637,
+   "end": 40.6804347826087
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: ZDFheute, n-tv, Deutschlandfunk, Sportschau"
+}
