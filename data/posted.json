@@ -1695,5 +1695,21 @@
       "ig_reels_video_view_total_time": 668457
     },
     "statsAt": "2026-12-02T05:17:22.429Z"
+  },
+  {
+    "id": "2026-12-02-pokal",
+    "postedAt": "2026-12-02T05:50:43.840Z",
+    "topic": "sport",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-holstein-kiel-fc-koeln-100.html",
+    "sourceUrls": [
+      "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-holstein-kiel-fc-koeln-100.html",
+      "https://www.n-tv.de/sport/fussball/SV-Darmstadt-98-ueberrumpelt-Bundesliga-Schlusslicht-Gladbach-id31600365.html",
+      "https://www.deutschlandfunk.de/darmstadt-schlaegt-moenchengladbach-kiel-wirft-koeln-raus-108.html",
+      "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-fc-bayern-muenchen-hertha-bsc-tore-ergebnis-100.html",
+      "https://www.sportschau.de/fussball/dfbpokal/kiel-erlebt-grossen-pokalabend-gegen-koeln,spielbericht-dfb-pokal-hoelstein-kiel-fc-koeln-100.html"
+    ],
+    "mediaId": "17985561957133686",
+    "format": "video"
   }
 ]
