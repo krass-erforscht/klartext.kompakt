@@ -1722,5 +1722,20 @@
       "ig_reels_video_view_total_time": 764453
     },
     "statsAt": "2026-12-02T09:41:52.437Z"
+  },
+  {
+    "id": "2026-12-02-buffett",
+    "postedAt": "2026-12-02T19:00:47.390Z",
+    "topic": "welt",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.zdfheute.de/wirtschaft/warren-buffett-gestorben-100.html",
+    "sourceUrls": [
+      "https://www.zdfheute.de/wirtschaft/warren-buffett-gestorben-100.html",
+      "https://www.tagesschau.de/wirtschaft/warren-buffett-tot-100.html",
+      "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html",
+      "https://www.deutschlandfunk.de/wir-haben-eine-legende-verloren-us-investor-warren-buffett-im-alter-von-96-jahren-gestorben-100.html"
+    ],
+    "mediaId": "18216814132362920",
+    "format": "video"
   }
 ]

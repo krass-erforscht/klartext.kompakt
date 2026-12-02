@@ -1,14 +1,14 @@
 # Algorithmus-Analyse (2026-12-02)
 
-51 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 5.693 Konten, Median pro Post: 110.
+52 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
+Gesamtreichweite: 5.815 Konten, Median pro Post: 110,5.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
 - Thema: „sport“ erreicht im Mittel 137 Konten, „alltag“ nur 29,5 (15 bzw. 6 Posts).
 - Uhrzeit: „7 Uhr“ erreicht im Mittel 137 Konten, „18 Uhr“ nur 52,5 (17 bzw. 8 Posts).
 - Wochentag: „So“ erreicht im Mittel 145 Konten, „Mi“ nur 70 (8 bzw. 8 Posts).
-- Frage oder Aussage: „Aussage“ erreicht im Mittel 111,5 Konten, „Frage“ nur 34 (48 bzw. 3 Posts).
+- Frage oder Aussage: „Aussage“ erreicht im Mittel 112 Konten, „Frage“ nur 34 (49 bzw. 3 Posts).
 - Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
 ## Top 3
@@ -31,7 +31,7 @@ Gesamtreichweite: 5.693 Konten, Median pro Post: 110.
 |---|---|---|---|---|---|
 | zusammen | 3 | 144 | 14,8 | 1,9 | 5,3 |
 | bilder | 32 | 111 | 26,9 | 1 | 3,3 |
-| video | 16 | 109 | 6,8 | 1 | 5,8 |
+| video | 17 | 109 | 6,8 | 0,9 | 5,8 |
 
 ### Thema
 
@@ -40,7 +40,7 @@ Gesamtreichweite: 5.693 Konten, Median pro Post: 110.
 | sport | 15 | 137 | 14,1 | 0,8 | 3,6 |
 | welt | 6 | 122,5 | 16,8 | 1,7 | 5,9 |
 | umwelt | 11 | 115 | 18 | 0,8 | 5 |
-| digital | 9 | 109 | 18,8 | 2,1 | 4,1 |
+| digital | 10 | 109,5 | 17,6 | 1,9 | 4,1 |
 | geld | 4 | 61,5 | 38,6 | 0 | 2,8 |
 | alltag | 6 | 29,5 | 45,1 | 0 | 3,4 |
 
@@ -48,7 +48,7 @@ Gesamtreichweite: 5.693 Konten, Median pro Post: 110.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sachlich | 30 | 123 | 15,4 | 1,3 | 4,1 |
+| sachlich | 31 | 122 | 15,2 | 1,2 | 4,4 |
 | locker | 6 | 110,5 | 25,1 | 1,8 | 3,5 |
 | ueberraschend | 15 | 87 | 24,8 | 0 | 3,9 |
 
@@ -57,7 +57,7 @@ Gesamtreichweite: 5.693 Konten, Median pro Post: 110.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | 7 Uhr | 17 | 137 | 18,2 | 0,9 | 3,6 |
-| 11 Uhr | 1 | 134 | 0 | 0 | 11 |
+| 11 Uhr | 2 | 128 | 3,9 | 0 | 8,6 |
 | 20 Uhr | 6 | 122 | 7,9 | 1,3 | 5,8 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
 | 6 Uhr | 6 | 106,5 | 2,5 | 0 | 4,8 |
@@ -73,14 +73,14 @@ Gesamtreichweite: 5.693 Konten, Median pro Post: 110.
 | Do | 8 | 113,5 | 21,9 | 0 | 4,4 |
 | Fr | 6 | 113,5 | 21 | 0 | 3,3 |
 | Sa | 6 | 109,5 | 25,3 | 4,2 | 2,4 |
-| Di | 7 | 107 | 10,8 | 0 | 5,6 |
+| Di | 8 | 108 | 10,4 | 0 | 5,7 |
 | Mi | 8 | 70 | 30,5 | 0 | 3,2 |
 
 ### Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| lang (>45 Zeichen) | 39 | 111 | 15,6 | 1,1 | 4 |
+| lang (>45 Zeichen) | 40 | 111,5 | 15,4 | 1,1 | 4 |
 | kurz (≤45 Zeichen) | 12 | 107,5 | 28,4 | 0,8 | 2,9 |
 
 ### Zahl in der Überschrift
@@ -88,13 +88,13 @@ Gesamtreichweite: 5.693 Konten, Median pro Post: 110.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | ohne Zahl | 28 | 111,5 | 16,5 | 1,2 | 3,5 |
-| mit Zahl | 23 | 107 | 21,4 | 0,9 | 4,7 |
+| mit Zahl | 24 | 108 | 20,8 | 0,8 | 4,8 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 48 | 111,5 | 17,7 | 1,1 | 3,9 |
+| Aussage | 49 | 112 | 17,5 | 1 | 3,9 |
 | Frage | 3 | 34 | 60 | 0 | 3,4 |
 
 ### Videolänge
@@ -103,19 +103,20 @@ Gesamtreichweite: 5.693 Konten, Median pro Post: 110.
 |---|---|---|---|---|---|
 | bis 15 s | 1 | 393 | 12,7 | 2,5 | 5,1 |
 | 16–25 s | 3 | 144 | 15,2 | 0 | 5,4 |
-| über 25 s | 15 | 107 | 5,7 | 1,1 | 5,8 |
+| über 25 s | 16 | 108 | 5,9 | 1,1 | 5,8 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
+| echtes Video | 5 | 111 | 3,6 | 1,8 | 6,2 |
 | Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
-| echtes Video | 4 | 108 | 2,3 | 2,3 | 5,4 |
 
 ### Getestete Regel (Feld „test“ im Post)
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
+| schleife | 1 | 122 | 8,2 | 0 | 6,3 |
 | teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6 |
 | aussage-titel | 3 | 107 | 8,7 | 0 | 5,8 |
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
@@ -175,6 +176,7 @@ Gesamtreichweite: 5.693 Konten, Median pro Post: 110.
 | 2026-11-25 | Führerschein aufs Handy: Ende November soll e | video | 60 | 66 | 0 | 0 | 0 | – | 3,5 s | 10 % |
 | 2026-11-25 | Senegal ist wieder Afrikameister – 10 Monate  | video | 105 | 111 | 0 | 0 | 0 | – | 4,6 s | 11 % |
 | 2026-11-26 | Neue Bilder: Sonde schlug stadiongroßen Krate | video | 111 | 115 | 0 | 0 | 0 | – | 6,2 s | 15 % |
+| 2026-12-01 | Start-up aus Bayern plant Rakete mit über 100 | video | 122 | 125 | 1 | 0 | 0 | – | 6,3 s | 15 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.

@@ -6,7 +6,6 @@
   "tone": "sachlich",
   "format": "video",
   "test": "schleife-ohne",
-  "vorbereitet": true,
   "sources": [
     {
       "name": "ZDFheute",
