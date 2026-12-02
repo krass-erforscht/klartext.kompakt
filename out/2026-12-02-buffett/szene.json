@@ -1,0 +1,332 @@
+{
+ "duration": 43.31521739130435,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-02-buffett-2.jpg",
+   "symbolbild": false,
+   "credit": "TEDizen, CC BY 2.0, via Wikimedia Commons",
+   "big": "≈ 30.000 $",
+   "sub": "Buffetts Haus in Omaha, gekauft 1958",
+   "start": 0,
+   "end": 6.445652173913044
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-02-buffett.jpg",
+   "symbolbild": false,
+   "credit": "USA International Trade Administration, gemeinfrei",
+   "big": "96 Jahre",
+   "sub": "Warren Buffett, gestorben am 1. Dezember",
+   "start": 6.445652173913044,
+   "end": 10.350000000000003
+  },
+  {
+   "typ": "zahl",
+   "wert": "11",
+   "einheit": "Jahre alt",
+   "big": "11 Jahre",
+   "sub": "erste eigene Aktien",
+   "start": 10.350000000000003,
+   "end": 14.132608695652175
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "1930",
+     "text": "geboren"
+    },
+    {
+     "jahr": "1958",
+     "text": "Haus gekauft"
+    },
+    {
+     "jahr": "60er",
+     "text": "Textilfirma"
+    },
+    {
+     "jahr": "2026",
+     "text": "gestorben"
+    }
+   ],
+   "aktiv": 2,
+   "big": "",
+   "sub": "Berkshire Hathaway: kleine Textilfirma",
+   "start": 14.132608695652175,
+   "end": 17.81086956521739
+  },
+  {
+   "typ": "zahl",
+   "wert": "1 Billion $",
+   "einheit": "Börsenwert",
+   "big": "> 1 Billion $",
+   "sub": "Berkshire Hathaway: heute über 1 Billion Dollar wert",
+   "start": 17.81086956521739,
+   "end": 21.071739130434782
+  },
+  {
+   "typ": "zahl",
+   "wert": "6 Mio. %",
+   "einheit": "Plus pro Aktie",
+   "big": "+ 6 Mio. %",
+   "sub": "Börsenwert pro Aktie, 1964 bis 2024",
+   "start": 21.071739130434782,
+   "end": 26.40217391304348
+  },
+  {
+   "typ": "erde",
+   "lat": 41.26,
+   "lon": -95.94,
+   "ort": "Omaha",
+   "big": "Omaha",
+   "sub": "„Orakel von Omaha“ – Nebraska, USA",
+   "start": 26.40217391304348,
+   "end": 29.228260869565222
+  },
+  {
+   "typ": "zahl",
+   "wert": "158 Mrd. $",
+   "einheit": "geschätztes Vermögen",
+   "big": "158 Mrd. $",
+   "sub": "zuletzt Platz 8 der Bloomberg-Milliardärsliste",
+   "start": 29.228260869565222,
+   "end": 34.4195652173913
+  },
+  {
+   "typ": "anteil",
+   "prozent": 99,
+   "text": "99 %",
+   "big": "99 %",
+   "sub": "Spendenversprechen von 2006",
+   "start": 34.4195652173913,
+   "end": 38.463043478260865
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-02-buffett-2.jpg",
+   "symbolbild": false,
+   "credit": "TEDizen, CC BY 2.0, via Wikimedia Commons",
+   "big": "Ja oder nein?",
+   "sub": "im alten Haus bleiben?",
+   "start": 38.463043478260865,
+   "end": 43.31521739130435
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 6.445652173913044,
+   "big": "≈ 30.000 $",
+   "sub": "Buffetts Haus in Omaha, gekauft 1958"
+  },
+  {
+   "start": 6.645652173913044,
+   "end": 10.350000000000003,
+   "big": "96 Jahre",
+   "sub": "Warren Buffett, gestorben am 1. Dezember"
+  },
+  {
+   "start": 10.550000000000002,
+   "end": 14.132608695652175,
+   "big": "11 Jahre",
+   "sub": "erste eigene Aktien"
+  },
+  {
+   "start": 18.01086956521739,
+   "end": 21.071739130434782,
+   "big": "> 1 Billion $",
+   "sub": "Berkshire Hathaway: heute über 1 Billion Dollar wert"
+  },
+  {
+   "start": 21.27173913043478,
+   "end": 26.40217391304348,
+   "big": "+ 6 Mio. %",
+   "sub": "Börsenwert pro Aktie, 1964 bis 2024"
+  },
+  {
+   "start": 26.60217391304348,
+   "end": 29.228260869565222,
+   "big": "Omaha",
+   "sub": "„Orakel von Omaha“ – Nebraska, USA"
+  },
+  {
+   "start": 29.42826086956522,
+   "end": 34.4195652173913,
+   "big": "158 Mrd. $",
+   "sub": "zuletzt Platz 8 der Bloomberg-Milliardärsliste"
+  },
+  {
+   "start": 34.619565217391305,
+   "end": 38.463043478260865,
+   "big": "99 %",
+   "sub": "Spendenversprechen von 2006"
+  },
+  {
+   "start": 38.66304347826087,
+   "end": 43.31521739130435,
+   "big": "Ja oder nein?",
+   "sub": "im alten Haus bleiben?"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Einer der reichsten Menschen",
+   "start": 0.15,
+   "end": 1.9683163737280296
+  },
+  {
+   "text": "der Welt wohnte jahrzehntelang",
+   "start": 1.9683163737280296,
+   "end": 3.916512488436633
+  },
+  {
+   "text": "in einem Haus für",
+   "start": 3.916512488436633,
+   "end": 5.020490286771508
+  },
+  {
+   "text": "rund 30.000 Dollar.",
+   "start": 5.020490286771508,
+   "end": 6.254347826086957
+  },
+  {
+   "text": "Jetzt ist Warren Buffett",
+   "start": 6.645652173913044,
+   "end": 8.40217391304348
+  },
+  {
+   "text": "gestorben,",
+   "start": 8.40217391304348,
+   "end": 9.134057971014496
+  },
+  {
+   "text": "mit 96 Jahren.",
+   "start": 9.134057971014496,
+   "end": 10.158695652173916
+  },
+  {
+   "text": "Schon mit 11 Jahren",
+   "start": 10.550000000000002,
+   "end": 11.892391304347829
+  },
+  {
+   "text": "kaufte er seine ersten",
+   "start": 11.892391304347829,
+   "end": 13.446739130434786
+  },
+  {
+   "text": "Aktien.",
+   "start": 13.446739130434786,
+   "end": 13.94130434782609
+  },
+  {
+   "text": "In den Sechzigern übernahm",
+   "start": 14.332608695652175,
+   "end": 15.945077932731747
+  },
+  {
+   "text": "er eine kleine Textilfirma.",
+   "start": 15.945077932731747,
+   "end": 17.619565217391305
+  },
+  {
+   "text": "Daraus wurde eine der",
+   "start": 18.01086956521739,
+   "end": 19.21608695652174
+  },
+  {
+   "text": "wertvollsten Firmen der Welt.",
+   "start": 19.21608695652174,
+   "end": 20.880434782608695
+  },
+  {
+   "text": "Der Börsenwert pro Aktie",
+   "start": 21.27173913043478,
+   "end": 22.895562835020844
+  },
+  {
+   "text": "stieg in 60 Jahren",
+   "start": 22.895562835020844,
+   "end": 24.11343061346039
+  },
+  {
+   "text": "um mehr als 6",
+   "start": 24.11343061346039,
+   "end": 24.993001786777842
+  },
+  {
+   "text": "Millionen Prozent.",
+   "start": 24.993001786777842,
+   "end": 26.21086956521739
+  },
+  {
+   "text": "Man nannte ihn das",
+   "start": 26.60217391304348,
+   "end": 27.854347826086958
+  },
+  {
+   "text": "Orakel von Omaha.",
+   "start": 27.854347826086958,
+   "end": 29.036956521739132
+  },
+  {
+   "text": "Sein Vermögen wurde zuletzt",
+   "start": 29.42826086956522,
+   "end": 31.362589227774176
+  },
+  {
+   "text": "auf rund 158 Milliarden",
+   "start": 31.362589227774176,
+   "end": 33.01035042180403
+  },
+  {
+   "text": "Dollar geschätzt.",
+   "start": 33.01035042180403,
+   "end": 34.22826086956522
+  },
+  {
+   "text": "Er versprach,",
+   "start": 34.619565217391305,
+   "end": 35.80652173913044
+  },
+  {
+   "text": "99 Prozent davon zu",
+   "start": 35.80652173913044,
+   "end": 37.54130434782609
+  },
+  {
+   "text": "spenden.",
+   "start": 37.54130434782609,
+   "end": 38.27173913043479
+  },
+  {
+   "text": "Und du:",
+   "start": 38.66304347826087,
+   "end": 39.20852842809364
+  },
+  {
+   "text": "Würdest du im alten",
+   "start": 39.20852842809364,
+   "end": 40.689130434782605
+  },
+  {
+   "text": "Haus bleiben,",
+   "start": 40.689130434782605,
+   "end": 41.702173913043474
+  },
+  {
+   "text": "ja oder nein?",
+   "start": 41.702173913043474,
+   "end": 42.71521739130434
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: ZDFheute, tagesschau, Deutschlandfunk"
+}
