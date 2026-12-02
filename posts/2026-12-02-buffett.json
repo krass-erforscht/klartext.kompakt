@@ -8,10 +8,22 @@
   "test": "schleife-ohne",
   "vorbereitet": true,
   "sources": [
-    { "name": "ZDFheute", "url": "https://www.zdfheute.de/wirtschaft/warren-buffett-gestorben-100.html" },
-    { "name": "tagesschau", "url": "https://www.tagesschau.de/wirtschaft/warren-buffett-tot-100.html" },
-    { "name": "tagesschau (Nachruf)", "url": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html" },
-    { "name": "Deutschlandfunk", "url": "https://www.deutschlandfunk.de/wir-haben-eine-legende-verloren-us-investor-warren-buffett-im-alter-von-96-jahren-gestorben-100.html" }
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/wirtschaft/warren-buffett-gestorben-100.html"
+    },
+    {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/warren-buffett-tot-100.html"
+    },
+    {
+      "name": "tagesschau (Nachruf)",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html"
+    },
+    {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/wir-haben-eine-legende-verloren-us-investor-warren-buffett-im-alter-von-96-jahren-gestorben-100.html"
+    }
   ],
   "image": {
     "file": "images/2026-12-02-buffett.jpg",
@@ -27,40 +39,125 @@
     "voiceSpeed": 1.15,
     "voice": [
       "Einer der reichsten Menschen der Welt wohnte jahrzehntelang in einem Haus für rund dreißigtausend Dollar.",
-      "Jetzt ist der amerikanische Investor Warren Buffett gestorben, mit sechsundneunzig Jahren.",
+      "Jetzt ist Warren Buffett gestorben, mit sechsundneunzig Jahren.",
       "Schon mit elf Jahren kaufte er seine ersten Aktien.",
-      "In den Sechzigern übernahm er eine kleine, kriselnde Textilfirma.",
-      "Daraus machte er eine der wertvollsten Firmen der Welt. Heute ist sie mehr als eine Billion Dollar wert.",
+      "In den Sechzigern übernahm er eine kleine Textilfirma.",
+      "Daraus wurde eine der wertvollsten Firmen der Welt.",
       "Der Börsenwert pro Aktie stieg in sechzig Jahren um mehr als sechs Millionen Prozent.",
-      "Wegen seiner Erfolge nannte man ihn das Orakel von Omaha, nach seiner Heimatstadt.",
-      "Zuletzt wurde sein Vermögen auf rund hundertachtundfünfzig Milliarden Dollar geschätzt.",
+      "Man nannte ihn das Orakel von Omaha.",
+      "Sein Vermögen wurde zuletzt auf rund hundertachtundfünfzig Milliarden Dollar geschätzt.",
       "Er versprach, neunundneunzig Prozent davon zu spenden.",
-      "Und du: Würdest du mit so viel Geld im alten Haus bleiben, ja oder nein?"
+      "Und du: Würdest du im alten Haus bleiben, ja oder nein?"
     ],
     "voiceText": [
       "Einer der reichsten Menschen der Welt wohnte jahrzehntelang in einem Haus für rund 30.000 Dollar.",
-      "Jetzt ist der amerikanische Investor Warren Buffett gestorben, mit 96 Jahren.",
+      "Jetzt ist Warren Buffett gestorben, mit 96 Jahren.",
       "Schon mit 11 Jahren kaufte er seine ersten Aktien.",
-      "In den Sechzigern übernahm er eine kleine, kriselnde Textilfirma.",
-      "Daraus machte er eine der wertvollsten Firmen der Welt. Heute ist sie mehr als 1 Billion Dollar wert.",
+      "In den Sechzigern übernahm er eine kleine Textilfirma.",
+      "Daraus wurde eine der wertvollsten Firmen der Welt.",
       "Der Börsenwert pro Aktie stieg in 60 Jahren um mehr als 6 Millionen Prozent.",
-      "Wegen seiner Erfolge nannte man ihn das Orakel von Omaha, nach seiner Heimatstadt.",
-      "Zuletzt wurde sein Vermögen auf rund 158 Milliarden Dollar geschätzt.",
+      "Man nannte ihn das Orakel von Omaha.",
+      "Sein Vermögen wurde zuletzt auf rund 158 Milliarden Dollar geschätzt.",
       "Er versprach, 99 Prozent davon zu spenden.",
-      "Und du: Würdest du mit so viel Geld im alten Haus bleiben, ja oder nein?"
+      "Und du: Würdest du im alten Haus bleiben, ja oder nein?"
     ],
     "szene": [
-      { "typ": "foto", "bild": "images/2026-12-02-buffett-2.jpg", "symbolbild": false, "credit": "Foto: TEDizen, CC BY 2.0, via Wikimedia Commons", "big": "≈ 30.000 $", "sub": "Buffetts Haus in Omaha, gekauft 1958" },
-      { "typ": "foto", "bild": "images/2026-12-02-buffett.jpg", "symbolbild": false, "credit": "Foto: USA International Trade Administration, gemeinfrei", "big": "96 Jahre", "sub": "Warren Buffett, gestorben am 1. Dezember" },
-      { "typ": "zahl", "wert": "11", "einheit": "Jahre alt", "big": "11 Jahre", "sub": "erste eigene Aktien" },
-      { "typ": "zeitstrahl", "punkte": [ { "jahr": "1930", "text": "geboren" }, { "jahr": "1958", "text": "Haus gekauft" }, { "jahr": "60er", "text": "Textilfirma" }, { "jahr": "2026", "text": "gestorben" } ], "aktiv": 2, "big": "", "sub": "Berkshire Hathaway: kleine Textilfirma" },
-      { "typ": "zahl", "wert": "1 Billion $", "einheit": "Börsenwert", "big": "> 1 Billion $", "sub": "Berkshire Hathaway heute" },
-      { "typ": "zahl", "wert": "6.099.294 %", "einheit": "Plus pro Aktie", "big": "+ 6 Mio. %", "sub": "Börsenwert pro Aktie, 1964 bis 2024" },
-      { "typ": "erde", "lat": 41.26, "lon": -95.94, "ort": "Omaha", "big": "Omaha", "sub": "Nebraska, USA – Sitz von Berkshire Hathaway" },
-      { "typ": "zahl", "wert": "158 Mrd. $", "einheit": "geschätztes Vermögen", "big": "158 Mrd. $", "sub": "zuletzt Platz 8 der Bloomberg-Milliardärsliste" },
-      { "typ": "anteil", "prozent": 99, "text": "99 %", "big": "99 %", "sub": "Spendenversprechen von 2006" },
-      { "typ": "foto", "bild": "images/2026-12-02-buffett-2.jpg", "symbolbild": false, "credit": "Foto: TEDizen, CC BY 2.0, via Wikimedia Commons", "big": "Ja oder nein?", "sub": "im alten Haus bleiben?" }
-    ]
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-02-buffett-2.jpg",
+        "symbolbild": false,
+        "credit": "TEDizen, CC BY 2.0, via Wikimedia Commons",
+        "big": "≈ 30.000 $",
+        "sub": "Buffetts Haus in Omaha, gekauft 1958"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-02-buffett.jpg",
+        "symbolbild": false,
+        "credit": "USA International Trade Administration, gemeinfrei",
+        "big": "96 Jahre",
+        "sub": "Warren Buffett, gestorben am 1. Dezember"
+      },
+      {
+        "typ": "zahl",
+        "wert": "11",
+        "einheit": "Jahre alt",
+        "big": "11 Jahre",
+        "sub": "erste eigene Aktien"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          {
+            "jahr": "1930",
+            "text": "geboren"
+          },
+          {
+            "jahr": "1958",
+            "text": "Haus gekauft"
+          },
+          {
+            "jahr": "60er",
+            "text": "Textilfirma"
+          },
+          {
+            "jahr": "2026",
+            "text": "gestorben"
+          }
+        ],
+        "aktiv": 2,
+        "big": "",
+        "sub": "Berkshire Hathaway: kleine Textilfirma"
+      },
+      {
+        "typ": "zahl",
+        "wert": "1 Billion $",
+        "einheit": "Börsenwert",
+        "big": "> 1 Billion $",
+        "sub": "Berkshire Hathaway: heute über 1 Billion Dollar wert"
+      },
+      {
+        "typ": "zahl",
+        "wert": "6 Mio. %",
+        "einheit": "Plus pro Aktie",
+        "big": "+ 6 Mio. %",
+        "sub": "Börsenwert pro Aktie, 1964 bis 2024"
+      },
+      {
+        "typ": "erde",
+        "lat": 41.26,
+        "lon": -95.94,
+        "ort": "Omaha",
+        "big": "Omaha",
+        "sub": "„Orakel von Omaha“ – Nebraska, USA"
+      },
+      {
+        "typ": "zahl",
+        "wert": "158 Mrd. $",
+        "einheit": "geschätztes Vermögen",
+        "big": "158 Mrd. $",
+        "sub": "zuletzt Platz 8 der Bloomberg-Milliardärsliste"
+      },
+      {
+        "typ": "anteil",
+        "prozent": 99,
+        "text": "99 %",
+        "big": "99 %",
+        "sub": "Spendenversprechen von 2006"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-02-buffett-2.jpg",
+        "symbolbild": false,
+        "credit": "TEDizen, CC BY 2.0, via Wikimedia Commons",
+        "big": "Ja oder nein?",
+        "sub": "im alten Haus bleiben?"
+      }
+    ],
+    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Foto: Foto: TEDizen, CC BY 2.0, via Wikimedia Commons; Foto: Foto: USA International Trade Administration, gemeinfrei; Foto: Foto: TEDizen, CC BY 2.0, via Wikimedia Commons",
+    "license": "eigene Erstellung",
+    "duration": 51.8,
+    "file": "out/2026-12-02-buffett/video-reel.mp4"
   },
   "caption": "Warren Buffett ist tot: Der US-Investor starb mit 96 Jahren – und wohnte jahrzehntelang bescheiden im Haus, das er 1958 für rund 30.000 Dollar gekauft hatte. 🏠\n\nAus einer kleinen Textilfirma machte das „Orakel von Omaha“ Berkshire Hathaway, heute mehr als eine Billion Dollar wert. Sein Vermögen (zuletzt geschätzt rund 158 Milliarden Dollar) wollte er fast vollständig spenden.\n\nSchick das jemandem, der noch nie von Warren Buffett gehört hat.\nWürdest du mit so viel Geld im alten Haus bleiben? 👇\n\nQuellen: ZDFheute, tagesschau, Deutschlandfunk, Berkshire Hathaway (1./2.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Fotos: Warren Buffett 2015, USA International Trade Administration, gemeinfrei, via Wikimedia Commons; Buffetts Haus in Omaha, TEDizen, CC BY 2.0, via Wikimedia Commons. Erdbild: NASA Blue Marble (gemeinfrei).\n\n#nachrichten #warrenbuffett #omaha #berkshirehathaway #wirtschaft"
 }
