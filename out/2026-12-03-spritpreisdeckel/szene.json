@@ -1,0 +1,293 @@
+{
+ "duration": 41.38478260869565,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-03-spritpreisdeckel.jpg",
+   "symbolbild": true,
+   "credit": "JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons",
+   "big": "Höchstpreis",
+   "sub": "geplant ab Januar",
+   "start": 0,
+   "end": 6.271739130434783
+  },
+  {
+   "typ": "datum",
+   "tag": "31",
+   "monat": "Dezember",
+   "jahr": "2026",
+   "big": "Ende Dezember",
+   "sub": "Tankrabatt läuft aus",
+   "start": 6.271739130434783,
+   "end": 10.767391304347827
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-03-spritpreisdeckel-2.jpg",
+   "symbolbild": true,
+   "credit": "Rama, CC BY-SA 2.0 FR, via Wikimedia Commons",
+   "big": "+ 35 Cent",
+   "sub": "Aufschlag an Autobahn-Tankstellen erlaubt",
+   "start": 10.767391304347827,
+   "end": 15.767391304347829
+  },
+  {
+   "typ": "zahl",
+   "wert": "≈ 1",
+   "einheit": "Cent pro Liter",
+   "big": "≈ 1 Cent",
+   "sub": "Ersparnis im Schnitt (Berechnung RWI)",
+   "start": 15.767391304347829,
+   "end": 21.167391304347827
+  },
+  {
+   "typ": "zahl",
+   "wert": "10–15 €",
+   "einheit": "pro Jahr",
+   "big": "10–15 €",
+   "sub": "im Jahr bei 800 Litern (RWI)",
+   "start": 21.167391304347827,
+   "end": 25.471739130434784
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Ersparnis Deckel",
+     "wert": 1,
+     "text": "≈ 1 ct"
+    },
+    {
+     "name": "möglicher Anstieg",
+     "wert": 25,
+     "text": "20–30 ct"
+    }
+   ],
+   "hervor": 1,
+   "big": "20–30 Cent",
+   "sub": "möglicher Anstieg pro Liter, laut ARD",
+   "start": 25.471739130434784,
+   "end": 31.393478260869564
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-03-spritpreisdeckel-3.jpg",
+   "symbolbild": true,
+   "credit": "JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons",
+   "big": "bis Ende März",
+   "sub": "befristet, verlängerbar",
+   "start": 31.393478260869564,
+   "end": 34.63695652173913
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-03-spritpreisdeckel.jpg",
+   "symbolbild": true,
+   "credit": "JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons",
+   "big": "Höchstpreis",
+   "sub": "geplant ab Januar",
+   "start": 34.63695652173913,
+   "end": 41.38478260869565
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 6.271739130434783,
+   "big": "Höchstpreis",
+   "sub": "geplant ab Januar"
+  },
+  {
+   "start": 6.471739130434783,
+   "end": 10.767391304347827,
+   "big": "Ende Dezember",
+   "sub": "Tankrabatt läuft aus"
+  },
+  {
+   "start": 10.967391304347826,
+   "end": 15.767391304347829,
+   "big": "+ 35 Cent",
+   "sub": "Aufschlag an Autobahn-Tankstellen erlaubt"
+  },
+  {
+   "start": 15.967391304347828,
+   "end": 21.167391304347827,
+   "big": "≈ 1 Cent",
+   "sub": "Ersparnis im Schnitt (Berechnung RWI)"
+  },
+  {
+   "start": 21.367391304347827,
+   "end": 25.471739130434784,
+   "big": "10–15 €",
+   "sub": "im Jahr bei 800 Litern (RWI)"
+  },
+  {
+   "start": 25.671739130434784,
+   "end": 31.393478260869564,
+   "big": "20–30 Cent",
+   "sub": "möglicher Anstieg pro Liter, laut ARD"
+  },
+  {
+   "start": 31.593478260869563,
+   "end": 34.63695652173913,
+   "big": "bis Ende März",
+   "sub": "befristet, verlängerbar"
+  },
+  {
+   "start": 34.83695652173913,
+   "end": 41.38478260869565,
+   "big": "Höchstpreis",
+   "sub": "geplant ab Januar"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Ab Januar soll der",
+   "start": 0.15,
+   "end": 1.297826086956522
+  },
+  {
+   "text": "Staat jeden Tag festlegen,",
+   "start": 1.297826086956522,
+   "end": 2.9557971014492757
+  },
+  {
+   "text": "wie teuer Benzin und",
+   "start": 2.9557971014492757,
+   "end": 4.231159420289855
+  },
+  {
+   "text": "Diesel höchstens sein dürfen.",
+   "start": 4.231159420289855,
+   "end": 6.0804347826086955
+  },
+  {
+   "text": "Er soll den Tankrabatt",
+   "start": 6.471739130434783,
+   "end": 8.055873379099925
+  },
+  {
+   "text": "ablösen,",
+   "start": 8.055873379099925,
+   "end": 8.63192219679634
+  },
+  {
+   "text": "der Ende Dezember ausläuft.",
+   "start": 8.63192219679634,
+   "end": 10.576086956521742
+  },
+  {
+   "text": "An der Autobahn dürfen",
+   "start": 10.967391304347826,
+   "end": 12.576777087646654
+  },
+  {
+   "text": "Tankstellen bis zu 35",
+   "start": 12.576777087646654,
+   "end": 14.113008971704625
+  },
+  {
+   "text": "Cent mehr verlangen.",
+   "start": 14.113008971704625,
+   "end": 15.57608695652174
+  },
+  {
+   "text": "Was heißt das für",
+   "start": 15.967391304347828,
+   "end": 17.005779427359492
+  },
+  {
+   "text": "dich?",
+   "start": 17.005779427359492,
+   "end": 17.31118769883351
+  },
+  {
+   "text": "Laut Forschern sparst du",
+   "start": 17.31118769883351,
+   "end": 18.777147401908802
+  },
+  {
+   "text": "im Schnitt nur etwa",
+   "start": 18.777147401908802,
+   "end": 19.937698833510073
+  },
+  {
+   "text": "1 Cent pro Liter.",
+   "start": 19.937698833510073,
+   "end": 20.976086956521737
+  },
+  {
+   "text": "Bei 800 Litern im",
+   "start": 21.367391304347827,
+   "end": 22.81351606805293
+  },
+  {
+   "text": "Jahr wären das 10",
+   "start": 22.81351606805293,
+   "end": 24.259640831758034
+  },
+  {
+   "text": "bis 15 Euro.",
+   "start": 24.259640831758034,
+   "end": 25.280434782608694
+  },
+  {
+   "text": "Ohne Tankrabatt könnte Tanken",
+   "start": 25.671739130434784,
+   "end": 27.81017391304348
+  },
+  {
+   "text": "laut Experten aber 20",
+   "start": 27.81017391304348,
+   "end": 29.358695652173918
+  },
+  {
+   "text": "bis 30 Cent teurer",
+   "start": 29.358695652173918,
+   "end": 30.686000000000003
+  },
+  {
+   "text": "werden.",
+   "start": 30.686000000000003,
+   "end": 31.20217391304348
+  },
+  {
+   "text": "Der Deckel soll vor",
+   "start": 31.593478260869563,
+   "end": 32.771550094517956
+  },
+  {
+   "text": "allem Preissprünge bremsen.",
+   "start": 32.771550094517956,
+   "end": 34.44565217391304
+  },
+  {
+   "text": "Ab Januar soll der",
+   "start": 34.83695652173913,
+   "end": 35.988148667601685
+  },
+  {
+   "text": "Staat jeden Tag festlegen,",
+   "start": 35.988148667601685,
+   "end": 37.65098176718092
+  },
+  {
+   "text": "wie teuer Benzin und",
+   "start": 37.65098176718092,
+   "end": 38.93008415147265
+  },
+  {
+   "text": "Diesel höchstens sein dürfen.",
+   "start": 38.93008415147265,
+   "end": 40.78478260869565
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: tagesschau, ZDFheute, MDR, Deutschlandfunk"
+}

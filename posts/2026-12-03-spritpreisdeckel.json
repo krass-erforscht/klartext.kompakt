@@ -67,7 +67,7 @@
         "symbolbild": true,
         "credit": "JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons",
         "big": "Höchstpreis",
-        "sub": "geplant ab Januar, Bundestag und Bundesrat müssen zustimmen"
+        "sub": "geplant ab Januar"
       },
       {
         "typ": "datum",
@@ -123,19 +123,20 @@
         "symbolbild": true,
         "credit": "JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons",
         "big": "bis Ende März",
-        "sub": "befristet, Verlängerung möglich"
+        "sub": "befristet, verlängerbar"
       },
       {
-        "typ": "zahl",
-        "wert": "Höchstpreis",
-        "einheit": "geplant ab Januar",
-        "big": "",
-        "sub": ""
+        "typ": "foto",
+        "bild": "images/2026-12-03-spritpreisdeckel.jpg",
+        "symbolbild": true,
+        "credit": "JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons",
+        "big": "Höchstpreis",
+        "sub": "geplant ab Januar"
       }
     ],
-    "credit": "eigene 3D-Visualisierung; Foto: JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons; Foto: Rama, CC BY-SA 2.0 FR, via Wikimedia Commons; Foto: JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons",
+    "credit": "eigene 3D-Visualisierung; Foto: JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons; Foto: Rama, CC BY-SA 2.0 FR, via Wikimedia Commons; Foto: JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons; Foto: JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons",
     "license": "eigene Erstellung",
-    "duration": 60.1,
+    "duration": 41.4,
     "file": "out/2026-12-03-spritpreisdeckel/video-reel.mp4"
   },
   "caption": "Spritpreisdeckel: Ab Januar soll der Staat jeden Werktag festlegen, wie viel Benzin und Diesel höchstens kosten dürfen. ⛽\n\nDas Kabinett hat den Gesetzentwurf beschlossen, Bundestag und Bundesrat sollen bis 18. Dezember zustimmen. Er soll den Tankrabatt ablösen, der Ende Dezember ausläuft. Laut einer Berechnung des RWI sparen Autofahrer im Schnitt aber nur etwa 1 Cent pro Liter, rund 10 bis 15 Euro im Jahr.\n\nSchick das jemandem, der ständig tanken muss.\nTankst du vor dem Jahreswechsel noch mal voll – ja oder nein? 👇\n\nQuellen: tagesschau/ARD-Hauptstadtstudio, ZDFheute, MDR, Deutschlandfunk (2./3.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos: Preismasten von Tankstellen, JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons; Zapfsäule, Rama, CC BY-SA 2.0 FR, via Wikimedia Commons.\n\n#nachrichten #spritpreisdeckel #spritpreise #tankrabatt #autofahrer"

@@ -23,3 +23,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 2026-11-19: insights.js prüft vor dem Abrufen der Zahlen, dass der Token zu @tagesbild.kompakt gehört (wie publish.js und comments.js), weil beide Accounts dieselbe Cloud-Umgebung nutzen.
 - 2026-11-24: find-video.js überspringt nach einer Wikimedia-Drosselung (429) die übrigen Wikimedia-Downloads, damit NASA-Kandidaten noch vor dem 90-s-Zeitlimit geladen werden (Test „atomic clock“: vorher 0, jetzt 2 Kandidaten).
 - 2026-12-01: Stimmprüfung in stimme/sprechen.py zählte „über hundert“ (gehört „100“ = „einhundert“) und „fünfzigmal“ (gehört „50 mal“) als falsch gesprochene Zahl – jeder solche Satz wurde 4-mal umsonst neu aufgenommen. Behoben, Aufnahme danach ohne Warnungen und deutlich schneller.
+- 2026-12-03: Hochformat-Fotos in 3D-Szenen (szenen/daten/scene.html, Typ foto) werden kleiner gezeigt, damit sie die Zeile unter der großen Zahl nicht mehr verdecken.

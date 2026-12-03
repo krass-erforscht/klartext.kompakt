@@ -279,7 +279,8 @@ const BUILD = {
       const s = Math.max(c.width / img.width, c.height / img.height); x.drawImage(img, (c.width - img.width * s) / 2, (c.height - img.height * s) / 2, img.width * s, img.height * s);
       const bt = new THREE.CanvasTexture(c); bt.colorSpace = THREE.SRGBColorSpace; bg = new THREE.Mesh(new THREE.PlaneGeometry(40, 71), new THREE.MeshBasicMaterial({ map: bt, depthWrite: false })); bg.position.z = -14; g.add(bg); }
     g.position.y = 3;
-    const d = fitDist(w + 0.8, 1.05);
+    // Hochformat: Höhe begrenzen, sonst verdeckt das Foto die Zeile unter der großen Zahl (2026-12-03)
+    const d = ar >= 1 ? fitDist(w + 0.8, 1.05) : Math.max(fitDist(w + 0.8, 1.05), fit(w, h, 0.4));
     return { group: g, floor: false, update(k, t) {
       g.rotation.y = -0.18 + 0.36 * k; g.rotation.x = 0.04 - 0.08 * k;
       camera.position.set(0, 3, d * (1.08 - 0.12 * ease(k))); camera.lookAt(0, 3, 0);
