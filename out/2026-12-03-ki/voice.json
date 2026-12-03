@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Vier von zehn Menschen in Deutschland nutzen inzwischen künstliche Intelligenz, die Texte oder Bilder erstellt.",
+  "start": 0.0,
+  "end": 7.16,
+  "score": 1.0
+ },
+ {
+  "text": "Vor einem Jahr waren es erst zweiunddreißig Prozent.",
+  "start": 7.61,
+  "end": 11.41,
+  "score": 0.92
+ },
+ {
+  "text": "Bei den Jüngeren bis vierundvierzig Jahre sind es sogar sechzig Prozent.",
+  "start": 11.86,
+  "end": 16.5,
+  "score": 0.94
+ },
+ {
+  "text": "Zwischen fünfundsechzig und vierundsiebzig ist es dagegen nur etwa jeder Achte.",
+  "start": 16.95,
+  "end": 22.93,
+  "score": 0.88
+ },
+ {
+  "text": "Und wofür? Am häufigsten privat, im Job nutzt sie etwa jeder Fünfte.",
+  "start": 23.38,
+  "end": 29.16,
+  "score": 1.0
+ },
+ {
+  "text": "Für Schule, Ausbildung oder Studium nur sieben Prozent.",
+  "start": 29.61,
+  "end": 33.69,
+  "score": 0.92
+ },
+ {
+  "text": "Ebenso viele sagen aber: Ich brauche das nicht.",
+  "start": 34.14,
+  "end": 37.28,
+  "score": 0.82
+ },
+ {
+  "text": "Wegen Sorgen um die Sicherheit verzichten nur fünf Prozent.",
+  "start": 37.73,
+  "end": 41.63,
+  "score": 0.93
+ },
+ {
+  "text": "Und du: Nutzt du schon künstliche Intelligenz, oder brauchst du das nicht?",
+  "start": 42.08,
+  "end": 46.44,
+  "score": 1.0
+ }
+]

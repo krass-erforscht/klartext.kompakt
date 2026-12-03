@@ -1,0 +1,343 @@
+{
+ "duration": 41.13260869565217,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "anteil",
+   "prozent": 42,
+   "text": "42 %",
+   "big": "42 %",
+   "sub": "der 16- bis 74-Jährigen nutzen KI (Destatis, 2026)",
+   "start": 0,
+   "end": 6.567391304347827
+  },
+  {
+   "typ": "trend",
+   "werte": [
+    32,
+    42
+   ],
+   "labels": [
+    "2025",
+    "2026"
+   ],
+   "text": "+ 10 Punkte",
+   "big": "32 → 42 %",
+   "sub": "Anteil der KI-Nutzer in einem Jahr",
+   "start": 6.567391304347827,
+   "end": 10.26304347826087
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "16–44 J.",
+     "wert": 60,
+     "text": "60 %"
+    },
+    {
+     "name": "45–64 J.",
+     "wert": 33,
+     "text": "33 %"
+    },
+    {
+     "name": "65–74 J.",
+     "wert": 12,
+     "text": "12 %"
+    }
+   ],
+   "hervor": 0,
+   "big": "60 %",
+   "sub": "der 16- bis 44-Jährigen nutzen KI",
+   "start": 10.26304347826087,
+   "end": 14.68913043478261
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "16–44 J.",
+     "wert": 60,
+     "text": "60 %"
+    },
+    {
+     "name": "45–64 J.",
+     "wert": 33,
+     "text": "33 %"
+    },
+    {
+     "name": "65–74 J.",
+     "wert": 12,
+     "text": "12 %"
+    }
+   ],
+   "hervor": 2,
+   "big": "12 %",
+   "sub": "bei den 65- bis 74-Jährigen",
+   "start": 14.68913043478261,
+   "end": 20.280434782608694
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-03-ki-2.jpg",
+   "symbolbild": true,
+   "credit": "Jernej Furman, CC BY 2.0, via Wikimedia Commons",
+   "big": "19 %",
+   "sub": "nutzen KI beruflich – privat über ein Drittel",
+   "start": 20.280434782608694,
+   "end": 25.69782608695652
+  },
+  {
+   "typ": "zahl",
+   "wert": "7",
+   "einheit": "Prozent",
+   "big": "7 %",
+   "sub": "nutzen KI für Schule, Ausbildung, Studium",
+   "start": 25.69782608695652,
+   "end": 29.636956521739133
+  },
+  {
+   "typ": "anteil",
+   "prozent": 42,
+   "text": "42 %",
+   "big": "42 %",
+   "sub": "sagen: kein Bedarf an KI",
+   "start": 29.636956521739133,
+   "end": 32.758695652173905
+  },
+  {
+   "typ": "menge",
+   "von": 20,
+   "markiert": 1,
+   "big": "5 %",
+   "sub": "verzichten wegen Sicherheitsbedenken",
+   "start": 32.758695652173905,
+   "end": 36.541304347826085
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-03-ki.jpg",
+   "symbolbild": true,
+   "credit": "Jernej Furman, CC BY 2.0, via Wikimedia Commons",
+   "big": "Und du?",
+   "sub": "KI schon im Alltag – oder kein Bedarf?",
+   "start": 36.541304347826085,
+   "end": 41.13260869565217
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 6.567391304347827,
+   "big": "42 %",
+   "sub": "der 16- bis 74-Jährigen nutzen KI (Destatis, 2026)"
+  },
+  {
+   "start": 6.767391304347827,
+   "end": 10.26304347826087,
+   "big": "32 → 42 %",
+   "sub": "Anteil der KI-Nutzer in einem Jahr"
+  },
+  {
+   "start": 10.46304347826087,
+   "end": 14.68913043478261,
+   "big": "60 %",
+   "sub": "der 16- bis 44-Jährigen nutzen KI"
+  },
+  {
+   "start": 14.88913043478261,
+   "end": 20.280434782608694,
+   "big": "12 %",
+   "sub": "bei den 65- bis 74-Jährigen"
+  },
+  {
+   "start": 20.480434782608693,
+   "end": 25.69782608695652,
+   "big": "19 %",
+   "sub": "nutzen KI beruflich – privat über ein Drittel"
+  },
+  {
+   "start": 25.89782608695652,
+   "end": 29.636956521739133,
+   "big": "7 %",
+   "sub": "nutzen KI für Schule, Ausbildung, Studium"
+  },
+  {
+   "start": 29.836956521739133,
+   "end": 32.758695652173905,
+   "big": "42 %",
+   "sub": "sagen: kein Bedarf an KI"
+  },
+  {
+   "start": 32.95869565217391,
+   "end": 36.541304347826085,
+   "big": "5 %",
+   "sub": "verzichten wegen Sicherheitsbedenken"
+  },
+  {
+   "start": 36.74130434782609,
+   "end": 41.13260869565217,
+   "big": "Und du?",
+   "sub": "KI schon im Alltag – oder kein Bedarf?"
+  }
+ ],
+ "captions": [
+  {
+   "text": "4 von 10 Menschen",
+   "start": 0.15,
+   "end": 1.1876811594202898
+  },
+  {
+   "text": "in Deutschland nutzen inzwischen",
+   "start": 1.1876811594202898,
+   "end": 3.1409633418584826
+  },
+  {
+   "text": "künstliche Intelligenz,",
+   "start": 3.1409633418584826,
+   "end": 4.5448849104859335
+  },
+  {
+   "text": "die Texte oder Bilder",
+   "start": 4.5448849104859335,
+   "end": 5.826726342710997
+  },
+  {
+   "text": "erstellt.",
+   "start": 5.826726342710997,
+   "end": 6.376086956521739
+  },
+  {
+   "text": "Vor einem Jahr waren",
+   "start": 6.767391304347827,
+   "end": 8.461928651059086
+  },
+  {
+   "text": "es erst 32 Prozent.",
+   "start": 8.461928651059086,
+   "end": 10.071739130434784
+  },
+  {
+   "text": "Bei den Jüngeren bis",
+   "start": 10.46304347826087,
+   "end": 11.985602953240361
+  },
+  {
+   "text": "44 Jahre sind es",
+   "start": 11.985602953240361,
+   "end": 13.203650533223955
+  },
+  {
+   "text": "sogar 60 Prozent.",
+   "start": 13.203650533223955,
+   "end": 14.497826086956524
+  },
+  {
+   "text": "Zwischen 65 und 74",
+   "start": 14.88913043478261,
+   "end": 16.655168170631665
+  },
+  {
+   "text": "ist es dagegen nur",
+   "start": 16.655168170631665,
+   "end": 18.421205906480722
+  },
+  {
+   "text": "etwa jeder Achte.",
+   "start": 18.421205906480722,
+   "end": 20.089130434782607
+  },
+  {
+   "text": "Und wofür?",
+   "start": 20.480434782608693,
+   "end": 21.253678929765883
+  },
+  {
+   "text": "Am häufigsten privat,",
+   "start": 21.253678929765883,
+   "end": 22.877491638795984
+  },
+  {
+   "text": "im Job nutzt sie",
+   "start": 22.877491638795984,
+   "end": 24.11468227424749
+  },
+  {
+   "text": "etwa jeder Fünfte.",
+   "start": 24.11468227424749,
+   "end": 25.50652173913043
+  },
+  {
+   "text": "Für Schule,",
+   "start": 25.89782608695652,
+   "end": 26.71086956521739
+  },
+  {
+   "text": "Ausbildung oder Studium nur",
+   "start": 26.71086956521739,
+   "end": 28.706521739130434
+  },
+  {
+   "text": "7 Prozent.",
+   "start": 28.706521739130434,
+   "end": 29.445652173913043
+  },
+  {
+   "text": "Ebenso viele sagen aber:",
+   "start": 29.836956521739133,
+   "end": 31.261531190926277
+  },
+  {
+   "text": "Ich brauche das nicht.",
+   "start": 31.261531190926277,
+   "end": 32.56739130434783
+  },
+  {
+   "text": "Wegen Sorgen um die",
+   "start": 32.95869565217391,
+   "end": 34.151932367149755
+  },
+  {
+   "text": "Sicherheit verzichten nur 5",
+   "start": 34.151932367149755,
+   "end": 35.8475845410628
+  },
+  {
+   "text": "Prozent.",
+   "start": 35.8475845410628,
+   "end": 36.35
+  },
+  {
+   "text": "Und du:",
+   "start": 36.74130434782609,
+   "end": 37.1204347826087
+  },
+  {
+   "text": "Nutzt du schon künstliche",
+   "start": 37.1204347826087,
+   "end": 38.47447204968944
+  },
+  {
+   "text": "Intelligenz,",
+   "start": 38.47447204968944,
+   "end": 39.124409937888196
+  },
+  {
+   "text": "oder brauchst du das",
+   "start": 39.124409937888196,
+   "end": 40.20763975155279
+  },
+  {
+   "text": "nicht?",
+   "start": 40.20763975155279,
+   "end": 40.53260869565217
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: ZDFheute, Deutsche Welle, Statistisches Bundesamt"
+}

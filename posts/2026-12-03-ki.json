@@ -8,9 +8,18 @@
   "test": "schleife-ohne",
   "vorbereitet": true,
   "sources": [
-    { "name": "ZDFheute (Statistisches Bundesamt)", "url": "https://www.zdfheute.de/digitales/wie-viele-ki-nutzen-statistik-100.html" },
-    { "name": "Deutsche Welle", "url": "https://www.dw.com/de/ki-nutzung-in-deutschland-immer-st%C3%A4rker-verbreitet/a-80116168" },
-    { "name": "Statistisches Bundesamt (Destatis)", "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/_inhalt.html" }
+    {
+      "name": "ZDFheute (Statistisches Bundesamt)",
+      "url": "https://www.zdfheute.de/digitales/wie-viele-ki-nutzen-statistik-100.html"
+    },
+    {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/ki-nutzung-in-deutschland-immer-st%C3%A4rker-verbreitet/a-80116168"
+    },
+    {
+      "name": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/_inhalt.html"
+    }
   ],
   "image": {
     "file": "images/2026-12-03-ki.jpg",
@@ -24,39 +33,138 @@
   "video": {
     "headline": "4 von 10 Deutschen nutzen schon KI – bei Jüngeren sind es 60 % 🤖",
     "voice": [
-      "Vier von zehn Menschen in Deutschland nutzen inzwischen eine KI, die Texte oder Bilder erstellt.",
+      "Vier von zehn Menschen in Deutschland nutzen inzwischen künstliche Intelligenz, die Texte oder Bilder erstellt.",
       "Vor einem Jahr waren es erst zweiunddreißig Prozent.",
       "Bei den Jüngeren bis vierundvierzig Jahre sind es sogar sechzig Prozent.",
       "Zwischen fünfundsechzig und vierundsiebzig ist es dagegen nur etwa jeder Achte.",
       "Und wofür? Am häufigsten privat, im Job nutzt sie etwa jeder Fünfte.",
       "Für Schule, Ausbildung oder Studium nur sieben Prozent.",
-      "Genauso viele, wie KI nutzen, sagen aber: Ich brauche das nicht.",
+      "Ebenso viele sagen aber: Ich brauche das nicht.",
       "Wegen Sorgen um die Sicherheit verzichten nur fünf Prozent.",
-      "Und du: Nutzt du KI schon, oder brauchst du das nicht?"
+      "Und du: Nutzt du schon künstliche Intelligenz, oder brauchst du das nicht?"
     ],
     "voiceText": [
-      "4 von 10 Menschen in Deutschland nutzen inzwischen eine KI, die Texte oder Bilder erstellt.",
+      "4 von 10 Menschen in Deutschland nutzen inzwischen künstliche Intelligenz, die Texte oder Bilder erstellt.",
       "Vor einem Jahr waren es erst 32 Prozent.",
       "Bei den Jüngeren bis 44 Jahre sind es sogar 60 Prozent.",
       "Zwischen 65 und 74 ist es dagegen nur etwa jeder Achte.",
       "Und wofür? Am häufigsten privat, im Job nutzt sie etwa jeder Fünfte.",
       "Für Schule, Ausbildung oder Studium nur 7 Prozent.",
-      "Genauso viele, wie KI nutzen, sagen aber: Ich brauche das nicht.",
+      "Ebenso viele sagen aber: Ich brauche das nicht.",
       "Wegen Sorgen um die Sicherheit verzichten nur 5 Prozent.",
-      "Und du: Nutzt du KI schon, oder brauchst du das nicht?"
+      "Und du: Nutzt du schon künstliche Intelligenz, oder brauchst du das nicht?"
     ],
     "voiceSpeed": 1.15,
     "szene": [
-      { "typ": "anteil", "prozent": 42, "text": "42 %", "big": "42 %", "sub": "der 16- bis 74-Jährigen nutzen KI (Destatis, 2026)" },
-      { "typ": "trend", "werte": [32, 42], "labels": ["2025", "2026"], "text": "+ 10 Punkte", "big": "32 → 42 %", "sub": "Anteil der KI-Nutzer in einem Jahr" },
-      { "typ": "balken", "werte": [ { "name": "16–44 J.", "wert": 60, "text": "60 %" }, { "name": "45–64 J.", "wert": 33, "text": "33 %" }, { "name": "65–74 J.", "wert": 12, "text": "12 %" } ], "hervor": 0, "big": "60 %", "sub": "der 16- bis 44-Jährigen nutzen KI" },
-      { "typ": "balken", "werte": [ { "name": "16–44 J.", "wert": 60, "text": "60 %" }, { "name": "45–64 J.", "wert": 33, "text": "33 %" }, { "name": "65–74 J.", "wert": 12, "text": "12 %" } ], "hervor": 2, "big": "12 %", "sub": "bei den 65- bis 74-Jährigen" },
-      { "typ": "foto", "bild": "images/2026-12-03-ki-2.jpg", "symbolbild": true, "credit": "Jernej Furman, CC BY 2.0, via Wikimedia Commons", "big": "19 %", "sub": "nutzen KI beruflich – privat über ein Drittel" },
-      { "typ": "zahl", "wert": "7", "einheit": "Prozent", "big": "7 %", "sub": "nutzen KI für Schule, Ausbildung, Studium" },
-      { "typ": "anteil", "prozent": 42, "text": "42 %", "big": "42 %", "sub": "sagen: kein Bedarf an KI" },
-      { "typ": "menge", "von": 20, "markiert": 1, "big": "5 %", "sub": "verzichten wegen Sicherheitsbedenken" },
-      { "typ": "foto", "bild": "images/2026-12-03-ki.jpg", "symbolbild": true, "credit": "Jernej Furman, CC BY 2.0, via Wikimedia Commons", "big": "Und du?", "sub": "KI schon im Alltag – oder kein Bedarf?" }
-    ]
+      {
+        "typ": "anteil",
+        "prozent": 42,
+        "text": "42 %",
+        "big": "42 %",
+        "sub": "der 16- bis 74-Jährigen nutzen KI (Destatis, 2026)"
+      },
+      {
+        "typ": "trend",
+        "werte": [
+          32,
+          42
+        ],
+        "labels": [
+          "2025",
+          "2026"
+        ],
+        "text": "+ 10 Punkte",
+        "big": "32 → 42 %",
+        "sub": "Anteil der KI-Nutzer in einem Jahr"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "16–44 J.",
+            "wert": 60,
+            "text": "60 %"
+          },
+          {
+            "name": "45–64 J.",
+            "wert": 33,
+            "text": "33 %"
+          },
+          {
+            "name": "65–74 J.",
+            "wert": 12,
+            "text": "12 %"
+          }
+        ],
+        "hervor": 0,
+        "big": "60 %",
+        "sub": "der 16- bis 44-Jährigen nutzen KI"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "16–44 J.",
+            "wert": 60,
+            "text": "60 %"
+          },
+          {
+            "name": "45–64 J.",
+            "wert": 33,
+            "text": "33 %"
+          },
+          {
+            "name": "65–74 J.",
+            "wert": 12,
+            "text": "12 %"
+          }
+        ],
+        "hervor": 2,
+        "big": "12 %",
+        "sub": "bei den 65- bis 74-Jährigen"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-03-ki-2.jpg",
+        "symbolbild": true,
+        "credit": "Jernej Furman, CC BY 2.0, via Wikimedia Commons",
+        "big": "19 %",
+        "sub": "nutzen KI beruflich – privat über ein Drittel"
+      },
+      {
+        "typ": "zahl",
+        "wert": "7",
+        "einheit": "Prozent",
+        "big": "7 %",
+        "sub": "nutzen KI für Schule, Ausbildung, Studium"
+      },
+      {
+        "typ": "anteil",
+        "prozent": 42,
+        "text": "42 %",
+        "big": "42 %",
+        "sub": "sagen: kein Bedarf an KI"
+      },
+      {
+        "typ": "menge",
+        "von": 20,
+        "markiert": 1,
+        "big": "5 %",
+        "sub": "verzichten wegen Sicherheitsbedenken"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-03-ki.jpg",
+        "symbolbild": true,
+        "credit": "Jernej Furman, CC BY 2.0, via Wikimedia Commons",
+        "big": "Und du?",
+        "sub": "KI schon im Alltag – oder kein Bedarf?"
+      }
+    ],
+    "credit": "eigene 3D-Visualisierung; Foto: Jernej Furman, CC BY 2.0, via Wikimedia Commons; Foto: Jernej Furman, CC BY 2.0, via Wikimedia Commons",
+    "license": "eigene Erstellung",
+    "duration": 41.1,
+    "file": "out/2026-12-03-ki/video-reel.mp4"
   },
   "caption": "KI im Alltag: 42 Prozent der Menschen in Deutschland zwischen 16 und 74 nutzen inzwischen generative KI wie Chatbots oder Bildgeneratoren – vor einem Jahr waren es 32 Prozent. 🤖\n\nDas meldet das Statistische Bundesamt. Bei den 16- bis 44-Jährigen sind es 60 Prozent, bei den 65- bis 74-Jährigen 12 Prozent. Genutzt wird KI vor allem privat, beruflich von 19 Prozent. Ebenfalls 42 Prozent sagen, sie hätten keinen Bedarf. (Befragung März bis Juni 2026; andere Umfragen kommen auf höhere Werte.)\n\nSchick das jemandem, der KI noch nie ausprobiert hat.\nUnd du: Nutzt du KI schon – oder brauchst du das nicht? 👇\n\nQuellen: Statistisches Bundesamt via ZDFheute, Deutsche Welle (2.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos: Smartphone mit KI-Chat, Jernej Furman, CC BY 2.0, via Wikimedia Commons.\n\n#nachrichten #ki #künstlicheintelligenz #chatgpt #digital"
 }
