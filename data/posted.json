@@ -1775,5 +1775,19 @@
       "ig_reels_video_view_total_time": 62936
     },
     "statsAt": "2026-12-03T09:42:01.111Z"
+  },
+  {
+    "id": "2026-12-03-ki",
+    "postedAt": "2026-12-03T19:00:47.394Z",
+    "topic": "digital",
+    "tone": "locker",
+    "sourceUrl": "https://www.zdfheute.de/digitales/wie-viele-ki-nutzen-statistik-100.html",
+    "sourceUrls": [
+      "https://www.zdfheute.de/digitales/wie-viele-ki-nutzen-statistik-100.html",
+      "https://www.dw.com/de/ki-nutzung-in-deutschland-immer-st%C3%A4rker-verbreitet/a-80116168",
+      "https://www.destatis.de/DE/Presse/Pressemitteilungen/_inhalt.html"
+    ],
+    "mediaId": "18051296384820519",
+    "format": "video"
   }
 ]

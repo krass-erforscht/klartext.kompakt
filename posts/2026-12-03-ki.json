@@ -6,7 +6,6 @@
   "tone": "locker",
   "format": "video",
   "test": "schleife-ohne",
-  "vorbereitet": true,
   "sources": [
     {
       "name": "ZDFheute (Statistisches Bundesamt)",

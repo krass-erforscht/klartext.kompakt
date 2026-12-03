@@ -1,13 +1,13 @@
 {
-  "datum": "2026-12-03T09:42:01.329Z",
+  "datum": "2026-12-03T19:00:47.506Z",
   "hinweise": [
     "Thema: „sport“ erreicht im Mittel 136,5 Konten, „alltag“ nur 34 (16 bzw. 7 Posts).",
     "Uhrzeit: „7 Uhr“ erreicht im Mittel 137 Konten, „18 Uhr“ nur 52,5 (17 bzw. 8 Posts).",
-    "Wochentag: „So“ erreicht im Mittel 145 Konten, „Mi“ nur 80 (8 bzw. 9 Posts).",
-    "Frage oder Aussage: „Aussage“ erreicht im Mittel 112 Konten, „Frage“ nur 34 (51 bzw. 3 Posts).",
+    "Wochentag: „So“ erreicht im Mittel 145 Konten, „Mi“ nur 92,5 (8 bzw. 10 Posts).",
+    "Frage oder Aussage: „Aussage“ erreicht im Mittel 113,5 Konten, „Frage“ nur 34 (52 bzw. 3 Posts).",
     "Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.5771929824561404,
+  "watchCorr": 0.5699248120300752,
   "vergleich": [
     {
       "merkmal": "format",
@@ -31,11 +31,11 @@
         },
         {
           "wert": "video",
-          "posts": 19,
-          "reichweite": 109,
-          "likes_pro_1000": 7.841518778373916,
-          "teilen_speichern_pro_1000": 0.8254230293025175,
-          "wiedergabe_s": 6.089
+          "posts": 20,
+          "reichweite": 110,
+          "likes_pro_1000": 7.486209613869189,
+          "teilen_speichern_pro_1000": 0.7880220646178093,
+          "wiedergabe_s": 6.094
         }
       ]
     },
@@ -52,20 +52,20 @@
           "wiedergabe_s": 3.6479999999999997
         },
         {
-          "wert": "welt",
-          "posts": 6,
-          "reichweite": 122.5,
-          "likes_pro_1000": 16.778523489932887,
-          "teilen_speichern_pro_1000": 1.6778523489932886,
-          "wiedergabe_s": 5.904
-        },
-        {
           "wert": "umwelt",
           "posts": 11,
           "reichweite": 115,
           "likes_pro_1000": 17.988552739165986,
           "teilen_speichern_pro_1000": 0.8176614881439085,
           "wiedergabe_s": 5.026999999999999
+        },
+        {
+          "wert": "welt",
+          "posts": 7,
+          "reichweite": 115,
+          "likes_pro_1000": 14.064697609001406,
+          "teilen_speichern_pro_1000": 1.4064697609001406,
+          "wiedergabe_s": 6.175
         },
         {
           "wert": "digital",
@@ -99,11 +99,11 @@
       "gruppen": [
         {
           "wert": "sachlich",
-          "posts": 33,
+          "posts": 34,
           "reichweite": 119,
-          "likes_pro_1000": 15.330188679245284,
-          "teilen_speichern_pro_1000": 1.1792452830188678,
-          "wiedergabe_s": 4.823
+          "likes_pro_1000": 14.925373134328359,
+          "teilen_speichern_pro_1000": 1.1481056257175661,
+          "wiedergabe_s": 4.85
         },
         {
           "wert": "locker",
@@ -144,20 +144,20 @@
           "wiedergabe_s": 8.699
         },
         {
+          "wert": "20 Uhr",
+          "posts": 8,
+          "reichweite": 112,
+          "likes_pro_1000": 6.1287027579162405,
+          "teilen_speichern_pro_1000": 1.021450459652707,
+          "wiedergabe_s": 5.969
+        },
+        {
           "wert": "6 Uhr",
           "posts": 7,
           "reichweite": 111,
           "likes_pro_1000": 5.512679162072767,
           "teilen_speichern_pro_1000": 0,
           "wiedergabe_s": 6.175
-        },
-        {
-          "wert": "20 Uhr",
-          "posts": 7,
-          "reichweite": 109,
-          "likes_pro_1000": 6.944444444444444,
-          "teilen_speichern_pro_1000": 1.1574074074074074,
-          "wiedergabe_s": 5.849
         },
         {
           "wert": "12 Uhr",
@@ -239,11 +239,11 @@
         },
         {
           "wert": "Mi",
-          "posts": 9,
-          "reichweite": 80,
-          "likes_pro_1000": 29.542097488921712,
+          "posts": 10,
+          "reichweite": 92.5,
+          "likes_pro_1000": 25.252525252525253,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 3.497
+          "wiedergabe_s": 4.034
         }
       ]
     },
@@ -253,11 +253,11 @@
       "gruppen": [
         {
           "wert": "lang (>45 Zeichen)",
-          "posts": 42,
-          "reichweite": 111.5,
-          "likes_pro_1000": 15.484410964636954,
-          "teilen_speichern_pro_1000": 1.0462439840970914,
-          "wiedergabe_s": 4.0969999999999995
+          "posts": 43,
+          "reichweite": 112,
+          "likes_pro_1000": 15.120555782590927,
+          "teilen_speichern_pro_1000": 1.021659174499387,
+          "wiedergabe_s": 4.107
         },
         {
           "wert": "kurz (≤45 Zeichen)",
@@ -275,11 +275,11 @@
       "gruppen": [
         {
           "wert": "ohne Zahl",
-          "posts": 29,
-          "reichweite": 112,
-          "likes_pro_1000": 16.787912702853944,
-          "teilen_speichern_pro_1000": 1.1191941801902632,
-          "wiedergabe_s": 3.556
+          "posts": 30,
+          "reichweite": 113.5,
+          "likes_pro_1000": 16.26457034426674,
+          "teilen_speichern_pro_1000": 1.0843046896177826,
+          "wiedergabe_s": 3.559
         },
         {
           "wert": "mit Zahl",
@@ -297,11 +297,11 @@
       "gruppen": [
         {
           "wert": "Aussage",
-          "posts": 51,
-          "reichweite": 112,
-          "likes_pro_1000": 17.4878089793173,
-          "teilen_speichern_pro_1000": 1.0089120564990752,
-          "wiedergabe_s": 4.025
+          "posts": 52,
+          "reichweite": 113.5,
+          "likes_pro_1000": 17.156054107555263,
+          "teilen_speichern_pro_1000": 0.9897723523589574,
+          "wiedergabe_s": 4.087
         },
         {
           "wert": "Frage",
@@ -335,11 +335,11 @@
         },
         {
           "wert": "über 25 s",
-          "posts": 18,
-          "reichweite": 108,
-          "likes_pro_1000": 7.109004739336492,
-          "teilen_speichern_pro_1000": 0.9478672985781991,
-          "wiedergabe_s": 6.089
+          "posts": 19,
+          "reichweite": 109,
+          "likes_pro_1000": 6.741573033707866,
+          "teilen_speichern_pro_1000": 0.8988764044943821,
+          "wiedergabe_s": 6.132
         }
       ]
     },
@@ -349,11 +349,11 @@
       "gruppen": [
         {
           "wert": "echtes Video",
-          "posts": 7,
-          "reichweite": 111,
-          "likes_pro_1000": 7.682458386683739,
-          "teilen_speichern_pro_1000": 1.2804097311139564,
-          "wiedergabe_s": 6.394
+          "posts": 8,
+          "reichweite": 113,
+          "likes_pro_1000": 6.696428571428571,
+          "teilen_speichern_pro_1000": 1.1160714285714286,
+          "wiedergabe_s": 6.421
         },
         {
           "wert": "Symbolvideo",
@@ -384,6 +384,14 @@
           "likes_pro_1000": 5.060728744939271,
           "teilen_speichern_pro_1000": 2.0242914979757085,
           "wiedergabe_s": 5.969
+        },
+        {
+          "wert": "schleife-ohne",
+          "posts": 1,
+          "reichweite": 115,
+          "likes_pro_1000": 0,
+          "teilen_speichern_pro_1000": 0,
+          "wiedergabe_s": 7.193
         },
         {
           "wert": "aussage-titel",
@@ -1915,6 +1923,34 @@
       "wiedergabe_s": 6.394,
       "wiedergabe_anteil": 0.15481840193704602,
       "likes_pro_1000": 25.210084033613445,
+      "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-12-02-buffett",
+      "datum": "2026-12-02",
+      "titel": "Er wohnte jahrzehntelang im selben Haus: Warren Buffett ist tot 🏠",
+      "format": "video",
+      "thema": "welt",
+      "ton": "sachlich",
+      "uhrzeit": "20 Uhr",
+      "wochentag": "Mi",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "ohne Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "über 25 s",
+      "test": "schleife-ohne",
+      "symbolvideo": "echtes Video",
+      "reichweite": 115,
+      "aufrufe": 130,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 7.193,
+      "wiedergabe_anteil": 0.1661200923787529,
+      "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
     }
   ]
