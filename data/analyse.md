@@ -1,14 +1,14 @@
 # Algorithmus-Analyse (2026-12-03)
 
-53 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 5.928 Konten, Median pro Post: 110.
+54 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
+Gesamtreichweite: 6.046 Konten, Median pro Post: 110,5.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
-- Thema: „sport“ erreicht im Mittel 137 Konten, „alltag“ nur 34 (15 bzw. 7 Posts).
+- Thema: „sport“ erreicht im Mittel 136,5 Konten, „alltag“ nur 34 (16 bzw. 7 Posts).
 - Uhrzeit: „7 Uhr“ erreicht im Mittel 137 Konten, „18 Uhr“ nur 52,5 (17 bzw. 8 Posts).
-- Wochentag: „So“ erreicht im Mittel 145 Konten, „Mi“ nur 70 (8 bzw. 8 Posts).
-- Frage oder Aussage: „Aussage“ erreicht im Mittel 111,5 Konten, „Frage“ nur 34 (50 bzw. 3 Posts).
+- Wochentag: „So“ erreicht im Mittel 145 Konten, „Mi“ nur 80 (8 bzw. 9 Posts).
+- Frage oder Aussage: „Aussage“ erreicht im Mittel 112 Konten, „Frage“ nur 34 (51 bzw. 3 Posts).
 - Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
 ## Top 3
@@ -31,13 +31,13 @@ Gesamtreichweite: 5.928 Konten, Median pro Post: 110.
 |---|---|---|---|---|---|
 | zusammen | 3 | 144 | 14,8 | 1,9 | 5,3 |
 | bilder | 32 | 111 | 26,9 | 1 | 3,3 |
-| video | 18 | 109 | 6,9 | 0,9 | 6 |
+| video | 19 | 109 | 7,8 | 0,8 | 6,1 |
 
 ### Thema
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sport | 15 | 137 | 14,1 | 0,8 | 3,6 |
+| sport | 16 | 136,5 | 14,6 | 0,8 | 3,6 |
 | welt | 6 | 122,5 | 16,8 | 1,7 | 5,9 |
 | umwelt | 11 | 115 | 18 | 0,8 | 5 |
 | digital | 10 | 109,5 | 18,5 | 1,8 | 4,1 |
@@ -48,7 +48,7 @@ Gesamtreichweite: 5.928 Konten, Median pro Post: 110.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sachlich | 32 | 123 | 15 | 1,2 | 4,8 |
+| sachlich | 33 | 119 | 15,3 | 1,2 | 4,8 |
 | locker | 6 | 110,5 | 25,1 | 1,8 | 3,5 |
 | ueberraschend | 15 | 87 | 24,8 | 0 | 3,9 |
 
@@ -58,9 +58,9 @@ Gesamtreichweite: 5.928 Konten, Median pro Post: 110.
 |---|---|---|---|---|---|
 | 7 Uhr | 17 | 137 | 18,2 | 0,9 | 3,6 |
 | 11 Uhr | 2 | 131 | 7,6 | 0 | 8,7 |
+| 6 Uhr | 7 | 111 | 5,5 | 0 | 6,2 |
 | 20 Uhr | 7 | 109 | 6,9 | 1,2 | 5,8 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
-| 6 Uhr | 6 | 106,5 | 2,5 | 0 | 4,8 |
 | 16 Uhr | 2 | 104,5 | 9,6 | 4,8 | 5,3 |
 | 18 Uhr | 8 | 52,5 | 43 | 4,1 | 2,7 |
 
@@ -74,27 +74,27 @@ Gesamtreichweite: 5.928 Konten, Median pro Post: 110.
 | Fr | 6 | 113,5 | 21 | 0 | 3,3 |
 | Sa | 6 | 109,5 | 25,3 | 4,2 | 2,4 |
 | Di | 9 | 107 | 10,2 | 0 | 5,8 |
-| Mi | 8 | 70 | 30,5 | 0 | 3,2 |
+| Mi | 9 | 80 | 29,6 | 0 | 3,5 |
 
 ### Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| lang (>45 Zeichen) | 41 | 111 | 15,2 | 1,1 | 4,1 |
+| lang (>45 Zeichen) | 42 | 111,5 | 15,5 | 1 | 4,1 |
 | kurz (≤45 Zeichen) | 12 | 107,5 | 28,4 | 0,8 | 2,9 |
 
 ### Zahl in der Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| ohne Zahl | 28 | 111,5 | 16,5 | 1,2 | 3,5 |
+| ohne Zahl | 29 | 112 | 16,8 | 1,1 | 3,6 |
 | mit Zahl | 25 | 107 | 20,2 | 0,8 | 4,8 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 50 | 111,5 | 17,3 | 1 | 4 |
+| Aussage | 51 | 112 | 17,5 | 1 | 4 |
 | Frage | 3 | 34 | 60 | 0 | 3,4 |
 
 ### Videolänge
@@ -103,20 +103,20 @@ Gesamtreichweite: 5.928 Konten, Median pro Post: 110.
 |---|---|---|---|---|---|
 | bis 15 s | 1 | 393 | 12,7 | 2,5 | 5,1 |
 | 16–25 s | 3 | 144 | 15,2 | 0 | 5,4 |
-| über 25 s | 17 | 107 | 6 | 1 | 6 |
+| über 25 s | 18 | 108 | 7,1 | 0,9 | 6,1 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
+| echtes Video | 7 | 111 | 7,7 | 1,3 | 6,4 |
 | Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
-| echtes Video | 6 | 109 | 4,5 | 1,5 | 6,3 |
 
 ### Getestete Regel (Feld „test“ im Post)
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| schleife | 1 | 128 | 15,6 | 0 | 6,4 |
+| schleife | 2 | 123 | 20,3 | 0 | 6,4 |
 | teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6 |
 | aussage-titel | 3 | 107 | 8,7 | 0 | 5,8 |
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
@@ -178,6 +178,7 @@ Gesamtreichweite: 5.928 Konten, Median pro Post: 110.
 | 2026-11-26 | Neue Bilder: Sonde schlug stadiongroßen Krate | video | 111 | 115 | 0 | 0 | 0 | – | 6,2 s | 15 % |
 | 2026-12-01 | Start-up aus Bayern plant Rakete mit über 100 | video | 128 | 133 | 2 | 0 | 0 | – | 6,4 s | 15 % |
 | 2026-12-01 | Ford baut bald keine Autos mehr in Köln – nac | video | 107 | 115 | 0 | 0 | 0 | – | 6,5 s | 14 % |
+| 2026-12-02 | Zweitliga-Kellerkinder werfen Köln und Gladba | video | 118 | 130 | 3 | 0 | 0 | – | 6,4 s | 16 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.
@@ -214,3 +215,4 @@ Gesamtreichweite: 5.928 Konten, Median pro Post: 110.
 - 2026-11-26 (morgens): Die beiden Alltags-Posts im 3D-Format liegen schwach (Black Friday 15, Führerschein 24 Konten, Zuschaudauer ~3 s), der Afrika-Cup (Sport, 3D, ~43 s) kam nach rund 11 Stunden schon auf 103 Konten und 4,6 s. Weltraum/Welt-Themen mit verblüffender Tatsache (Schaltsekunde 132 Konten, 11 s) halten deutlich länger als Verbraucherthemen. Heute darum statt Digital eine starke Weltraum-Geschichte: Hera zeigt den stadiongroßen DART-Krater auf Dimorphos (sachlich, `kurz-video`, ~40 s statt der angepeilten 30 s), um 6:37 Uhr veröffentlicht. Hypothese für morgen: Ein bildstarker Einstieg mit greifbarem Vergleich („so groß wie ein Fußballstadion“) bringt mehr Zuschaudauer als ein Zahlen-Einstieg; Vergleich mit Schaltsekunde und Führerschein nach 24 h (Stichprobe 1, nur Richtung).
 - 2026-12-01 (mittags): Nach vier Tagen Pause ist der Isar-Aerospace-Post (Digital/Raumfahrt, sachlich, 3D-Video ~42 s, Test `schleife`: letzter Satz = erster Satz) um 11:00 Uhr erschienen. Stand der Vorposts: Hera (Weltraum, 6 Uhr) 111 Konten und 6,2 s Zuschaudauer, Schaltsekunde 133 Konten und 11,0 s, Afrika-Cup 105 Konten und 4,6 s, Führerschein (Alltag) nur 60 Konten und 3,5 s. Weltraum- und Wissensthemen mit verblüffender Zahl halten die Zuschauer weiter am längsten. Likes, Speichern und Teilen liegen bei allen 3D-Videos noch bei 0 – die Reichweite kommt fast nur über die Zuschaudauer. Hypothese für morgen: Die Schleife (der erste Satz am Ende noch einmal) steigert die durchschnittliche Zuschaudauer über 6 s. Vergleich mit Hera nach 24 h; die Stichprobe ist 1, die Zahlen sind also nur ein Hinweis.
 - 2026-12-02 (morgens): Die beiden Posts von gestern liegen nach rund 11–20 Stunden fast gleichauf: Isar (mit `schleife`) 122 Konten und 6,3 s Zuschaudauer, Ford (ohne, A-oder-B-Frage) 106 Konten und 6,2 s. Die Schleife hat die Zuschaudauer bisher also kaum verändert (Stichprobe 1 gegen 1). Likes, Speichern und Teilen bleiben bei allen 3D-Videos fast bei 0. Heute im stärksten Fenster (morgens) Sport, der Schwerpunkt mit der besten Reichweite: DFB-Pokal mit drei Überraschungen auf einmal (Kiel 5:2 gegen Köln, Darmstadt 2:1 in Gladbach, Zweitliga-Erster Hertha 1:6 in München), ~41 s, wieder mit `schleife`, um 6:50 Uhr veröffentlicht. Hypothese: Eine Sportgeschichte mit Fan-Bezug (Köln, Gladbach) und Teil-Anlass für Fans bringt mehr Teilungen und Reichweite als die letzten Wirtschafts- und Raumfahrt-Videos (über 137 Konten, Sport-Median); Stichprobe 1.
+- 2026-12-03 (morgens): Die 3D-Videos der letzten Tage liegen eng beieinander (Isar 128, Pokal 118, Buffett 115, Ford 107 Konten); die Zuschaudauer ist mit 6,4–7,2 s überall ähnlich, mit oder ohne Schleife (Stichprobe 2 gegen 2). Die Reichweite bleibt bei etwa 110–130 Konten stecken, Likes, Speichern und Teilen liegen fast bei 0. Heute bewusst ein Geld-Thema mit direktem Nutzen für sehr viele (Spritpreisdeckel, 41 s, mit `schleife`, 6:52 Uhr). Hypothese: Ein Thema, das fast jeder Autofahrer betrifft, wird häufiger geteilt (Teil-Anlass „Schick das jemandem, der ständig tanken muss“) und kommt über den Geld-Median von 61,5 Konten hinaus; Stichprobe 1.

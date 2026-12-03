@@ -1748,5 +1748,21 @@
       "ig_reels_video_view_total_time": 834408
     },
     "statsAt": "2026-12-03T05:17:03.371Z"
+  },
+  {
+    "id": "2026-12-03-spritpreisdeckel",
+    "postedAt": "2026-12-03T05:55:34.662Z",
+    "topic": "geld",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html",
+    "sourceUrls": [
+      "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html",
+      "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html",
+      "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html",
+      "https://www.mdr.de/nachrichten/deutschland/politik/kabinettsbschluesse-bauen-existenzminium-tanken-autobahnen,spritpreisdeckel-118.html",
+      "https://www.deutschlandfunk.de/wie-der-neue-spritpreisdeckel-funktionieren-soll-102.html"
+    ],
+    "mediaId": "18132749068799867",
+    "format": "video"
   }
 ]
