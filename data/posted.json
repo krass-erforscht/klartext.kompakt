@@ -1712,16 +1712,16 @@
     "mediaId": "17985561957133686",
     "format": "video",
     "stats": {
-      "reach": 118,
+      "reach": 119,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 130,
-      "ig_reels_avg_watch_time": 6423,
-      "ig_reels_video_view_total_time": 764453
+      "views": 131,
+      "ig_reels_avg_watch_time": 6394,
+      "ig_reels_video_view_total_time": 767372
     },
-    "statsAt": "2026-12-02T09:41:52.437Z"
+    "statsAt": "2026-12-03T09:42:00.824Z"
   },
   {
     "id": "2026-12-02-buffett",
@@ -1763,6 +1763,17 @@
       "https://www.deutschlandfunk.de/wie-der-neue-spritpreisdeckel-funktionieren-soll-102.html"
     ],
     "mediaId": "18132749068799867",
-    "format": "video"
+    "format": "video",
+    "stats": {
+      "reach": 15,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 19,
+      "ig_reels_avg_watch_time": 4195,
+      "ig_reels_video_view_total_time": 62936
+    },
+    "statsAt": "2026-12-03T09:42:01.111Z"
   }
 ]

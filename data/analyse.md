@@ -1,7 +1,7 @@
 # Algorithmus-Analyse (2026-12-03)
 
 54 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 6.046 Konten, Median pro Post: 110,5.
+Gesamtreichweite: 6.047 Konten, Median pro Post: 110,5.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
@@ -74,7 +74,7 @@ Gesamtreichweite: 6.046 Konten, Median pro Post: 110,5.
 | Fr | 6 | 113,5 | 21 | 0 | 3,3 |
 | Sa | 6 | 109,5 | 25,3 | 4,2 | 2,4 |
 | Di | 9 | 107 | 10,2 | 0 | 5,8 |
-| Mi | 9 | 80 | 29,6 | 0 | 3,5 |
+| Mi | 9 | 80 | 29,5 | 0 | 3,5 |
 
 ### Überschrift
 
@@ -116,7 +116,7 @@ Gesamtreichweite: 6.046 Konten, Median pro Post: 110,5.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| schleife | 2 | 123 | 20,3 | 0 | 6,4 |
+| schleife | 2 | 123,5 | 20,2 | 0 | 6,4 |
 | teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6 |
 | aussage-titel | 3 | 107 | 8,7 | 0 | 5,8 |
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
@@ -178,7 +178,7 @@ Gesamtreichweite: 6.046 Konten, Median pro Post: 110,5.
 | 2026-11-26 | Neue Bilder: Sonde schlug stadiongroßen Krate | video | 111 | 115 | 0 | 0 | 0 | – | 6,2 s | 15 % |
 | 2026-12-01 | Start-up aus Bayern plant Rakete mit über 100 | video | 128 | 133 | 2 | 0 | 0 | – | 6,4 s | 15 % |
 | 2026-12-01 | Ford baut bald keine Autos mehr in Köln – nac | video | 107 | 115 | 0 | 0 | 0 | – | 6,5 s | 14 % |
-| 2026-12-02 | Zweitliga-Kellerkinder werfen Köln und Gladba | video | 118 | 130 | 3 | 0 | 0 | – | 6,4 s | 16 % |
+| 2026-12-02 | Zweitliga-Kellerkinder werfen Köln und Gladba | video | 119 | 131 | 3 | 0 | 0 | – | 6,4 s | 15 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.
