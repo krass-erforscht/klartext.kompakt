@@ -1,13 +1,13 @@
 {
-  "datum": "2026-12-02T19:00:47.464Z",
+  "datum": "2026-12-03T05:17:03.637Z",
   "hinweise": [
-    "Thema: „sport“ erreicht im Mittel 137 Konten, „alltag“ nur 29,5 (15 bzw. 6 Posts).",
+    "Thema: „sport“ erreicht im Mittel 137 Konten, „alltag“ nur 34 (15 bzw. 7 Posts).",
     "Uhrzeit: „7 Uhr“ erreicht im Mittel 137 Konten, „18 Uhr“ nur 52,5 (17 bzw. 8 Posts).",
     "Wochentag: „So“ erreicht im Mittel 145 Konten, „Mi“ nur 70 (8 bzw. 8 Posts).",
-    "Frage oder Aussage: „Aussage“ erreicht im Mittel 112 Konten, „Frage“ nur 34 (49 bzw. 3 Posts).",
+    "Frage oder Aussage: „Aussage“ erreicht im Mittel 111,5 Konten, „Frage“ nur 34 (50 bzw. 3 Posts).",
     "Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.5686274509803921,
+  "watchCorr": 0.5830753353973168,
   "vergleich": [
     {
       "merkmal": "format",
@@ -31,11 +31,11 @@
         },
         {
           "wert": "video",
-          "posts": 17,
+          "posts": 18,
           "reichweite": 109,
-          "likes_pro_1000": 6.846188954815153,
-          "teilen_speichern_pro_1000": 0.9128251939753537,
-          "wiedergabe_s": 5.849
+          "likes_pro_1000": 6.944444444444444,
+          "teilen_speichern_pro_1000": 0.8680555555555555,
+          "wiedergabe_s": 5.969
         }
       ]
     },
@@ -71,8 +71,8 @@
           "wert": "digital",
           "posts": 10,
           "reichweite": 109.5,
-          "likes_pro_1000": 17.625231910946194,
-          "teilen_speichern_pro_1000": 1.8552875695732838,
+          "likes_pro_1000": 18.45018450184502,
+          "teilen_speichern_pro_1000": 1.8450184501845017,
           "wiedergabe_s": 4.0969999999999995
         },
         {
@@ -85,11 +85,11 @@
         },
         {
           "wert": "alltag",
-          "posts": 6,
-          "reichweite": 29.5,
-          "likes_pro_1000": 45.08196721311476,
+          "posts": 7,
+          "reichweite": 34,
+          "likes_pro_1000": 31.33903133903134,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 3.3535
+          "wiedergabe_s": 3.383
         }
       ]
     },
@@ -99,11 +99,11 @@
       "gruppen": [
         {
           "wert": "sachlich",
-          "posts": 31,
-          "reichweite": 122,
-          "likes_pro_1000": 15.219560878243513,
-          "teilen_speichern_pro_1000": 1.2475049900199602,
-          "wiedergabe_s": 4.4415
+          "posts": 32,
+          "reichweite": 123,
+          "likes_pro_1000": 15.04489201650085,
+          "teilen_speichern_pro_1000": 1.2132977432661975,
+          "wiedergabe_s": 4.796
         },
         {
           "wert": "locker",
@@ -138,18 +138,18 @@
         {
           "wert": "11 Uhr",
           "posts": 2,
-          "reichweite": 128,
-          "likes_pro_1000": 3.90625,
+          "reichweite": 131,
+          "likes_pro_1000": 7.633587786259541,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 8.6325
+          "wiedergabe_s": 8.699
         },
         {
           "wert": "20 Uhr",
-          "posts": 6,
-          "reichweite": 122,
-          "likes_pro_1000": 7.926023778071334,
-          "teilen_speichern_pro_1000": 1.321003963011889,
-          "wiedergabe_s": 5.8004999999999995
+          "posts": 7,
+          "reichweite": 109,
+          "likes_pro_1000": 6.944444444444444,
+          "teilen_speichern_pro_1000": 1.1574074074074074,
+          "wiedergabe_s": 5.849
         },
         {
           "wert": "12 Uhr",
@@ -231,11 +231,11 @@
         },
         {
           "wert": "Di",
-          "posts": 8,
-          "reichweite": 108,
-          "likes_pro_1000": 10.376134889753567,
+          "posts": 9,
+          "reichweite": 107,
+          "likes_pro_1000": 10.180995475113123,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 5.741
+          "wiedergabe_s": 5.849
         },
         {
           "wert": "Mi",
@@ -253,11 +253,11 @@
       "gruppen": [
         {
           "wert": "lang (>45 Zeichen)",
-          "posts": 40,
-          "reichweite": 111.5,
-          "likes_pro_1000": 15.394765779634923,
-          "teilen_speichern_pro_1000": 1.0996261271167802,
-          "wiedergabe_s": 4.025
+          "posts": 41,
+          "reichweite": 111,
+          "likes_pro_1000": 15.236051502145923,
+          "teilen_speichern_pro_1000": 1.0729613733905579,
+          "wiedergabe_s": 4.087
         },
         {
           "wert": "kurz (≤45 Zeichen)",
@@ -283,11 +283,11 @@
         },
         {
           "wert": "mit Zahl",
-          "posts": 24,
-          "reichweite": 108,
-          "likes_pro_1000": 20.76271186440678,
-          "teilen_speichern_pro_1000": 0.847457627118644,
-          "wiedergabe_s": 4.796
+          "posts": 25,
+          "reichweite": 107,
+          "likes_pro_1000": 20.21835826930853,
+          "teilen_speichern_pro_1000": 0.8087343307723412,
+          "wiedergabe_s": 4.823
         }
       ]
     },
@@ -297,11 +297,11 @@
       "gruppen": [
         {
           "wert": "Aussage",
-          "posts": 49,
-          "reichweite": 112,
-          "likes_pro_1000": 17.497812773403325,
-          "teilen_speichern_pro_1000": 1.0498687664041995,
-          "wiedergabe_s": 3.94
+          "posts": 50,
+          "reichweite": 111.5,
+          "likes_pro_1000": 17.330130404941663,
+          "teilen_speichern_pro_1000": 1.0295126973232671,
+          "wiedergabe_s": 3.963
         },
         {
           "wert": "Frage",
@@ -335,11 +335,11 @@
         },
         {
           "wert": "über 25 s",
-          "posts": 16,
-          "reichweite": 108,
-          "likes_pro_1000": 5.857294994675187,
-          "teilen_speichern_pro_1000": 1.0649627263045793,
-          "wiedergabe_s": 5.849
+          "posts": 17,
+          "reichweite": 107,
+          "likes_pro_1000": 6.0271220492214965,
+          "teilen_speichern_pro_1000": 1.0045203415369162,
+          "wiedergabe_s": 5.969
         }
       ]
     },
@@ -348,20 +348,20 @@
       "name": "Echtes Video oder Symbolvideo",
       "gruppen": [
         {
-          "wert": "echtes Video",
-          "posts": 5,
-          "reichweite": 111,
-          "likes_pro_1000": 3.6429872495446265,
-          "teilen_speichern_pro_1000": 1.8214936247723132,
-          "wiedergabe_s": 6.175
-        },
-        {
           "wert": "Symbolvideo",
           "posts": 15,
           "reichweite": 109,
           "likes_pro_1000": 9.624197983501375,
           "teilen_speichern_pro_1000": 0.9165902841429882,
           "wiedergabe_s": 5.5969999999999995
+        },
+        {
+          "wert": "echtes Video",
+          "posts": 6,
+          "reichweite": 109,
+          "likes_pro_1000": 4.531722054380665,
+          "teilen_speichern_pro_1000": 1.5105740181268883,
+          "wiedergabe_s": 6.3115000000000006
         }
       ]
     },
@@ -372,10 +372,10 @@
         {
           "wert": "schleife",
           "posts": 1,
-          "reichweite": 122,
-          "likes_pro_1000": 8.196721311475411,
+          "reichweite": 128,
+          "likes_pro_1000": 15.625,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 6.315
+          "wiedergabe_s": 6.448
         },
         {
           "wert": "teilen-anreiz",
@@ -1848,17 +1848,45 @@
       "videolaenge": "über 25 s",
       "test": "schleife",
       "symbolvideo": "echtes Video",
-      "reichweite": 122,
-      "aufrufe": 125,
-      "likes": 1,
+      "reichweite": 128,
+      "aufrufe": 133,
+      "likes": 2,
       "kommentare": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": 6.315,
-      "wiedergabe_anteil": 0.149290780141844,
-      "likes_pro_1000": 8.196721311475411,
+      "wiedergabe_s": 6.448,
+      "wiedergabe_anteil": 0.15243498817966905,
+      "likes_pro_1000": 15.625,
+      "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-12-01-ford",
+      "datum": "2026-12-01",
+      "titel": "Ford baut bald keine Autos mehr in Köln – nach rund 100 Jahren 🚗",
+      "format": "video",
+      "thema": "alltag",
+      "ton": "sachlich",
+      "uhrzeit": "20 Uhr",
+      "wochentag": "Di",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "mit Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "über 25 s",
+      "test": null,
+      "symbolvideo": "echtes Video",
+      "reichweite": 107,
+      "aufrufe": 115,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 6.518,
+      "wiedergabe_anteil": 0.14200435729847494,
+      "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
     }
   ]

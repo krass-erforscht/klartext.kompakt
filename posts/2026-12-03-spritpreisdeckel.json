@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-03-spritpreisdeckel",
+  "date": "2026-12-02T11:42:00Z",
+  "category": "Geld",
+  "topic": "geld",
+  "tone": "sachlich",
+  "format": "video",
+  "test": "schleife",
+  "sources": [
+    { "name": "tagesschau", "url": "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html" },
+    { "name": "tagesschau (RWI-Berechnung, ARD-Hauptstadtstudio)", "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html" },
+    { "name": "ZDFheute", "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html" },
+    { "name": "MDR", "url": "https://www.mdr.de/nachrichten/deutschland/politik/kabinettsbschluesse-bauen-existenzminium-tanken-autobahnen,spritpreisdeckel-118.html" },
+    { "name": "Deutschlandfunk", "url": "https://www.deutschlandfunk.de/wie-der-neue-spritpreisdeckel-funktionieren-soll-102.html" }
+  ],
+  "image": {
+    "file": "images/2026-12-03-spritpreisdeckel.jpg",
+    "credit": "JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons",
+    "short": "Preismast einer Tankstelle (Archiv), JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ETP_Preismast_am_27.09.2026.jpg",
+    "symbolbild": true,
+    "position": "center"
+  },
+  "video": {
+    "headline": "Spritpreisdeckel soll kommen – Ersparnis laut Forschern rund 1 Cent ⛽",
+    "voiceSpeed": 1.15,
+    "voice": [
+      "Ab Januar soll der Staat jeden Tag festlegen, wie teuer Benzin und Diesel höchstens sein dürfen.",
+      "Das Kabinett hat den Plan beschlossen, Bundestag und Bundesrat müssen noch zustimmen.",
+      "Der Grund: Ende Dezember läuft der Tankrabatt aus.",
+      "Den Höchstpreis soll das Bundeskartellamt an jedem Werktag neu berechnen.",
+      "Grundlage sind die Einkaufspreise plus eine feste Marge, bei Diesel gut sechzehn Cent pro Liter.",
+      "An der Autobahn dürfen Tankstellen bis zu fünfunddreißig Cent mehr verlangen.",
+      "Was heißt das für dich? Laut Forschern sparst du im Schnitt nur etwa einen Cent pro Liter.",
+      "Bei achthundert Litern im Jahr wären das zehn bis fünfzehn Euro.",
+      "Ohne Tankrabatt könnte Tanken laut Experten aber zwanzig bis dreißig Cent pro Liter teurer werden.",
+      "Der Deckel soll vor allem Preissprünge bremsen und gilt erst mal bis Ende März.",
+      "Ab Januar soll der Staat jeden Tag festlegen, wie teuer Benzin und Diesel höchstens sein dürfen."
+    ],
+    "voiceText": [
+      "Ab Januar soll der Staat jeden Tag festlegen, wie teuer Benzin und Diesel höchstens sein dürfen.",
+      "Das Kabinett hat den Plan beschlossen, Bundestag und Bundesrat müssen noch zustimmen.",
+      "Der Grund: Ende Dezember läuft der Tankrabatt aus.",
+      "Den Höchstpreis soll das Bundeskartellamt an jedem Werktag neu berechnen.",
+      "Grundlage sind die Einkaufspreise plus eine feste Marge, bei Diesel gut 16 Cent pro Liter.",
+      "An der Autobahn dürfen Tankstellen bis zu 35 Cent mehr verlangen.",
+      "Was heißt das für dich? Laut Forschern sparst du im Schnitt nur etwa 1 Cent pro Liter.",
+      "Bei 800 Litern im Jahr wären das 10 bis 15 Euro.",
+      "Ohne Tankrabatt könnte Tanken laut Experten aber 20 bis 30 Cent pro Liter teurer werden.",
+      "Der Deckel soll vor allem Preissprünge bremsen und gilt erst mal bis Ende März.",
+      "Ab Januar soll der Staat jeden Tag festlegen, wie teuer Benzin und Diesel höchstens sein dürfen."
+    ],
+    "szene": [
+      { "typ": "foto", "bild": "images/2026-12-03-spritpreisdeckel.jpg", "symbolbild": true, "credit": "JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons",
+        "big": "Höchstpreis", "sub": "für Benzin und Diesel, geplant ab Januar" },
+      { "typ": "zeitstrahl", "punkte": [ { "jahr": "2.12.", "text": "Kabinett" }, { "jahr": "18.12.", "text": "Bundestag + Bundesrat" }, { "jahr": "Januar", "text": "Start geplant" } ],
+        "aktiv": 0, "big": "", "sub": "Zustimmung soll bis 18. Dezember kommen" },
+      { "typ": "datum", "tag": "31", "monat": "Dezember", "jahr": "2026", "big": "Ende Dezember", "sub": "Tankrabatt läuft aus" },
+      { "typ": "foto", "bild": "images/2026-12-03-spritpreisdeckel-2.jpg", "symbolbild": true, "credit": "Rama, CC BY-SA 2.0 FR, via Wikimedia Commons",
+        "big": "Mo – Fr", "sub": "neuer Höchstpreis an jedem Werktag" },
+      { "typ": "balken", "werte": [ { "name": "Super E5", "wert": 15.3, "text": "15,3 ct" }, { "name": "Super E10", "wert": 12.2, "text": "12,2 ct" }, { "name": "Diesel", "wert": 16.1, "text": "16,1 ct" } ],
+        "hervor": 2, "big": "16,1 Cent", "sub": "feste Marge pro Liter Diesel" },
+      { "typ": "zahl", "wert": "+ 35", "einheit": "Cent an der Autobahn", "big": "+ 35 Cent", "sub": "Aufschlag an Autobahn-Tankstellen erlaubt" },
+      { "typ": "zahl", "wert": "≈ 1", "einheit": "Cent pro Liter", "big": "≈ 1 Cent", "sub": "Ersparnis im Schnitt (Berechnung RWI)" },
+      { "typ": "zahl", "wert": "10–15 €", "einheit": "pro Jahr", "big": "10–15 €", "sub": "im Jahr bei 800 Litern (RWI)" },
+      { "typ": "balken", "werte": [ { "name": "Ersparnis Deckel", "wert": 1, "text": "≈ 1 ct" }, { "name": "möglicher Anstieg", "wert": 25, "text": "20–30 ct" } ],
+        "hervor": 1, "big": "20–30 Cent", "sub": "möglicher Anstieg pro Liter, laut ARD" },
+      { "typ": "foto", "bild": "images/2026-12-03-spritpreisdeckel-3.jpg", "symbolbild": true, "credit": "JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons",
+        "big": "bis Ende März", "sub": "befristet, Verlängerung möglich" },
+      { "typ": "zahl", "wert": "Höchstpreis", "einheit": "geplant ab Januar", "big": "", "sub": "" }
+    ]
+  },
+  "caption": "Spritpreisdeckel: Ab Januar soll der Staat jeden Werktag festlegen, wie viel Benzin und Diesel höchstens kosten dürfen. ⛽\n\nDas Kabinett hat den Gesetzentwurf beschlossen, Bundestag und Bundesrat sollen bis 18. Dezember zustimmen. Er soll den Tankrabatt ablösen, der Ende Dezember ausläuft. Laut einer Berechnung des RWI sparen Autofahrer im Schnitt aber nur etwa 1 Cent pro Liter, rund 10 bis 15 Euro im Jahr.\n\nSchick das jemandem, der ständig tanken muss.\nTankst du vor dem Jahreswechsel noch mal voll – ja oder nein? 👇\n\nQuellen: tagesschau/ARD-Hauptstadtstudio, ZDFheute, MDR, Deutschlandfunk (2./3.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos: Preismasten von Tankstellen, JoachimKohler-HB, CC BY-SA 4.0, via Wikimedia Commons; Zapfsäule, Rama, CC BY-SA 2.0 FR, via Wikimedia Commons.\n\n#nachrichten #spritpreisdeckel #spritpreise #tankrabatt #autofahrer"
+}
