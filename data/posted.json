@@ -1721,7 +1721,7 @@
       "ig_reels_avg_watch_time": 6394,
       "ig_reels_video_view_total_time": 767372
     },
-    "statsAt": "2026-12-03T09:42:00.824Z"
+    "statsAt": "2026-12-04T09:41:25.619Z"
   },
   {
     "id": "2026-12-02-buffett",
@@ -1765,16 +1765,16 @@
     "mediaId": "18132749068799867",
     "format": "video",
     "stats": {
-      "reach": 15,
+      "reach": 31,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 19,
-      "ig_reels_avg_watch_time": 4195,
-      "ig_reels_video_view_total_time": 62936
+      "views": 38,
+      "ig_reels_avg_watch_time": 6557,
+      "ig_reels_video_view_total_time": 203288
     },
-    "statsAt": "2026-12-03T09:42:01.111Z"
+    "statsAt": "2026-12-04T09:41:25.958Z"
   },
   {
     "id": "2026-12-03-ki",
@@ -1814,6 +1814,17 @@
       "https://www.heise.de/news/Fake-Werbung-EU-Kommission-sieht-Instagram-und-Facebook-in-der-Pflicht-11547963.html"
     ],
     "mediaId": "18088287701352535",
-    "format": "video"
+    "format": "video",
+    "stats": {
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 1,
+      "ig_reels_avg_watch_time": 967,
+      "ig_reels_video_view_total_time": 967
+    },
+    "statsAt": "2026-12-04T09:41:26.201Z"
   }
 ]

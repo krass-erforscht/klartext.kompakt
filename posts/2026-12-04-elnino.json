@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-04-elnino",
+  "date": "2026-12-03T11:20:00Z",
+  "category": "Welt",
+  "topic": "welt",
+  "tone": "sachlich",
+  "format": "video",
+  "test": "schleife-ohne",
+  "vorbereitet": true,
+  "sources": [
+    {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/wissen/klima/wmo-el-nino-100.html"
+    },
+    {
+      "name": "MDR Wissen",
+      "url": "https://www.mdr.de/wissen/umwelt-klima/staerkstes-klimaphaenomen-der-neuziet-beeinflusst-wetter-extreme-fuer-monate-,el-nino-136.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wissen/Wetter-2027-Experten-rechnen-wegen-El-Nino-mit-neuen-Temperaturrekorden-id31608194.html"
+    },
+    {
+      "name": "Weltwetterorganisation (WMO), El Niño/La Niña Update 3.12.2026",
+      "url": "https://wmo.int/"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-04-elnino.jpg",
+    "credit": "NASA/JPL, gemeinfrei, via Wikimedia Commons",
+    "short": "El Niño 1997 im Satellitenbild (Archiv, Symbolbild), NASA/JPL, gemeinfrei",
+    "license": "Public Domain",
+    "page": "https://commons.wikimedia.org/wiki/File:1997_El_Nino_TOPEX.jpg",
+    "symbolbild": true,
+    "position": "center"
+  },
+  "video": {
+    "headline": "Stärkster El Niño seit Messbeginn – 2027 könnte ein Rekordjahr werden 🌡️",
+    "voice": [
+      "Im Pazifik läuft gerade der stärkste El Niño, der je gemessen wurde.",
+      "Das Meer am Äquator soll im Januar fast vier Grad wärmer sein als normal.",
+      "Und er bleibt: Bis März ist das fast sicher, im Mai noch zu achtzig Prozent.",
+      "El Niño ist ein natürliches Phänomen und kommt alle zwei bis sieben Jahre.",
+      "Diesmal trifft er aber auf eine Welt, die schon deutlich wärmer ist.",
+      "Im November lag die Erde mehr als zwei Grad über der Zeit vor der Industrialisierung.",
+      "Fachleute warnen deshalb: Das nächste Jahr könnte das heißeste seit Beginn der Messungen werden.",
+      "Der Weltwetterorganisation zufolge drohen Dürren in Südostasien und Starkregen in Ostafrika.",
+      "Die Vereinten Nationen warnen: Neunundvierzig Millionen Menschen könnten zusätzlich zu wenig zu essen haben.",
+      "Und bei uns? Direkt spüren wir wenig, aber Lieferketten und Preise können betroffen sein.",
+      "Hattest du von El Niño schon mal gehört, oder ist das neu für dich?"
+    ],
+    "voiceText": [
+      "Im Pazifik läuft gerade der stärkste El Niño, der je gemessen wurde.",
+      "Das Meer am Äquator soll im Januar fast 4 Grad wärmer sein als normal.",
+      "Und er bleibt: Bis März ist das fast sicher, im Mai noch zu 80 Prozent.",
+      "El Niño ist ein natürliches Phänomen und kommt alle 2 bis 7 Jahre.",
+      "Diesmal trifft er aber auf eine Welt, die schon deutlich wärmer ist.",
+      "Im November lag die Erde mehr als 2 Grad über der Zeit vor der Industrialisierung.",
+      "Fachleute warnen deshalb: Das nächste Jahr könnte das heißeste seit Beginn der Messungen werden.",
+      "Der Weltwetterorganisation zufolge drohen Dürren in Südostasien und Starkregen in Ostafrika.",
+      "Die Vereinten Nationen warnen: 49 Millionen Menschen könnten zusätzlich zu wenig zu essen haben.",
+      "Und bei uns? Direkt spüren wir wenig, aber Lieferketten und Preise können betroffen sein.",
+      "Hattest du von El Niño schon mal gehört, oder ist das neu für dich?"
+    ],
+    "voiceSpeed": 1.15,
+    "szene": [
+      {
+        "typ": "erde",
+        "lat": 0,
+        "lon": -120,
+        "ort": "Pazifik",
+        "big": "Rekord-El-Niño",
+        "sub": "stärkster seit Messbeginn 1950 (WMO)"
+      },
+      {
+        "typ": "zahl",
+        "wert": "3,8",
+        "einheit": "Grad über normal",
+        "big": "+3,8 °C",
+        "sub": "Meer am Äquator im Januar (WMO-Prognose)"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "März",
+            "wert": 99,
+            "text": "≈ 100 %"
+          },
+          {
+            "name": "April",
+            "wert": 90,
+            "text": "90 %"
+          },
+          {
+            "name": "Mai",
+            "wert": 80,
+            "text": "80 %"
+          }
+        ],
+        "hervor": 2,
+        "big": "bis Mai",
+        "sub": "Wahrscheinlichkeit, dass El Niño anhält (WMO)"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-04-elnino.jpg",
+        "symbolbild": true,
+        "credit": "NASA/JPL, gemeinfrei, via Wikimedia Commons",
+        "big": "alle 2–7 Jahre",
+        "sub": "El Niño 1997 im Satellitenbild (Archiv)"
+      },
+      {
+        "typ": "zahl",
+        "wert": "1,55",
+        "einheit": "Grad",
+        "big": "2024: +1,55 °C",
+        "sub": "bisher heißestes Jahr, über vorindustriellem Niveau"
+      },
+      {
+        "typ": "zahl",
+        "wert": "2,05",
+        "einheit": "Grad",
+        "big": "> 2 °C",
+        "sub": "Erde im November über vorindustriellem Niveau"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          {
+            "jahr": "2024",
+            "text": "bisher heißestes Jahr"
+          },
+          {
+            "jahr": "2026",
+            "text": "eines der heißesten"
+          },
+          {
+            "jahr": "2027",
+            "text": "neuer Rekord?"
+          }
+        ],
+        "aktiv": 2,
+        "big": "2027?",
+        "sub": "könnte das heißeste Jahr werden"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-04-elnino-2.jpg",
+        "symbolbild": true,
+        "credit": "NOAA, gemeinfrei, via Wikimedia Commons",
+        "big": "Dürre & Starkregen",
+        "sub": "ausgetrockneter See, Kalifornien 2009"
+      },
+      {
+        "typ": "zahl",
+        "wert": "49",
+        "einheit": "Millionen Menschen",
+        "big": "49 Mio.",
+        "sub": "zusätzlich von Hunger bedroht (UN, bis Ende 2027)"
+      },
+      {
+        "typ": "erde",
+        "lat": 51.2,
+        "lon": 10.4,
+        "ort": "Deutschland",
+        "big": "Und bei uns?",
+        "sub": "wenig direkt – Preise können steigen"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-04-elnino.jpg",
+        "symbolbild": true,
+        "credit": "NASA/JPL, gemeinfrei, via Wikimedia Commons",
+        "big": "Und du?",
+        "sub": "El Niño schon gekannt – oder neu?"
+      }
+    ]
+  },
+  "caption": "El Niño: Im Pazifik läuft gerade der stärkste El Niño seit Beginn der Messungen 1950, meldet die Weltwetterorganisation WMO. 🌡️\n\nDas Meer am Äquator soll im Januar rund 3,8 Grad wärmer sein als normal, bis März hält das Phänomen fast sicher an, bis Mai zu 80 Prozent. Weil El Niño auf eine ohnehin aufgeheizte Welt trifft, könnte 2027 laut Fachleuten das heißeste Jahr seit Messbeginn werden. Die UN warnen, bis Ende 2027 könnten 49 Millionen Menschen zusätzlich in akute Ernährungsnot geraten. In Deutschland sind die direkten Folgen gering, Lieferketten und Preise können aber betroffen sein.\n\nSchick das jemandem, der sich über den milden Winter wundert.\nUnd du: Hattest du von El Niño schon gehört – oder ist das neu für dich? 👇\n\nQuellen: WMO via tagesschau, MDR Wissen, n-tv (3./4.12.2026), Copernicus\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolbilder: El Niño 1997 im Satellitenbild, NASA/JPL, gemeinfrei; ausgetrockneter See in Kalifornien 2009, NOAA, gemeinfrei; beide via Wikimedia Commons.\n\n#nachrichten #elnino #klima #wetter #klimawandel"
+}
