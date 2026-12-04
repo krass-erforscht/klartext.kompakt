@@ -1800,5 +1800,20 @@
       "ig_reels_video_view_total_time": 2127
     },
     "statsAt": "2026-12-04T05:16:46.387Z"
+  },
+  {
+    "id": "2026-12-04-meta",
+    "postedAt": "2026-12-04T06:02:26.922Z",
+    "topic": "digital",
+    "tone": "sachlich",
+    "sourceUrl": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670",
+    "sourceUrls": [
+      "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670",
+      "https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html",
+      "https://www.zdfheute.de/politik/eu-strafe-instagram-facebook-meta-droht-100.html",
+      "https://www.heise.de/news/Fake-Werbung-EU-Kommission-sieht-Instagram-und-Facebook-in-der-Pflicht-11547963.html"
+    ],
+    "mediaId": "18088287701352535",
+    "format": "video"
   }
 ]
