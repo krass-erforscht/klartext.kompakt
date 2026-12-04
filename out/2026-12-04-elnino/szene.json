@@ -1,0 +1,330 @@
+{
+ "duration": 42.21086956521739,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "erde",
+   "lat": 0,
+   "lon": -120,
+   "ort": "Pazifik",
+   "big": "Rekord-El-Niño",
+   "sub": "stärkster seit Messbeginn 1950 (WMO)",
+   "start": 0,
+   "end": 4.619565217391305
+  },
+  {
+   "typ": "zahl",
+   "wert": "3,8",
+   "einheit": "Grad über normal",
+   "big": "+3,8 °C",
+   "sub": "Meer am Äquator im Januar (WMO-Prognose)",
+   "start": 4.619565217391305,
+   "end": 9.897826086956524
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "März",
+     "wert": 99,
+     "text": "≈ 100 %"
+    },
+    {
+     "name": "April",
+     "wert": 90,
+     "text": "90 %"
+    },
+    {
+     "name": "Mai",
+     "wert": 80,
+     "text": "80 %"
+    }
+   ],
+   "hervor": 2,
+   "big": "bis Mai",
+   "sub": "Wahrscheinlichkeit, dass El Niño anhält (WMO)",
+   "start": 9.897826086956524,
+   "end": 12.341304347826089
+  },
+  {
+   "typ": "zahl",
+   "wert": "2,05",
+   "einheit": "Grad",
+   "big": "> 2 °C",
+   "sub": "Erde im November über vorindustriellem Niveau (Copernicus)",
+   "start": 12.341304347826089,
+   "end": 17.532608695652172
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "2024",
+     "text": "Rekord"
+    },
+    {
+     "jahr": "2026",
+     "text": "sehr heiß"
+    },
+    {
+     "jahr": "2027",
+     "text": "Rekord?"
+    }
+   ],
+   "aktiv": 2,
+   "big": "2027?",
+   "sub": "könnte das heißeste Jahr werden (2024: +1,55 °C)",
+   "start": 17.532608695652172,
+   "end": 22.323913043478264
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-04-elnino-2.jpg",
+   "symbolbild": true,
+   "credit": "NOAA, gemeinfrei, via Wikimedia Commons",
+   "big": "Dürre & Starkregen",
+   "sub": "ausgetrockneter See, Kalifornien 2009",
+   "start": 22.323913043478264,
+   "end": 26.80217391304348
+  },
+  {
+   "typ": "zahl",
+   "wert": "49",
+   "einheit": "Millionen Menschen",
+   "big": "49 Mio.",
+   "sub": "zusätzlich von Hunger bedroht (UN, bis Ende 2027)",
+   "start": 26.80217391304348,
+   "end": 33.38478260869565
+  },
+  {
+   "typ": "erde",
+   "lat": 51.2,
+   "lon": 10.4,
+   "ort": "Deutschland",
+   "big": "Und bei uns?",
+   "sub": "wenig direkt – Preise können steigen",
+   "start": 33.38478260869565,
+   "end": 37.723913043478255
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-04-elnino-3.jpg",
+   "symbolbild": true,
+   "credit": "NASA/JPL, gemeinfrei, via Wikimedia Commons",
+   "big": "Und du?",
+   "sub": "El Niño schon gekannt – oder neu?",
+   "start": 37.723913043478255,
+   "end": 42.21086956521739
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 4.619565217391305,
+   "big": "Rekord-El-Niño",
+   "sub": "stärkster seit Messbeginn 1950 (WMO)"
+  },
+  {
+   "start": 4.819565217391305,
+   "end": 9.897826086956524,
+   "big": "+3,8 °C",
+   "sub": "Meer am Äquator im Januar (WMO-Prognose)"
+  },
+  {
+   "start": 10.097826086956523,
+   "end": 12.341304347826089,
+   "big": "bis Mai",
+   "sub": "Wahrscheinlichkeit, dass El Niño anhält (WMO)"
+  },
+  {
+   "start": 12.541304347826088,
+   "end": 17.532608695652172,
+   "big": "> 2 °C",
+   "sub": "Erde im November über vorindustriellem Niveau (Copernicus)"
+  },
+  {
+   "start": 17.73260869565217,
+   "end": 22.323913043478264,
+   "big": "2027?",
+   "sub": "könnte das heißeste Jahr werden (2024: +1,55 °C)"
+  },
+  {
+   "start": 22.523913043478263,
+   "end": 26.80217391304348,
+   "big": "Dürre & Starkregen",
+   "sub": "ausgetrockneter See, Kalifornien 2009"
+  },
+  {
+   "start": 27.002173913043478,
+   "end": 33.38478260869565,
+   "big": "49 Mio.",
+   "sub": "zusätzlich von Hunger bedroht (UN, bis Ende 2027)"
+  },
+  {
+   "start": 33.584782608695654,
+   "end": 37.723913043478255,
+   "big": "Und bei uns?",
+   "sub": "wenig direkt – Preise können steigen"
+  },
+  {
+   "start": 37.92391304347826,
+   "end": 42.21086956521739,
+   "big": "Und du?",
+   "sub": "El Niño schon gekannt – oder neu?"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Im Pazifik läuft gerade",
+   "start": 0.15,
+   "end": 1.6409090909090909
+  },
+  {
+   "text": "der stärkste El Niño,",
+   "start": 1.6409090909090909,
+   "end": 3.002173913043478
+  },
+  {
+   "text": "der je gemessen wurde.",
+   "start": 3.002173913043478,
+   "end": 4.428260869565218
+  },
+  {
+   "text": "Das Meer am Äquator",
+   "start": 4.819565217391305,
+   "end": 6.205418559377028
+  },
+  {
+   "text": "soll im Januar fast",
+   "start": 6.205418559377028,
+   "end": 7.591271901362752
+  },
+  {
+   "text": "4 Grad wärmer sein",
+   "start": 7.591271901362752,
+   "end": 8.90418559377028
+  },
+  {
+   "text": "als normal.",
+   "start": 8.90418559377028,
+   "end": 9.706521739130435
+  },
+  {
+   "text": "Und das bleibt wohl",
+   "start": 10.097826086956523,
+   "end": 11.244629156010232
+  },
+  {
+   "text": "bis in den Mai.",
+   "start": 11.244629156010232,
+   "end": 12.150000000000002
+  },
+  {
+   "text": "Die Erde war im",
+   "start": 12.541304347826088,
+   "end": 13.464381270903012
+  },
+  {
+   "text": "November schon über 2",
+   "start": 13.464381270903012,
+   "end": 14.756688963210703
+  },
+  {
+   "text": "Grad wärmer als vor",
+   "start": 14.756688963210703,
+   "end": 15.925919732441471
+  },
+  {
+   "text": "der Industrialisierung.",
+   "start": 15.925919732441471,
+   "end": 17.341304347826085
+  },
+  {
+   "text": "Das nächste Jahr könnte",
+   "start": 17.73260869565217,
+   "end": 19.10017626321974
+  },
+  {
+   "text": "darum das heißeste seit",
+   "start": 19.10017626321974,
+   "end": 20.46774383078731
+  },
+  {
+   "text": "Beginn der Messungen werden.",
+   "start": 20.46774383078731,
+   "end": 22.132608695652173
+  },
+  {
+   "text": "In Südostasien drohen Dürren,",
+   "start": 22.523913043478263,
+   "end": 24.603241800152556
+  },
+  {
+   "text": "in Ostafrika heftiger Regen.",
+   "start": 24.603241800152556,
+   "end": 26.610869565217392
+  },
+  {
+   "text": "Laut den Vereinten Nationen",
+   "start": 27.002173913043478,
+   "end": 28.859565217391307
+  },
+  {
+   "text": "könnten 49 Millionen Menschen",
+   "start": 28.859565217391307,
+   "end": 30.854541062801935
+  },
+  {
+   "text": "zusätzlich zu wenig zu",
+   "start": 30.854541062801935,
+   "end": 32.36797101449276
+  },
+  {
+   "text": "essen haben.",
+   "start": 32.36797101449276,
+   "end": 33.19347826086957
+  },
+  {
+   "text": "Und bei uns?",
+   "start": 33.584782608695654,
+   "end": 34.387730287398675
+  },
+  {
+   "text": "Kaum direkte Folgen,",
+   "start": 34.387730287398675,
+   "end": 35.725976418570376
+  },
+  {
+   "text": "aber Preise können steigen.",
+   "start": 35.725976418570376,
+   "end": 37.53260869565217
+  },
+  {
+   "text": "Hattest du von El",
+   "start": 37.92391304347826,
+   "end": 38.903260869565216
+  },
+  {
+   "text": "Niño schon mal gehört,",
+   "start": 38.903260869565216,
+   "end": 40.17065217391304
+  },
+  {
+   "text": "oder ist das neu",
+   "start": 40.17065217391304,
+   "end": 41.09239130434783
+  },
+  {
+   "text": "für dich?",
+   "start": 41.09239130434783,
+   "end": 41.61086956521739
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: tagesschau, MDR Wissen, n-tv, Weltwetterorganisation"
+}
