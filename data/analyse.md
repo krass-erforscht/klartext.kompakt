@@ -1,15 +1,16 @@
 # Algorithmus-Analyse (2026-12-04)
 
-56 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 6.196 Konten, Median pro Post: 110,5.
+57 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
+Gesamtreichweite: 6.197 Konten, Median pro Post: 110.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
 - Thema: „sport“ erreicht im Mittel 136,5 Konten, „geld“ nur 31 (16 bzw. 5 Posts).
 - Uhrzeit: „7 Uhr“ erreicht im Mittel 137 Konten, „18 Uhr“ nur 52,5 (17 bzw. 8 Posts).
 - Wochentag: „So“ erreicht im Mittel 145 Konten, „Mi“ nur 92,5 (8 bzw. 10 Posts).
-- Frage oder Aussage: „Aussage“ erreicht im Mittel 112 Konten, „Frage“ nur 34 (53 bzw. 3 Posts).
-- Zuschau-Anteil und Reichweite: Rangkorrelation 0,5 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
+- Frage oder Aussage: „Aussage“ erreicht im Mittel 111,5 Konten, „Frage“ nur 34 (54 bzw. 3 Posts).
+- Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „schleife-ohne“ nur 59,5 (8 bzw. 2 Posts).
+- Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
 ## Top 3
 
@@ -19,9 +20,9 @@ Gesamtreichweite: 6.196 Konten, Median pro Post: 110,5.
 
 ## Flop 3
 
+- **4 von 10 Deutschen nutzen schon KI – bei Jüngeren sind es 60 % 🤖** (2026-12-03, video, digital/locker, 20 Uhr): 1 Konten, 0 Likes
 - **So hat sich die Erde seit 1880 erwärmt** (2026-11-07, zusammen, umwelt/sachlich, 7 Uhr): 3 Konten, 1 Likes
 - **Inflation sinkt im Oktober auf 2,8 Prozent** (2026-10-31, bilder, geld/sachlich, 18 Uhr): 8 Konten, 3 Likes
-- **Black Friday: Viele Rabatte sind kleiner, als sie aussehen 🏷️** (2026-11-24, video, alltag/ueberraschend, 6 Uhr): 15 Konten, 0 Likes
 
 ## Vergleich nach Merkmalen (Median)
 
@@ -31,7 +32,7 @@ Gesamtreichweite: 6.196 Konten, Median pro Post: 110,5.
 |---|---|---|---|---|---|
 | zusammen | 3 | 144 | 14,8 | 1,9 | 5,3 |
 | bilder | 32 | 111 | 26,9 | 1 | 3,3 |
-| video | 21 | 109 | 7,4 | 0,8 | 6,1 |
+| video | 22 | 109 | 7,4 | 0,8 | 6,1 |
 
 ### Thema
 
@@ -40,7 +41,7 @@ Gesamtreichweite: 6.196 Konten, Median pro Post: 110,5.
 | sport | 16 | 136,5 | 14,6 | 0,8 | 3,6 |
 | welt | 7 | 118 | 14 | 1,4 | 6,2 |
 | umwelt | 11 | 115 | 18 | 0,8 | 5 |
-| digital | 10 | 109,5 | 18,5 | 1,8 | 4,1 |
+| digital | 11 | 109 | 18,4 | 1,8 | 4,1 |
 | alltag | 7 | 34 | 31,3 | 0 | 3,4 |
 | geld | 5 | 31 | 34,5 | 0 | 2,9 |
 
@@ -49,7 +50,7 @@ Gesamtreichweite: 6.196 Konten, Median pro Post: 110,5.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | sachlich | 35 | 119 | 14,8 | 1,1 | 4,9 |
-| locker | 6 | 110,5 | 25,1 | 1,8 | 3,5 |
+| locker | 7 | 105 | 25,1 | 1,8 | 3,4 |
 | ueberraschend | 15 | 87 | 24,8 | 0 | 3,9 |
 
 ### Uhrzeit
@@ -58,7 +59,7 @@ Gesamtreichweite: 6.196 Konten, Median pro Post: 110,5.
 |---|---|---|---|---|---|
 | 7 Uhr | 17 | 137 | 18,2 | 0,9 | 3,6 |
 | 11 Uhr | 2 | 131 | 7,6 | 0 | 8,7 |
-| 20 Uhr | 8 | 113,5 | 6,1 | 1 | 6 |
+| 20 Uhr | 9 | 109 | 6,1 | 1 | 5,8 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
 | 6 Uhr | 8 | 106,5 | 5,3 | 0 | 6,3 |
 | 16 Uhr | 2 | 104,5 | 9,6 | 4,8 | 5,3 |
@@ -71,7 +72,7 @@ Gesamtreichweite: 6.196 Konten, Median pro Post: 110,5.
 | So | 8 | 145 | 14,9 | 0,8 | 3,9 |
 | Mo | 8 | 135,5 | 13,6 | 2,6 | 4,4 |
 | Fr | 6 | 113,5 | 21 | 0 | 3,3 |
-| Do | 9 | 112 | 21,1 | 0 | 4,9 |
+| Do | 10 | 111,5 | 21,1 | 0 | 4,4 |
 | Sa | 6 | 109,5 | 25,3 | 4,2 | 2,4 |
 | Di | 9 | 107 | 10,2 | 0 | 5,8 |
 | Mi | 10 | 92,5 | 25,2 | 0 | 4 |
@@ -80,7 +81,7 @@ Gesamtreichweite: 6.196 Konten, Median pro Post: 110,5.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| lang (>45 Zeichen) | 44 | 111,5 | 15 | 1 | 4,3 |
+| lang (>45 Zeichen) | 45 | 111 | 15 | 1 | 4,1 |
 | kurz (≤45 Zeichen) | 12 | 107,5 | 28,4 | 0,8 | 2,9 |
 
 ### Zahl in der Überschrift
@@ -88,13 +89,13 @@ Gesamtreichweite: 6.196 Konten, Median pro Post: 110,5.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | ohne Zahl | 30 | 115 | 16,3 | 1,1 | 3,6 |
-| mit Zahl | 26 | 107 | 20 | 0,8 | 4,9 |
+| mit Zahl | 27 | 107 | 20 | 0,8 | 4,8 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 53 | 112 | 17,1 | 1 | 4,1 |
+| Aussage | 54 | 111,5 | 17,1 | 1 | 4,1 |
 | Frage | 3 | 34 | 60 | 0 | 3,4 |
 
 ### Videolänge
@@ -103,14 +104,14 @@ Gesamtreichweite: 6.196 Konten, Median pro Post: 110,5.
 |---|---|---|---|---|---|
 | bis 15 s | 1 | 393 | 12,7 | 2,5 | 5,1 |
 | 16–25 s | 3 | 144 | 15,2 | 0 | 5,4 |
-| über 25 s | 20 | 108 | 6,6 | 0,9 | 6,2 |
+| über 25 s | 21 | 107 | 6,6 | 0,9 | 6,1 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| echtes Video | 9 | 111 | 6,5 | 1,1 | 6,4 |
 | Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
+| echtes Video | 10 | 109 | 6,4 | 1,1 | 6,4 |
 
 ### Getestete Regel (Feld „test“ im Post)
 
@@ -118,9 +119,9 @@ Gesamtreichweite: 6.196 Konten, Median pro Post: 110,5.
 |---|---|---|---|---|---|
 | teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6 |
 | schleife | 3 | 119 | 18 | 0 | 6,4 |
-| schleife-ohne | 1 | 118 | 0 | 0 | 7,5 |
 | aussage-titel | 3 | 107 | 8,7 | 0 | 5,8 |
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
+| schleife-ohne | 2 | 59,5 | 0 | 0 | 4,8 |
 
 ## Alle Posts
 
@@ -182,6 +183,7 @@ Gesamtreichweite: 6.196 Konten, Median pro Post: 110,5.
 | 2026-12-02 | Zweitliga-Kellerkinder werfen Köln und Gladba | video | 119 | 131 | 3 | 0 | 0 | – | 6,4 s | 15 % |
 | 2026-12-02 | Er wohnte jahrzehntelang im selben Haus: Warr | video | 118 | 135 | 0 | 0 | 0 | – | 7,5 s | 17 % |
 | 2026-12-03 | Spritpreisdeckel soll kommen – Ersparnis laut | video | 31 | 38 | 0 | 0 | 0 | – | 6,6 s | 16 % |
+| 2026-12-03 | 4 von 10 Deutschen nutzen schon KI – bei Jüng | video | 1 | 1 | 0 | 0 | 0 | – | 2,1 s | 5 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.

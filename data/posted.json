@@ -1826,5 +1826,20 @@
       "ig_reels_video_view_total_time": 967
     },
     "statsAt": "2026-12-04T09:41:26.201Z"
+  },
+  {
+    "id": "2026-12-04-elnino",
+    "postedAt": "2026-12-04T19:01:20.909Z",
+    "topic": "welt",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.tagesschau.de/wissen/klima/wmo-el-nino-100.html",
+    "sourceUrls": [
+      "https://www.tagesschau.de/wissen/klima/wmo-el-nino-100.html",
+      "https://www.mdr.de/wissen/umwelt-klima/staerkstes-klimaphaenomen-der-neuziet-beeinflusst-wetter-extreme-fuer-monate-,el-nino-136.html",
+      "https://www.n-tv.de/wissen/Wetter-2027-Experten-rechnen-wegen-El-Nino-mit-neuen-Temperaturrekorden-id31608194.html",
+      "https://wmo.int/"
+    ],
+    "mediaId": "18017942381994288",
+    "format": "video"
   }
 ]
