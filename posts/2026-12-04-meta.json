@@ -1,0 +1,128 @@
+{
+  "id": "2026-12-04-meta",
+  "date": "2026-12-03T11:00:00Z",
+  "category": "Digital",
+  "topic": "digital",
+  "tone": "sachlich",
+  "format": "video",
+  "test": "schleife",
+  "sources": [
+    {
+      "name": "EU-Kommission (Pressemitteilung IP/26/2670)",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670"
+    },
+    {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html"
+    },
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/politik/eu-strafe-instagram-facebook-meta-droht-100.html"
+    },
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Fake-Werbung-EU-Kommission-sieht-Instagram-und-Facebook-in-der-Pflicht-11547963.html"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-04-meta.jpg",
+    "credit": "Yuri Samoilov, CC BY 2.0, via Wikimedia Commons",
+    "short": "Instagram-App auf einem Smartphone, Yuri Samoilov, CC BY 2.0, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Instagram_app_icon_on_smartphone_screen_(perspective_render)_(49897226292).jpg",
+    "symbolbild": true,
+    "position": "center"
+  },
+  "video": {
+    "headline": "EU: Meta schützt dich nicht genug vor Betrugs-Werbung ⚠️",
+    "voiceSpeed": 1.2,
+    "voice": [
+      "Werbung von Betrügern auf Instagram: Die Europäische Kommission sagt, Meta schützt dich nicht genug davor.",
+      "Millionen solcher Anzeigen wurden in Europa milliardenfach gezeigt.",
+      "Oft führen sie zu Online-Shops, die es gar nicht gibt.",
+      "Oder zu falschen Videos, in denen Promis angeblich mit Geldanlagen reich wurden.",
+      "Was heißt das für dich? Meta soll besser prüfen, wer hinter Anzeigen steckt, und du sollst sie leichter melden können.",
+      "Meta weist die Vorwürfe zurück und sagt, es habe über hundertfünfzig Millionen Betrugsanzeigen entfernt.",
+      "Bestätigt sich das, droht eine Strafe von bis zu sechs Prozent des weltweiten Umsatzes.",
+      "Werbung von Betrügern auf Instagram: Die Europäische Kommission sagt, Meta schützt dich nicht genug davor."
+    ],
+    "voiceText": [
+      "Werbung von Betrügern auf Instagram: Die Europäische Kommission sagt, Meta schützt dich nicht genug davor.",
+      "Millionen solcher Anzeigen wurden in Europa milliardenfach gezeigt.",
+      "Oft führen sie zu Online-Shops, die es gar nicht gibt.",
+      "Oder zu falschen Videos, in denen Promis angeblich mit Geldanlagen reich wurden.",
+      "Was heißt das für dich? Meta soll besser prüfen, wer hinter Anzeigen steckt, und du sollst sie leichter melden können.",
+      "Meta weist die Vorwürfe zurück und sagt, es habe über 150 Millionen Betrugsanzeigen entfernt.",
+      "Bestätigt sich das, droht eine Strafe von bis zu 6 Prozent des weltweiten Umsatzes.",
+      "Werbung von Betrügern auf Instagram: Die Europäische Kommission sagt, Meta schützt dich nicht genug davor."
+    ],
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-04-meta.jpg",
+        "symbolbild": true,
+        "credit": "Yuri Samoilov, CC BY 2.0, via Wikimedia Commons",
+        "big": "Betrugs-Werbung",
+        "sub": "EU-Kommission: Meta tut zu wenig"
+      },
+      {
+        "typ": "zahl",
+        "wert": "Mrd.",
+        "einheit": "Einblendungen",
+        "big": "milliardenfach",
+        "sub": "Betrugsanzeigen in der EU gezeigt (EU-Kommission)"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-04-meta-2.jpg",
+        "symbolbild": true,
+        "credit": "downloadsource.fr, CC BY 2.0, via Flickr",
+        "big": "Falsche Shops",
+        "sub": "Kartendaten landen bei Betrügern"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-04-meta-3.jpg",
+        "symbolbild": true,
+        "credit": "Wallboat, CC0, via Flickr",
+        "big": "KI-Fakes",
+        "sub": "Promis werben angeblich für Geldanlagen"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-04-meta-4.jpg",
+        "symbolbild": false,
+        "credit": "EmDee, CC BY-SA 4.0, via Wikimedia Commons",
+        "big": "Prüfen & melden",
+        "sub": "das fordert die EU-Kommission"
+      },
+      {
+        "typ": "zahl",
+        "wert": "> 150",
+        "einheit": "Millionen",
+        "big": "> 150 Mio.",
+        "sub": "Betrugsanzeigen entfernt, sagt Meta (2025)"
+      },
+      {
+        "typ": "anteil",
+        "prozent": 6,
+        "text": "bis 6 %",
+        "big": "bis 6 %",
+        "sub": "des weltweiten Jahresumsatzes als Strafe möglich"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-04-meta.jpg",
+        "symbolbild": true,
+        "credit": "Yuri Samoilov, CC BY 2.0, via Wikimedia Commons",
+        "big": "Betrugs-Werbung",
+        "sub": "EU-Kommission: Meta tut zu wenig"
+      }
+    ],
+    "credit": "eigene 3D-Visualisierung; Foto: Yuri Samoilov, CC BY 2.0, via Wikimedia Commons; Foto: downloadsource.fr, CC BY 2.0, via Flickr; Foto: Wallboat, CC0, via Flickr; Foto: EmDee, CC BY-SA 4.0, via Wikimedia Commons; Foto: Yuri Samoilov, CC BY 2.0, via Wikimedia Commons",
+    "license": "eigene Erstellung",
+    "duration": 44.9,
+    "file": "out/2026-12-04-meta/video-reel.mp4"
+  },
+  "caption": "Betrugs-Werbung auf Instagram und Facebook: Die EU-Kommission wirft Meta vor, Nutzer nicht genug vor gefälschten Anzeigen zu schützen. ⚠️\n\nLaut vorläufigem Ergebnis der Kommission erreichten Millionen Betrugsanzeigen in der EU Milliarden Einblendungen, etwa für Shops, die es nicht gibt, oder KI-Videos mit bekannten Gesichtern, die angeblich mit Geldanlagen reich wurden. Die EU verlangt, dass Meta Werbekunden besser prüft und Melden einfacher macht. Meta weist die Vorwürfe zurück und sagt, 2025 mehr als 159 Millionen Betrugsanzeigen entfernt zu haben. Bestätigt sich der Vorwurf, droht eine Strafe von bis zu 6 % des weltweiten Jahresumsatzes.\n\nSchick das jemandem, der gern über Instagram-Werbung einkauft.\nSchon mal eine verdächtige Anzeige gesehen – ja oder nein? 👇\n\nQuellen: EU-Kommission, tagesschau, ZDFheute, heise online (3.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos: Instagram-App, Yuri Samoilov, CC BY 2.0, via Wikimedia Commons; Smartphone mit Kreditkarte, downloadsource.fr, CC BY 2.0, via Flickr; Apps, Wallboat, CC0, via Flickr. Foto: Berlaymont-Gebäude der EU-Kommission, EmDee, CC BY-SA 4.0, via Wikimedia Commons.\n\n#nachrichten #instagram #meta #betrug #fakeshop"
+}

@@ -1,0 +1,307 @@
+{
+ "duration": 44.858333333333334,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-04-meta.jpg",
+   "symbolbild": true,
+   "credit": "Yuri Samoilov, CC BY 2.0, via Wikimedia Commons",
+   "big": "Betrugs-Werbung",
+   "sub": "EU-Kommission: Meta tut zu wenig",
+   "start": 0,
+   "end": 6.608333333333334
+  },
+  {
+   "typ": "zahl",
+   "wert": "Mrd.",
+   "einheit": "Einblendungen",
+   "big": "milliardenfach",
+   "sub": "Betrugsanzeigen in der EU gezeigt (EU-Kommission)",
+   "start": 6.608333333333334,
+   "end": 10.683333333333335
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-04-meta-2.jpg",
+   "symbolbild": true,
+   "credit": "downloadsource.fr, CC BY 2.0, via Flickr",
+   "big": "Falsche Shops",
+   "sub": "Kartendaten landen bei Betrügern",
+   "start": 10.683333333333335,
+   "end": 13.975
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-04-meta-3.jpg",
+   "symbolbild": true,
+   "credit": "Wallboat, CC0, via Flickr",
+   "big": "KI-Fakes",
+   "sub": "Promis werben angeblich für Geldanlagen",
+   "start": 13.975,
+   "end": 18.95
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-04-meta-4.jpg",
+   "symbolbild": false,
+   "credit": "EmDee, CC BY-SA 4.0, via Wikimedia Commons",
+   "big": "Prüfen & melden",
+   "sub": "das fordert die EU-Kommission",
+   "start": 18.95,
+   "end": 25.508333333333336
+  },
+  {
+   "typ": "zahl",
+   "wert": "> 150",
+   "einheit": "Millionen",
+   "big": "> 150 Mio.",
+   "sub": "Betrugsanzeigen entfernt, sagt Meta (2025)",
+   "start": 25.508333333333336,
+   "end": 32.28333333333333
+  },
+  {
+   "typ": "anteil",
+   "prozent": 6,
+   "text": "bis 6 %",
+   "big": "bis 6 %",
+   "sub": "des weltweiten Jahresumsatzes als Strafe möglich",
+   "start": 32.28333333333333,
+   "end": 38.15833333333333
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-04-meta.jpg",
+   "symbolbild": true,
+   "credit": "Yuri Samoilov, CC BY 2.0, via Wikimedia Commons",
+   "big": "Betrugs-Werbung",
+   "sub": "EU-Kommission: Meta tut zu wenig",
+   "start": 38.15833333333333,
+   "end": 44.858333333333334
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 6.608333333333334,
+   "big": "Betrugs-Werbung",
+   "sub": "EU-Kommission: Meta tut zu wenig"
+  },
+  {
+   "start": 6.8083333333333345,
+   "end": 10.683333333333335,
+   "big": "milliardenfach",
+   "sub": "Betrugsanzeigen in der EU gezeigt (EU-Kommission)"
+  },
+  {
+   "start": 10.883333333333335,
+   "end": 13.975,
+   "big": "Falsche Shops",
+   "sub": "Kartendaten landen bei Betrügern"
+  },
+  {
+   "start": 14.174999999999999,
+   "end": 18.95,
+   "big": "KI-Fakes",
+   "sub": "Promis werben angeblich für Geldanlagen"
+  },
+  {
+   "start": 19.15,
+   "end": 25.508333333333336,
+   "big": "Prüfen & melden",
+   "sub": "das fordert die EU-Kommission"
+  },
+  {
+   "start": 25.708333333333336,
+   "end": 32.28333333333333,
+   "big": "> 150 Mio.",
+   "sub": "Betrugsanzeigen entfernt, sagt Meta (2025)"
+  },
+  {
+   "start": 32.483333333333334,
+   "end": 38.15833333333333,
+   "big": "bis 6 %",
+   "sub": "des weltweiten Jahresumsatzes als Strafe möglich"
+  },
+  {
+   "start": 38.358333333333334,
+   "end": 44.858333333333334,
+   "big": "Betrugs-Werbung",
+   "sub": "EU-Kommission: Meta tut zu wenig"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Werbung von Betrügern auf",
+   "start": 0.15,
+   "end": 1.690032679738562
+  },
+  {
+   "text": "Instagram:",
+   "start": 1.690032679738562,
+   "end": 2.3060457516339867
+  },
+  {
+   "text": "Die Europäische Kommission sagt,",
+   "start": 2.3060457516339867,
+   "end": 4.277287581699346
+  },
+  {
+   "text": "Meta schützt dich nicht",
+   "start": 4.277287581699346,
+   "end": 5.694117647058823
+  },
+  {
+   "text": "genug davor.",
+   "start": 5.694117647058823,
+   "end": 6.433333333333333
+  },
+  {
+   "text": "Millionen solcher Anzeigen wurden",
+   "start": 6.8083333333333345,
+   "end": 8.658333333333335
+  },
+  {
+   "text": "in Europa milliardenfach gezeigt.",
+   "start": 8.658333333333335,
+   "end": 10.508333333333335
+  },
+  {
+   "text": "Oft führen sie zu",
+   "start": 10.883333333333335,
+   "end": 11.855555555555556
+  },
+  {
+   "text": "Online-Shops,",
+   "start": 11.855555555555556,
+   "end": 12.599019607843138
+  },
+  {
+   "text": "die es gar nicht",
+   "start": 12.599019607843138,
+   "end": 13.5140522875817
+  },
+  {
+   "text": "gibt.",
+   "start": 13.5140522875817,
+   "end": 13.8
+  },
+  {
+   "text": "Oder zu falschen Videos,",
+   "start": 14.174999999999999,
+   "end": 15.590384615384615
+  },
+  {
+   "text": "in denen Promis angeblich",
+   "start": 15.590384615384615,
+   "end": 17.06474358974359
+  },
+  {
+   "text": "mit Geldanlagen reich wurden.",
+   "start": 17.06474358974359,
+   "end": 18.775000000000002
+  },
+  {
+   "text": "Was heißt das für",
+   "start": 19.15,
+   "end": 20.080235988200588
+  },
+  {
+   "text": "dich?",
+   "start": 20.080235988200588,
+   "end": 20.353834808259585
+  },
+  {
+   "text": "Meta soll besser prüfen,",
+   "start": 20.353834808259585,
+   "end": 21.66710914454277
+  },
+  {
+   "text": "wer hinter Anzeigen steckt,",
+   "start": 21.66710914454277,
+   "end": 23.144542772861357
+  },
+  {
+   "text": "und du sollst sie",
+   "start": 23.144542772861357,
+   "end": 24.074778761061946
+  },
+  {
+   "text": "leichter melden können.",
+   "start": 24.074778761061946,
+   "end": 25.333333333333332
+  },
+  {
+   "text": "Meta weist die Vorwürfe",
+   "start": 25.708333333333336,
+   "end": 27.34388888888889
+  },
+  {
+   "text": "zurück und sagt,",
+   "start": 27.34388888888889,
+   "end": 28.48166666666667
+  },
+  {
+   "text": "es habe über 150",
+   "start": 28.48166666666667,
+   "end": 29.619444444444447
+  },
+  {
+   "text": "Millionen Betrugsanzeigen entfernt.",
+   "start": 29.619444444444447,
+   "end": 32.108333333333334
+  },
+  {
+   "text": "Bestätigt sich das,",
+   "start": 32.483333333333334,
+   "end": 33.78958333333333
+  },
+  {
+   "text": "droht eine Strafe von",
+   "start": 33.78958333333333,
+   "end": 35.233333333333334
+  },
+  {
+   "text": "bis zu 6 Prozent",
+   "start": 35.233333333333334,
+   "end": 36.333333333333336
+  },
+  {
+   "text": "des weltweiten Umsatzes.",
+   "start": 36.333333333333336,
+   "end": 37.983333333333334
+  },
+  {
+   "text": "Werbung von Betrügern auf",
+   "start": 38.358333333333334,
+   "end": 39.80441176470588
+  },
+  {
+   "text": "Instagram:",
+   "start": 39.80441176470588,
+   "end": 40.3828431372549
+  },
+  {
+   "text": "Die Europäische Kommission sagt,",
+   "start": 40.3828431372549,
+   "end": 42.233823529411765
+  },
+  {
+   "text": "Meta schützt dich nicht",
+   "start": 42.233823529411765,
+   "end": 43.56421568627451
+  },
+  {
+   "text": "genug davor.",
+   "start": 43.56421568627451,
+   "end": 44.25833333333333
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: EU-Kommission, tagesschau, ZDFheute, heise online"
+}

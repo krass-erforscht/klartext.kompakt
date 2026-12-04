@@ -1,7 +1,7 @@
-# Algorithmus-Analyse (2026-12-03)
+# Algorithmus-Analyse (2026-12-04)
 
 55 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 6.162 Konten, Median pro Post: 111.
+Gesamtreichweite: 6.165 Konten, Median pro Post: 111.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
@@ -38,8 +38,8 @@ Gesamtreichweite: 6.162 Konten, Median pro Post: 111.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | sport | 16 | 136,5 | 14,6 | 0,8 | 3,6 |
+| welt | 7 | 118 | 14 | 1,4 | 6,2 |
 | umwelt | 11 | 115 | 18 | 0,8 | 5 |
-| welt | 7 | 115 | 14,1 | 1,4 | 6,2 |
 | digital | 10 | 109,5 | 18,5 | 1,8 | 4,1 |
 | geld | 4 | 61,5 | 38,6 | 0 | 2,8 |
 | alltag | 7 | 34 | 31,3 | 0 | 3,4 |
@@ -58,7 +58,7 @@ Gesamtreichweite: 6.162 Konten, Median pro Post: 111.
 |---|---|---|---|---|---|
 | 7 Uhr | 17 | 137 | 18,2 | 0,9 | 3,6 |
 | 11 Uhr | 2 | 131 | 7,6 | 0 | 8,7 |
-| 20 Uhr | 8 | 112 | 6,1 | 1 | 6 |
+| 20 Uhr | 8 | 113,5 | 6,1 | 1 | 6 |
 | 6 Uhr | 7 | 111 | 5,5 | 0 | 6,2 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
 | 16 Uhr | 2 | 104,5 | 9,6 | 4,8 | 5,3 |
@@ -74,7 +74,7 @@ Gesamtreichweite: 6.162 Konten, Median pro Post: 111.
 | Fr | 6 | 113,5 | 21 | 0 | 3,3 |
 | Sa | 6 | 109,5 | 25,3 | 4,2 | 2,4 |
 | Di | 9 | 107 | 10,2 | 0 | 5,8 |
-| Mi | 10 | 92,5 | 25,3 | 0 | 4 |
+| Mi | 10 | 92,5 | 25,2 | 0 | 4 |
 
 ### Überschrift
 
@@ -87,14 +87,14 @@ Gesamtreichweite: 6.162 Konten, Median pro Post: 111.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| ohne Zahl | 30 | 113,5 | 16,3 | 1,1 | 3,6 |
+| ohne Zahl | 30 | 115 | 16,3 | 1,1 | 3,6 |
 | mit Zahl | 25 | 107 | 20,2 | 0,8 | 4,8 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 52 | 113,5 | 17,2 | 1 | 4,1 |
+| Aussage | 52 | 113,5 | 17,1 | 1 | 4,1 |
 | Frage | 3 | 34 | 60 | 0 | 3,4 |
 
 ### Videolänge
@@ -109,7 +109,7 @@ Gesamtreichweite: 6.162 Konten, Median pro Post: 111.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| echtes Video | 8 | 113 | 6,7 | 1,1 | 6,4 |
+| echtes Video | 8 | 114,5 | 6,7 | 1,1 | 6,4 |
 | Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
 
 ### Getestete Regel (Feld „test“ im Post)
@@ -118,7 +118,7 @@ Gesamtreichweite: 6.162 Konten, Median pro Post: 111.
 |---|---|---|---|---|---|
 | schleife | 2 | 123,5 | 20,2 | 0 | 6,4 |
 | teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6 |
-| schleife-ohne | 1 | 115 | 0 | 0 | 7,2 |
+| schleife-ohne | 1 | 118 | 0 | 0 | 7,5 |
 | aussage-titel | 3 | 107 | 8,7 | 0 | 5,8 |
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
 
@@ -180,7 +180,7 @@ Gesamtreichweite: 6.162 Konten, Median pro Post: 111.
 | 2026-12-01 | Start-up aus Bayern plant Rakete mit über 100 | video | 128 | 133 | 2 | 0 | 0 | – | 6,4 s | 15 % |
 | 2026-12-01 | Ford baut bald keine Autos mehr in Köln – nac | video | 107 | 115 | 0 | 0 | 0 | – | 6,5 s | 14 % |
 | 2026-12-02 | Zweitliga-Kellerkinder werfen Köln und Gladba | video | 119 | 131 | 3 | 0 | 0 | – | 6,4 s | 15 % |
-| 2026-12-02 | Er wohnte jahrzehntelang im selben Haus: Warr | video | 115 | 130 | 0 | 0 | 0 | – | 7,2 s | 17 % |
+| 2026-12-02 | Er wohnte jahrzehntelang im selben Haus: Warr | video | 118 | 135 | 0 | 0 | 0 | – | 7,5 s | 17 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.
