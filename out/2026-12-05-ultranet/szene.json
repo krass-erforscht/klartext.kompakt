@@ -1,0 +1,288 @@
+{
+ "duration": 45,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "zahl",
+   "wert": "340",
+   "einheit": "Kilometer",
+   "big": "340 km",
+   "sub": "neue Stromautobahn – ohne eigene Masten",
+   "start": 0,
+   "end": 5.041666666666667
+  },
+  {
+   "typ": "erde",
+   "lat": 51.27,
+   "lon": 6.67,
+   "ort": "Meerbusch-Osterath (NRW) → Philippsburg (BW)",
+   "big": "NRW → BW",
+   "sub": "von Meerbusch-Osterath bis Philippsburg",
+   "start": 5.041666666666667,
+   "end": 10.166666666666668
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-05-ultranet.jpg",
+   "symbolbild": true,
+   "credit": "uitdragerij, CC BY 2.0",
+   "big": "Hybridleitung",
+   "sub": "Gleichstrom auf vorhandenen Strommasten",
+   "start": 10.166666666666668,
+   "end": 15.775
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-05-ultranet-2.jpg",
+   "symbolbild": true,
+   "credit": "Asurnipal, CC BY-SA 4.0",
+   "big": "",
+   "sub": "Strom leichter dorthin, wo er gebraucht wird",
+   "start": 15.775,
+   "end": 20.366666666666667
+  },
+  {
+   "typ": "zahl",
+   "wert": "weniger",
+   "einheit": "Netz-Eingriffe",
+   "big": "",
+   "sub": "„Redispatch“ soll seltener nötig sein (Bundesnetzagentur)",
+   "start": 20.366666666666667,
+   "end": 25.741666666666667
+  },
+  {
+   "typ": "zahl",
+   "wert": "2,4",
+   "einheit": "Milliarden Euro",
+   "big": "2,4 Mrd. €",
+   "sub": "Kosten laut Amprion und TransnetBW",
+   "start": 25.741666666666667,
+   "end": 29.733333333333334
+  },
+  {
+   "typ": "zahl",
+   "wert": "2027",
+   "einheit": "A-Nord (geplant)",
+   "big": "Ende 2027",
+   "sub": "erst dann Windstrom aus Emden (geplant)",
+   "start": 29.733333333333334,
+   "end": 35.391666666666666
+  },
+  {
+   "typ": "menge",
+   "von": 4,
+   "markiert": 1,
+   "big": "1 von 4",
+   "sub": "große Gleichstrom-Projekte fertig",
+   "start": 35.391666666666666,
+   "end": 40.483333333333334
+  },
+  {
+   "typ": "anteil",
+   "prozent": 65.4,
+   "text": "65,4 %",
+   "big": "Ja oder nein?",
+   "sub": "65,4 % Ökostrom im Sommer 2026 (Statistisches Bundesamt)",
+   "start": 40.483333333333334,
+   "end": 45
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 5.041666666666667,
+   "big": "340 km",
+   "sub": "neue Stromautobahn – ohne eigene Masten"
+  },
+  {
+   "start": 5.241666666666667,
+   "end": 10.166666666666668,
+   "big": "NRW → BW",
+   "sub": "von Meerbusch-Osterath bis Philippsburg"
+  },
+  {
+   "start": 10.366666666666667,
+   "end": 15.775,
+   "big": "Hybridleitung",
+   "sub": "Gleichstrom auf vorhandenen Strommasten"
+  },
+  {
+   "start": 25.941666666666666,
+   "end": 29.733333333333334,
+   "big": "2,4 Mrd. €",
+   "sub": "Kosten laut Amprion und TransnetBW"
+  },
+  {
+   "start": 29.933333333333334,
+   "end": 35.391666666666666,
+   "big": "Ende 2027",
+   "sub": "erst dann Windstrom aus Emden (geplant)"
+  },
+  {
+   "start": 35.59166666666667,
+   "end": 40.483333333333334,
+   "big": "1 von 4",
+   "sub": "große Gleichstrom-Projekte fertig"
+  },
+  {
+   "start": 40.68333333333334,
+   "end": 45,
+   "big": "Ja oder nein?",
+   "sub": "65,4 % Ökostrom im Sommer 2026 (Statistisches Bundesamt)"
+  }
+ ],
+ "captions": [
+  {
+   "text": "340 Kilometer neue Stromautobahn,",
+   "start": 0.15,
+   "end": 2.660483870967742
+  },
+  {
+   "text": "ganz ohne eigene Strommasten.",
+   "start": 2.660483870967742,
+   "end": 4.866666666666667
+  },
+  {
+   "text": "Die Leitung heißt Ultranet",
+   "start": 5.241666666666667,
+   "end": 6.766358024691359
+  },
+  {
+   "text": "und verbindet Nordrhein-Westfalen mit",
+   "start": 6.766358024691359,
+   "end": 8.936111111111112
+  },
+  {
+   "text": "Baden-Württemberg.",
+   "start": 8.936111111111112,
+   "end": 9.991666666666667
+  },
+  {
+   "text": "Der Gleichstrom läuft auf",
+   "start": 10.366666666666667,
+   "end": 11.905882352941177
+  },
+  {
+   "text": "vorhandenen Masten mit,",
+   "start": 11.905882352941177,
+   "end": 13.321960784313726
+  },
+  {
+   "text": "laut Fachleuten weltweit einzigartig.",
+   "start": 13.321960784313726,
+   "end": 15.6
+  },
+  {
+   "text": "Was heißt das für",
+   "start": 15.975,
+   "end": 16.970601851851853
+  },
+  {
+   "text": "dich?",
+   "start": 16.970601851851853,
+   "end": 17.263425925925926
+  },
+  {
+   "text": "Strom kommt leichter dorthin,",
+   "start": 17.263425925925926,
+   "end": 18.961805555555557
+  },
+  {
+   "text": "wo er gebraucht wird.",
+   "start": 18.961805555555557,
+   "end": 20.19166666666667
+  },
+  {
+   "text": "Teure Eingriffe ins Netz",
+   "start": 20.566666666666666,
+   "end": 22.105128205128207
+  },
+  {
+   "text": "sollen seltener nötig sein,",
+   "start": 22.105128205128207,
+   "end": 23.835897435897436
+  },
+  {
+   "text": "sagt die Bundesnetzagentur.",
+   "start": 23.835897435897436,
+   "end": 25.566666666666666
+  },
+  {
+   "text": "Gekostet hat das Projekt",
+   "start": 25.941666666666666,
+   "end": 27.71309523809524
+  },
+  {
+   "text": "rund 2,4 Milliarden Euro.",
+   "start": 27.71309523809524,
+   "end": 29.558333333333334
+  },
+  {
+   "text": "Windstrom aus dem Norden",
+   "start": 29.933333333333334,
+   "end": 31.2822695035461
+  },
+  {
+   "text": "kommt aber erst mit",
+   "start": 31.2822695035461,
+   "end": 32.35017730496454
+  },
+  {
+   "text": "einer zweiten Leitung,",
+   "start": 32.35017730496454,
+   "end": 33.58670212765958
+  },
+  {
+   "text": "geplant Ende nächsten Jahres.",
+   "start": 33.58670212765958,
+   "end": 35.21666666666667
+  },
+  {
+   "text": "Ultranet ist die erste",
+   "start": 35.59166666666667,
+   "end": 36.90516877637131
+  },
+  {
+   "text": "von 4 großen Stromautobahnen,",
+   "start": 36.90516877637131,
+   "end": 38.63660337552743
+  },
+  {
+   "text": "die anderen sind noch",
+   "start": 38.63660337552743,
+   "end": 39.89040084388186
+  },
+  {
+   "text": "im Bau.",
+   "start": 39.89040084388186,
+   "end": 40.30833333333333
+  },
+  {
+   "text": "Hättest du gedacht,",
+   "start": 40.68333333333334,
+   "end": 41.94434523809524
+  },
+  {
+   "text": "dass Strom so weit",
+   "start": 41.94434523809524,
+   "end": 43.13898809523809
+  },
+  {
+   "text": "reist?",
+   "start": 43.13898809523809,
+   "end": 43.53720238095237
+  },
+  {
+   "text": "Ja oder nein?",
+   "start": 43.53720238095237,
+   "end": 44.39999999999999
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: tagesschau, Deutsche Welle"
+}

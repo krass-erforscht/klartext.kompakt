@@ -96,18 +96,9 @@
         "sub": "Kosten laut Amprion und TransnetBW"
       },
       {
-        "typ": "zeitstrahl",
-        "punkte": [
-          {
-            "jahr": "2026",
-            "text": "Ultranet"
-          },
-          {
-            "jahr": "2027",
-            "text": "A-Nord (geplant)"
-          }
-        ],
-        "aktiv": 1,
+        "typ": "zahl",
+        "wert": "2027",
+        "einheit": "A-Nord (geplant)",
         "big": "Ende 2027",
         "sub": "erst dann Windstrom aus Emden (geplant)"
       },
@@ -128,7 +119,7 @@
     ],
     "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Foto: uitdragerij, CC BY 2.0; Foto: Asurnipal, CC BY-SA 4.0",
     "license": "eigene Erstellung",
-    "duration": 51.7,
+    "duration": 45,
     "file": "out/2026-12-05-ultranet/video-reel.mp4"
   }
 }
