@@ -34,8 +34,12 @@ fs.mkdirSync(dir, { recursive: true });
 // 1) Stimme (nur neu aufnehmen, wenn sich der Text geändert hat)
 const wav = path.join(dir, 'voice.wav'), txt = path.join(dir, 'voice.txt'), body = voiceLines.join('\n');
 if (!(fs.existsSync(wav) && fs.existsSync(txt) && fs.readFileSync(txt, 'utf8') === body)) {
-  fs.writeFileSync(txt, body);
-  execFileSync(py, [path.join(__dirname, 'stimme/sprechen.py'), txt, wav], { stdio: ['ignore', 'inherit', 'inherit'] });
+  // Erst in eine Arbeitsdatei schreiben, voice.txt erst nach erfolgreicher Aufnahme: sonst hält ein abgebrochener Lauf
+  // die alte Aufnahme für aktuell (2026-12-05)
+  const tmp = txt.replace(/\.txt$/, '.neu.txt');
+  fs.writeFileSync(tmp, body);
+  execFileSync(py, [path.join(__dirname, 'stimme/sprechen.py'), tmp, wav], { stdio: ['ignore', 'inherit', 'inherit'] });
+  fs.renameSync(tmp, txt);
 }
 const SPEED = v.voiceSpeed || 1.15, LEAD = 0.15;
 const times = JSON.parse(fs.readFileSync(wav.replace(/\.wav$/, '.json'))).map(t => ({ start: t.start / SPEED + LEAD, end: t.end / SPEED + LEAD }));
