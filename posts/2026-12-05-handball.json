@@ -40,9 +40,9 @@
       "Bei Olympia vor zwei Jahren und bei der Weltmeisterschaft davor hatte noch Schweden gewonnen.",
       "Diesmal führt Deutschland schon zur Pause mit fünf Toren, dank einer starken Abwehr.",
       "Kapitänin Antje Döll und Jenny Behrend werfen jeweils sechs Tore.",
-      "Und wie geht es weiter? Am Sonntag um achtzehn Uhr spielt Deutschland gegen Serbien.",
+      "Weiter geht es am Sonntag um achtzehn Uhr gegen Serbien.",
       "Die besten zwei Teams der Vierergruppe kommen in die Hauptrunde.",
-      "Das große Ziel: die erste EM-Medaille seit über dreißig Jahren.",
+      "Das große Ziel ist eine Medaille, die erste seit über dreißig Jahren.",
       "Schweden war für Deutschlands Handballerinnen jahrelang zu stark. Bis gestern Abend."
     ],
     "voiceText": [
@@ -51,9 +51,9 @@
       "Bei Olympia vor 2 Jahren und bei der Weltmeisterschaft davor hatte noch Schweden gewonnen.",
       "Diesmal führt Deutschland schon zur Pause mit 5 Toren, dank einer starken Abwehr.",
       "Kapitänin Antje Döll und Jenny Behrend werfen jeweils 6 Tore.",
-      "Und wie geht es weiter? Am Sonntag um 18 Uhr spielt Deutschland gegen Serbien.",
+      "Weiter geht es am Sonntag um 18 Uhr gegen Serbien.",
       "Die besten 2 Teams der Vierergruppe kommen in die Hauptrunde.",
-      "Das große Ziel: die erste EM-Medaille seit über 30 Jahren.",
+      "Das große Ziel ist eine Medaille, die erste seit über 30 Jahren.",
       "Schweden war für Deutschlands Handballerinnen jahrelang zu stark. Bis gestern Abend."
     ],
     "voiceSpeed": 1.15,
@@ -76,13 +76,22 @@
       {
         "typ": "zeitstrahl",
         "punkte": [
-          { "jahr": "2023", "text": "WM: 20:27" },
-          { "jahr": "2024", "text": "Olympia: 28:31" },
-          { "jahr": "2026", "text": "EM: 29:23" }
+          {
+            "jahr": "2023",
+            "text": "20:27"
+          },
+          {
+            "jahr": "2024",
+            "text": "28:31"
+          },
+          {
+            "jahr": "2026",
+            "text": "29:23"
+          }
         ],
         "aktiv": 2,
         "big": "",
-        "sub": "Deutschland gegen Schweden"
+        "sub": "WM 2023, Olympia 2024, EM 2026 gegen Schweden"
       },
       {
         "typ": "zahl",
@@ -97,7 +106,7 @@
         "symbolbild": false,
         "credit": "Steffen Prößdorf, CC BY-SA 4.0",
         "big": "6 + 6",
-        "sub": "Tore: Antje Döll (Foto, 2024) und Jenny Behrend"
+        "sub": "Tore für Antje Döll (Foto) und Jenny Behrend"
       },
       {
         "typ": "datum",
@@ -108,9 +117,9 @@
         "sub": "Deutschland – Serbien (ARD)"
       },
       {
-        "typ": "menge",
-        "von": 4,
-        "markiert": 2,
+        "typ": "zahl",
+        "wert": "2",
+        "einheit": "von 4 Teams",
         "big": "2 von 4",
         "sub": "kommen weiter in die Hauptrunde"
       },
@@ -119,7 +128,7 @@
         "wert": "1994",
         "einheit": "letzte EM-Medaille",
         "big": "1994",
-        "sub": "bisher letzte EM-Medaille der deutschen Frauen"
+        "sub": "bisher letzte EM-Medaille der DHB-Frauen"
       },
       {
         "typ": "zahl",
@@ -129,8 +138,10 @@
         "sub": "Sieg gegen den Angstgegner zum EM-Start"
       }
     ],
-    "credit": "eigene 3D-Visualisierung",
-    "license": "eigene Erstellung"
+    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Foto: Steffen Prößdorf, CC BY-SA 4.0",
+    "license": "eigene Erstellung",
+    "duration": 46.5,
+    "file": "out/2026-12-05-handball/video-reel.mp4"
   },
   "caption": "Handball-EM: Deutschlands Frauen schlagen zum Auftakt ausgerechnet Angstgegner Schweden – 29:23 in Bratislava. 💪\n\nBei der WM 2023 und bei Olympia 2024 hatte noch Schweden gewonnen. Diesmal stand die Abwehr, Antje Döll und Jenny Behrend warfen je 6 Tore. Weiter geht es am Sonntag um 18 Uhr gegen Serbien (ARD), am Dienstag gegen Gastgeber Slowakei. Die besten zwei der Gruppe kommen in die Hauptrunde, das Ziel ist die erste EM-Medaille seit 1994.\n\nSchick das jemandem, mit dem du am Sonntag Handball schaust. 😉\nSchaust du die EM – ja oder nein? 👇\n\nQuellen: ZDFheute, n-tv, Deutschlandfunk, Sportschau (4./5.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt, Erdbild: NASA Blue Marble (gemeinfrei). Foto Antje Döll (2024): Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons.\n\n#nachrichten #handball #handballem #dhbfrauen #sport"
 }
