@@ -27,28 +27,26 @@
   "video": {
     "headline": "340 km Stromautobahn ohne eigene Masten: Ultranet geht in Betrieb ⚡",
     "voice": [
-      "Dreihundertvierzig Kilometer neue Stromautobahn, und dafür brauchte es keine eigenen Strommasten.",
+      "Dreihundertvierzig Kilometer neue Stromautobahn, ganz ohne eigene Strommasten.",
       "Die Leitung heißt Ultranet und verbindet Nordrhein-Westfalen mit Baden-Württemberg.",
-      "Der Gleichstrom läuft auf den Masten mit, die schon da sind. Laut Fachleuten ist das weltweit einzigartig.",
-      "Bis zu zweitausend Megawatt kann die Leitung übertragen.",
+      "Der Gleichstrom läuft auf vorhandenen Masten mit, laut Fachleuten weltweit einzigartig.",
       "Was heißt das für dich? Strom kommt leichter dorthin, wo er gebraucht wird.",
       "Teure Eingriffe ins Netz sollen seltener nötig sein, sagt die Bundesnetzagentur.",
       "Gekostet hat das Projekt rund zwei Komma vier Milliarden Euro.",
-      "Windstrom aus dem Norden fließt aber erst, wenn eine weitere Leitung fertig ist, geplant bis Ende nächsten Jahres.",
-      "Ultranet ist die erste von vier großen Stromautobahnen. Die anderen drei sind noch im Bau.",
-      "Hättest du gedacht, dass unser Strom so weit reisen muss? Ja oder nein?"
+      "Windstrom aus dem Norden kommt aber erst mit einer zweiten Leitung, geplant Ende nächsten Jahres.",
+      "Ultranet ist die erste von vier großen Stromautobahnen, die anderen sind noch im Bau.",
+      "Hättest du gedacht, dass Strom so weit reist? Ja oder nein?"
     ],
     "voiceText": [
-      "340 Kilometer neue Stromautobahn, und dafür brauchte es keine eigenen Strommasten.",
+      "340 Kilometer neue Stromautobahn, ganz ohne eigene Strommasten.",
       "Die Leitung heißt Ultranet und verbindet Nordrhein-Westfalen mit Baden-Württemberg.",
-      "Der Gleichstrom läuft auf den Masten mit, die schon da sind. Laut Fachleuten ist das weltweit einzigartig.",
-      "Bis zu 2000 Megawatt kann die Leitung übertragen.",
+      "Der Gleichstrom läuft auf vorhandenen Masten mit, laut Fachleuten weltweit einzigartig.",
       "Was heißt das für dich? Strom kommt leichter dorthin, wo er gebraucht wird.",
       "Teure Eingriffe ins Netz sollen seltener nötig sein, sagt die Bundesnetzagentur.",
       "Gekostet hat das Projekt rund 2,4 Milliarden Euro.",
-      "Windstrom aus dem Norden fließt aber erst, wenn eine weitere Leitung fertig ist, geplant bis Ende nächsten Jahres.",
-      "Ultranet ist die erste von 4 großen Stromautobahnen. Die anderen 3 sind noch im Bau.",
-      "Hättest du gedacht, dass unser Strom so weit reisen muss? Ja oder nein?"
+      "Windstrom aus dem Norden kommt aber erst mit einer zweiten Leitung, geplant Ende nächsten Jahres.",
+      "Ultranet ist die erste von 4 großen Stromautobahnen, die anderen sind noch im Bau.",
+      "Hättest du gedacht, dass Strom so weit reist? Ja oder nein?"
     ],
     "voiceSpeed": 1.2,
     "szene": [
@@ -74,13 +72,6 @@
         "credit": "uitdragerij, CC BY 2.0",
         "big": "Hybridleitung",
         "sub": "Gleichstrom auf vorhandenen Strommasten"
-      },
-      {
-        "typ": "zahl",
-        "wert": "2000",
-        "einheit": "Megawatt",
-        "big": "2000 MW",
-        "sub": "höchste Leistung der Leitung"
       },
       {
         "typ": "foto",
@@ -134,7 +125,10 @@
         "big": "Ja oder nein?",
         "sub": "65,4 % Ökostrom im Sommer 2026 (Statistisches Bundesamt)"
       }
-    ]
-  },
-  "caption": "Stromautobahn Ultranet: 340 Kilometer neue Leitung von NRW nach Baden-Württemberg – und keine eigenen Masten dafür. ⚡\n\nDer Gleichstrom läuft auf vorhandenen Strommasten mit, laut Fachleuten weltweit einzigartig. Ultranet ist symbolisch in Betrieb, der Regelbetrieb soll im Sommer starten. Bis zu 2000 Megawatt, Kosten rund 2,4 Milliarden Euro. Windstrom aus dem Norden kommt erst, wenn die Leitung A-Nord fertig ist (geplant Ende 2027). Die Bundesnetzagentur erwartet, dass teure Netz-Eingriffe seltener nötig werden.\n\nSchick das jemandem, der in NRW oder Baden-Württemberg wohnt. 😉\nHättest du gedacht, dass Strom so weit reisen muss – ja oder nein? 👇\n\nQuellen: tagesschau, Deutsche Welle, Bundesnetzagentur, Statistisches Bundesamt (4.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt, Erdbild: NASA Blue Marble (gemeinfrei). Symbolfotos Strommasten: uitdragerij, CC BY 2.0, via Flickr; Asurnipal, CC BY-SA 4.0, via Wikimedia Commons.\n\n#nachrichten #energiewende #stromnetz #ultranet #strom"
+    ],
+    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Foto: uitdragerij, CC BY 2.0; Foto: Asurnipal, CC BY-SA 4.0",
+    "license": "eigene Erstellung",
+    "duration": 51.7,
+    "file": "out/2026-12-05-ultranet/video-reel.mp4"
+  }
 }
