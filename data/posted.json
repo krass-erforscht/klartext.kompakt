@@ -1878,5 +1878,18 @@
       "ig_reels_video_view_total_time": 421457
     },
     "statsAt": "2026-12-05T09:41:24.098Z"
+  },
+  {
+    "id": "2026-12-05-ultranet",
+    "postedAt": "2026-12-05T10:15:47.588Z",
+    "topic": "umwelt",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
+    "sourceUrls": [
+      "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
+      "https://www.dw.com/de/neue-stromtrasse-ultranet-in-deutschland-in-betrieb/a-80142046"
+    ],
+    "mediaId": "17876388960642056",
+    "format": "video"
   }
 ]

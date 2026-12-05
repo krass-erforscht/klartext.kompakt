@@ -89,8 +89,11 @@ v.credit = ['eigene 3D-Visualisierung', plan.some(s => s.typ === 'erde') ? 'Erdb
 v.license = 'eigene Erstellung';
 v.duration = +duration.toFixed(1);
 v.file = out;
-post.format = 'video';
-fs.writeFileSync(file, JSON.stringify(post, null, 2) + '\n');
+// Datei frisch einlesen und nur diese Felder setzen: Änderungen während des Laufs (z. B. Caption) bleiben erhalten
+const fresh = JSON.parse(fs.readFileSync(file, 'utf8'));
+fresh.video = { ...fresh.video, credit: v.credit, license: v.license, duration: v.duration, file: v.file };
+fresh.format = 'video';
+fs.writeFileSync(file, JSON.stringify(fresh, null, 2) + '\n');
 
 // Kopie für GitHub Pages (von dort holt Instagram das Video, siehe publish.js)
 fs.mkdirSync(path.join('docs/v', post.id), { recursive: true });
