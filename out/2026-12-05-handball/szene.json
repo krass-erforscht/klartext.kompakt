@@ -1,0 +1,312 @@
+{
+ "duration": 45.06666666666667,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "zahl",
+   "wert": "29:23",
+   "einheit": "Deutschland – Schweden",
+   "big": "29:23",
+   "sub": "Sieg gegen den Angstgegner zum EM-Start",
+   "start": 0,
+   "end": 5.025
+  },
+  {
+   "typ": "erde",
+   "lat": 48.15,
+   "lon": 17.11,
+   "ort": "Bratislava",
+   "big": "EM-Start",
+   "sub": "Handball-EM der Frauen in Bratislava (Slowakei)",
+   "start": 5.025,
+   "end": 11.133333333333335
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "2023",
+     "text": "20:27"
+    },
+    {
+     "jahr": "2024",
+     "text": "28:31"
+    },
+    {
+     "jahr": "2026",
+     "text": "29:23"
+    }
+   ],
+   "aktiv": 2,
+   "big": "",
+   "sub": "WM 2023, Olympia 2024, EM 2026 gegen Schweden",
+   "start": 11.133333333333335,
+   "end": 16.558333333333334
+  },
+  {
+   "typ": "zahl",
+   "wert": "17:12",
+   "einheit": "zur Halbzeit",
+   "big": "17:12",
+   "sub": "Halbzeitstand – Torhüterin Katharina Filter hält stark",
+   "start": 16.558333333333334,
+   "end": 21.766666666666666
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-05-handball.jpg",
+   "symbolbild": false,
+   "credit": "Steffen Prößdorf, CC BY-SA 4.0",
+   "big": "6 + 6",
+   "sub": "Tore für Antje Döll (Foto) und Jenny Behrend",
+   "start": 21.766666666666666,
+   "end": 26.325
+  },
+  {
+   "typ": "datum",
+   "tag": "6",
+   "monat": "Dezember",
+   "jahr": "2026",
+   "big": "18 Uhr",
+   "sub": "Deutschland – Serbien (ARD)",
+   "start": 26.325,
+   "end": 30.133333333333333
+  },
+  {
+   "typ": "zahl",
+   "wert": "2",
+   "einheit": "von 4 Teams",
+   "big": "2 von 4",
+   "sub": "kommen weiter in die Hauptrunde",
+   "start": 30.133333333333333,
+   "end": 34.108333333333334
+  },
+  {
+   "typ": "zahl",
+   "wert": "1994",
+   "einheit": "letzte EM-Medaille",
+   "big": "1994",
+   "sub": "bisher letzte EM-Medaille der DHB-Frauen",
+   "start": 34.108333333333334,
+   "end": 39
+  },
+  {
+   "typ": "zahl",
+   "wert": "29:23",
+   "einheit": "Deutschland – Schweden",
+   "big": "29:23",
+   "sub": "Sieg gegen den Angstgegner zum EM-Start",
+   "start": 39,
+   "end": 45.06666666666667
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 5.025,
+   "big": "29:23",
+   "sub": "Sieg gegen den Angstgegner zum EM-Start"
+  },
+  {
+   "start": 5.2250000000000005,
+   "end": 11.133333333333335,
+   "big": "EM-Start",
+   "sub": "Handball-EM der Frauen in Bratislava (Slowakei)"
+  },
+  {
+   "start": 16.758333333333333,
+   "end": 21.766666666666666,
+   "big": "17:12",
+   "sub": "Halbzeitstand – Torhüterin Katharina Filter hält stark"
+  },
+  {
+   "start": 21.966666666666665,
+   "end": 26.325,
+   "big": "6 + 6",
+   "sub": "Tore für Antje Döll (Foto) und Jenny Behrend"
+  },
+  {
+   "start": 26.525,
+   "end": 30.133333333333333,
+   "big": "18 Uhr",
+   "sub": "Deutschland – Serbien (ARD)"
+  },
+  {
+   "start": 30.333333333333332,
+   "end": 34.108333333333334,
+   "big": "2 von 4",
+   "sub": "kommen weiter in die Hauptrunde"
+  },
+  {
+   "start": 34.30833333333334,
+   "end": 39,
+   "big": "1994",
+   "sub": "bisher letzte EM-Medaille der DHB-Frauen"
+  },
+  {
+   "start": 39.2,
+   "end": 45.06666666666667,
+   "big": "29:23",
+   "sub": "Sieg gegen den Angstgegner zum EM-Start"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Schweden war für Deutschlands",
+   "start": 0.15,
+   "end": 1.8121951219512196
+  },
+  {
+   "text": "Handballerinnen jahrelang zu stark.",
+   "start": 1.8121951219512196,
+   "end": 3.8182926829268293
+  },
+  {
+   "text": "Bis gestern Abend.",
+   "start": 3.8182926829268293,
+   "end": 4.85
+  },
+  {
+   "text": "Zum Start der Europameisterschaft",
+   "start": 5.2250000000000005,
+   "end": 7.852777777777778
+  },
+  {
+   "text": "gewinnt Deutschland in Bratislava",
+   "start": 7.852777777777778,
+   "end": 10.480555555555556
+  },
+  {
+   "text": "29:23.",
+   "start": 10.480555555555556,
+   "end": 10.958333333333334
+  },
+  {
+   "text": "Bei Olympia vor 2",
+   "start": 11.333333333333334,
+   "end": 12.320114942528736
+  },
+  {
+   "text": "Jahren und bei der",
+   "start": 12.320114942528736,
+   "end": 13.364942528735632
+  },
+  {
+   "text": "Weltmeisterschaft davor hatte noch",
+   "start": 13.364942528735632,
+   "end": 15.338505747126437
+  },
+  {
+   "text": "Schweden gewonnen.",
+   "start": 15.338505747126437,
+   "end": 16.383333333333333
+  },
+  {
+   "text": "Diesmal führt Deutschland schon",
+   "start": 16.758333333333333,
+   "end": 18.679273504273503
+  },
+  {
+   "text": "zur Pause mit 5",
+   "start": 18.679273504273503,
+   "end": 19.608760683760682
+  },
+  {
+   "text": "Toren,",
+   "start": 19.608760683760682,
+   "end": 19.980555555555554
+  },
+  {
+   "text": "dank einer starken Abwehr.",
+   "start": 19.980555555555554,
+   "end": 21.591666666666665
+  },
+  {
+   "text": "Kapitänin Antje Döll und",
+   "start": 21.966666666666665,
+   "end": 23.6683615819209
+  },
+  {
+   "text": "Jenny Behrend werfen jeweils",
+   "start": 23.6683615819209,
+   "end": 25.653672316384178
+  },
+  {
+   "text": "6 Tore.",
+   "start": 25.653672316384178,
+   "end": 26.15
+  },
+  {
+   "text": "Weiter geht es am",
+   "start": 26.525,
+   "end": 27.740972222222222
+  },
+  {
+   "text": "Sonntag um 18 Uhr",
+   "start": 27.740972222222222,
+   "end": 28.956944444444446
+  },
+  {
+   "text": "gegen Serbien.",
+   "start": 28.956944444444446,
+   "end": 29.958333333333336
+  },
+  {
+   "text": "Die besten 2 Teams",
+   "start": 30.333333333333332,
+   "end": 31.431638418079093
+  },
+  {
+   "text": "der Vierergruppe kommen in",
+   "start": 31.431638418079093,
+   "end": 33.01807909604519
+  },
+  {
+   "text": "die Hauptrunde.",
+   "start": 33.01807909604519,
+   "end": 33.93333333333333
+  },
+  {
+   "text": "Das große Ziel ist",
+   "start": 34.30833333333334,
+   "end": 35.64112021857924
+  },
+  {
+   "text": "eine Medaille,",
+   "start": 35.64112021857924,
+   "end": 36.67773224043716
+  },
+  {
+   "text": "die erste seit über",
+   "start": 36.67773224043716,
+   "end": 38.08456284153005
+  },
+  {
+   "text": "30 Jahren.",
+   "start": 38.08456284153005,
+   "end": 38.824999999999996
+  },
+  {
+   "text": "Schweden war für Deutschlands",
+   "start": 39.2,
+   "end": 41.06260162601626
+  },
+  {
+   "text": "Handballerinnen jahrelang zu stark.",
+   "start": 41.06260162601626,
+   "end": 43.31056910569106
+  },
+  {
+   "text": "Bis gestern Abend.",
+   "start": 43.31056910569106,
+   "end": 44.46666666666667
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: ZDFheute, n-tv, Deutschlandfunk, Sportschau"
+}
