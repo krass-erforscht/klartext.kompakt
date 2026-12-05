@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-05-handball",
+  "date": "2026-12-04T19:30:00Z",
+  "category": "Sport",
+  "topic": "sport",
+  "tone": "sachlich",
+  "test": "schleife",
+  "format": "video",
+  "sources": [
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/sport/handball-em-schweden-deutschland-vorrunde-100.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/sport/handball/Besonderer-Sieg-DHB-Team-feiert-EM-Traumstart-id31612455.html"
+    },
+    {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/dhb-frauen-starten-mit-sieg-in-die-handball-em-106.html"
+    },
+    {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/handball/handball-em-vorrunde-deutschland-schweden,em-schweden-deutschland-102.html"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-05-handball.jpg",
+    "credit": "Steffen Prößdorf",
+    "short": "Foto: Steffen Prößdorf, CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2024-07-20_Handball,_Teamfotos_Nationalmannschaften_f%C3%BCr_die_Olympischen_Spiele_STP_1150_by_Stepro-2.jpg",
+    "symbolbild": false
+  },
+  "video": {
+    "headline": "Handballerinnen schlagen Angstgegner Schweden zum EM-Start 💪",
+    "voice": [
+      "Schweden war für Deutschlands Handballerinnen jahrelang zu stark. Bis gestern Abend.",
+      "Zum Start der Europameisterschaft gewinnt Deutschland in Bratislava neunundzwanzig zu dreiundzwanzig.",
+      "Bei Olympia vor zwei Jahren und bei der Weltmeisterschaft davor hatte noch Schweden gewonnen.",
+      "Diesmal führt Deutschland schon zur Pause mit fünf Toren, dank einer starken Abwehr.",
+      "Kapitänin Antje Döll und Jenny Behrend werfen jeweils sechs Tore.",
+      "Und wie geht es weiter? Am Sonntag um achtzehn Uhr spielt Deutschland gegen Serbien.",
+      "Die besten zwei Teams der Vierergruppe kommen in die Hauptrunde.",
+      "Das große Ziel: die erste EM-Medaille seit über dreißig Jahren.",
+      "Schweden war für Deutschlands Handballerinnen jahrelang zu stark. Bis gestern Abend."
+    ],
+    "voiceText": [
+      "Schweden war für Deutschlands Handballerinnen jahrelang zu stark. Bis gestern Abend.",
+      "Zum Start der Europameisterschaft gewinnt Deutschland in Bratislava 29:23.",
+      "Bei Olympia vor 2 Jahren und bei der Weltmeisterschaft davor hatte noch Schweden gewonnen.",
+      "Diesmal führt Deutschland schon zur Pause mit 5 Toren, dank einer starken Abwehr.",
+      "Kapitänin Antje Döll und Jenny Behrend werfen jeweils 6 Tore.",
+      "Und wie geht es weiter? Am Sonntag um 18 Uhr spielt Deutschland gegen Serbien.",
+      "Die besten 2 Teams der Vierergruppe kommen in die Hauptrunde.",
+      "Das große Ziel: die erste EM-Medaille seit über 30 Jahren.",
+      "Schweden war für Deutschlands Handballerinnen jahrelang zu stark. Bis gestern Abend."
+    ],
+    "voiceSpeed": 1.15,
+    "szene": [
+      {
+        "typ": "zahl",
+        "wert": "29:23",
+        "einheit": "Deutschland – Schweden",
+        "big": "29:23",
+        "sub": "Sieg gegen den Angstgegner zum EM-Start"
+      },
+      {
+        "typ": "erde",
+        "lat": 48.15,
+        "lon": 17.11,
+        "ort": "Bratislava",
+        "big": "EM-Start",
+        "sub": "Handball-EM der Frauen in Bratislava (Slowakei)"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          { "jahr": "2023", "text": "WM: 20:27" },
+          { "jahr": "2024", "text": "Olympia: 28:31" },
+          { "jahr": "2026", "text": "EM: 29:23" }
+        ],
+        "aktiv": 2,
+        "big": "",
+        "sub": "Deutschland gegen Schweden"
+      },
+      {
+        "typ": "zahl",
+        "wert": "17:12",
+        "einheit": "zur Halbzeit",
+        "big": "17:12",
+        "sub": "Halbzeitstand – Torhüterin Katharina Filter hält stark"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-05-handball.jpg",
+        "symbolbild": false,
+        "credit": "Steffen Prößdorf, CC BY-SA 4.0",
+        "big": "6 + 6",
+        "sub": "Tore: Antje Döll (Foto, 2024) und Jenny Behrend"
+      },
+      {
+        "typ": "datum",
+        "tag": "6",
+        "monat": "Dezember",
+        "jahr": "2026",
+        "big": "18 Uhr",
+        "sub": "Deutschland – Serbien (ARD)"
+      },
+      {
+        "typ": "menge",
+        "von": 4,
+        "markiert": 2,
+        "big": "2 von 4",
+        "sub": "kommen weiter in die Hauptrunde"
+      },
+      {
+        "typ": "zahl",
+        "wert": "1994",
+        "einheit": "letzte EM-Medaille",
+        "big": "1994",
+        "sub": "bisher letzte EM-Medaille der deutschen Frauen"
+      },
+      {
+        "typ": "zahl",
+        "wert": "29:23",
+        "einheit": "Deutschland – Schweden",
+        "big": "29:23",
+        "sub": "Sieg gegen den Angstgegner zum EM-Start"
+      }
+    ],
+    "credit": "eigene 3D-Visualisierung",
+    "license": "eigene Erstellung"
+  },
+  "caption": "Handball-EM: Deutschlands Frauen schlagen zum Auftakt ausgerechnet Angstgegner Schweden – 29:23 in Bratislava. 💪\n\nBei der WM 2023 und bei Olympia 2024 hatte noch Schweden gewonnen. Diesmal stand die Abwehr, Antje Döll und Jenny Behrend warfen je 6 Tore. Weiter geht es am Sonntag um 18 Uhr gegen Serbien (ARD), am Dienstag gegen Gastgeber Slowakei. Die besten zwei der Gruppe kommen in die Hauptrunde, das Ziel ist die erste EM-Medaille seit 1994.\n\nSchick das jemandem, mit dem du am Sonntag Handball schaust. 😉\nSchaust du die EM – ja oder nein? 👇\n\nQuellen: ZDFheute, n-tv, Deutschlandfunk, Sportschau (4./5.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt, Erdbild: NASA Blue Marble (gemeinfrei). Foto Antje Döll (2024): Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons.\n\n#nachrichten #handball #handballem #dhbfrauen #sport"
+}
