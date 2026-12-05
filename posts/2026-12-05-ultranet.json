@@ -1,0 +1,140 @@
+{
+  "id": "2026-12-05-ultranet",
+  "date": "2026-12-04T11:30:00Z",
+  "category": "Umwelt",
+  "topic": "umwelt",
+  "tone": "sachlich",
+  "test": "schleife-ohne",
+  "format": "video",
+  "sources": [
+    {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html"
+    },
+    {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/neue-stromtrasse-ultranet-in-deutschland-in-betrieb/a-80142046"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-05-ultranet.jpg",
+    "credit": "uitdragerij",
+    "short": "Foto: uitdragerij, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "page": "https://www.flickr.com/photos/27485522@N04/3182552385",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "340 km Stromautobahn ohne eigene Masten: Ultranet geht in Betrieb ⚡",
+    "voice": [
+      "Dreihundertvierzig Kilometer neue Stromautobahn, und dafür brauchte es keine eigenen Strommasten.",
+      "Die Leitung heißt Ultranet und verbindet Nordrhein-Westfalen mit Baden-Württemberg.",
+      "Der Gleichstrom läuft auf den Masten mit, die schon da sind. Laut Fachleuten ist das weltweit einzigartig.",
+      "Bis zu zweitausend Megawatt kann die Leitung übertragen.",
+      "Was heißt das für dich? Strom kommt leichter dorthin, wo er gebraucht wird.",
+      "Teure Eingriffe ins Netz sollen seltener nötig sein, sagt die Bundesnetzagentur.",
+      "Gekostet hat das Projekt rund zwei Komma vier Milliarden Euro.",
+      "Windstrom aus dem Norden fließt aber erst, wenn eine weitere Leitung fertig ist, geplant bis Ende nächsten Jahres.",
+      "Ultranet ist die erste von vier großen Stromautobahnen. Die anderen drei sind noch im Bau.",
+      "Hättest du gedacht, dass unser Strom so weit reisen muss? Ja oder nein?"
+    ],
+    "voiceText": [
+      "340 Kilometer neue Stromautobahn, und dafür brauchte es keine eigenen Strommasten.",
+      "Die Leitung heißt Ultranet und verbindet Nordrhein-Westfalen mit Baden-Württemberg.",
+      "Der Gleichstrom läuft auf den Masten mit, die schon da sind. Laut Fachleuten ist das weltweit einzigartig.",
+      "Bis zu 2000 Megawatt kann die Leitung übertragen.",
+      "Was heißt das für dich? Strom kommt leichter dorthin, wo er gebraucht wird.",
+      "Teure Eingriffe ins Netz sollen seltener nötig sein, sagt die Bundesnetzagentur.",
+      "Gekostet hat das Projekt rund 2,4 Milliarden Euro.",
+      "Windstrom aus dem Norden fließt aber erst, wenn eine weitere Leitung fertig ist, geplant bis Ende nächsten Jahres.",
+      "Ultranet ist die erste von 4 großen Stromautobahnen. Die anderen 3 sind noch im Bau.",
+      "Hättest du gedacht, dass unser Strom so weit reisen muss? Ja oder nein?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "zahl",
+        "wert": "340",
+        "einheit": "Kilometer",
+        "big": "340 km",
+        "sub": "neue Stromautobahn – ohne eigene Masten"
+      },
+      {
+        "typ": "erde",
+        "lat": 51.27,
+        "lon": 6.67,
+        "ort": "Meerbusch-Osterath (NRW) → Philippsburg (BW)",
+        "big": "NRW → BW",
+        "sub": "von Meerbusch-Osterath bis Philippsburg"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-05-ultranet.jpg",
+        "symbolbild": true,
+        "credit": "uitdragerij, CC BY 2.0",
+        "big": "Hybridleitung",
+        "sub": "Gleichstrom auf vorhandenen Strommasten"
+      },
+      {
+        "typ": "zahl",
+        "wert": "2000",
+        "einheit": "Megawatt",
+        "big": "2000 MW",
+        "sub": "höchste Leistung der Leitung"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-05-ultranet-2.jpg",
+        "symbolbild": true,
+        "credit": "Asurnipal, CC BY-SA 4.0",
+        "big": "",
+        "sub": "Strom leichter dorthin, wo er gebraucht wird"
+      },
+      {
+        "typ": "zahl",
+        "wert": "weniger",
+        "einheit": "Netz-Eingriffe",
+        "big": "",
+        "sub": "„Redispatch“ soll seltener nötig sein (Bundesnetzagentur)"
+      },
+      {
+        "typ": "zahl",
+        "wert": "2,4",
+        "einheit": "Milliarden Euro",
+        "big": "2,4 Mrd. €",
+        "sub": "Kosten laut Amprion und TransnetBW"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          {
+            "jahr": "2026",
+            "text": "Ultranet"
+          },
+          {
+            "jahr": "2027",
+            "text": "A-Nord (geplant)"
+          }
+        ],
+        "aktiv": 1,
+        "big": "Ende 2027",
+        "sub": "erst dann Windstrom aus Emden (geplant)"
+      },
+      {
+        "typ": "menge",
+        "von": 4,
+        "markiert": 1,
+        "big": "1 von 4",
+        "sub": "große Gleichstrom-Projekte fertig"
+      },
+      {
+        "typ": "anteil",
+        "prozent": 65.4,
+        "text": "65,4 %",
+        "big": "Ja oder nein?",
+        "sub": "65,4 % Ökostrom im Sommer 2026 (Statistisches Bundesamt)"
+      }
+    ]
+  },
+  "caption": "Stromautobahn Ultranet: 340 Kilometer neue Leitung von NRW nach Baden-Württemberg – und keine eigenen Masten dafür. ⚡\n\nDer Gleichstrom läuft auf vorhandenen Strommasten mit, laut Fachleuten weltweit einzigartig. Ultranet ist symbolisch in Betrieb, der Regelbetrieb soll im Sommer starten. Bis zu 2000 Megawatt, Kosten rund 2,4 Milliarden Euro. Windstrom aus dem Norden kommt erst, wenn die Leitung A-Nord fertig ist (geplant Ende 2027). Die Bundesnetzagentur erwartet, dass teure Netz-Eingriffe seltener nötig werden.\n\nSchick das jemandem, der in NRW oder Baden-Württemberg wohnt. 😉\nHättest du gedacht, dass Strom so weit reisen muss – ja oder nein? 👇\n\nQuellen: tagesschau, Deutsche Welle, Bundesnetzagentur, Statistisches Bundesamt (4.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt, Erdbild: NASA Blue Marble (gemeinfrei). Symbolfotos Strommasten: uitdragerij, CC BY 2.0, via Flickr; Asurnipal, CC BY-SA 4.0, via Wikimedia Commons.\n\n#nachrichten #energiewende #stromnetz #ultranet #strom"
+}

@@ -1721,7 +1721,7 @@
       "ig_reels_avg_watch_time": 6394,
       "ig_reels_video_view_total_time": 767372
     },
-    "statsAt": "2026-12-04T09:41:25.619Z"
+    "statsAt": "2026-12-05T09:41:23.160Z"
   },
   {
     "id": "2026-12-02-buffett",
@@ -1765,16 +1765,16 @@
     "mediaId": "18132749068799867",
     "format": "video",
     "stats": {
-      "reach": 31,
+      "reach": 32,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 38,
-      "ig_reels_avg_watch_time": 6557,
-      "ig_reels_video_view_total_time": 203288
+      "views": 39,
+      "ig_reels_avg_watch_time": 6623,
+      "ig_reels_video_view_total_time": 211965
     },
-    "statsAt": "2026-12-04T09:41:25.958Z"
+    "statsAt": "2026-12-05T09:41:23.568Z"
   },
   {
     "id": "2026-12-03-ki",
@@ -1816,16 +1816,16 @@
     "mediaId": "18088287701352535",
     "format": "video",
     "stats": {
-      "reach": 1,
+      "reach": 8,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 1,
-      "ig_reels_avg_watch_time": 967,
-      "ig_reels_video_view_total_time": 967
+      "views": 7,
+      "ig_reels_avg_watch_time": 4452,
+      "ig_reels_video_view_total_time": 35618
     },
-    "statsAt": "2026-12-04T09:41:26.201Z"
+    "statsAt": "2026-12-05T09:41:23.866Z"
   },
   {
     "id": "2026-12-04-elnino",
@@ -1866,6 +1866,17 @@
       "https://www.sportschau.de/handball/handball-em-vorrunde-deutschland-schweden,em-schweden-deutschland-102.html"
     ],
     "mediaId": "18128082481923363",
-    "format": "video"
+    "format": "video",
+    "stats": {
+      "reach": 64,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 70,
+      "ig_reels_avg_watch_time": 6689,
+      "ig_reels_video_view_total_time": 421457
+    },
+    "statsAt": "2026-12-05T09:41:24.098Z"
   }
 ]
