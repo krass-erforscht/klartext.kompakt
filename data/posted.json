@@ -1852,5 +1852,20 @@
       "ig_reels_video_view_total_time": 2173322
     },
     "statsAt": "2026-12-05T05:16:48.080Z"
+  },
+  {
+    "id": "2026-12-05-handball",
+    "postedAt": "2026-12-05T05:46:07.771Z",
+    "topic": "sport",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.zdfheute.de/sport/handball-em-schweden-deutschland-vorrunde-100.html",
+    "sourceUrls": [
+      "https://www.zdfheute.de/sport/handball-em-schweden-deutschland-vorrunde-100.html",
+      "https://www.n-tv.de/sport/handball/Besonderer-Sieg-DHB-Team-feiert-EM-Traumstart-id31612455.html",
+      "https://www.deutschlandfunk.de/dhb-frauen-starten-mit-sieg-in-die-handball-em-106.html",
+      "https://www.sportschau.de/handball/handball-em-vorrunde-deutschland-schweden,em-schweden-deutschland-102.html"
+    ],
+    "mediaId": "18128082481923363",
+    "format": "video"
   }
 ]
