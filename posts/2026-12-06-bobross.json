@@ -1,0 +1,158 @@
+{
+  "id": "2026-12-06-bobross",
+  "date": "2026-12-06T10:43:00Z",
+  "category": "Welt & Wissen",
+  "topic": "welt",
+  "tone": "ueberraschend",
+  "format": "video",
+  "sources": [
+    {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html"
+    },
+    {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/413-000-euro-bei-erster-auktion-von-bob-ross-gemaelde-in-deutschland-100.html"
+    }
+  ],
+  "video": {
+    "headline": "413.000 € für ein **Bob-Ross**-Bild – fast 7× so viel wie geschätzt 🎨",
+    "voice": [
+      "Über vierhunderttausend Euro für ein Bild, das vor laufender Kamera gemalt wurde.",
+      "Es stammt von Bob Ross, dem Fernsehmaler mit der sanften Stimme.",
+      "In seinem Malkurs im Fernsehen zeigte er Millionen Menschen, wie man Landschaften in Öl malt.",
+      "Dieses Bild malte er in seiner Sendung vor genau vierzig Jahren.",
+      "Geschätzt wurde es auf höchstens sechzigtausend Euro.",
+      "Am Ende brachte es in München vierhundertdreizehntausend Euro, fast siebenmal so viel.",
+      "Es war das erste Bild von Bob Ross, das in Deutschland versteigert wurde.",
+      "Sein bisher teuerstes Bild brachte vor rund einem Jahr sogar mehr als eine Million Dollar.",
+      "Das Geld geht an öffentliche Fernsehsender in den USA.",
+      "Und du: Sind seine Bilder Kitsch oder Kunst?"
+    ],
+    "voiceText": [
+      "Über 400.000 Euro für ein Bild, das vor laufender Kamera gemalt wurde.",
+      "Es stammt von Bob Ross, dem Fernsehmaler mit der sanften Stimme.",
+      "In seinem Malkurs im Fernsehen zeigte er Millionen Menschen, wie man Landschaften in Öl malt.",
+      "Dieses Bild malte er in seiner Sendung vor genau 40 Jahren.",
+      "Geschätzt wurde es auf höchstens 60.000 Euro.",
+      "Am Ende brachte es in München 413.000 Euro, fast 7-mal so viel.",
+      "Es war das erste Bild von Bob Ross, das in Deutschland versteigert wurde.",
+      "Sein bisher teuerstes Bild brachte vor rund einem Jahr sogar mehr als 1 Million Dollar.",
+      "Das Geld geht an öffentliche Fernsehsender in den USA.",
+      "Und du: Sind seine Bilder Kitsch oder Kunst?"
+    ],
+    "voiceSpeed": 1.15,
+    "szene": [
+      {
+        "typ": "zahl",
+        "wert": "413.000",
+        "einheit": "Euro",
+        "big": "413.000 €",
+        "sub": "für ein Bild von Bob Ross"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          {
+            "jahr": "1986",
+            "text": "Bild gemalt"
+          },
+          {
+            "jahr": "1995",
+            "text": "Ross stirbt"
+          },
+          {
+            "jahr": "2026",
+            "text": "Auktion"
+          }
+        ],
+        "aktiv": 1,
+        "big": "Bob Ross",
+        "sub": "US-Fernsehmaler, gestorben 1995"
+      },
+      {
+        "typ": "zahl",
+        "wert": "TV",
+        "einheit": "Malkurs für Millionen",
+        "big": "Joy of Painting",
+        "sub": "sein Malkurs im US-Fernsehen"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          {
+            "jahr": "1986",
+            "text": "Bild gemalt"
+          },
+          {
+            "jahr": "1995",
+            "text": "Ross stirbt"
+          },
+          {
+            "jahr": "2026",
+            "text": "Auktion"
+          }
+        ],
+        "aktiv": 0,
+        "big": "1986",
+        "sub": "„Mountain Splendor“, Staffel 7, Folge 8"
+      },
+      {
+        "typ": "zahl",
+        "wert": "60.000",
+        "einheit": "Euro, höchster Schätzwert",
+        "big": "40–60.000 €",
+        "sub": "Schätzpreis des Auktionshauses"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "Schätzung",
+            "wert": 60000,
+            "text": "60.000 €"
+          },
+          {
+            "name": "Ergebnis",
+            "wert": 413000,
+            "text": "413.000 €"
+          }
+        ],
+        "hervor": 1,
+        "big": "fast 7×",
+        "sub": "so viel wie geschätzt"
+      },
+      {
+        "typ": "erde",
+        "lat": 48.14,
+        "lon": 11.58,
+        "ort": "München",
+        "big": "Premiere",
+        "sub": "erstes Ross-Bild, das in Deutschland versteigert wurde"
+      },
+      {
+        "typ": "zahl",
+        "wert": "1 Mio.",
+        "einheit": "Dollar, vor rund einem Jahr",
+        "big": "> 1 Mio. $",
+        "sub": "sein bisher teuerstes Bild"
+      },
+      {
+        "typ": "erde",
+        "lat": 38.9,
+        "lon": -77.0,
+        "ort": "USA",
+        "big": "Spende",
+        "sub": "Erlös für öffentliche US-Fernsehsender"
+      },
+      {
+        "typ": "zahl",
+        "wert": "?",
+        "einheit": "Kitsch oder Kunst?",
+        "big": "Und du?",
+        "sub": ""
+      }
+    ]
+  },
+  "caption": "Bob Ross: Ein Bild des TV-Malers ist in München für 413.000 Euro versteigert worden – geschätzt war es auf 40.000 bis 60.000 Euro. 🎨\n\nRoss malte „Mountain Splendor“ 1986 vor laufender Kamera in seiner Sendung „Joy of Painting“. Es war das erste Bild von ihm, das in Deutschland versteigert wurde. Der Erlös geht an öffentliche Fernsehsender in den USA.\n\nKitsch oder Kunst – was meinst du? 👇\n\nQuellen: tagesschau, Deutschlandfunk (6.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt, Erdbild: NASA Blue Marble (gemeinfrei).\n\n#nachrichten #bobross #kunst #auktion #joyofpainting"
+}
