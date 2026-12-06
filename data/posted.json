@@ -1917,5 +1917,18 @@
     ],
     "mediaId": "18082418450427691",
     "format": "video"
+  },
+  {
+    "id": "2026-12-06-bobross",
+    "postedAt": "2026-12-06T19:01:02.468Z",
+    "topic": "welt",
+    "tone": "ueberraschend",
+    "sourceUrl": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
+    "sourceUrls": [
+      "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
+      "https://www.deutschlandfunk.de/413-000-euro-bei-erster-auktion-von-bob-ross-gemaelde-in-deutschland-100.html"
+    ],
+    "mediaId": "18097752377190615",
+    "format": "video"
   }
 ]
