@@ -1902,5 +1902,20 @@
       "ig_reels_video_view_total_time": 811938
     },
     "statsAt": "2026-12-06T05:16:36.696Z"
+  },
+  {
+    "id": "2026-12-06-torwarttor",
+    "postedAt": "2026-12-06T05:47:44.419Z",
+    "topic": "sport",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.zdfheute.de/sport/fussball-bundesliga/2-bundesliga-hannover-96-hertha-bsc-weinkauf-100.html",
+    "sourceUrls": [
+      "https://www.zdfheute.de/sport/fussball-bundesliga/2-bundesliga-hannover-96-hertha-bsc-weinkauf-100.html",
+      "https://www.n-tv.de/sport/fussball/96-Torhueter-verdirbt-Hertha-BSC-mit-Tor-den-100-Punkte-Ohrwurm-id31614514.html",
+      "https://www.sportschau.de/fussball/bundesliga2/hannovers-keeper-weinkauf-sorgt-fuer-irres-finale-gegen-hertha,spielbericht-hannover-96-hertha-bsc-100.html",
+      "https://www.spiegel.de/sport/fussball/2-bundesliga-hertha-bsc-verspielt-sieg-in-hannover-nach-spaetem-torwarttor-a-c78a64b4-87fb-4d51-90c8-eaed37745a74"
+    ],
+    "mediaId": "18082418450427691",
+    "format": "video"
   }
 ]

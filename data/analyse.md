@@ -1,15 +1,15 @@
 # Algorithmus-Analyse (2026-12-06)
 
-59 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 6.417 Konten, Median pro Post: 110.
+60 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
+Gesamtreichweite: 6.481 Konten, Median pro Post: 109,5.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
-- Thema: „sport“ erreicht im Mittel 136,5 Konten, „geld“ nur 32 (16 bzw. 5 Posts).
+- Thema: „sport“ erreicht im Mittel 136 Konten, „geld“ nur 32 (17 bzw. 5 Posts).
 - Uhrzeit: „7 Uhr“ erreicht im Mittel 132,5 Konten, „18 Uhr“ nur 52,5 (18 bzw. 8 Posts).
 - Wochentag: „So“ erreicht im Mittel 145 Konten, „Mi“ nur 92,5 (8 bzw. 10 Posts).
-- Frage oder Aussage: „Aussage“ erreicht im Mittel 111,5 Konten, „Frage“ nur 34 (56 bzw. 3 Posts).
-- Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „schleife“ nur 75,5 (8 bzw. 4 Posts).
+- Frage oder Aussage: „Aussage“ erreicht im Mittel 111 Konten, „Frage“ nur 34 (57 bzw. 3 Posts).
+- Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „schleife“ nur 64 (8 bzw. 5 Posts).
 - Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
 ## Top 3
@@ -32,13 +32,13 @@ Gesamtreichweite: 6.417 Konten, Median pro Post: 110.
 |---|---|---|---|---|---|
 | zusammen | 3 | 144 | 14,8 | 1,9 | 5,3 |
 | bilder | 32 | 111 | 26,9 | 1 | 3,3 |
-| video | 24 | 109 | 6,8 | 0,7 | 6,1 |
+| video | 25 | 109 | 6,7 | 0,7 | 6,1 |
 
 ### Thema
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sport | 16 | 136,5 | 14,6 | 0,8 | 3,6 |
+| sport | 17 | 136 | 14,2 | 0,8 | 3,7 |
 | welt | 8 | 126 | 10,9 | 1,1 | 6,8 |
 | umwelt | 11 | 115 | 18 | 0,8 | 5 |
 | digital | 12 | 108,5 | 18,2 | 1,8 | 4,2 |
@@ -49,7 +49,7 @@ Gesamtreichweite: 6.417 Konten, Median pro Post: 110.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sachlich | 37 | 119 | 14,1 | 1,1 | 4,9 |
+| sachlich | 38 | 118,5 | 13,9 | 1,1 | 4,9 |
 | locker | 7 | 105 | 24,8 | 1,8 | 3,6 |
 | ueberraschend | 15 | 87 | 24,8 | 0 | 3,9 |
 
@@ -61,8 +61,8 @@ Gesamtreichweite: 6.417 Konten, Median pro Post: 110.
 | 11 Uhr | 2 | 131 | 7,6 | 0 | 8,7 |
 | 20 Uhr | 10 | 113,5 | 5 | 0,8 | 6 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
-| 6 Uhr | 8 | 106,5 | 5,3 | 0 | 6,3 |
 | 16 Uhr | 2 | 104,5 | 9,6 | 4,8 | 5,3 |
+| 6 Uhr | 9 | 102 | 5 | 0 | 6,4 |
 | 18 Uhr | 8 | 52,5 | 43 | 4,1 | 2,7 |
 
 ### Wochentag
@@ -73,7 +73,7 @@ Gesamtreichweite: 6.417 Konten, Median pro Post: 110.
 | Mo | 8 | 135,5 | 13,6 | 2,6 | 4,4 |
 | Fr | 8 | 113,5 | 16,2 | 0 | 3,8 |
 | Do | 10 | 111,5 | 21 | 0 | 4,6 |
-| Sa | 6 | 109,5 | 25,3 | 4,2 | 2,4 |
+| Sa | 7 | 109 | 22,3 | 3,7 | 2,6 |
 | Di | 9 | 107 | 10,2 | 0 | 5,8 |
 | Mi | 10 | 92,5 | 25,2 | 0 | 4 |
 
@@ -81,21 +81,21 @@ Gesamtreichweite: 6.417 Konten, Median pro Post: 110.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| lang (>45 Zeichen) | 47 | 111 | 14,4 | 1 | 4,5 |
+| lang (>45 Zeichen) | 48 | 110,5 | 14,2 | 1 | 4,5 |
 | kurz (≤45 Zeichen) | 12 | 107,5 | 28,4 | 0,8 | 2,9 |
 
 ### Zahl in der Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| ohne Zahl | 31 | 112 | 16,2 | 1,1 | 3,6 |
+| ohne Zahl | 32 | 111,5 | 15,9 | 1,1 | 3,6 |
 | mit Zahl | 28 | 107 | 18,4 | 0,7 | 4,9 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 56 | 111,5 | 16,5 | 0,9 | 4,4 |
+| Aussage | 57 | 111 | 16,3 | 0,9 | 4,4 |
 | Frage | 3 | 34 | 60 | 0 | 3,4 |
 
 ### Videolänge
@@ -104,14 +104,14 @@ Gesamtreichweite: 6.417 Konten, Median pro Post: 110.
 |---|---|---|---|---|---|
 | bis 15 s | 1 | 393 | 12,7 | 2,5 | 5,1 |
 | 16–25 s | 3 | 144 | 15,2 | 0 | 5,4 |
-| über 25 s | 23 | 107 | 6 | 0,8 | 6,1 |
+| über 25 s | 24 | 107 | 5,9 | 0,8 | 6,2 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
-| echtes Video | 12 | 109 | 5,2 | 0,9 | 6,4 |
+| echtes Video | 13 | 107 | 4,9 | 0,8 | 6,4 |
 
 ### Getestete Regel (Feld „test“ im Post)
 
@@ -121,7 +121,7 @@ Gesamtreichweite: 6.417 Konten, Median pro Post: 110.
 | schleife-ohne | 3 | 118 | 0 | 0 | 7,5 |
 | aussage-titel | 3 | 107 | 8,7 | 0 | 5,8 |
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
-| schleife | 4 | 75,5 | 17,4 | 0 | 6,4 |
+| schleife | 5 | 64 | 14,2 | 0 | 6,4 |
 
 ## Alle Posts
 
@@ -186,6 +186,7 @@ Gesamtreichweite: 6.417 Konten, Median pro Post: 110.
 | 2026-12-03 | 4 von 10 Deutschen nutzen schon KI – bei Jüng | video | 7 | 8 | 0 | 0 | 0 | – | 4,4 s | 11 % |
 | 2026-12-04 | EU: Meta schützt dich nicht genug vor Betrugs | video | 8 | 7 | 0 | 0 | 0 | – | 4,5 s | 10 % |
 | 2026-12-04 | Stärkster El Niño seit Messbeginn – 2027 könn | video | 205 | 235 | 0 | 0 | 0 | – | 11,3 s | 27 % |
+| 2026-12-05 | Handballerinnen schlagen Angstgegner Schweden | video | 64 | 70 | 0 | 0 | 0 | – | 6,7 s | 15 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.
@@ -226,3 +227,4 @@ Gesamtreichweite: 6.417 Konten, Median pro Post: 110.
 - 2026-12-04 (morgens): Auffälliger Einbruch: Der Spritpreisdeckel-Post (Geld, `schleife`) kam nach rund 22 Stunden nur auf 15 Konten und 4,2 s Zuschaudauer, der KI-Post von gestern Abend nach rund 9 Stunden auf 1 Konto – die übrigen 3D-Videos lagen bei 107–128. Ob das am Geld-Thema liegt (Geld-Median bisher ohnehin am schwächsten) oder Instagram die Verteilung gerade drosselt, lässt sich mit zwei Posts nicht sagen. Heute ein Digital-Thema, das jeden Instagram-Nutzer direkt betrifft: Die EU-Kommission wirft Meta vor, nicht genug gegen Betrugswerbung auf Instagram und Facebook zu tun (Pressemitteilung der Kommission, tagesschau, ZDFheute, heise), ~45 s, mit `schleife`, 7:02 Uhr. Hypothese: Ein Thema über die Plattform selbst, auf der die Zuschauer gerade sind, holt wieder über 100 Konten; bleibt auch dieser Post unter 30, liegt es eher an der Verteilung als am Thema (Stichprobe 1).
 - 2026-12-05 (morgens): Sport bleibt mit Median 136,5 Konten (16 Posts) der stärkste Schwerpunkt, der Morgen (7 Uhr, Median 137) das stärkste Fenster; Geld und Alltag liegen klar dahinter (31 bzw. 34). Der Zuschau-Anteil hängt weiter deutlich mit der Reichweite zusammen (Rangkorrelation 0,5), und `schleife` liegt bisher vorn (119 gegen 62 Konten, aber erst 3 bzw. 2 Posts). Heute: Handball-EM der Frauen (29:23 gegen Angstgegner Schweden) mit Schleife, erstmals mit Tempo 1,2. Hypothese für morgen: Ein Sport-Erfolg mit Wendung („jahrelang zu stark – bis gestern“) kommt im Morgenfenster über den Sport-Median (>136 Konten nach 24 h), Stichprobe 1.
 - 2026-12-05 (mittags): El-Niño (Welt, abends, `schleife-ohne`) kam nach rund 16 Stunden auf 182 Konten und fast 12 s Zuschaudauer – deutlich über allen anderen 3D-Videos (6–7 s); ein Wissens-Thema mit Weltbezug hält die Zuschauer offenbar viel länger als das Format allein. Damit holt `schleife-ohne` auf, der Schleifen-Vorsprung beruht bisher auf sehr wenigen Posts. Heute mittags Umwelt/Energie (Stromautobahn Ultranet, 45 s, ohne Schleife). Hypothese für morgen: Ein Technik-Thema mit verblüffendem Detail („ohne eigene Masten“) erreicht ähnlich viel Zuschaudauer wie El Niño (über 10 s); Stichprobe 1.
+- 2026-12-06 (morgens): Die letzten 3D-Videos bleiben unter dem alten Niveau: Handball (Sport, `schleife`) nach ~24 h nur 64 Konten bei 6,7 s Zuschaudauer, obwohl Sport im Median 136 erreicht. Die Schleife liegt nach 5 Posts bei Median 64 Konten, ohne Schleife bei 118 (3 Posts). Darum ist sie verworfen; neu im Test ist ein Frage-Einstieg als erster gesprochener Satz. Heute: Hannovers Torwart Leo Weinkauf trifft in der Nachspielzeit zum 3:3 gegen Spitzenreiter Hertha (44 s, A-oder-B-Frage am Ende), 6:47 Uhr veröffentlicht. Hypothese: Eine kuriose Szene mit Frage-Einstieg („Wann schießt ein Torwart schon mal selbst ein Tor?“) hält über 8 s und kommt über den Sport-Median (136 Konten); Stichprobe 1.
