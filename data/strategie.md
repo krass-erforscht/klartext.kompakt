@@ -41,17 +41,19 @@ Aus der YouTube-Auswertung von krass.erforscht (240 meistgesehene deutsche Wisse
 4. **Zum Teilen bringen** – bestätigt (2026-12-01, knapp): Posts mit konkretem Teil-Anlass erreichen im Median 121 Konten (8 Posts),
    die Vergleichsposts ohne (`kurz-video`, `aussage-titel`) 85,5 bzw. 107 (7 Posts); Teilen+Speichern 2 je 1000 Erreichte gegen 0.
    Immer anwenden: Caption (oder letzte Einstellung) mit konkretem Anlass („Schick das jemandem, der … / Speichern für …“).
-5. **Kürzeres Video (25–30 s statt 35–45 s)** – verworfen (2026-12-01): die 4 Posts mit `kurz-video` erreichten im Median nur 85,5 Konten
-   und wurden nicht länger geschaut (Ø 3,4 s gegen 6 s bei den längeren `teilen-anreiz`-Posts). Videolänge wieder frei innerhalb 30–45 s.
-6. **Schleife: letzter Satz = erster Satz** – im Test (seit 2026-12-01): Der Zuschau-Anteil hängt deutlich mit der Reichweite zusammen
-   (Rangkorrelation 0,6). Endet das Video mit dem Einstiegssatz, laufen Zuschauer eher in eine zweite Runde. Test-Kurzname: `schleife`
-   (abwechselnd mit einer A-oder-B-Frage als letztem Satz).
+5. **Verworfen:** *Kürzeres Video (25–30 s)* (2026-12-01: 4 Posts, Median 85,5 Konten, Ø 3,4 s geschaut; Länge frei innerhalb 30–45 s) und
+   *Schleife, letzter Satz = erster Satz* (2026-12-06: mit 75,5 Konten in 4 Posts, ohne 118 in 3 Posts, ohne auch länger geschaut, 7,5 gegen 6,4 s;
+   letzter Satz wieder A-oder-B-Frage).
+6. **Frage-Einstieg im ersten gesprochenen Satz** – im Test (seit 2026-12-06): Neugier-Frage („Wann schießt ein Torwart schon mal selbst ein Tor?“)
+   statt Aussage/Zahl als erster Satz. Ziel: längere Zuschaudauer in den ersten Sekunden (Anbieter-Daten: ~22 % besser). Überschrift bleibt Aussage (Regel 3).
+   Test-Kurzname: `frage-einstieg` (abwechselnd mit Aussage-Einstieg, `frage-einstieg-ohne`).
 
 ## Uhrzeit Instagram
 - Seit 2026-11-16 vier Fenster: 7:15, 12:15, 18:15 und neu 20:45 Uhr (bei krass.erforscht inzwischen das beste Fenster).
 - Verglichen wird die Reichweite im Verhältnis zum Median des Formats. Stand 2026-11-16: morgens 1,2×, mittags 0,89×, abends 0,48×, spät noch ungetestet.
 
 ## Verlauf
+- 2026-12-06 (morgens): `schleife` **verworfen** (75,5 gegen 118 Konten, 4 gegen 3 Posts). Neu im Test: `frage-einstieg`. Sport (laut schwerpunkt.js beste Reichweite, Median 136,5): Hannovers Torwart Leo Weinkauf trifft in der Nachspielzeit zum 3:3 gegen Spitzenreiter Hertha (ZDFheute, n-tv, Sportschau, Spiegel), mit Frage-Einstieg, A-oder-B-Frage am Ende, Teil-Anlass in der Caption.
 - 2026-12-05 (mittags): Keine Regeländerung (`schleife` 4 Posts mit Zahlen, ohne erst 2; El-Niño-Post noch keine 24 h alt). Umwelt statt Welt (laut schwerpunkt.js dran, aber Welt-Kandidaten nur Krieg/Unglücke): Stromautobahn Ultranet in Betrieb (tagesschau, Deutsche Welle; 340 km ohne eigene Masten, 2,4 Mrd. €), **ohne** Schleife (`schleife-ohne`, letzter Satz A-oder-B-Frage), Teil-Anlass in der Caption, 45 s.
 - 2026-12-05 (morgens): Keine Regeländerung (`schleife` 3 Posts mit Zahlen, Median 119 Konten; ohne erst 2 Posts, Median 62 – Meta- und El-Niño-Post noch keine 24 h alt). Sport (laut schwerpunkt.js beste Reichweite, Median 136,5): Handball-EM der Frauen, 29:23-Auftaktsieg gegen Angstgegner Schweden (ZDFheute, n-tv, Deutschlandfunk, Sportschau), mit `schleife` (letzter Post hatte `schleife-ohne`), Teil-Anlass in der Caption, Ton sachlich.
 - 2026-12-04 (mittags, Vorbereitung für spät): Keine Regeländerung (`schleife` 4 Posts, ohne 2; KI-Post erst ~1 Tag alt, Meta-Post wenige Stunden). Welt (laut schwerpunkt.js zum Weiterlernen dran): stärkster El Niño seit Messbeginn (WMO-Update 3.12., tagesschau + MDR + n-tv), Ton sachlich, **ohne** Schleife (`schleife-ohne`, letzter Satz A-oder-B-Frage), Teil-Anlass in der Caption.
