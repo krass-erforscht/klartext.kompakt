@@ -7,10 +7,22 @@
   "test": "frage-einstieg",
   "format": "video",
   "sources": [
-    { "name": "ZDFheute", "url": "https://www.zdfheute.de/sport/fussball-bundesliga/2-bundesliga-hannover-96-hertha-bsc-weinkauf-100.html" },
-    { "name": "n-tv", "url": "https://www.n-tv.de/sport/fussball/96-Torhueter-verdirbt-Hertha-BSC-mit-Tor-den-100-Punkte-Ohrwurm-id31614514.html" },
-    { "name": "Sportschau", "url": "https://www.sportschau.de/fussball/bundesliga2/hannovers-keeper-weinkauf-sorgt-fuer-irres-finale-gegen-hertha,spielbericht-hannover-96-hertha-bsc-100.html" },
-    { "name": "Spiegel", "url": "https://www.spiegel.de/sport/fussball/2-bundesliga-hertha-bsc-verspielt-sieg-in-hannover-nach-spaetem-torwarttor-a-c78a64b4-87fb-4d51-90c8-eaed37745a74" }
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/sport/fussball-bundesliga/2-bundesliga-hannover-96-hertha-bsc-weinkauf-100.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/sport/fussball/96-Torhueter-verdirbt-Hertha-BSC-mit-Tor-den-100-Punkte-Ohrwurm-id31614514.html"
+    },
+    {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/fussball/bundesliga2/hannovers-keeper-weinkauf-sorgt-fuer-irres-finale-gegen-hertha,spielbericht-hannover-96-hertha-bsc-100.html"
+    },
+    {
+      "name": "Spiegel",
+      "url": "https://www.spiegel.de/sport/fussball/2-bundesliga-hertha-bsc-verspielt-sieg-in-hannover-nach-spaetem-torwarttor-a-c78a64b4-87fb-4d51-90c8-eaed37745a74"
+    }
   ],
   "image": {
     "file": "images/2026-12-06-torwarttor.jpg",
@@ -24,41 +36,119 @@
     "headline": "Torwart trifft in letzter Sekunde: Hannover holt 3:3 gegen Hertha 🧤",
     "voice": [
       "Wann schießt ein Torwart schon mal selbst ein Tor? Gestern Abend in Hannover.",
-      "Hannover sechsundneunzig liegt gegen Zweitliga-Spitzenreiter Hertha lange zurück, zuletzt eins zu drei.",
+      "Hannover liegt gegen Spitzenreiter Hertha lange zurück, zuletzt eins zu drei.",
       "Vier Minuten vor Schluss verkürzt Hannover auf zwei zu drei.",
-      "In der Nachspielzeit gibt es Freistoß, und Torwart Leo Weinkauf läuft mit nach vorne.",
+      "In der Nachspielzeit gibt es Freistoß, Torwart Leo Weinkauf läuft mit nach vorne.",
       "Herthas Torwart kann den Ball nur abklatschen, Weinkauf schießt ihn ins Tor.",
       "Drei zu drei, mit der letzten Aktion des Spiels.",
-      "Es ist sein erstes Tor, vor über fünfundvierzigtausend Zuschauern.",
-      "Hertha bleibt trotzdem klar Tabellenerster, mit zwölf Siegen und zwei Unentschieden.",
+      "Es ist sein erstes Tor, vor der eigenen Kurve.",
+      "Hertha bleibt trotzdem Erster, mit zwölf Siegen und zwei Unentschieden.",
       "Nur die erträumten hundert Punkte sind jetzt nicht mehr möglich.",
       "Was war stärker: das Torwart-Tor oder die Aufholjagd?"
     ],
     "voiceText": [
       "Wann schießt ein Torwart schon mal selbst ein Tor? Gestern Abend in Hannover.",
-      "Hannover 96 liegt gegen Zweitliga-Spitzenreiter Hertha lange zurück, zuletzt 1:3.",
+      "Hannover liegt gegen Spitzenreiter Hertha lange zurück, zuletzt 1:3.",
       "4 Minuten vor Schluss verkürzt Hannover auf 2:3.",
-      "In der Nachspielzeit gibt es Freistoß, und Torwart Leo Weinkauf läuft mit nach vorne.",
+      "In der Nachspielzeit gibt es Freistoß, Torwart Leo Weinkauf läuft mit nach vorne.",
       "Herthas Torwart kann den Ball nur abklatschen, Weinkauf schießt ihn ins Tor.",
       "3:3, mit der letzten Aktion des Spiels.",
-      "Es ist sein erstes Tor, vor über 45.000 Zuschauern.",
-      "Hertha bleibt trotzdem klar Tabellenerster, mit 12 Siegen und 2 Unentschieden.",
+      "Es ist sein erstes Tor, vor der eigenen Kurve.",
+      "Hertha bleibt trotzdem Erster, mit 12 Siegen und 2 Unentschieden.",
       "Nur die erträumten 100 Punkte sind jetzt nicht mehr möglich.",
       "Was war stärker: das Torwart-Tor oder die Aufholjagd?"
     ],
     "voiceSpeed": 1.2,
     "szene": [
-      { "typ": "foto", "bild": "images/2026-12-06-torwarttor.jpg", "symbolbild": true, "credit": "funky1opti / flickr, CC BY 2.0", "big": "90.+5", "sub": "Hannovers Torwart trifft gegen Hertha" },
-      { "typ": "zahl", "wert": "1:3", "einheit": "Hannover 96 – Hertha BSC", "big": "1:3", "sub": "Spielstand nach 75 Minuten" },
-      { "typ": "zahl", "wert": "2:3", "einheit": "86. Minute", "big": "2:3", "sub": "Anschlusstor durch Stefan Thordarson" },
-      { "typ": "foto", "bild": "images/2026-12-06-torwarttor-2.jpg", "symbolbild": true, "credit": "Jonas aus Großwechsungen, CC BY-SA 3.0", "big": "Freistoß", "sub": "Keeper Leo Weinkauf geht mit nach vorne" },
-      { "typ": "zahl", "wert": "90.+5", "einheit": "Nachspielzeit", "big": "TOR", "sub": "Weinkauf staubt nach dem Abpraller ab" },
-      { "typ": "zahl", "wert": "3:3", "einheit": "Endstand", "big": "3:3", "sub": "letzte Aktion des Spiels" },
-      { "typ": "zahl", "wert": "45.200", "einheit": "Zuschauer", "big": "1. Tor", "sub": "Weinkaufs erstes Tor – vor der eigenen Kurve" },
-      { "typ": "menge", "von": 14, "markiert": 12, "big": "12 von 14", "sub": "Spiele gewonnen – Hertha bleibt Erster" },
-      { "typ": "balken", "werte": [ { "name": "Traum der Fans", "wert": 100, "text": "100" }, { "name": "noch möglich", "wert": 98, "text": "98" } ], "hervor": 1, "big": "max. 98", "sub": "Punkte sind für Hertha noch drin" },
-      { "typ": "foto", "bild": "images/2026-12-06-torwarttor-3.jpg", "symbolbild": true, "credit": "funky1opti / flickr, CC BY 2.0", "big": "A oder B?", "sub": "Torwart-Tor oder Aufholjagd?" }
-    ]
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-06-torwarttor.jpg",
+        "symbolbild": true,
+        "credit": "funky1opti / flickr, CC BY 2.0",
+        "big": "90.+5",
+        "sub": "Hannovers Torwart trifft gegen Hertha"
+      },
+      {
+        "typ": "zahl",
+        "wert": "1:3",
+        "einheit": "Hannover 96 – Hertha BSC",
+        "big": "1:3",
+        "sub": "Spielstand nach 75 Minuten"
+      },
+      {
+        "typ": "zahl",
+        "wert": "2:3",
+        "einheit": "86. Minute",
+        "big": "2:3",
+        "sub": "Anschlusstor durch Stefan Thordarson"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-06-torwarttor-2.jpg",
+        "symbolbild": true,
+        "credit": "Jonas aus Großwechsungen, CC BY-SA 3.0",
+        "big": "Freistoß",
+        "sub": "Keeper Leo Weinkauf geht mit nach vorne"
+      },
+      {
+        "typ": "zahl",
+        "wert": "90.+5",
+        "einheit": "Nachspielzeit",
+        "big": "TOR",
+        "sub": "Weinkauf staubt nach dem Abpraller ab"
+      },
+      {
+        "typ": "zahl",
+        "wert": "3:3",
+        "einheit": "Endstand",
+        "big": "3:3",
+        "sub": "letzte Aktion des Spiels"
+      },
+      {
+        "typ": "zahl",
+        "wert": "1.",
+        "einheit": "erstes Tor",
+        "big": "1. Tor",
+        "sub": "Weinkaufs erstes Tor – vor der eigenen Kurve"
+      },
+      {
+        "typ": "menge",
+        "von": 14,
+        "markiert": 12,
+        "big": "12 von 14",
+        "sub": "Spiele gewonnen – Hertha bleibt Erster"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "Traum der Fans",
+            "wert": 100,
+            "text": "100"
+          },
+          {
+            "name": "noch möglich",
+            "wert": 98,
+            "text": "98"
+          }
+        ],
+        "hervor": 1,
+        "big": "max. 98",
+        "sub": "Punkte sind für Hertha noch drin"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-06-torwarttor-3.jpg",
+        "symbolbild": true,
+        "credit": "funky1opti / flickr, CC BY 2.0",
+        "big": "A oder B?",
+        "sub": "Torwart-Tor oder Aufholjagd?"
+      }
+    ],
+    "credit": "eigene 3D-Visualisierung; Foto: funky1opti / flickr, CC BY 2.0; Foto: Jonas aus Großwechsungen, CC BY-SA 3.0; Foto: funky1opti / flickr, CC BY 2.0",
+    "license": "eigene Erstellung",
+    "duration": 44.3,
+    "file": "out/2026-12-06-torwarttor/video-reel.mp4"
   },
   "caption": "Torwart-Tor in Hannover: Keeper Leo Weinkauf rettet 96 in der letzten Sekunde ein 3:3 gegen Zweitliga-Spitzenreiter Hertha BSC. 🧤\n\nHertha führte 2:0 und 3:1, dann kam Hannover zurück. In der 5. Minute der Nachspielzeit staubte Weinkauf nach einem Freistoß ab – sein erstes Tor. Hertha bleibt mit 12 Siegen und 2 Unentschieden klar Erster, 100 Punkte sind aber nicht mehr möglich (höchstens 98).\n\nSchick das jemandem, der Hannover- oder Hertha-Fan ist. 😉\nWas war stärker: Torwart-Tor oder Aufholjagd? 👇\n\nQuellen: ZDFheute, n-tv, Sportschau, Spiegel (5.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos Stadion Hannover (Archiv): funky1opti, CC BY 2.0, via Flickr; Hannover-Fans: Jonas aus Großwechsungen, CC BY-SA 3.0, via Wikimedia Commons.\n\n#nachrichten #hannover96 #herthabsc #2bundesliga #fussball"
 }
