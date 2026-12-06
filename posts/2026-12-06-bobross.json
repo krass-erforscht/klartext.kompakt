@@ -140,7 +140,7 @@
       {
         "typ": "erde",
         "lat": 38.9,
-        "lon": -77.0,
+        "lon": -77,
         "ort": "USA",
         "big": "Spende",
         "sub": "Erlös für öffentliche US-Fernsehsender"
@@ -152,7 +152,11 @@
         "big": "Und du?",
         "sub": ""
       }
-    ]
+    ],
+    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain)",
+    "license": "eigene Erstellung",
+    "duration": 47.1,
+    "file": "out/2026-12-06-bobross/video-reel.mp4"
   },
   "caption": "Bob Ross: Ein Bild des TV-Malers ist in München für 413.000 Euro versteigert worden – geschätzt war es auf 40.000 bis 60.000 Euro. 🎨\n\nRoss malte „Mountain Splendor“ 1986 vor laufender Kamera in seiner Sendung „Joy of Painting“. Es war das erste Bild von ihm, das in Deutschland versteigert wurde. Der Erlös geht an öffentliche Fernsehsender in den USA.\n\nKitsch oder Kunst – was meinst du? 👇\n\nQuellen: tagesschau, Deutschlandfunk (6.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt, Erdbild: NASA Blue Marble (gemeinfrei).\n\n#nachrichten #bobross #kunst #auktion #joyofpainting"
 }

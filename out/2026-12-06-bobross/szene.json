@@ -1,0 +1,381 @@
+{
+ "duration": 47.05434782608696,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "zahl",
+   "wert": "413.000",
+   "einheit": "Euro",
+   "big": "413.000 €",
+   "sub": "für ein Bild von Bob Ross",
+   "start": 0,
+   "end": 5.17608695652174
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "1986",
+     "text": "Bild gemalt"
+    },
+    {
+     "jahr": "1995",
+     "text": "Ross stirbt"
+    },
+    {
+     "jahr": "2026",
+     "text": "Auktion"
+    }
+   ],
+   "aktiv": 1,
+   "big": "Bob Ross",
+   "sub": "US-Fernsehmaler, gestorben 1995",
+   "start": 5.17608695652174,
+   "end": 9.306521739130437
+  },
+  {
+   "typ": "zahl",
+   "wert": "TV",
+   "einheit": "Malkurs für Millionen",
+   "big": "Joy of Painting",
+   "sub": "sein Malkurs im US-Fernsehen",
+   "start": 9.306521739130437,
+   "end": 15.40217391304348
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "1986",
+     "text": "Bild gemalt"
+    },
+    {
+     "jahr": "1995",
+     "text": "Ross stirbt"
+    },
+    {
+     "jahr": "2026",
+     "text": "Auktion"
+    }
+   ],
+   "aktiv": 0,
+   "big": "1986",
+   "sub": "„Mountain Splendor“, Staffel 7, Folge 8",
+   "start": 15.40217391304348,
+   "end": 19.897826086956524
+  },
+  {
+   "typ": "zahl",
+   "wert": "60.000",
+   "einheit": "Euro, höchster Schätzwert",
+   "big": "40–60.000 €",
+   "sub": "Schätzpreis des Auktionshauses",
+   "start": 19.897826086956524,
+   "end": 23.22826086956522
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Schätzung",
+     "wert": 60000,
+     "text": "60.000 €"
+    },
+    {
+     "name": "Ergebnis",
+     "wert": 413000,
+     "text": "413.000 €"
+    }
+   ],
+   "hervor": 1,
+   "big": "fast 7×",
+   "sub": "so viel wie geschätzt",
+   "start": 23.22826086956522,
+   "end": 29.20217391304348
+  },
+  {
+   "typ": "erde",
+   "lat": 48.14,
+   "lon": 11.58,
+   "ort": "München",
+   "big": "Premiere",
+   "sub": "erstes Ross-Bild, das in Deutschland versteigert wurde",
+   "start": 29.20217391304348,
+   "end": 33.732608695652175
+  },
+  {
+   "typ": "zahl",
+   "wert": "1 Mio.",
+   "einheit": "Dollar, vor rund einem Jahr",
+   "big": "> 1 Mio. $",
+   "sub": "sein bisher teuerstes Bild",
+   "start": 33.732608695652175,
+   "end": 39.880434782608695
+  },
+  {
+   "typ": "erde",
+   "lat": 38.9,
+   "lon": -77,
+   "ort": "USA",
+   "big": "Spende",
+   "sub": "Erlös für öffentliche US-Fernsehsender",
+   "start": 39.880434782608695,
+   "end": 43.54130434782609
+  },
+  {
+   "typ": "zahl",
+   "wert": "?",
+   "einheit": "Kitsch oder Kunst?",
+   "big": "Und du?",
+   "sub": "",
+   "start": 43.54130434782609,
+   "end": 47.05434782608696
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 5.17608695652174,
+   "big": "413.000 €",
+   "sub": "für ein Bild von Bob Ross"
+  },
+  {
+   "start": 5.37608695652174,
+   "end": 9.306521739130437,
+   "big": "Bob Ross",
+   "sub": "US-Fernsehmaler, gestorben 1995"
+  },
+  {
+   "start": 9.506521739130436,
+   "end": 15.40217391304348,
+   "big": "Joy of Painting",
+   "sub": "sein Malkurs im US-Fernsehen"
+  },
+  {
+   "start": 15.60217391304348,
+   "end": 19.897826086956524,
+   "big": "1986",
+   "sub": "„Mountain Splendor“, Staffel 7, Folge 8"
+  },
+  {
+   "start": 20.097826086956523,
+   "end": 23.22826086956522,
+   "big": "40–60.000 €",
+   "sub": "Schätzpreis des Auktionshauses"
+  },
+  {
+   "start": 23.428260869565218,
+   "end": 29.20217391304348,
+   "big": "fast 7×",
+   "sub": "so viel wie geschätzt"
+  },
+  {
+   "start": 29.40217391304348,
+   "end": 33.732608695652175,
+   "big": "Premiere",
+   "sub": "erstes Ross-Bild, das in Deutschland versteigert wurde"
+  },
+  {
+   "start": 33.93260869565218,
+   "end": 39.880434782608695,
+   "big": "> 1 Mio. $",
+   "sub": "sein bisher teuerstes Bild"
+  },
+  {
+   "start": 40.0804347826087,
+   "end": 43.54130434782609,
+   "big": "Spende",
+   "sub": "Erlös für öffentliche US-Fernsehsender"
+  },
+  {
+   "start": 43.741304347826095,
+   "end": 47.05434782608696,
+   "big": "Und du?",
+   "sub": ""
+  }
+ ],
+ "captions": [
+  {
+   "text": "Über 400.000 Euro für",
+   "start": 0.15,
+   "end": 1.6653796236210252
+  },
+  {
+   "text": "ein Bild,",
+   "start": 1.6653796236210252,
+   "end": 2.314828033744322
+  },
+  {
+   "text": "das vor laufender Kamera",
+   "start": 2.314828033744322,
+   "end": 4.04669046073978
+  },
+  {
+   "text": "gemalt wurde.",
+   "start": 4.04669046073978,
+   "end": 4.984782608695652
+  },
+  {
+   "text": "Es stammt von Bob",
+   "start": 5.37608695652174,
+   "end": 6.4181397006414835
+  },
+  {
+   "text": "Ross,",
+   "start": 6.4181397006414835,
+   "end": 6.724625801853173
+  },
+  {
+   "text": "dem Fernsehmaler mit der",
+   "start": 6.724625801853173,
+   "end": 8.195759087669282
+  },
+  {
+   "text": "sanften Stimme.",
+   "start": 8.195759087669282,
+   "end": 9.11521739130435
+  },
+  {
+   "text": "In seinem Malkurs im",
+   "start": 9.506521739130436,
+   "end": 10.788397655105033
+  },
+  {
+   "text": "Fernsehen zeigte er Millionen",
+   "start": 10.788397655105033,
+   "end": 12.6471177332682
+  },
+  {
+   "text": "Menschen,",
+   "start": 12.6471177332682,
+   "end": 13.223961895456767
+  },
+  {
+   "text": "wie man Landschaften in",
+   "start": 13.223961895456767,
+   "end": 14.698119198827554
+  },
+  {
+   "text": "Öl malt.",
+   "start": 14.698119198827554,
+   "end": 15.210869565217392
+  },
+  {
+   "text": "Dieses Bild malte er",
+   "start": 15.60217391304348,
+   "end": 17.042295957284516
+  },
+  {
+   "text": "in seiner Sendung vor",
+   "start": 17.042295957284516,
+   "end": 18.554424103737603
+  },
+  {
+   "text": "genau 40 Jahren.",
+   "start": 18.554424103737603,
+   "end": 19.70652173913043
+  },
+  {
+   "text": "Geschätzt wurde es auf",
+   "start": 20.097826086956523,
+   "end": 21.567391304347826
+  },
+  {
+   "text": "höchstens 60.000 Euro.",
+   "start": 21.567391304347826,
+   "end": 23.03695652173913
+  },
+  {
+   "text": "Am Ende brachte es",
+   "start": 23.428260869565218,
+   "end": 25.0755880256593
+  },
+  {
+   "text": "in München 413.000 Euro,",
+   "start": 25.0755880256593,
+   "end": 27.272024233784744
+  },
+  {
+   "text": "fast 7-mal so viel.",
+   "start": 27.272024233784744,
+   "end": 29.010869565217387
+  },
+  {
+   "text": "Es war das erste",
+   "start": 29.40217391304348,
+   "end": 30.34826086956522
+  },
+  {
+   "text": "Bild von Bob Ross,",
+   "start": 30.34826086956522,
+   "end": 31.412608695652175
+  },
+  {
+   "text": "das in Deutschland versteigert",
+   "start": 31.412608695652175,
+   "end": 33.186521739130434
+  },
+  {
+   "text": "wurde.",
+   "start": 33.186521739130434,
+   "end": 33.541304347826085
+  },
+  {
+   "text": "Sein bisher teuerstes Bild",
+   "start": 33.93260869565218,
+   "end": 35.714389233954456
+  },
+  {
+   "text": "brachte vor rund einem",
+   "start": 35.714389233954456,
+   "end": 37.222049689441
+  },
+  {
+   "text": "Jahr sogar mehr als",
+   "start": 37.222049689441,
+   "end": 38.52412008281574
+  },
+  {
+   "text": "1 Million Dollar.",
+   "start": 38.52412008281574,
+   "end": 39.68913043478261
+  },
+  {
+   "text": "Das Geld geht an",
+   "start": 40.0804347826087,
+   "end": 41.08645484949833
+  },
+  {
+   "text": "öffentliche Fernsehsender in den",
+   "start": 41.08645484949833,
+   "end": 43.0984949832776
+  },
+  {
+   "text": "USA.",
+   "start": 43.0984949832776,
+   "end": 43.35
+  },
+  {
+   "text": "Und du:",
+   "start": 43.741304347826095,
+   "end": 44.19347826086957
+  },
+  {
+   "text": "Sind seine Bilder Kitsch",
+   "start": 44.19347826086957,
+   "end": 45.743788819875775
+  },
+  {
+   "text": "oder Kunst?",
+   "start": 45.743788819875775,
+   "end": 46.45434782608695
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: tagesschau, Deutschlandfunk"
+}
