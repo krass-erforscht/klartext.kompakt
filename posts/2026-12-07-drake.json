@@ -7,10 +7,22 @@
   "test": "frage-einstieg-ohne",
   "format": "video",
   "sources": [
-    { "name": "t3n", "url": "https://t3n.de/news/konzert-drake-fortnite-1777205/" },
-    { "name": "Spiegel", "url": "https://www.spiegel.de/kultur/musik/drake-bricht-mit-virtuellem-konzert-rekorde-a-a7457bd4-e435-4ca3-850c-5e370eda2ac6" },
-    { "name": "Billboard", "url": "https://www.billboard.com/music/music-news/drake-fortnite-concert-digital-attendance-record-1236396368/" },
-    { "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/music/music-news/drake-fortnite-concert-global-record-digital-concert-1236770171/" }
+    {
+      "name": "t3n",
+      "url": "https://t3n.de/news/konzert-drake-fortnite-1777205/"
+    },
+    {
+      "name": "Spiegel",
+      "url": "https://www.spiegel.de/kultur/musik/drake-bricht-mit-virtuellem-konzert-rekorde-a-a7457bd4-e435-4ca3-850c-5e370eda2ac6"
+    },
+    {
+      "name": "Billboard",
+      "url": "https://www.billboard.com/music/music-news/drake-fortnite-concert-digital-attendance-record-1236396368/"
+    },
+    {
+      "name": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/music/music-news/drake-fortnite-concert-global-record-digital-concert-1236770171/"
+    }
   ],
   "image": {
     "file": "images/2026-12-07-drake.jpg",
@@ -23,42 +35,118 @@
   "video": {
     "headline": "19 Millionen bei einem Konzert: Drake bricht Rekord in Fortnite 🎮",
     "voice": [
-      "Mehr als neunzehn Millionen Spieler bei einem Konzert, und keiner stand vor einer echten Bühne.",
+      "Über neunzehn Millionen Spieler bei einem einzigen Konzert, ganz ohne echte Bühne.",
       "Der Rapper Drake ist am Samstag im Videospiel Fortnite aufgetreten.",
-      "Laut dem Hersteller des Spiels waren mehr als neunzehn Millionen Spieler gleichzeitig dabei.",
-      "Damit ist es das größte digitale Konzert, das es bisher gab.",
-      "Den alten Rekord hielten Eminem und Snoop Dogg mit gut vierzehn Millionen, davor Travis Scott mit zwölf.",
-      "Zum Vergleich: Für so viele Menschen bräuchte man mehr als zweihundert volle Stadien in Dortmund.",
-      "Drakes Stimme wurde live aufgenommen, seine Bewegungen und seine Mimik steuerten die Spielfigur.",
-      "Was heißt das für dich? Weil das Spiel kostenlos ist, konnte jeder vom Sofa aus dabei sein.",
-      "Ein unabhängiger Zähldienst kam zur selben Zeit auf ähnlich viele Spieler.",
+      "Laut Hersteller waren über neunzehn Millionen Spieler gleichzeitig dabei.",
+      "Das ist das größte digitale Konzert bisher.",
+      "Der alte Rekord lag bei gut vierzehn Millionen.",
+      "Damit könnte man das Dortmunder Stadion über zweihundertmal füllen.",
+      "Drakes Stimme war live, seine Mimik steuerte die Spielfigur.",
+      "Was heißt das für dich? Das Spiel ist kostenlos, jeder konnte vom Sofa aus dabei sein.",
       "Und du: Konzert lieber im Stadion oder im Videospiel?"
     ],
     "voiceText": [
-      "Mehr als 19 Millionen Spieler bei einem Konzert, und keiner stand vor einer echten Bühne.",
+      "Über 19 Millionen Spieler bei einem einzigen Konzert, ganz ohne echte Bühne.",
       "Der Rapper Drake ist am Samstag im Videospiel Fortnite aufgetreten.",
-      "Laut dem Hersteller des Spiels waren mehr als 19 Millionen Spieler gleichzeitig dabei.",
-      "Damit ist es das größte digitale Konzert, das es bisher gab.",
-      "Den alten Rekord hielten Eminem und Snoop Dogg mit gut 14 Millionen, davor Travis Scott mit 12.",
-      "Zum Vergleich: Für so viele Menschen bräuchte man mehr als 200 volle Stadien in Dortmund.",
-      "Drakes Stimme wurde live aufgenommen, seine Bewegungen und seine Mimik steuerten die Spielfigur.",
-      "Was heißt das für dich? Weil das Spiel kostenlos ist, konnte jeder vom Sofa aus dabei sein.",
-      "Ein unabhängiger Zähldienst kam zur selben Zeit auf ähnlich viele Spieler.",
+      "Laut Hersteller waren über 19 Millionen Spieler gleichzeitig dabei.",
+      "Das ist das größte digitale Konzert bisher.",
+      "Der alte Rekord lag bei gut 14 Millionen.",
+      "Damit könnte man das Dortmunder Stadion über 200-mal füllen.",
+      "Drakes Stimme war live, seine Mimik steuerte die Spielfigur.",
+      "Was heißt das für dich? Das Spiel ist kostenlos, jeder konnte vom Sofa aus dabei sein.",
       "Und du: Konzert lieber im Stadion oder im Videospiel?"
     ],
     "voiceSpeed": 1.2,
     "szene": [
-      { "typ": "foto", "bild": "images/2026-12-07-drake.jpg", "symbolbild": true, "credit": "The Come Up Show, CC BY 2.0 (Archiv 2016)", "big": "19 Mio.", "sub": "beim Konzert von Drake – im Videospiel" },
-      { "typ": "datum", "tag": "5", "monat": "Dezember", "jahr": "2026", "big": "Samstag", "sub": "Drake tritt in Fortnite auf" },
-      { "typ": "zahl", "wert": "19", "einheit": "Millionen Spieler gleichzeitig", "big": "19 Mio.", "sub": "laut Hersteller Epic Games" },
-      { "typ": "foto", "bild": "images/2026-12-07-drake-2.jpg", "symbolbild": true, "credit": "Sergey Galyonkin, CC BY-SA 2.0", "big": "Rekord", "sub": "größtes digitales Konzert bisher" },
-      { "typ": "balken", "werte": [ { "name": "Drake 2026", "wert": 19, "text": "19 Mio." }, { "name": "Eminem & Snoop Dogg", "wert": 14.3, "text": "14,3 Mio." }, { "name": "Travis Scott", "wert": 12.3, "text": "12,3 Mio." } ], "hervor": 0, "big": "Neuer Rekord", "sub": "Spieler gleichzeitig bei Fortnite-Konzerten" },
-      { "typ": "zahl", "wert": "230", "einheit": "volle Stadien in Dortmund", "big": "> 230", "sub": "je 81.365 Plätze – so viele Menschen" },
-      { "typ": "foto", "bild": "images/2026-12-07-drake-3.jpg", "symbolbild": true, "credit": "Gage Skidmore, CC BY-SA 2.0", "big": "live", "sub": "Stimme, Bewegung und Mimik auf die Spielfigur" },
-      { "typ": "zahl", "wert": "0", "einheit": "Euro Eintritt", "big": "0 €", "sub": "Fortnite ist kostenlos spielbar" },
-      { "typ": "zahl", "wert": "19,4", "einheit": "Millionen online", "big": "19,4 Mio.", "sub": "laut Zähldienst Fortnite.gg" },
-      { "typ": "foto", "bild": "images/2026-12-07-drake-2.jpg", "symbolbild": true, "credit": "Sergey Galyonkin, CC BY-SA 2.0", "big": "A oder B?", "sub": "Stadion oder Videospiel?" }
-    ]
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-07-drake.jpg",
+        "symbolbild": true,
+        "credit": "The Come Up Show, CC BY 2.0 (Archiv 2016)",
+        "big": "19 Mio.",
+        "sub": "beim Konzert von Drake – im Videospiel"
+      },
+      {
+        "typ": "datum",
+        "tag": "5",
+        "monat": "Dezember",
+        "jahr": "2026",
+        "big": "Samstag",
+        "sub": "Drake tritt in Fortnite auf"
+      },
+      {
+        "typ": "zahl",
+        "wert": "19",
+        "einheit": "Millionen Spieler gleichzeitig",
+        "big": "19 Mio.",
+        "sub": "laut Hersteller Epic Games"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-07-drake-2.jpg",
+        "symbolbild": true,
+        "credit": "Sergey Galyonkin, CC BY-SA 2.0",
+        "big": "Rekord",
+        "sub": "größtes digitales Konzert bisher"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "Drake 2026",
+            "wert": 19,
+            "text": "19 Mio."
+          },
+          {
+            "name": "Eminem & Snoop Dogg",
+            "wert": 14.3,
+            "text": "14,3 Mio."
+          },
+          {
+            "name": "Travis Scott",
+            "wert": 12.3,
+            "text": "12,3 Mio."
+          }
+        ],
+        "hervor": 0,
+        "big": "Neuer Rekord",
+        "sub": "Spieler gleichzeitig bei Fortnite-Konzerten"
+      },
+      {
+        "typ": "zahl",
+        "wert": "230",
+        "einheit": "mal das Dortmunder Stadion",
+        "big": "> 230×",
+        "sub": "Stadion mit 81.365 Plätzen"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-07-drake-3.jpg",
+        "symbolbild": true,
+        "credit": "Gage Skidmore, CC BY-SA 2.0",
+        "big": "live",
+        "sub": "Stimme live, Mimik steuert die Spielfigur"
+      },
+      {
+        "typ": "zahl",
+        "wert": "0",
+        "einheit": "Euro Eintritt",
+        "big": "0 €",
+        "sub": "Fortnite ist kostenlos spielbar"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-07-drake-2.jpg",
+        "symbolbild": true,
+        "credit": "Sergey Galyonkin, CC BY-SA 2.0",
+        "big": "A oder B?",
+        "sub": "Stadion oder Videospiel?"
+      }
+    ],
+    "credit": "eigene 3D-Visualisierung; Foto: The Come Up Show, CC BY 2.0 (Archiv 2016); Foto: Sergey Galyonkin, CC BY-SA 2.0; Foto: Gage Skidmore, CC BY-SA 2.0; Foto: Sergey Galyonkin, CC BY-SA 2.0",
+    "license": "eigene Erstellung",
+    "duration": 52.7,
+    "file": "out/2026-12-07-drake/video-reel.mp4"
   },
   "caption": "Drake in Fortnite: Mehr als 19 Millionen Spieler waren laut Hersteller Epic Games gleichzeitig beim virtuellen Konzert des Rappers – Rekord für ein digitales Konzert. 🎮\n\nDen alten Rekord hielten Eminem und Snoop Dogg mit gut 14 Millionen, Travis Scott kam 2020 auf gut 12 Millionen. Drakes Stimme wurde live aufgenommen und auf seine Spielfigur übertragen. Der Zähldienst Fortnite.gg kam zur selben Zeit auf rund 19,4 Millionen Spieler online.\n\nSchick das jemandem, der beim Konzert dabei war – oder es verpasst hat. 😉\nKonzert lieber im Stadion oder im Videospiel? 👇\n\nQuellen: t3n, Spiegel, Billboard, The Hollywood Reporter (6.12.2026), Angaben von Epic Games\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos (Archiv): Drake 2016: The Come Up Show, CC BY 2.0, via Wikimedia Commons; Fortnite auf der E3 2018: Sergey Galyonkin, CC BY-SA 2.0, via Flickr; Fortnite-Stand: Gage Skidmore, CC BY-SA 2.0, via Flickr.\n\n#nachrichten #drake #fortnite #gaming #konzert"
 }
