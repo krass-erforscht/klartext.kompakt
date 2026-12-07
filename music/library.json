@@ -4686,8 +4686,8 @@
     "mood": "nuetzlich",
     "file": "music/files/incompetech-Kevin_MacLeod-Clear_Air.mp3",
     "seconds": 184,
-    "used": 0,
-    "lastUsed": null
+    "used": 1,
+    "lastUsed": "2026-12-07T05:44:08.962Z"
   },
   {
     "source": "incompetech",
@@ -4700,6 +4700,48 @@
     "mood": "nuetzlich",
     "file": "music/files/incompetech-Kevin_MacLeod-Barroom_Ballet.mp3",
     "seconds": 57,
+    "used": 0,
+    "lastUsed": null
+  },
+  {
+    "source": "incompetech",
+    "title": "Crossing the Divide",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crossing%20the%20Divide.mp3",
+    "mood": "nuetzlich",
+    "file": "music/files/incompetech-Kevin_MacLeod-Crossing_the_Divide.mp3",
+    "seconds": 193,
+    "used": 0,
+    "lastUsed": null
+  },
+  {
+    "source": "incompetech",
+    "title": "White Lotus",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/White%20Lotus.mp3",
+    "mood": "nuetzlich",
+    "file": "music/files/incompetech-Kevin_MacLeod-White_Lotus.mp3",
+    "seconds": 2072,
+    "used": 0,
+    "lastUsed": null
+  },
+  {
+    "source": "incompetech",
+    "title": "Local Forecast - Elevator",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast%20-%20Elevator.mp3",
+    "mood": "nuetzlich",
+    "file": "music/files/incompetech-Kevin_MacLeod-Local_Forecast_-_Elevator.mp3",
+    "seconds": 189,
     "used": 0,
     "lastUsed": null
   }
