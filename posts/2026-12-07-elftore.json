@@ -8,8 +8,14 @@
   "format": "video",
   "vorbereitet": true,
   "sources": [
-    { "name": "Sportschau", "url": "https://www.sportschau.de/fussball/la-liga-primera-division/betis-jubelt-nach-elf-tore-spektakel-bei-atletico,spielbericht-atletico-madrid-betis-sevilla-100.html" },
-    { "name": "n-tv", "url": "https://www.n-tv.de/sport/fussball/Sevilla-besiegt-Atletico-im-spanischen-Spiel-des-Jahrhunderts-id31616381.html" }
+    {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/fussball/la-liga-primera-division/betis-jubelt-nach-elf-tore-spektakel-bei-atletico,spielbericht-atletico-madrid-betis-sevilla-100.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/sport/fussball/Sevilla-besiegt-Atletico-im-spanischen-Spiel-des-Jahrhunderts-id31616381.html"
+    }
   ],
   "image": {
     "file": "images/2026-12-07-elftore.jpg",
@@ -23,41 +29,125 @@
     "headline": "11 Tore, Siegtor in Minute 99: Betis gewinnt 6:5 bei Atlético ⚽",
     "voice": [
       "Wann hast du zuletzt ein Fußballspiel mit elf Toren gesehen? Am Sonntag in Madrid.",
-      "Atlético Madrid führt gegen Betis Sevilla nach einer halben Stunde zwei zu null.",
+      "Atlético Madrid führt gegen Betis Sevilla schnell zwei zu null.",
       "Dann trifft Betis viermal hintereinander und führt plötzlich vier zu zwei.",
       "Atlético kommt zurück und gleicht zum vier zu vier aus.",
-      "Ein Elfmeter wird verschossen, muss aber wiederholt werden: fünf zu vier für Atlético.",
+      "Nach einem wiederholten Elfmeter führt Atlético fünf zu vier.",
       "Vier Minuten vor Schluss gleicht Betis wieder aus, fünf zu fünf.",
-      "Der Schiedsrichter zeigt neun Minuten Nachspielzeit an, Atlético stürmt nach vorne.",
+      "Neun Minuten Nachspielzeit, Atlético stürmt nach vorne.",
       "In der allerletzten Minute kontert Betis und gewinnt sechs zu fünf.",
       "Die spanische Sportzeitung Marca nennt es das Spiel des Jahrhunderts.",
-      "Was ist verrückter: elf Tore oder das Siegtor in der letzten Minute?"
+      "Was ist verrückter: elf Tore oder das Siegtor in letzter Minute?"
     ],
     "voiceText": [
       "Wann hast du zuletzt ein Fußballspiel mit 11 Toren gesehen? Am Sonntag in Madrid.",
-      "Atlético Madrid führt gegen Betis Sevilla nach einer halben Stunde 2:0.",
+      "Atlético Madrid führt gegen Betis Sevilla schnell 2:0.",
       "Dann trifft Betis 4-mal hintereinander und führt plötzlich 4:2.",
       "Atlético kommt zurück und gleicht zum 4:4 aus.",
-      "Ein Elfmeter wird verschossen, muss aber wiederholt werden: 5:4 für Atlético.",
+      "Nach einem wiederholten Elfmeter führt Atlético 5:4.",
       "4 Minuten vor Schluss gleicht Betis wieder aus, 5:5.",
-      "Der Schiedsrichter zeigt 9 Minuten Nachspielzeit an, Atlético stürmt nach vorne.",
+      "9 Minuten Nachspielzeit, Atlético stürmt nach vorne.",
       "In der allerletzten Minute kontert Betis und gewinnt 6:5.",
       "Die spanische Sportzeitung Marca nennt es das Spiel des Jahrhunderts.",
-      "Was ist verrückter: 11 Tore oder das Siegtor in der letzten Minute?"
+      "Was ist verrückter: 11 Tore oder das Siegtor in letzter Minute?"
     ],
     "voiceSpeed": 1.2,
     "szene": [
-      { "typ": "foto", "bild": "images/2026-12-07-elftore.jpg", "symbolbild": true, "credit": "AnatolyPm, CC BY-SA 4.0", "big": "11 Tore", "sub": "Atlético Madrid – Betis Sevilla" },
-      { "typ": "zahl", "wert": "2:0", "einheit": "31. Minute", "big": "2:0", "sub": "Atlético führt" },
-      { "typ": "zeitstrahl", "punkte": [ { "jahr": "39.", "text": "2:1" }, { "jahr": "46.", "text": "2:2" }, { "jahr": "51.", "text": "2:3" }, { "jahr": "55.", "text": "2:4" } ], "aktiv": 3, "big": "4 Tore", "sub": "Betis trifft viermal in Folge" },
-      { "typ": "zahl", "wert": "4:4", "einheit": "67. Minute", "big": "4:4", "sub": "Atlético gleicht aus" },
-      { "typ": "zahl", "wert": "5:4", "einheit": "Elfmeter im 2. Versuch", "big": "5:4", "sub": "Atlético führt wieder" },
-      { "typ": "zahl", "wert": "5:5", "einheit": "86. Minute", "big": "5:5", "sub": "Betis gleicht aus" },
-      { "typ": "foto", "bild": "images/2026-12-07-elftore-2.jpg", "symbolbild": true, "credit": "boklm / flickr, CC0", "big": "+9 Min.", "sub": "Nachspielzeit im Estadio Metropolitano" },
-      { "typ": "zahl", "wert": "5:6", "einheit": "90.+9 – Siegtor", "big": "5:6", "sub": "Betis gewinnt mit dem letzten Konter" },
-      { "typ": "menge", "von": 11, "markiert": 6, "big": "6 + 5", "sub": "„Spiel des Jahrhunderts“ (Marca)" },
-      { "typ": "foto", "bild": "images/2026-12-07-elftore.jpg", "symbolbild": true, "credit": "AnatolyPm, CC BY-SA 4.0", "big": "A oder B?", "sub": "11 Tore oder Siegtor in letzter Minute?" }
-    ]
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-07-elftore.jpg",
+        "symbolbild": true,
+        "credit": "AnatolyPm, CC BY-SA 4.0",
+        "big": "11 Tore",
+        "sub": "Atlético Madrid – Betis Sevilla"
+      },
+      {
+        "typ": "zahl",
+        "wert": "2:0",
+        "einheit": "31. Minute",
+        "big": "2:0",
+        "sub": "Atlético führt"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          {
+            "jahr": "39.",
+            "text": "2:1"
+          },
+          {
+            "jahr": "46.",
+            "text": "2:2"
+          },
+          {
+            "jahr": "51.",
+            "text": "2:3"
+          },
+          {
+            "jahr": "55.",
+            "text": "2:4"
+          }
+        ],
+        "aktiv": 3,
+        "big": "4 Tore",
+        "sub": "Betis trifft viermal in Folge"
+      },
+      {
+        "typ": "zahl",
+        "wert": "4:4",
+        "einheit": "67. Minute",
+        "big": "4:4",
+        "sub": "Atlético gleicht aus"
+      },
+      {
+        "typ": "zahl",
+        "wert": "5:4",
+        "einheit": "80. Minute",
+        "big": "5:4",
+        "sub": "Elfmeter im 2. Versuch – Atlético führt"
+      },
+      {
+        "typ": "zahl",
+        "wert": "5:5",
+        "einheit": "86. Minute",
+        "big": "5:5",
+        "sub": "Betis gleicht aus"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-07-elftore-2.jpg",
+        "symbolbild": true,
+        "credit": "boklm / flickr, CC0",
+        "big": "+9 Min.",
+        "sub": "Nachspielzeit im Estadio Metropolitano"
+      },
+      {
+        "typ": "zahl",
+        "wert": "5:6",
+        "einheit": "90.+9 – Siegtor",
+        "big": "5:6",
+        "sub": "Betis gewinnt mit dem letzten Konter"
+      },
+      {
+        "typ": "menge",
+        "von": 11,
+        "markiert": 6,
+        "big": "6 + 5",
+        "sub": "„Spiel des Jahrhunderts“ (Marca)"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-07-elftore.jpg",
+        "symbolbild": true,
+        "credit": "AnatolyPm, CC BY-SA 4.0",
+        "big": "A oder B?",
+        "sub": "11 Tore oder Siegtor in letzter Minute?"
+      }
+    ],
+    "credit": "eigene 3D-Visualisierung; Foto: AnatolyPm, CC BY-SA 4.0; Foto: boklm / flickr, CC0; Foto: AnatolyPm, CC BY-SA 4.0",
+    "license": "eigene Erstellung",
+    "duration": 47.6,
+    "file": "out/2026-12-07-elftore/video-reel.mp4"
   },
   "caption": "Elf-Tore-Spektakel in La Liga: Betis Sevilla gewinnt bei Atlético Madrid 6:5 – mit dem Siegtor in der 9. Minute der Nachspielzeit. ⚽\n\nAtlético führte 2:0, Betis drehte auf 4:2, Atlético kam zum 5:4 zurück (Elfmeter im zweiten Versuch), Betis glich in der 86. Minute aus und traf per Konter in der letzten Minute. Die Sportzeitung Marca nennt es „das Spiel des Jahrhunderts in LaLiga“.\n\nSchick das jemandem, der bei 2:0 immer schon abschaltet. 😉\nWas ist verrückter: 11 Tore oder das Siegtor in Minute 99? 👇\n\nQuellen: Sportschau, n-tv (6.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos Estadio Metropolitano (Archiv): AnatolyPm, CC BY-SA 4.0, via Wikimedia Commons; boklm, CC0, via Flickr.\n\n#nachrichten #laliga #atleticomadrid #realbetis #fussball"
 }

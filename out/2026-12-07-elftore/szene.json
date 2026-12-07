@@ -1,0 +1,342 @@
+{
+ "duration": 47.575,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-07-elftore.jpg",
+   "symbolbild": true,
+   "credit": "AnatolyPm, CC BY-SA 4.0",
+   "big": "11 Tore",
+   "sub": "Atlético Madrid – Betis Sevilla",
+   "start": 0,
+   "end": 5.008333333333334
+  },
+  {
+   "typ": "zahl",
+   "wert": "2:0",
+   "einheit": "31. Minute",
+   "big": "2:0",
+   "sub": "Atlético führt",
+   "start": 5.008333333333334,
+   "end": 10.05
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "39.",
+     "text": "2:1"
+    },
+    {
+     "jahr": "46.",
+     "text": "2:2"
+    },
+    {
+     "jahr": "51.",
+     "text": "2:3"
+    },
+    {
+     "jahr": "55.",
+     "text": "2:4"
+    }
+   ],
+   "aktiv": 3,
+   "big": "4 Tore",
+   "sub": "Betis trifft viermal in Folge",
+   "start": 10.05,
+   "end": 14.841666666666669
+  },
+  {
+   "typ": "zahl",
+   "wert": "4:4",
+   "einheit": "67. Minute",
+   "big": "4:4",
+   "sub": "Atlético gleicht aus",
+   "start": 14.841666666666669,
+   "end": 18.75
+  },
+  {
+   "typ": "zahl",
+   "wert": "5:4",
+   "einheit": "Elfmeter im 2. Versuch",
+   "big": "5:4",
+   "sub": "Atlético führt wieder",
+   "start": 18.75,
+   "end": 23.958333333333332
+  },
+  {
+   "typ": "zahl",
+   "wert": "5:5",
+   "einheit": "86. Minute",
+   "big": "5:5",
+   "sub": "Betis gleicht aus",
+   "start": 23.958333333333332,
+   "end": 28.383333333333333
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-07-elftore-2.jpg",
+   "symbolbild": true,
+   "credit": "boklm / flickr, CC0",
+   "big": "+9 Min.",
+   "sub": "Nachspielzeit im Estadio Metropolitano",
+   "start": 28.383333333333333,
+   "end": 33.94166666666666
+  },
+  {
+   "typ": "zahl",
+   "wert": "5:6",
+   "einheit": "90.+9 – Siegtor",
+   "big": "5:6",
+   "sub": "Betis gewinnt mit dem letzten Konter",
+   "start": 33.94166666666666,
+   "end": 38.31666666666666
+  },
+  {
+   "typ": "menge",
+   "von": 11,
+   "markiert": 6,
+   "big": "6 + 5",
+   "sub": "„Spiel des Jahrhunderts“ (Marca)",
+   "start": 38.31666666666666,
+   "end": 42.324999999999996
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-07-elftore.jpg",
+   "symbolbild": true,
+   "credit": "AnatolyPm, CC BY-SA 4.0",
+   "big": "A oder B?",
+   "sub": "11 Tore oder Siegtor in letzter Minute?",
+   "start": 42.324999999999996,
+   "end": 47.575
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 5.008333333333334,
+   "big": "11 Tore",
+   "sub": "Atlético Madrid – Betis Sevilla"
+  },
+  {
+   "start": 5.208333333333334,
+   "end": 10.05,
+   "big": "2:0",
+   "sub": "Atlético führt"
+  },
+  {
+   "start": 10.25,
+   "end": 14.841666666666669,
+   "big": "4 Tore",
+   "sub": "Betis trifft viermal in Folge"
+  },
+  {
+   "start": 15.041666666666668,
+   "end": 18.75,
+   "big": "4:4",
+   "sub": "Atlético gleicht aus"
+  },
+  {
+   "start": 18.95,
+   "end": 23.958333333333332,
+   "big": "5:4",
+   "sub": "Atlético führt wieder"
+  },
+  {
+   "start": 24.15833333333333,
+   "end": 28.383333333333333,
+   "big": "5:5",
+   "sub": "Betis gleicht aus"
+  },
+  {
+   "start": 28.583333333333332,
+   "end": 33.94166666666666,
+   "big": "+9 Min.",
+   "sub": "Nachspielzeit im Estadio Metropolitano"
+  },
+  {
+   "start": 34.141666666666666,
+   "end": 38.31666666666666,
+   "big": "5:6",
+   "sub": "Betis gewinnt mit dem letzten Konter"
+  },
+  {
+   "start": 38.516666666666666,
+   "end": 42.324999999999996,
+   "big": "6 + 5",
+   "sub": "„Spiel des Jahrhunderts“ (Marca)"
+  },
+  {
+   "start": 42.525,
+   "end": 47.575,
+   "big": "A oder B?",
+   "sub": "11 Tore oder Siegtor in letzter Minute?"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Wann hast du zuletzt",
+   "start": 0.15,
+   "end": 1.3508547008547007
+  },
+  {
+   "text": "ein Fußballspiel mit 11",
+   "start": 1.3508547008547007,
+   "end": 2.7318376068376065
+  },
+  {
+   "text": "Toren gesehen?",
+   "start": 2.7318376068376065,
+   "end": 3.5724358974358967
+  },
+  {
+   "text": "Am Sonntag in Madrid.",
+   "start": 3.5724358974358967,
+   "end": 4.833333333333333
+  },
+  {
+   "text": "Atlético Madrid führt gegen",
+   "start": 5.208333333333334,
+   "end": 7.034420289855073
+  },
+  {
+   "text": "Betis Sevilla nach einer",
+   "start": 7.034420289855073,
+   "end": 8.657608695652174
+  },
+  {
+   "text": "halben Stunde 2:0.",
+   "start": 8.657608695652174,
+   "end": 9.875
+  },
+  {
+   "text": "Dann trifft Betis 4-mal",
+   "start": 10.25,
+   "end": 11.915300546448089
+  },
+  {
+   "text": "hintereinander und führt plötzlich",
+   "start": 11.915300546448089,
+   "end": 14.377049180327871
+  },
+  {
+   "text": "4:2.",
+   "start": 14.377049180327871,
+   "end": 14.66666666666667
+  },
+  {
+   "text": "Atlético kommt zurück und",
+   "start": 15.041666666666668,
+   "end": 17.00462962962963
+  },
+  {
+   "text": "gleicht zum 4:4 aus.",
+   "start": 17.00462962962963,
+   "end": 18.575
+  },
+  {
+   "text": "Ein Elfmeter wird verschossen,",
+   "start": 18.95,
+   "end": 20.883333333333333
+  },
+  {
+   "text": "muss aber wiederholt werden:",
+   "start": 20.883333333333333,
+   "end": 22.68777777777778
+  },
+  {
+   "text": "5:4 für Atlético.",
+   "start": 22.68777777777778,
+   "end": 23.783333333333335
+  },
+  {
+   "text": "4 Minuten vor Schluss",
+   "start": 24.15833333333333,
+   "end": 25.859333333333332
+  },
+  {
+   "text": "gleicht Betis wieder aus,",
+   "start": 25.859333333333332,
+   "end": 27.884333333333334
+  },
+  {
+   "text": "5:5.",
+   "start": 27.884333333333334,
+   "end": 28.208333333333336
+  },
+  {
+   "text": "Der Schiedsrichter zeigt 9",
+   "start": 28.583333333333332,
+   "end": 30.311111111111114
+  },
+  {
+   "text": "Minuten Nachspielzeit an,",
+   "start": 30.311111111111114,
+   "end": 31.9724358974359
+  },
+  {
+   "text": "Atlético stürmt nach vorne.",
+   "start": 31.9724358974359,
+   "end": 33.76666666666667
+  },
+  {
+   "text": "In der allerletzten Minute",
+   "start": 34.141666666666666,
+   "end": 36.032575757575756
+  },
+  {
+   "text": "kontert Betis und gewinnt",
+   "start": 36.032575757575756,
+   "end": 37.85075757575758
+  },
+  {
+   "text": "6:5.",
+   "start": 37.85075757575758,
+   "end": 38.141666666666666
+  },
+  {
+   "text": "Die spanische Sportzeitung Marca",
+   "start": 38.516666666666666,
+   "end": 40.25199004975124
+  },
+  {
+   "text": "nennt es das Spiel",
+   "start": 40.25199004975124,
+   "end": 41.22810945273632
+  },
+  {
+   "text": "des Jahrhunderts.",
+   "start": 41.22810945273632,
+   "end": 42.15
+  },
+  {
+   "text": "Was ist verrückter:",
+   "start": 42.525,
+   "end": 43.84609375
+  },
+  {
+   "text": "11 Tore oder das",
+   "start": 43.84609375,
+   "end": 44.958593750000006
+  },
+  {
+   "text": "Siegtor in der letzten",
+   "start": 44.958593750000006,
+   "end": 46.48828125000001
+  },
+  {
+   "text": "Minute?",
+   "start": 46.48828125000001,
+   "end": 46.97500000000001
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: Sportschau, n-tv"
+}
