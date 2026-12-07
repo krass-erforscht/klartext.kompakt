@@ -1966,6 +1966,17 @@
       "https://www.hollywoodreporter.com/music/music-news/drake-fortnite-concert-global-record-digital-concert-1236770171/"
     ],
     "mediaId": "18083249675475442",
-    "format": "video"
+    "format": "video",
+    "stats": {
+      "reach": 109,
+      "likes": 0,
+      "comments": 0,
+      "shares": 1,
+      "saved": 0,
+      "views": 119,
+      "ig_reels_avg_watch_time": 5686,
+      "ig_reels_video_view_total_time": 625567
+    },
+    "statsAt": "2026-12-07T09:42:26.465Z"
   }
 ]
