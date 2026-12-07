@@ -4784,6 +4784,48 @@
     "mood": "nuetzlich",
     "file": "music/files/incompetech-Kevin_MacLeod-Open_Those_Bright_Eyes.mp3",
     "seconds": 88,
+    "used": 1,
+    "lastUsed": "2026-12-07T10:15:17.238Z"
+  },
+  {
+    "source": "incompetech",
+    "title": "Reunited",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Reunited.mp3",
+    "mood": "nuetzlich",
+    "file": "music/files/incompetech-Kevin_MacLeod-Reunited.mp3",
+    "seconds": 71,
+    "used": 0,
+    "lastUsed": null
+  },
+  {
+    "source": "incompetech",
+    "title": "Brightly Fancy",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Brightly%20Fancy.mp3",
+    "mood": "nuetzlich",
+    "file": "music/files/incompetech-Kevin_MacLeod-Brightly_Fancy.mp3",
+    "seconds": 135,
+    "used": 0,
+    "lastUsed": null
+  },
+  {
+    "source": "incompetech",
+    "title": "Pixel Peeker Polka - faster",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pixel%20Peeker%20Polka%20-%20faster.mp3",
+    "mood": "nuetzlich",
+    "file": "music/files/incompetech-Kevin_MacLeod-Pixel_Peeker_Polka_-_faster.mp3",
+    "seconds": 202,
     "used": 0,
     "lastUsed": null
   }
