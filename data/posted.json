@@ -1952,5 +1952,20 @@
       "ig_reels_video_view_total_time": 57603
     },
     "statsAt": "2026-12-07T05:17:07.214Z"
+  },
+  {
+    "id": "2026-12-07-drake",
+    "postedAt": "2026-12-07T05:47:43.663Z",
+    "topic": "digital",
+    "tone": "sachlich",
+    "sourceUrl": "https://t3n.de/news/konzert-drake-fortnite-1777205/",
+    "sourceUrls": [
+      "https://t3n.de/news/konzert-drake-fortnite-1777205/",
+      "https://www.spiegel.de/kultur/musik/drake-bricht-mit-virtuellem-konzert-rekorde-a-a7457bd4-e435-4ca3-850c-5e370eda2ac6",
+      "https://www.billboard.com/music/music-news/drake-fortnite-concert-digital-attendance-record-1236396368/",
+      "https://www.hollywoodreporter.com/music/music-news/drake-fortnite-concert-global-record-digital-concert-1236770171/"
+    ],
+    "mediaId": "18083249675475442",
+    "format": "video"
   }
 ]
