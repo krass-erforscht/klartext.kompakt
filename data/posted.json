@@ -1978,5 +1978,18 @@
       "ig_reels_video_view_total_time": 625567
     },
     "statsAt": "2026-12-07T09:42:26.465Z"
+  },
+  {
+    "id": "2026-12-07-elftore",
+    "postedAt": "2026-12-07T19:01:22.626Z",
+    "topic": "sport",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.sportschau.de/fussball/la-liga-primera-division/betis-jubelt-nach-elf-tore-spektakel-bei-atletico,spielbericht-atletico-madrid-betis-sevilla-100.html",
+    "sourceUrls": [
+      "https://www.sportschau.de/fussball/la-liga-primera-division/betis-jubelt-nach-elf-tore-spektakel-bei-atletico,spielbericht-atletico-madrid-betis-sevilla-100.html",
+      "https://www.n-tv.de/sport/fussball/Sevilla-besiegt-Atletico-im-spanischen-Spiel-des-Jahrhunderts-id31616381.html"
+    ],
+    "mediaId": "18123010021790026",
+    "format": "video"
   }
 ]

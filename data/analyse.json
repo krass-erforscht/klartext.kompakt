@@ -1,13 +1,13 @@
 {
-  "datum": "2026-12-07T09:42:26.652Z",
+  "datum": "2026-12-07T19:01:22.724Z",
   "hinweise": [
     "Thema: „sport“ erreicht im Mittel 128 Konten, „geld“ nur 32 (18 bzw. 5 Posts).",
     "Uhrzeit: „7 Uhr“ erreicht im Mittel 132,5 Konten, „18 Uhr“ nur 52,5 (18 bzw. 8 Posts).",
-    "Wochentag: „So“ erreicht im Mittel 144 Konten, „Mi“ nur 92,5 (9 bzw. 10 Posts).",
-    "Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (59 bzw. 3 Posts).",
-    "Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
+    "Wochentag: „So“ erreicht im Mittel 141 Konten, „Mi“ nur 92,5 (10 bzw. 10 Posts).",
+    "Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (60 bzw. 3 Posts).",
+    "Zuschau-Anteil und Reichweite: Rangkorrelation 0,5 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.6190476190476191,
+  "watchCorr": 0.5073891625615763,
   "vergleich": [
     {
       "merkmal": "format",
@@ -31,11 +31,11 @@
         },
         {
           "wert": "video",
-          "posts": 27,
+          "posts": 28,
           "reichweite": 109,
-          "likes_pro_1000": 7.38362760834671,
-          "teilen_speichern_pro_1000": 0.6420545746388443,
-          "wiedergabe_s": 6.175
+          "likes_pro_1000": 7.369432874078821,
+          "teilen_speichern_pro_1000": 0.6408202499198975,
+          "wiedergabe_s": 6.2275
         }
       ]
     },
@@ -53,11 +53,11 @@
         },
         {
           "wert": "welt",
-          "posts": 8,
-          "reichweite": 126,
-          "likes_pro_1000": 10.881392818280741,
-          "teilen_speichern_pro_1000": 1.088139281828074,
-          "wiedergabe_s": 6.843
+          "posts": 9,
+          "reichweite": 118,
+          "likes_pro_1000": 10.81081081081081,
+          "teilen_speichern_pro_1000": 1.0810810810810811,
+          "wiedergabe_s": 7.511
         },
         {
           "wert": "umwelt",
@@ -115,11 +115,11 @@
         },
         {
           "wert": "ueberraschend",
-          "posts": 15,
-          "reichweite": 87,
-          "likes_pro_1000": 24.8,
+          "posts": 16,
+          "reichweite": 83.5,
+          "likes_pro_1000": 24.681528662420384,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 3.917
+          "wiedergabe_s": 3.94
         }
       ]
     },
@@ -145,11 +145,11 @@
         },
         {
           "wert": "20 Uhr",
-          "posts": 10,
-          "reichweite": 113.5,
-          "likes_pro_1000": 5.025125628140704,
-          "teilen_speichern_pro_1000": 0.8375209380234506,
-          "wiedergabe_s": 5.969
+          "posts": 11,
+          "reichweite": 109,
+          "likes_pro_1000": 5,
+          "teilen_speichern_pro_1000": 0.8333333333333334,
+          "wiedergabe_s": 6.089
         },
         {
           "wert": "12 Uhr",
@@ -191,11 +191,11 @@
       "gruppen": [
         {
           "wert": "So",
-          "posts": 9,
-          "reichweite": 144,
-          "likes_pro_1000": 15.909090909090908,
-          "teilen_speichern_pro_1000": 0.7575757575757576,
-          "wiedergabe_s": 4.107
+          "posts": 10,
+          "reichweite": 141,
+          "likes_pro_1000": 15.837104072398189,
+          "teilen_speichern_pro_1000": 0.7541478129713424,
+          "wiedergabe_s": 4.7745
         },
         {
           "wert": "Mo",
@@ -253,11 +253,11 @@
       "gruppen": [
         {
           "wert": "lang (>45 Zeichen)",
-          "posts": 50,
+          "posts": 51,
           "reichweite": 110,
-          "likes_pro_1000": 14.256991409248768,
-          "teilen_speichern_pro_1000": 0.9139097057210748,
-          "wiedergabe_s": 4.6835
+          "likes_pro_1000": 14.241373014423955,
+          "teilen_speichern_pro_1000": 0.9129085265656381,
+          "wiedergabe_s": 4.796
         },
         {
           "wert": "kurz (≤45 Zeichen)",
@@ -283,11 +283,11 @@
         },
         {
           "wert": "mit Zahl",
-          "posts": 30,
-          "reichweite": 108,
-          "likes_pro_1000": 18.392370572207085,
-          "teilen_speichern_pro_1000": 0.6811989100817438,
-          "wiedergabe_s": 4.935
+          "posts": 31,
+          "reichweite": 107,
+          "likes_pro_1000": 18.354860639021073,
+          "teilen_speichern_pro_1000": 0.6798096532970768,
+          "wiedergabe_s": 5.175
         }
       ]
     },
@@ -297,11 +297,11 @@
       "gruppen": [
         {
           "wert": "Aussage",
-          "posts": 59,
+          "posts": 60,
           "reichweite": 110,
-          "likes_pro_1000": 16.267510167193855,
-          "teilen_speichern_pro_1000": 0.9037505648441031,
-          "wiedergabe_s": 4.467499999999999
+          "likes_pro_1000": 16.252821670428894,
+          "teilen_speichern_pro_1000": 0.9029345372460497,
+          "wiedergabe_s": 4.571
         },
         {
           "wert": "Frage",
@@ -335,11 +335,11 @@
         },
         {
           "wert": "über 25 s",
-          "posts": 26,
-          "reichweite": 108,
-          "likes_pro_1000": 6.780870806566738,
-          "teilen_speichern_pro_1000": 0.7137758743754461,
-          "wiedergabe_s": 6.28
+          "posts": 27,
+          "reichweite": 107,
+          "likes_pro_1000": 6.766381766381766,
+          "teilen_speichern_pro_1000": 0.7122507122507122,
+          "wiedergabe_s": 6.313000000000001
         }
       ]
     },
@@ -357,11 +357,11 @@
         },
         {
           "wert": "echtes Video",
-          "posts": 15,
-          "reichweite": 109,
-          "likes_pro_1000": 6.788866259334691,
-          "teilen_speichern_pro_1000": 0.678886625933469,
-          "wiedergabe_s": 6.448
+          "posts": 16,
+          "reichweite": 108,
+          "likes_pro_1000": 6.761325219743069,
+          "teilen_speichern_pro_1000": 0.676132521974307,
+          "wiedergabe_s": 6.4830000000000005
         }
       ]
     },
@@ -2155,6 +2155,34 @@
       "wiedergabe_s": 9.992,
       "wiedergabe_anteil": 0.22555304740406323,
       "likes_pro_1000": 27.27272727272727,
+      "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-12-06-bobross",
+      "datum": "2026-12-06",
+      "titel": "413.000 € für ein Bob-Ross-Bild – fast 7× so viel wie geschätzt 🎨",
+      "format": "video",
+      "thema": "welt",
+      "ton": "ueberraschend",
+      "uhrzeit": "20 Uhr",
+      "wochentag": "So",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "mit Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "über 25 s",
+      "test": null,
+      "symbolvideo": "echtes Video",
+      "reichweite": 6,
+      "aufrufe": 7,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 9.6,
+      "wiedergabe_anteil": 0.2038216560509554,
+      "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
     }
   ]
