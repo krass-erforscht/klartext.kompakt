@@ -1,0 +1,335 @@
+{
+ "duration": 44.68333333333334,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "zahl",
+   "wert": "22",
+   "einheit": "Tore in einem Spiel",
+   "big": "22 Tore",
+   "sub": "Rekord bei einer Handball-EM",
+   "start": 0,
+   "end": 7.208333333333335
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-08-handballrekord.jpg",
+   "symbolbild": true,
+   "credit": "Vggaribay, CC BY-SA 4.0",
+   "big": "So Delgado",
+   "sub": "Spaniens Rückraumspielerin, 25 Jahre",
+   "start": 7.208333333333335,
+   "end": 12.716666666666669
+  },
+  {
+   "typ": "zahl",
+   "wert": "40:12",
+   "einheit": "Spanien – Türkei",
+   "big": "40:12",
+   "sub": "Handball-EM der Frauen, Vorrunde",
+   "start": 12.716666666666669,
+   "end": 15.758333333333335
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "So Delgado",
+     "wert": 22,
+     "text": "22"
+    },
+    {
+     "name": "Türkei (ganzes Team)",
+     "wert": 12,
+     "text": "12"
+    }
+   ],
+   "hervor": 0,
+   "big": "+10",
+   "sub": "Eine Spielerin gegen ein ganzes Team",
+   "start": 15.758333333333335,
+   "end": 20.7
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Kudłacz-Gloc 2006",
+     "wert": 17,
+     "text": "17"
+    },
+    {
+     "name": "Hagman 2018",
+     "wert": 17,
+     "text": "17"
+    },
+    {
+     "name": "So Delgado 2026",
+     "wert": 22,
+     "text": "22"
+    }
+   ],
+   "hervor": 2,
+   "big": "17 → 22",
+   "sub": "Bisheriger EM-Rekord: 17 Tore",
+   "start": 20.7,
+   "end": 26.375
+  },
+  {
+   "typ": "anteil",
+   "prozent": 88,
+   "text": "22 von 25",
+   "big": "88 %",
+   "sub": "22 Tore aus 25 Würfen",
+   "start": 26.375,
+   "end": 30.800000000000004
+  },
+  {
+   "typ": "menge",
+   "von": 7,
+   "markiert": 7,
+   "big": "7 von 7",
+   "sub": "Die ersten sieben Würfe: alle drin",
+   "start": 30.800000000000004,
+   "end": 33.925
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-08-handballrekord-2.jpg",
+   "symbolbild": true,
+   "credit": "Carlos Delgado, CC BY-SA 3.0",
+   "sub": "„Ich möchte weinen, ich möchte lachen“",
+   "start": 33.925,
+   "end": 38.65
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-08-handballrekord-3.jpg",
+   "symbolbild": true,
+   "credit": "Granada, CC BY-SA 4.0",
+   "big": "A oder B?",
+   "sub": "22 Tore oder 10 mehr als der Gegner?",
+   "start": 38.65,
+   "end": 44.68333333333334
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 7.208333333333335,
+   "big": "22 Tore",
+   "sub": "Rekord bei einer Handball-EM"
+  },
+  {
+   "start": 7.408333333333335,
+   "end": 12.716666666666669,
+   "big": "So Delgado",
+   "sub": "Spaniens Rückraumspielerin, 25 Jahre"
+  },
+  {
+   "start": 12.916666666666668,
+   "end": 15.758333333333335,
+   "big": "40:12",
+   "sub": "Handball-EM der Frauen, Vorrunde"
+  },
+  {
+   "start": 15.958333333333334,
+   "end": 20.7,
+   "big": "+10",
+   "sub": "Eine Spielerin gegen ein ganzes Team"
+  },
+  {
+   "start": 20.9,
+   "end": 26.375,
+   "big": "17 → 22",
+   "sub": "Bisheriger EM-Rekord: 17 Tore"
+  },
+  {
+   "start": 26.575,
+   "end": 30.800000000000004,
+   "big": "88 %",
+   "sub": "22 Tore aus 25 Würfen"
+  },
+  {
+   "start": 31.000000000000004,
+   "end": 33.925,
+   "big": "7 von 7",
+   "sub": "Die ersten sieben Würfe: alle drin"
+  },
+  {
+   "start": 38.85,
+   "end": 44.68333333333334,
+   "big": "A oder B?",
+   "sub": "22 Tore oder 10 mehr als der Gegner?"
+  }
+ ],
+ "captions": [
+  {
+   "text": "22 Tore in einem",
+   "start": 0.15,
+   "end": 1.2972222222222223
+  },
+  {
+   "text": "einzigen Spiel.",
+   "start": 1.2972222222222223,
+   "end": 2.3727430555555555
+  },
+  {
+   "text": "So oft hat bei",
+   "start": 2.3727430555555555,
+   "end": 3.3765625000000004
+  },
+  {
+   "text": "einer Handball-EM noch nie",
+   "start": 3.3765625000000004,
+   "end": 5.240798611111112
+  },
+  {
+   "text": "eine Spielerin getroffen.",
+   "start": 5.240798611111112,
+   "end": 7.033333333333334
+  },
+  {
+   "text": "Die Spanierin Danila So",
+   "start": 7.408333333333335,
+   "end": 9.00382882882883
+  },
+  {
+   "text": "Delgado schafft das am",
+   "start": 9.00382882882883,
+   "end": 10.529954954954956
+  },
+  {
+   "text": "Montagabend gegen die Türkei.",
+   "start": 10.529954954954956,
+   "end": 12.541666666666666
+  },
+  {
+   "text": "Spanien gewinnt das Spiel",
+   "start": 12.916666666666668,
+   "end": 15.06720430107527
+  },
+  {
+   "text": "40:12.",
+   "start": 15.06720430107527,
+   "end": 15.583333333333334
+  },
+  {
+   "text": "Das heißt:",
+   "start": 15.958333333333334,
+   "end": 16.567222222222224
+  },
+  {
+   "text": "Sie allein wirft 10",
+   "start": 16.567222222222224,
+   "end": 17.724111111111114
+  },
+  {
+   "text": "Tore mehr als die",
+   "start": 17.724111111111114,
+   "end": 18.759222222222224
+  },
+  {
+   "text": "ganze gegnerische Mannschaft.",
+   "start": 18.759222222222224,
+   "end": 20.525000000000002
+  },
+  {
+   "text": "Der alte Rekord lag",
+   "start": 20.9,
+   "end": 22.19102564102564
+  },
+  {
+   "text": "bei 17 Toren,",
+   "start": 22.19102564102564,
+   "end": 23.074358974358972
+  },
+  {
+   "text": "aufgestellt von einer Polin",
+   "start": 23.074358974358972,
+   "end": 24.90897435897436
+  },
+  {
+   "text": "und einer Schwedin.",
+   "start": 24.90897435897436,
+   "end": 26.2
+  },
+  {
+   "text": "Für ihre 22 Tore",
+   "start": 26.575,
+   "end": 28.195
+  },
+  {
+   "text": "braucht sie nur 25",
+   "start": 28.195,
+   "end": 30.017500000000002
+  },
+  {
+   "text": "Würfe.",
+   "start": 30.017500000000002,
+   "end": 30.625000000000004
+  },
+  {
+   "text": "Ihre ersten 7 Würfe",
+   "start": 31.000000000000004,
+   "end": 32.375
+  },
+  {
+   "text": "landen alle im Tor.",
+   "start": 32.375,
+   "end": 33.75
+  },
+  {
+   "text": "Als sie vom Rekord",
+   "start": 34.125,
+   "end": 35.19760273972603
+  },
+  {
+   "text": "erfährt,",
+   "start": 35.19760273972603,
+   "end": 35.67431506849315
+  },
+  {
+   "text": "sagt sie:",
+   "start": 35.67431506849315,
+   "end": 36.21061643835616
+  },
+  {
+   "text": "„Ich möchte weinen,",
+   "start": 36.21061643835616,
+   "end": 37.34280821917808
+  },
+  {
+   "text": "ich möchte lachen.“",
+   "start": 37.34280821917808,
+   "end": 38.475
+  },
+  {
+   "text": "Was beeindruckt dich mehr:",
+   "start": 38.85,
+   "end": 40.911616161616166
+  },
+  {
+   "text": "22 Tore oder 10",
+   "start": 40.911616161616166,
+   "end": 42.101010101010104
+  },
+  {
+   "text": "mehr als der ganze",
+   "start": 42.101010101010104,
+   "end": 43.52828282828283
+  },
+  {
+   "text": "Gegner?",
+   "start": 43.52828282828283,
+   "end": 44.083333333333336
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: n-tv, ZDFheute, Sportschau"
+}
