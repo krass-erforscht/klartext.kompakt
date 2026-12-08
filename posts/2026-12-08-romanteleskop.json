@@ -7,10 +7,22 @@
   "test": "frage-einstieg",
   "format": "video",
   "sources": [
-    {"name": "ZDFheute", "url": "https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html"},
-    {"name": "heise online", "url": "https://www.heise.de/news/Riesige-Aufnahmen-unzaehlige-Details-Erste-Bilder-des-Weltraumteleskops-Roman-11552428.html"},
-    {"name": "Deutschlandfunk", "url": "https://www.deutschlandfunk.de/aufnahmen-des-carinanebels-nasa-veroeffentlicht-erste-bilder-von-neuem-weltraumteleskop-nancy-grace--102.html"},
-    {"name": "NASA (Bilder)", "url": "https://images.nasa.gov/details/ACD26-0161-033"}
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html"
+    },
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Riesige-Aufnahmen-unzaehlige-Details-Erste-Bilder-des-Weltraumteleskops-Roman-11552428.html"
+    },
+    {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/aufnahmen-des-carinanebels-nasa-veroeffentlicht-erste-bilder-von-neuem-weltraumteleskop-nancy-grace--102.html"
+    },
+    {
+      "name": "NASA (Bilder)",
+      "url": "https://images.nasa.gov/details/ACD26-0161-033"
+    }
   ],
   "image": {
     "file": "images/2026-12-08-romanteleskop.jpg",
@@ -20,45 +32,110 @@
     "page": "https://commons.wikimedia.org/wiki/File:Carina_Nebula_Complex_(1532284_-_50-Cropped).jpg",
     "symbolbild": false
   },
-  "caption": "Weltraumteleskop Roman: Die NASA zeigt die ersten Bilder ihres neuen Teleskops – eins davon hat über eine Milliarde Pixel. 🔭\n\nDas Teleskop ist erst Ende August gestartet. Es fotografiert riesige Himmelsbereiche auf einmal und trotzdem scharf: Was Roman in einem Monat schafft, würde Hubble laut NASA-Forschenden rund 100 Jahre kosten. Im Herzen der Milchstraße hat es 300 Millionen Sterne abgebildet. Benannt ist es nach Nancy Grace Roman, der „Mutter von Hubble“.\n\nSchick das jemandem, der nachts gern in die Sterne schaut. ✨\nWas beeindruckt dich mehr: 1 Milliarde Pixel oder 300 Millionen Sterne? 👇\n\nQuellen: ZDFheute, heise online, Deutschlandfunk, NASA (7./8.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Bilder des Roman-Teleskops: NASA, STScI, Caltech/IPAC (Bildbearbeitung: Joseph DePasquale, Alyssa Pagan), Public Domain, via Wikimedia Commons; Nancy Grace Roman mit Hubble-Modell (Archivfoto): NASA Hubble, CC BY 2.0, via Flickr.\n\n#nachrichten #weltraum #nasa #teleskop #astronomie",
+  "caption": "Weltraumteleskop Roman: Die NASA zeigt die ersten Bilder ihres neuen Teleskops – eins davon hat über eine Milliarde Pixel. 🔭\n\nDas Teleskop ist erst Ende August gestartet. Es fotografiert riesige Himmelsbereiche auf einmal und trotzdem scharf: Was Roman in einem Monat schafft, würde Hubble laut NASA-Forschenden rund 100 Jahre kosten. Im Herzen der Milchstraße hat es 300 Millionen Sterne abgebildet. Pro Jahr soll es über 500 Terabyte Daten liefern – mehr, als Hubble in 35 Jahren gesammelt hat (rund 400). Benannt ist es nach Nancy Grace Roman, der „Mutter von Hubble“.\n\nSchick das jemandem, der nachts gern in die Sterne schaut. ✨\nWas beeindruckt dich mehr: 1 Milliarde Pixel oder 300 Millionen Sterne? 👇\n\nQuellen: ZDFheute, heise online, Deutschlandfunk, NASA (7./8.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Bilder des Roman-Teleskops: NASA, STScI, Caltech/IPAC (Bildbearbeitung: Joseph DePasquale, Alyssa Pagan), Public Domain, via Wikimedia Commons; Nancy Grace Roman mit Hubble-Modell (Archivfoto): NASA Hubble, CC BY 2.0, via Flickr.\n\n#nachrichten #weltraum #nasa #teleskop #astronomie",
   "video": {
     "headline": "Erste Bilder vom NASA-Teleskop Roman: über 1 Milliarde Pixel 🔭",
     "voiceSpeed": 1.2,
     "voice": [
       "Was sieht ein Teleskop mit über einer Milliarde Pixeln?",
       "Das hier: die ersten Bilder vom neuen NASA-Weltraumteleskop Roman.",
-      "Gestartet ist es erst Ende August, mit einer Rakete von SpaceX.",
+      "Ins All geflogen ist es erst Ende August.",
       "Ein Bild zeigt das Herz unserer Milchstraße, mit dreihundert Millionen Sternen.",
-      "Das Besondere: Roman sieht riesige Teile des Himmels auf einmal und trotzdem gestochen scharf.",
+      "Das Besondere: Roman sieht riesige Teile des Himmels auf einmal, und trotzdem scharf.",
       "Was Roman in einem Monat schafft, würde Hubble etwa hundert Jahre kosten.",
-      "Hubble hat in fünfunddreißig Jahren rund vierhundert Terabyte gesammelt. Roman soll über fünfhundert schaffen, pro Jahr.",
       "Benannt ist es nach Nancy Grace Roman, die man die Mutter von Hubble nennt.",
-      "Sie soll helfen, ein Rätsel zu lösen: Rund fünfundneunzig Prozent des Universums verstehen wir noch nicht.",
+      "Das Teleskop soll ein Rätsel lösen helfen: Rund fünfundneunzig Prozent des Universums verstehen wir noch nicht.",
       "Was beeindruckt dich mehr: eine Milliarde Pixel oder dreihundert Millionen Sterne?"
     ],
     "voiceText": [
       "Was sieht ein Teleskop mit über 1 Milliarde Pixeln?",
       "Das hier: die ersten Bilder vom neuen NASA-Weltraumteleskop Roman.",
-      "Gestartet ist es erst Ende August, mit einer Rakete von SpaceX.",
+      "Ins All geflogen ist es erst Ende August.",
       "Ein Bild zeigt das Herz unserer Milchstraße, mit 300 Millionen Sternen.",
-      "Das Besondere: Roman sieht riesige Teile des Himmels auf einmal und trotzdem gestochen scharf.",
+      "Das Besondere: Roman sieht riesige Teile des Himmels auf einmal, und trotzdem scharf.",
       "Was Roman in 1 Monat schafft, würde Hubble etwa 100 Jahre kosten.",
-      "Hubble hat in 35 Jahren rund 400 Terabyte gesammelt. Roman soll über 500 schaffen, pro Jahr.",
       "Benannt ist es nach Nancy Grace Roman, die man die Mutter von Hubble nennt.",
-      "Sie soll helfen, ein Rätsel zu lösen: Rund 95 % des Universums verstehen wir noch nicht.",
+      "Das Teleskop soll ein Rätsel lösen helfen: Rund 95 % des Universums verstehen wir noch nicht.",
       "Was beeindruckt dich mehr: 1 Milliarde Pixel oder 300 Millionen Sterne?"
     ],
     "szene": [
-      {"typ": "foto", "bild": "images/2026-12-08-romanteleskop.jpg", "credit": "NASA, STScI, Caltech/IPAC, Public Domain", "big": "> 1 Mrd. Pixel", "sub": "Carinanebel, aufgenommen vom Teleskop Roman"},
-      {"typ": "foto", "bild": "images/2026-12-08-romanteleskop-2.jpg", "credit": "NASA, STScI, Caltech/IPAC, Public Domain", "big": "7 Bilder", "sub": "Die ersten Aufnahmen, gezeigt am 7. Dezember"},
-      {"typ": "datum", "tag": "26", "monat": "August", "jahr": "2026", "big": "Ende August", "sub": "Start mit einer Falcon-Rakete von SpaceX"},
-      {"typ": "foto", "bild": "images/2026-12-08-romanteleskop-3.jpg", "credit": "NASA, STScI, Caltech/IPAC, Public Domain", "big": "300 Mio. Sterne", "sub": "Zentrum der Milchstraße, aus 28 Einzelbildern"},
-      {"typ": "foto", "bild": "images/2026-12-08-romanteleskop-5.jpg", "credit": "NASA, STScI, Caltech/IPAC, Public Domain", "sub": "Ausschnitt: Galaxie hinter dem Carinanebel"},
-      {"typ": "balken", "werte": [{"name": "Roman", "wert": 1, "text": "1 Monat"}, {"name": "Hubble", "wert": 1200, "text": "ca. 100 Jahre"}], "hervor": 0, "big": "~100 Jahre", "sub": "bräuchte Hubble dafür (laut NASA-Forschenden)"},
-      {"typ": "balken", "werte": [{"name": "Hubble, 35 Jahre", "wert": 400, "text": "400 TB"}, {"name": "Roman, 1 Jahr", "wert": 500, "text": "> 500 TB"}], "hervor": 1, "big": "> 500 TB", "sub": "Daten pro Jahr erwartet"},
-      {"typ": "foto", "bild": "images/2026-12-08-romanteleskop-4.jpg", "credit": "NASA Hubble, CC BY 2.0", "sub": "Nancy Grace Roman mit Hubble-Modell (Archiv)"},
-      {"typ": "anteil", "prozent": 95, "text": "95 %", "big": "95 %", "sub": "Dunkle Materie und Dunkle Energie (Schätzung)"},
-      {"typ": "foto", "bild": "images/2026-12-08-romanteleskop.jpg", "credit": "NASA, STScI, Caltech/IPAC, Public Domain", "big": "A oder B?", "sub": "1 Mrd. Pixel oder 300 Mio. Sterne?"}
-    ]
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-08-romanteleskop.jpg",
+        "credit": "NASA, STScI, Caltech/IPAC, Public Domain",
+        "big": "> 1 Mrd. Pixel",
+        "sub": "Carinanebel, aufgenommen vom Teleskop Roman"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-08-romanteleskop-2.jpg",
+        "credit": "NASA, STScI, Caltech/IPAC, Public Domain",
+        "big": "7 Bilder",
+        "sub": "Die ersten Aufnahmen, gezeigt am 7. Dezember"
+      },
+      {
+        "typ": "datum",
+        "tag": "26",
+        "monat": "August",
+        "jahr": "2026",
+        "big": "Ende August",
+        "sub": "Start mit einer Falcon-Rakete von SpaceX"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-08-romanteleskop-3.jpg",
+        "credit": "NASA, STScI, Caltech/IPAC, Public Domain",
+        "big": "300 Mio. Sterne",
+        "sub": "Zentrum der Milchstraße, aus 28 Einzelbildern"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-08-romanteleskop-5.jpg",
+        "credit": "NASA, STScI, Caltech/IPAC, Public Domain",
+        "sub": "Ausschnitt: Galaxie hinter dem Carinanebel"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "Roman",
+            "wert": 1,
+            "text": "1 Monat"
+          },
+          {
+            "name": "Hubble",
+            "wert": 1200,
+            "text": "ca. 100 Jahre"
+          }
+        ],
+        "hervor": 0,
+        "big": "~100 Jahre",
+        "sub": "bräuchte Hubble dafür (laut NASA-Forschenden)"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-08-romanteleskop-4.jpg",
+        "credit": "NASA Hubble, CC BY 2.0",
+        "sub": "Nancy Grace Roman mit Hubble-Modell (Archiv)"
+      },
+      {
+        "typ": "anteil",
+        "prozent": 95,
+        "text": "95 %",
+        "big": "95 %",
+        "sub": "Dunkle Materie und Dunkle Energie (Schätzung)"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-08-romanteleskop.jpg",
+        "credit": "NASA, STScI, Caltech/IPAC, Public Domain",
+        "big": "A oder B?",
+        "sub": "1 Mrd. Pixel oder 300 Mio. Sterne?"
+      }
+    ],
+    "credit": "eigene 3D-Visualisierung; Foto: NASA, STScI, Caltech/IPAC, Public Domain; Foto: NASA, STScI, Caltech/IPAC, Public Domain; Foto: NASA, STScI, Caltech/IPAC, Public Domain; Foto: NASA, STScI, Caltech/IPAC, Public Domain; Foto: NASA Hubble, CC BY 2.0; Foto: NASA, STScI, Caltech/IPAC, Public Domain",
+    "license": "eigene Erstellung",
+    "duration": 50.7,
+    "file": "out/2026-12-08-romanteleskop/video-reel.mp4"
   }
 }
