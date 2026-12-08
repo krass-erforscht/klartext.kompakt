@@ -31,6 +31,13 @@ for (const s of plan) if (s.typ === 'foto' && !fs.existsSync(s.bild)) throw new 
 const dir = path.join('out', post.id), py = process.env.STIMME_PY || '/tmp/cb/bin/python';
 fs.mkdirSync(dir, { recursive: true });
 
+// 0) Länge vorab schätzen (2026-12-08): ca. 0,43 s pro Wort bei Tempo 1,2 (gemessen an 8 Posts, 89–113 Wörter → 38–47 s).
+// Ein zu langer Text kostet sonst eine komplette zweite Aufnahme (~10 Minuten). Mit LAENGE_OK=1 trotzdem bauen.
+const words = voiceLines.join(' ').split(/\s+/).filter(Boolean).length;
+const estimate = words * 0.43 * 1.2 / (v.voiceSpeed || 1.15);
+console.error(`Text: ${words} Wörter, geschätzt ${estimate.toFixed(0)} s`);
+if (estimate > 46 && !process.env.LAENGE_OK) throw new Error(`Text zu lang: ${words} Wörter ≈ ${estimate.toFixed(0)} s (Ziel 30–45 s, also höchstens ~105 Wörter). Kürzen oder LAENGE_OK=1 setzen.`);
+
 // 1) Stimme (nur neu aufnehmen, wenn sich der Text geändert hat)
 const wav = path.join(dir, 'voice.wav'), txt = path.join(dir, 'voice.txt'), body = voiceLines.join('\n');
 if (!(fs.existsSync(wav) && fs.existsSync(txt) && fs.readFileSync(txt, 'utf8') === body)) {
