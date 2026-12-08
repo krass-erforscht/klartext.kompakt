@@ -1,7 +1,7 @@
 # Algorithmus-Analyse (2026-12-08)
 
 64 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 6.856 Konten, Median pro Post: 109,5.
+Gesamtreichweite: 6.860 Konten, Median pro Post: 110.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
@@ -40,7 +40,7 @@ Gesamtreichweite: 6.856 Konten, Median pro Post: 109,5.
 | sport | 18 | 128 | 14,6 | 0,7 | 4,1 |
 | welt | 9 | 118 | 10,8 | 1,1 | 7,5 |
 | umwelt | 12 | 112,5 | 17,3 | 0,8 | 5,2 |
-| digital | 13 | 109 | 16,6 | 2,5 | 4,2 |
+| digital | 13 | 109 | 16,5 | 2,5 | 4,2 |
 | alltag | 7 | 34 | 31,3 | 0 | 3,4 |
 | geld | 5 | 32 | 34,4 | 0 | 2,9 |
 
@@ -48,7 +48,7 @@ Gesamtreichweite: 6.856 Konten, Median pro Post: 109,5.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sachlich | 41 | 111 | 13,7 | 1,2 | 5,2 |
+| sachlich | 41 | 113 | 13,7 | 1,2 | 5,2 |
 | locker | 7 | 105 | 24,8 | 1,8 | 3,6 |
 | ueberraschend | 16 | 83,5 | 24,7 | 0 | 3,9 |
 
@@ -58,8 +58,8 @@ Gesamtreichweite: 6.856 Konten, Median pro Post: 109,5.
 |---|---|---|---|---|---|
 | 7 Uhr | 18 | 132,5 | 18,1 | 0,9 | 3,6 |
 | 11 Uhr | 3 | 128 | 8,1 | 0 | 7,6 |
+| 6 Uhr | 11 | 110 | 6,3 | 0,8 | 6,3 |
 | 20 Uhr | 11 | 109 | 5 | 0,8 | 6,1 |
-| 6 Uhr | 11 | 109 | 6,3 | 0,8 | 6,3 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
 | 16 Uhr | 2 | 104,5 | 9,6 | 4,8 | 5,3 |
 | 18 Uhr | 8 | 52,5 | 43 | 4,1 | 2,7 |
@@ -69,7 +69,7 @@ Gesamtreichweite: 6.856 Konten, Median pro Post: 109,5.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | So | 10 | 141 | 15,8 | 0,8 | 4,8 |
-| Mo | 9 | 135 | 12,5 | 3,1 | 4,9 |
+| Mo | 9 | 135 | 12,4 | 3,1 | 4,9 |
 | Fr | 8 | 113,5 | 16,2 | 0 | 3,8 |
 | Do | 10 | 111,5 | 21 | 0 | 4,6 |
 | Sa | 8 | 109,5 | 19 | 2,9 | 2,8 |
@@ -80,7 +80,7 @@ Gesamtreichweite: 6.856 Konten, Median pro Post: 109,5.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| lang (>45 Zeichen) | 52 | 110 | 14 | 1,1 | 4,9 |
+| lang (>45 Zeichen) | 52 | 110 | 13,9 | 1,1 | 4,9 |
 | kurz (≤45 Zeichen) | 12 | 107,5 | 28,4 | 0,8 | 2,9 |
 
 ### Zahl in der Überschrift
@@ -109,8 +109,8 @@ Gesamtreichweite: 6.856 Konten, Median pro Post: 109,5.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
+| echtes Video | 17 | 110 | 6,3 | 1,3 | 6,4 |
 | Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
-| echtes Video | 17 | 109 | 6,3 | 1,3 | 6,4 |
 
 ### Getestete Regel (Feld „test“ im Post)
 
@@ -118,8 +118,8 @@ Gesamtreichweite: 6.856 Konten, Median pro Post: 109,5.
 |---|---|---|---|---|---|
 | teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6 |
 | schleife-ohne | 4 | 114 | 2,3 | 0 | 7,5 |
+| frage-einstieg-ohne | 1 | 113 | 0 | 8,8 | 5,8 |
 | frage-einstieg | 1 | 110 | 27,3 | 0 | 9,9 |
-| frage-einstieg-ohne | 1 | 109 | 0 | 9,2 | 5,7 |
 | aussage-titel | 3 | 107 | 8,7 | 0 | 5,8 |
 | schleife | 5 | 102 | 12,8 | 0 | 6,3 |
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
@@ -191,7 +191,7 @@ Gesamtreichweite: 6.856 Konten, Median pro Post: 109,5.
 | 2026-12-05 | 340 km Stromautobahn ohne eigene Masten: Ultr | video | 110 | 118 | 1 | 0 | 0 | – | 7,6 s | 17 % |
 | 2026-12-06 | Torwart trifft in letzter Sekunde: Hannover h | video | 110 | 126 | 3 | 0 | 0 | – | 9,9 s | 22 % |
 | 2026-12-06 | 413.000 € für ein Bob-Ross-Bild – fast 7× so  | video | 7 | 8 | 0 | 0 | 0 | – | 9,2 s | 20 % |
-| 2026-12-07 | 19 Millionen bei einem Konzert: Drake bricht  | video | 109 | 119 | 0 | 1 | 0 | – | 5,7 s | 15 % |
+| 2026-12-07 | 19 Millionen bei einem Konzert: Drake bricht  | video | 113 | 124 | 0 | 1 | 0 | – | 5,8 s | 15 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.

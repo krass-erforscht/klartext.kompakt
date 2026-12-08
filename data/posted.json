@@ -1968,16 +1968,16 @@
     "mediaId": "18083249675475442",
     "format": "video",
     "stats": {
-      "reach": 109,
+      "reach": 113,
       "likes": 0,
       "comments": 0,
       "shares": 1,
       "saved": 0,
-      "views": 119,
-      "ig_reels_avg_watch_time": 5686,
-      "ig_reels_video_view_total_time": 625567
+      "views": 124,
+      "ig_reels_avg_watch_time": 5781,
+      "ig_reels_video_view_total_time": 664823
     },
-    "statsAt": "2026-12-07T09:42:26.465Z"
+    "statsAt": "2026-12-08T09:41:17.302Z"
   },
   {
     "id": "2026-12-07-elftore",
@@ -2015,6 +2015,17 @@
       "https://www.sportschau.de/handball/frauen-em/spanierin-so-delgado-wirft-22-tore-und-bricht-rekord,delgado-106.html"
     ],
     "mediaId": "18103022603446789",
-    "format": "video"
+    "format": "video",
+    "stats": {
+      "reach": 119,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 132,
+      "ig_reels_avg_watch_time": 12755,
+      "ig_reels_video_view_total_time": 1505145
+    },
+    "statsAt": "2026-12-08T09:41:17.673Z"
   }
 ]
