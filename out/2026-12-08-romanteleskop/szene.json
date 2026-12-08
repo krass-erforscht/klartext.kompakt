@@ -1,0 +1,305 @@
+{
+ "duration": 43.38333333333333,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-08-romanteleskop.jpg",
+   "credit": "NASA, STScI, Caltech/IPAC, Public Domain",
+   "big": "> 1 Mrd. Pixel",
+   "sub": "Carinanebel, aufgenommen vom Teleskop Roman",
+   "start": 0,
+   "end": 3.525
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-08-romanteleskop-2.jpg",
+   "credit": "NASA, STScI, Caltech/IPAC, Public Domain",
+   "big": "7 Bilder",
+   "sub": "Die ersten Aufnahmen, gezeigt am 7. Dezember",
+   "start": 3.525,
+   "end": 7.966666666666666
+  },
+  {
+   "typ": "datum",
+   "tag": "26",
+   "monat": "August",
+   "jahr": "2026",
+   "big": "Ende August",
+   "sub": "Start mit einer Falcon-Rakete von SpaceX",
+   "start": 7.966666666666666,
+   "end": 11.191666666666668
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-08-romanteleskop-3.jpg",
+   "credit": "NASA, STScI, Caltech/IPAC, Public Domain",
+   "big": "300 Mio. Sterne",
+   "sub": "Zentrum der Milchstraße, aus 28 Einzelbildern",
+   "start": 11.191666666666668,
+   "end": 16.3
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-08-romanteleskop-5.jpg",
+   "credit": "NASA, STScI, Caltech/IPAC, Public Domain",
+   "sub": "Ausschnitt: Galaxie hinter dem Carinanebel",
+   "start": 16.3,
+   "end": 21.875
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Roman",
+     "wert": 1,
+     "text": "1 Monat"
+    },
+    {
+     "name": "Hubble",
+     "wert": 1200,
+     "text": "ca. 100 Jahre"
+    }
+   ],
+   "hervor": 0,
+   "big": "~100 Jahre",
+   "sub": "bräuchte Hubble dafür (laut NASA-Forschenden)",
+   "start": 21.875,
+   "end": 26.333333333333332
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-08-romanteleskop-4.jpg",
+   "credit": "NASA Hubble, CC BY 2.0",
+   "sub": "Nancy Grace Roman mit Hubble-Modell (Archiv)",
+   "start": 26.333333333333332,
+   "end": 30.974999999999998
+  },
+  {
+   "typ": "anteil",
+   "prozent": 95,
+   "text": "95 %",
+   "big": "95 %",
+   "sub": "Dunkle Materie und Dunkle Energie (Schätzung)",
+   "start": 30.974999999999998,
+   "end": 37.916666666666664
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-08-romanteleskop.jpg",
+   "credit": "NASA, STScI, Caltech/IPAC, Public Domain",
+   "big": "A oder B?",
+   "sub": "1 Mrd. Pixel oder 300 Mio. Sterne?",
+   "start": 37.916666666666664,
+   "end": 43.38333333333333
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 3.525,
+   "big": "> 1 Mrd. Pixel",
+   "sub": "Carinanebel, aufgenommen vom Teleskop Roman"
+  },
+  {
+   "start": 3.725,
+   "end": 7.966666666666666,
+   "big": "7 Bilder",
+   "sub": "Die ersten Aufnahmen, gezeigt am 7. Dezember"
+  },
+  {
+   "start": 8.166666666666666,
+   "end": 11.191666666666668,
+   "big": "Ende August",
+   "sub": "Start mit einer Falcon-Rakete von SpaceX"
+  },
+  {
+   "start": 11.391666666666667,
+   "end": 16.3,
+   "big": "300 Mio. Sterne",
+   "sub": "Zentrum der Milchstraße, aus 28 Einzelbildern"
+  },
+  {
+   "start": 22.075,
+   "end": 26.333333333333332,
+   "big": "~100 Jahre",
+   "sub": "bräuchte Hubble dafür (laut NASA-Forschenden)"
+  },
+  {
+   "start": 31.174999999999997,
+   "end": 37.916666666666664,
+   "big": "95 %",
+   "sub": "Dunkle Materie und Dunkle Energie (Schätzung)"
+  },
+  {
+   "start": 38.11666666666667,
+   "end": 43.38333333333333,
+   "big": "A oder B?",
+   "sub": "1 Mrd. Pixel oder 300 Mio. Sterne?"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Was sieht ein Teleskop",
+   "start": 0.15,
+   "end": 1.586734693877551
+  },
+  {
+   "text": "mit über 1 Milliarde",
+   "start": 1.586734693877551,
+   "end": 2.892857142857143
+  },
+  {
+   "text": "Pixeln?",
+   "start": 2.892857142857143,
+   "end": 3.35
+  },
+  {
+   "text": "Das hier:",
+   "start": 3.725,
+   "end": 4.296875
+  },
+  {
+   "text": "die ersten Bilder vom",
+   "start": 4.296875,
+   "end": 5.63125
+  },
+  {
+   "text": "neuen NASA-Weltraumteleskop Roman.",
+   "start": 5.63125,
+   "end": 7.791666666666666
+  },
+  {
+   "text": "Ins All geflogen ist",
+   "start": 8.166666666666666,
+   "end": 9.591666666666667
+  },
+  {
+   "text": "es erst Ende August.",
+   "start": 9.591666666666667,
+   "end": 11.016666666666667
+  },
+  {
+   "text": "Ein Bild zeigt das",
+   "start": 11.391666666666667,
+   "end": 12.626449275362319
+  },
+  {
+   "text": "Herz unserer Milchstraße,",
+   "start": 12.626449275362319,
+   "end": 14.341425120772946
+  },
+  {
+   "text": "mit 300 Millionen Sternen.",
+   "start": 14.341425120772946,
+   "end": 16.125
+  },
+  {
+   "text": "Das Besondere:",
+   "start": 16.5,
+   "end": 17.38780487804878
+  },
+  {
+   "text": "Roman sieht riesige Teile",
+   "start": 17.38780487804878,
+   "end": 18.973170731707317
+  },
+  {
+   "text": "des Himmels auf einmal,",
+   "start": 18.973170731707317,
+   "end": 20.43170731707317
+  },
+  {
+   "text": "und trotzdem scharf.",
+   "start": 20.43170731707317,
+   "end": 21.7
+  },
+  {
+   "text": "Was Roman in 1",
+   "start": 22.075,
+   "end": 22.997043010752687
+  },
+  {
+   "text": "Monat schafft,",
+   "start": 22.997043010752687,
+   "end": 23.919086021505375
+  },
+  {
+   "text": "würde Hubble etwa 100",
+   "start": 23.919086021505375,
+   "end": 25.302150537634407
+  },
+  {
+   "text": "Jahre kosten.",
+   "start": 25.302150537634407,
+   "end": 26.15833333333333
+  },
+  {
+   "text": "Benannt ist es nach",
+   "start": 26.53333333333333,
+   "end": 27.659259259259258
+  },
+  {
+   "text": "Nancy Grace Roman,",
+   "start": 27.659259259259258,
+   "end": 28.725925925925925
+  },
+  {
+   "text": "die man die Mutter",
+   "start": 28.725925925925925,
+   "end": 29.79259259259259
+  },
+  {
+   "text": "von Hubble nennt.",
+   "start": 29.79259259259259,
+   "end": 30.799999999999997
+  },
+  {
+   "text": "Das Teleskop soll ein",
+   "start": 31.174999999999997,
+   "end": 32.724438202247185
+  },
+  {
+   "text": "Rätsel lösen helfen:",
+   "start": 32.724438202247185,
+   "end": 34.2000936329588
+  },
+  {
+   "text": "Rund 95 % des",
+   "start": 34.2000936329588,
+   "end": 35.159269662921346
+  },
+  {
+   "text": "Universums verstehen wir noch",
+   "start": 35.159269662921346,
+   "end": 37.29897003745318
+  },
+  {
+   "text": "nicht.",
+   "start": 37.29897003745318,
+   "end": 37.74166666666667
+  },
+  {
+   "text": "Was beeindruckt dich mehr:",
+   "start": 38.11666666666667,
+   "end": 39.87512077294686
+  },
+  {
+   "text": "1 Milliarde Pixel oder",
+   "start": 39.87512077294686,
+   "end": 41.36304347826086
+  },
+  {
+   "text": "300 Millionen Sterne?",
+   "start": 41.36304347826086,
+   "end": 42.783333333333324
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: ZDFheute, heise online, Deutschlandfunk, NASA"
+}
