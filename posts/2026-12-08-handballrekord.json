@@ -1,0 +1,141 @@
+{
+  "id": "2026-12-08-handballrekord",
+  "date": "2026-12-07T21:30:00Z",
+  "category": "Sport",
+  "topic": "sport",
+  "tone": "ueberraschend",
+  "test": "frage-einstieg-ohne",
+  "format": "video",
+  "sources": [
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/sport/handball/Spanische-Handballerin-wirft-unglaublichen-Tor-Rekord-bei-der-EM-id31620357.html"
+    },
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/sport/handball-em-frauen-spanien-rekord-100.html"
+    },
+    {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/handball/frauen-em/spanierin-so-delgado-wirft-22-tore-und-bricht-rekord,delgado-106.html"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-08-handballrekord.jpg",
+    "credit": "Vggaribay / Wikimedia Commons",
+    "short": "Foto: Vggaribay, CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Danila_So_Delgado.jpg",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "22 Tore in einem Spiel: Spanierin bricht den EM-Rekord im Handball 🔥",
+    "voice": [
+      "Zweiundzwanzig Tore in einem einzigen Spiel. So oft hat bei einer Handball-EM noch nie eine Spielerin getroffen.",
+      "Geschafft hat das die Spanierin Danila So Delgado, am Montagabend gegen die Türkei.",
+      "Spanien gewinnt das Spiel vierzig zu zwölf.",
+      "Das heißt: Sie allein wirft zehn Tore mehr als die ganze gegnerische Mannschaft.",
+      "Der alte Rekord lag bei siebzehn Toren, aufgestellt von einer Polin und einer Schwedin.",
+      "Den knackt So Delgado schon nach fünfundvierzig Minuten.",
+      "Für ihre zweiundzwanzig Tore braucht sie nur fünfundzwanzig Würfe.",
+      "Ihre ersten sieben Würfe landen alle im Tor.",
+      "Als sie vom Rekord erfährt, sagt sie: Ich möchte weinen, ich möchte lachen.",
+      "Was beeindruckt dich mehr: zweiundzwanzig Tore oder zehn mehr als der ganze Gegner?"
+    ],
+    "voiceText": [
+      "22 Tore in einem einzigen Spiel. So oft hat bei einer Handball-EM noch nie eine Spielerin getroffen.",
+      "Geschafft hat das die Spanierin Danila So Delgado, am Montagabend gegen die Türkei.",
+      "Spanien gewinnt das Spiel 40:12.",
+      "Das heißt: Sie allein wirft 10 Tore mehr als die ganze gegnerische Mannschaft.",
+      "Der alte Rekord lag bei 17 Toren, aufgestellt von einer Polin und einer Schwedin.",
+      "Den knackt So Delgado schon nach 45 Minuten.",
+      "Für ihre 22 Tore braucht sie nur 25 Würfe.",
+      "Ihre ersten 7 Würfe landen alle im Tor.",
+      "Als sie vom Rekord erfährt, sagt sie: „Ich möchte weinen, ich möchte lachen.“",
+      "Was beeindruckt dich mehr: 22 Tore oder 10 mehr als der ganze Gegner?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "zahl",
+        "wert": "22",
+        "einheit": "Tore in einem Spiel",
+        "big": "22 Tore",
+        "sub": "Rekord bei einer Handball-EM"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-08-handballrekord.jpg",
+        "symbolbild": true,
+        "credit": "Vggaribay, CC BY-SA 4.0",
+        "big": "So Delgado",
+        "sub": "Spaniens Rückraumspielerin, 25 Jahre"
+      },
+      {
+        "typ": "zahl",
+        "wert": "40:12",
+        "einheit": "Spanien – Türkei",
+        "big": "40:12",
+        "sub": "Handball-EM der Frauen, Vorrunde"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          { "name": "So Delgado", "wert": 22, "text": "22" },
+          { "name": "Türkei (ganzes Team)", "wert": 12, "text": "12" }
+        ],
+        "hervor": 0,
+        "big": "+10",
+        "sub": "Eine Spielerin gegen ein ganzes Team"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          { "name": "Kudłacz-Gloc 2006", "wert": 17, "text": "17" },
+          { "name": "Hagman 2018", "wert": 17, "text": "17" },
+          { "name": "So Delgado 2026", "wert": 22, "text": "22" }
+        ],
+        "hervor": 2,
+        "big": "17 → 22",
+        "sub": "Bisheriger EM-Rekord: 17 Tore"
+      },
+      {
+        "typ": "zahl",
+        "wert": "45.",
+        "einheit": "Minute",
+        "big": "45. Min.",
+        "sub": "Da ist der alte Rekord schon weg"
+      },
+      {
+        "typ": "anteil",
+        "prozent": 88,
+        "text": "22 von 25",
+        "big": "88 %",
+        "sub": "22 Tore aus 25 Würfen"
+      },
+      {
+        "typ": "menge",
+        "von": 7,
+        "markiert": 7,
+        "big": "7 von 7",
+        "sub": "Die ersten sieben Würfe: alle drin"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-08-handballrekord-2.jpg",
+        "symbolbild": true,
+        "credit": "Carlos Delgado, CC BY-SA 3.0",
+        "sub": "„Ich möchte weinen, ich möchte lachen“"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-08-handballrekord-3.jpg",
+        "symbolbild": true,
+        "credit": "Granada, CC BY-SA 4.0",
+        "big": "A oder B?",
+        "sub": "22 Tore oder 10 mehr als der Gegner?"
+      }
+    ]
+  },
+  "caption": "Handball-EM-Rekord: Die Spanierin Danila So Delgado wirft 22 Tore in einem Spiel – so viele wie noch keine Spielerin bei einer EM. 🔥\n\nBeim 40:12 gegen die Türkei wirft sie allein zehn Tore mehr als das ganze gegnerische Team. Der alte Rekord (17 Tore) stammte von Karolina Kudłacz-Gloc (2006) und Nathalie Hagman (2018). So Delgado brauchte nur 25 Würfe und hatte die Bestmarke schon nach 45 Minuten geknackt.\n\nSchick das jemandem, der Handball spielt oder immer noch denkt, Handball sei langweilig. 😉\nWas beeindruckt dich mehr: 22 Tore oder 10 mehr als der ganze Gegner? 👇\n\nQuellen: n-tv, ZDFheute, Sportschau (7.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos (Archiv, nicht aus diesem Spiel): Danila So Delgado: Vggaribay, CC BY-SA 4.0; Spaniens Nationalteam 2013: Carlos Delgado, CC BY-SA 3.0; Handball-EM 2026: Granada, CC BY-SA 4.0; alle via Wikimedia Commons.\n\n#nachrichten #handball #handballem #sodelgado #frauensport"
+}

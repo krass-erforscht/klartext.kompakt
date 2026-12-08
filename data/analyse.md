@@ -1,7 +1,7 @@
-# Algorithmus-Analyse (2026-12-07)
+# Algorithmus-Analyse (2026-12-08)
 
 63 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 6.745 Konten, Median pro Post: 109.
+Gesamtreichweite: 6.747 Konten, Median pro Post: 110.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
@@ -20,7 +20,7 @@ Gesamtreichweite: 6.745 Konten, Median pro Post: 109.
 ## Flop 3
 
 - **So hat sich die Erde seit 1880 erwärmt** (2026-11-07, zusammen, umwelt/sachlich, 7 Uhr): 3 Konten, 1 Likes
-- **413.000 € für ein Bob-Ross-Bild – fast 7× so viel wie geschätzt 🎨** (2026-12-06, video, welt/ueberraschend, 20 Uhr): 6 Konten, 0 Likes
+- **413.000 € für ein Bob-Ross-Bild – fast 7× so viel wie geschätzt 🎨** (2026-12-06, video, welt/ueberraschend, 20 Uhr): 7 Konten, 0 Likes
 - **4 von 10 Deutschen nutzen schon KI – bei Jüngeren sind es 60 % 🤖** (2026-12-03, video, digital/locker, 20 Uhr): 7 Konten, 0 Likes
 
 ## Vergleich nach Merkmalen (Median)
@@ -39,7 +39,7 @@ Gesamtreichweite: 6.745 Konten, Median pro Post: 109.
 |---|---|---|---|---|---|
 | sport | 18 | 128 | 14,6 | 0,7 | 4,1 |
 | welt | 9 | 118 | 10,8 | 1,1 | 7,5 |
-| umwelt | 12 | 112 | 17,3 | 0,8 | 5,2 |
+| umwelt | 12 | 112,5 | 17,3 | 0,8 | 5,2 |
 | digital | 12 | 108,5 | 18,2 | 1,8 | 4,2 |
 | alltag | 7 | 34 | 31,3 | 0 | 3,4 |
 | geld | 5 | 32 | 34,4 | 0 | 2,9 |
@@ -72,7 +72,7 @@ Gesamtreichweite: 6.745 Konten, Median pro Post: 109.
 | Mo | 8 | 135,5 | 13,6 | 2,6 | 4,4 |
 | Fr | 8 | 113,5 | 16,2 | 0 | 3,8 |
 | Do | 10 | 111,5 | 21 | 0 | 4,6 |
-| Sa | 8 | 109 | 19 | 2,9 | 2,8 |
+| Sa | 8 | 109,5 | 19 | 2,9 | 2,8 |
 | Di | 9 | 107 | 10,2 | 0 | 5,8 |
 | Mi | 10 | 92,5 | 25,1 | 0 | 4 |
 
@@ -88,13 +88,13 @@ Gesamtreichweite: 6.745 Konten, Median pro Post: 109.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | ohne Zahl | 32 | 111,5 | 15,8 | 1,1 | 3,6 |
-| mit Zahl | 31 | 107 | 18,4 | 0,7 | 5,2 |
+| mit Zahl | 31 | 107 | 18,3 | 0,7 | 5,2 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 60 | 110 | 16,3 | 0,9 | 4,6 |
+| Aussage | 60 | 110 | 16,2 | 0,9 | 4,6 |
 | Frage | 3 | 34 | 60 | 0 | 3,4 |
 
 ### Videolänge
@@ -110,15 +110,15 @@ Gesamtreichweite: 6.745 Konten, Median pro Post: 109.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
-| echtes Video | 16 | 108 | 6,8 | 0,7 | 6,5 |
+| echtes Video | 16 | 108,5 | 6,8 | 0,7 | 6,5 |
 
 ### Getestete Regel (Feld „test“ im Post)
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6 |
-| schleife-ohne | 4 | 113,5 | 2,3 | 0 | 7,6 |
-| frage-einstieg | 1 | 110 | 27,3 | 0 | 10 |
+| schleife-ohne | 4 | 114 | 2,3 | 0 | 7,5 |
+| frage-einstieg | 1 | 110 | 27,3 | 0 | 9,9 |
 | aussage-titel | 3 | 107 | 8,7 | 0 | 5,8 |
 | schleife | 5 | 102 | 12,8 | 0 | 6,3 |
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
@@ -187,9 +187,9 @@ Gesamtreichweite: 6.745 Konten, Median pro Post: 109.
 | 2026-12-04 | EU: Meta schützt dich nicht genug vor Betrugs | video | 8 | 10 | 0 | 0 | 0 | – | 4,2 s | 9 % |
 | 2026-12-04 | Stärkster El Niño seit Messbeginn – 2027 könn | video | 205 | 235 | 0 | 0 | 0 | – | 11,3 s | 27 % |
 | 2026-12-05 | Handballerinnen schlagen Angstgegner Schweden | video | 102 | 110 | 0 | 0 | 0 | – | 6,3 s | 14 % |
-| 2026-12-05 | 340 km Stromautobahn ohne eigene Masten: Ultr | video | 109 | 117 | 1 | 0 | 0 | – | 7,6 s | 17 % |
-| 2026-12-06 | Torwart trifft in letzter Sekunde: Hannover h | video | 110 | 126 | 3 | 0 | 0 | – | 10 s | 23 % |
-| 2026-12-06 | 413.000 € für ein Bob-Ross-Bild – fast 7× so  | video | 6 | 7 | 0 | 0 | 0 | – | 9,6 s | 20 % |
+| 2026-12-05 | 340 km Stromautobahn ohne eigene Masten: Ultr | video | 110 | 118 | 1 | 0 | 0 | – | 7,6 s | 17 % |
+| 2026-12-06 | Torwart trifft in letzter Sekunde: Hannover h | video | 110 | 126 | 3 | 0 | 0 | – | 9,9 s | 22 % |
+| 2026-12-06 | 413.000 € für ein Bob-Ross-Bild – fast 7× so  | video | 7 | 8 | 0 | 0 | 0 | – | 9,2 s | 20 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.
