@@ -1,14 +1,14 @@
 # Algorithmus-Analyse (2026-12-08)
 
-63 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 6.747 Konten, Median pro Post: 110.
+64 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
+Gesamtreichweite: 6.856 Konten, Median pro Post: 109,5.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
 - Thema: „sport“ erreicht im Mittel 128 Konten, „geld“ nur 32 (18 bzw. 5 Posts).
 - Uhrzeit: „7 Uhr“ erreicht im Mittel 132,5 Konten, „18 Uhr“ nur 52,5 (18 bzw. 8 Posts).
 - Wochentag: „So“ erreicht im Mittel 141 Konten, „Mi“ nur 92,5 (10 bzw. 10 Posts).
-- Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (60 bzw. 3 Posts).
+- Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (61 bzw. 3 Posts).
 - Zuschau-Anteil und Reichweite: Rangkorrelation 0,5 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
 ## Top 3
@@ -31,7 +31,7 @@ Gesamtreichweite: 6.747 Konten, Median pro Post: 110.
 |---|---|---|---|---|---|
 | zusammen | 3 | 144 | 14,8 | 1,9 | 5,3 |
 | bilder | 32 | 111 | 26,9 | 1 | 3,3 |
-| video | 28 | 109 | 7,4 | 0,6 | 6,2 |
+| video | 29 | 109 | 7,1 | 0,9 | 6,2 |
 
 ### Thema
 
@@ -40,7 +40,7 @@ Gesamtreichweite: 6.747 Konten, Median pro Post: 110.
 | sport | 18 | 128 | 14,6 | 0,7 | 4,1 |
 | welt | 9 | 118 | 10,8 | 1,1 | 7,5 |
 | umwelt | 12 | 112,5 | 17,3 | 0,8 | 5,2 |
-| digital | 12 | 108,5 | 18,2 | 1,8 | 4,2 |
+| digital | 13 | 109 | 16,6 | 2,5 | 4,2 |
 | alltag | 7 | 34 | 31,3 | 0 | 3,4 |
 | geld | 5 | 32 | 34,4 | 0 | 2,9 |
 
@@ -48,7 +48,7 @@ Gesamtreichweite: 6.747 Konten, Median pro Post: 110.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sachlich | 40 | 114,5 | 14 | 1 | 5,1 |
+| sachlich | 41 | 111 | 13,7 | 1,2 | 5,2 |
 | locker | 7 | 105 | 24,8 | 1,8 | 3,6 |
 | ueberraschend | 16 | 83,5 | 24,7 | 0 | 3,9 |
 
@@ -59,8 +59,8 @@ Gesamtreichweite: 6.747 Konten, Median pro Post: 110.
 | 7 Uhr | 18 | 132,5 | 18,1 | 0,9 | 3,6 |
 | 11 Uhr | 3 | 128 | 8,1 | 0 | 7,6 |
 | 20 Uhr | 11 | 109 | 5 | 0,8 | 6,1 |
+| 6 Uhr | 11 | 109 | 6,3 | 0,8 | 6,3 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
-| 6 Uhr | 10 | 106 | 6,9 | 0 | 6,3 |
 | 16 Uhr | 2 | 104,5 | 9,6 | 4,8 | 5,3 |
 | 18 Uhr | 8 | 52,5 | 43 | 4,1 | 2,7 |
 
@@ -69,7 +69,7 @@ Gesamtreichweite: 6.747 Konten, Median pro Post: 110.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | So | 10 | 141 | 15,8 | 0,8 | 4,8 |
-| Mo | 8 | 135,5 | 13,6 | 2,6 | 4,4 |
+| Mo | 9 | 135 | 12,5 | 3,1 | 4,9 |
 | Fr | 8 | 113,5 | 16,2 | 0 | 3,8 |
 | Do | 10 | 111,5 | 21 | 0 | 4,6 |
 | Sa | 8 | 109,5 | 19 | 2,9 | 2,8 |
@@ -80,7 +80,7 @@ Gesamtreichweite: 6.747 Konten, Median pro Post: 110.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| lang (>45 Zeichen) | 51 | 110 | 14,2 | 0,9 | 4,8 |
+| lang (>45 Zeichen) | 52 | 110 | 14 | 1,1 | 4,9 |
 | kurz (≤45 Zeichen) | 12 | 107,5 | 28,4 | 0,8 | 2,9 |
 
 ### Zahl in der Überschrift
@@ -88,13 +88,13 @@ Gesamtreichweite: 6.747 Konten, Median pro Post: 110.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | ohne Zahl | 32 | 111,5 | 15,8 | 1,1 | 3,6 |
-| mit Zahl | 31 | 107 | 18,3 | 0,7 | 5,2 |
+| mit Zahl | 32 | 108 | 17,7 | 1 | 5,4 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 60 | 110 | 16,2 | 0,9 | 4,6 |
+| Aussage | 61 | 110 | 16 | 1 | 4,7 |
 | Frage | 3 | 34 | 60 | 0 | 3,4 |
 
 ### Videolänge
@@ -103,14 +103,14 @@ Gesamtreichweite: 6.747 Konten, Median pro Post: 110.
 |---|---|---|---|---|---|
 | bis 15 s | 1 | 393 | 12,7 | 2,5 | 5,1 |
 | 16–25 s | 3 | 144 | 15,2 | 0 | 5,4 |
-| über 25 s | 27 | 107 | 6,8 | 0,7 | 6,3 |
+| über 25 s | 28 | 108 | 6,5 | 1 | 6,3 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
-| echtes Video | 16 | 108,5 | 6,8 | 0,7 | 6,5 |
+| echtes Video | 17 | 109 | 6,3 | 1,3 | 6,4 |
 
 ### Getestete Regel (Feld „test“ im Post)
 
@@ -119,6 +119,7 @@ Gesamtreichweite: 6.747 Konten, Median pro Post: 110.
 | teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6 |
 | schleife-ohne | 4 | 114 | 2,3 | 0 | 7,5 |
 | frage-einstieg | 1 | 110 | 27,3 | 0 | 9,9 |
+| frage-einstieg-ohne | 1 | 109 | 0 | 9,2 | 5,7 |
 | aussage-titel | 3 | 107 | 8,7 | 0 | 5,8 |
 | schleife | 5 | 102 | 12,8 | 0 | 6,3 |
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
@@ -190,6 +191,7 @@ Gesamtreichweite: 6.747 Konten, Median pro Post: 110.
 | 2026-12-05 | 340 km Stromautobahn ohne eigene Masten: Ultr | video | 110 | 118 | 1 | 0 | 0 | – | 7,6 s | 17 % |
 | 2026-12-06 | Torwart trifft in letzter Sekunde: Hannover h | video | 110 | 126 | 3 | 0 | 0 | – | 9,9 s | 22 % |
 | 2026-12-06 | 413.000 € für ein Bob-Ross-Bild – fast 7× so  | video | 7 | 8 | 0 | 0 | 0 | – | 9,2 s | 20 % |
+| 2026-12-07 | 19 Millionen bei einem Konzert: Drake bricht  | video | 109 | 119 | 0 | 1 | 0 | – | 5,7 s | 15 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.
@@ -233,3 +235,4 @@ Gesamtreichweite: 6.747 Konten, Median pro Post: 110.
 - 2026-12-06 (morgens): Die letzten 3D-Videos bleiben unter dem alten Niveau: Handball (Sport, `schleife`) nach ~24 h nur 64 Konten bei 6,7 s Zuschaudauer, obwohl Sport im Median 136 erreicht. Die Schleife liegt nach 5 Posts bei Median 64 Konten, ohne Schleife bei 118 (3 Posts). Darum ist sie verworfen; neu im Test ist ein Frage-Einstieg als erster gesprochener Satz. Heute: Hannovers Torwart Leo Weinkauf trifft in der Nachspielzeit zum 3:3 gegen Spitzenreiter Hertha (44 s, A-oder-B-Frage am Ende), 6:47 Uhr veröffentlicht. Hypothese: Eine kuriose Szene mit Frage-Einstieg („Wann schießt ein Torwart schon mal selbst ein Tor?“) hält über 8 s und kommt über den Sport-Median (136 Konten); Stichprobe 1.
 - 2026-12-07 (morgens): Torwart-Tor (Sport, erster Post mit Frage-Einstieg) liegt nach knapp 24 h bei 110 Konten, ähnlich wie Ultranet (109) und Handball (102); El Niño (205) bleibt das stärkste 3D-Video. Der Frage-Einstieg hat also bisher weder deutlich mehr noch weniger gebracht (Stichprobe 1). Die beiden Digital-Posts vom 3./4.12. (KI 7, Meta 8 Konten) sind Ausreißer nach unten – vermutlich wurden sie kaum an Nicht-Follower ausgespielt. Heute: Drake spielt in Fortnite vor über 19 Mio. Spielern (Digital, Person + Rekord + Alltagsbezug), ohne Frage-Einstieg, 38 s. Hypothese für morgen: Ein Popkultur-Thema mit bekanntem Namen holt Digital über 100 Konten und zeigt, dass die schwachen Digital-Posts am Thema (Behörde/Statistik), nicht am Schwerpunkt lagen (Stichprobe 1).
 - 2026-12-07 (mittags): Drake (Digital, morgens) ist noch zu frisch für eine Aussage. Für spät vorbereitet: Atlético – Betis 5:6 (Sport, Frage-Einstieg), ein Spielverlauf mit vielen Wendungen, bei dem jeder Satz einen neuen Spielstand bringt. Hypothese: Ständige Wendungen halten länger als ein einzelner Höhepunkt – Ziel über 8 s Zuschaudauer und über dem Sport-Median (136 Konten) nach 24 h; Stichprobe 1.
+- 2026-12-08 (morgens): Stichtag des Ziels vom 24.11. – verfehlt: Median 109 Konten (Ziel ≥ 400), Follower 5 (+0 statt +20). Drake (Digital, Popkultur) kam nach ~24 h auf 109 Konten – deutlich über den Digital-Ausreißern KI (7) und Meta (8); die Hypothese „am Thema, nicht am Schwerpunkt“ bestätigt sich vorsichtig (Stichprobe 1). Elf Tore (Sport, Frage-Einstieg, spät) liegt nach ~10 h erst bei 25 Konten und 3,6 s Zuschaudauer. Seit dem 3D-Format liegt fast jeder Post zwischen 100 und 210 Konten: Das Format hält ein stabiles Niveau, durchbricht es aber nicht; Likes, Speichern und Teilen bleiben bei 0. Heute: Danila So Delgados 22 Tore (EM-Rekord, Sport, ohne Frage-Einstieg, 45 s). Hypothese: Eine einzelne verblüffende Rekordzahl als erster Satz hält länger (über 6 s) als der Frage-Einstieg bei „Elf Tore“ (3,6 s); Stichprobe 1.

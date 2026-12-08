@@ -2002,5 +2002,19 @@
       "ig_reels_video_view_total_time": 87518
     },
     "statsAt": "2026-12-08T05:16:32.761Z"
+  },
+  {
+    "id": "2026-12-08-handballrekord",
+    "postedAt": "2026-12-08T05:51:16.416Z",
+    "topic": "sport",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.n-tv.de/sport/handball/Spanische-Handballerin-wirft-unglaublichen-Tor-Rekord-bei-der-EM-id31620357.html",
+    "sourceUrls": [
+      "https://www.n-tv.de/sport/handball/Spanische-Handballerin-wirft-unglaublichen-Tor-Rekord-bei-der-EM-id31620357.html",
+      "https://www.zdfheute.de/sport/handball-em-frauen-spanien-rekord-100.html",
+      "https://www.sportschau.de/handball/frauen-em/spanierin-so-delgado-wirft-22-tore-und-bricht-rekord,delgado-106.html"
+    ],
+    "mediaId": "18103022603446789",
+    "format": "video"
   }
 ]

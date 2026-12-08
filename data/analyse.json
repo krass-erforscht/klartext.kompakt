@@ -1,13 +1,13 @@
 {
-  "datum": "2026-12-08T05:16:32.980Z",
+  "datum": "2026-12-08T05:51:20.193Z",
   "hinweise": [
     "Thema: „sport“ erreicht im Mittel 128 Konten, „geld“ nur 32 (18 bzw. 5 Posts).",
     "Uhrzeit: „7 Uhr“ erreicht im Mittel 132,5 Konten, „18 Uhr“ nur 52,5 (18 bzw. 8 Posts).",
     "Wochentag: „So“ erreicht im Mittel 141 Konten, „Mi“ nur 92,5 (10 bzw. 10 Posts).",
-    "Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (60 bzw. 3 Posts).",
+    "Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (61 bzw. 3 Posts).",
     "Zuschau-Anteil und Reichweite: Rangkorrelation 0,5 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.5177887246852764,
+  "watchCorr": 0.5197044334975369,
   "vergleich": [
     {
       "merkmal": "format",
@@ -31,11 +31,11 @@
         },
         {
           "wert": "video",
-          "posts": 28,
+          "posts": 29,
           "reichweite": 109,
-          "likes_pro_1000": 7.364713416586615,
-          "teilen_speichern_pro_1000": 0.6404098623118796,
-          "wiedergabe_s": 6.2275
+          "likes_pro_1000": 7.116336633663367,
+          "teilen_speichern_pro_1000": 0.9282178217821782,
+          "wiedergabe_s": 6.175
         }
       ]
     },
@@ -69,11 +69,11 @@
         },
         {
           "wert": "digital",
-          "posts": 12,
-          "reichweite": 108.5,
-          "likes_pro_1000": 18.198362147406733,
-          "teilen_speichern_pro_1000": 1.8198362147406735,
-          "wiedergabe_s": 4.151
+          "posts": 13,
+          "reichweite": 109,
+          "likes_pro_1000": 16.55629139072848,
+          "teilen_speichern_pro_1000": 2.4834437086092715,
+          "wiedergabe_s": 4.195
         },
         {
           "wert": "alltag",
@@ -99,11 +99,11 @@
       "gruppen": [
         {
           "wert": "sachlich",
-          "posts": 40,
-          "reichweite": 114.5,
-          "likes_pro_1000": 14.007308160779537,
-          "teilen_speichern_pro_1000": 1.0150223304912709,
-          "wiedergabe_s": 5.146
+          "posts": 41,
+          "reichweite": 111,
+          "likes_pro_1000": 13.704071499503476,
+          "teilen_speichern_pro_1000": 1.1916583912611718,
+          "wiedergabe_s": 5.175
         },
         {
           "wert": "locker",
@@ -152,20 +152,20 @@
           "wiedergabe_s": 6.089
         },
         {
+          "wert": "6 Uhr",
+          "posts": 11,
+          "reichweite": 109,
+          "likes_pro_1000": 6.3441712926249005,
+          "teilen_speichern_pro_1000": 0.7930214115781126,
+          "wiedergabe_s": 6.28
+        },
+        {
           "wert": "12 Uhr",
           "posts": 11,
           "reichweite": 108,
           "likes_pro_1000": 31.872509960159363,
           "teilen_speichern_pro_1000": 0,
           "wiedergabe_s": 3.963
-        },
-        {
-          "wert": "6 Uhr",
-          "posts": 10,
-          "reichweite": 106,
-          "likes_pro_1000": 6.944444444444444,
-          "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 6.313000000000001
         },
         {
           "wert": "16 Uhr",
@@ -199,11 +199,11 @@
         },
         {
           "wert": "Mo",
-          "posts": 8,
-          "reichweite": 135.5,
-          "likes_pro_1000": 13.62862010221465,
-          "teilen_speichern_pro_1000": 2.555366269165247,
-          "wiedergabe_s": 4.449
+          "posts": 9,
+          "reichweite": 135,
+          "likes_pro_1000": 12.470771628994544,
+          "teilen_speichern_pro_1000": 3.117692907248636,
+          "wiedergabe_s": 4.935
         },
         {
           "wert": "Fr",
@@ -253,11 +253,11 @@
       "gruppen": [
         {
           "wert": "lang (>45 Zeichen)",
-          "posts": 51,
+          "posts": 52,
           "reichweite": 110,
-          "likes_pro_1000": 14.236174484394962,
-          "teilen_speichern_pro_1000": 0.9125752874612155,
-          "wiedergabe_s": 4.796
+          "likes_pro_1000": 13.95848246241947,
+          "teilen_speichern_pro_1000": 1.0737294201861132,
+          "wiedergabe_s": 4.8655
         },
         {
           "wert": "kurz (≤45 Zeichen)",
@@ -283,11 +283,11 @@
         },
         {
           "wert": "mit Zahl",
-          "posts": 31,
-          "reichweite": 107,
-          "likes_pro_1000": 18.342391304347828,
-          "teilen_speichern_pro_1000": 0.6793478260869565,
-          "wiedergabe_s": 5.175
+          "posts": 32,
+          "reichweite": 108,
+          "likes_pro_1000": 17.687520471667213,
+          "teilen_speichern_pro_1000": 0.9826400262037339,
+          "wiedergabe_s": 5.415
         }
       ]
     },
@@ -297,11 +297,11 @@
       "gruppen": [
         {
           "wert": "Aussage",
-          "posts": 60,
+          "posts": 61,
           "reichweite": 110,
-          "likes_pro_1000": 16.247931397622988,
-          "teilen_speichern_pro_1000": 0.9026628554234993,
-          "wiedergabe_s": 4.571
+          "likes_pro_1000": 15.985790408525755,
+          "teilen_speichern_pro_1000": 1.0361160449970397,
+          "wiedergabe_s": 4.6835
         },
         {
           "wert": "Frage",
@@ -335,11 +335,11 @@
         },
         {
           "wert": "über 25 s",
-          "posts": 27,
-          "reichweite": 107,
-          "likes_pro_1000": 6.761565836298932,
-          "teilen_speichern_pro_1000": 0.7117437722419929,
-          "wiedergabe_s": 6.313000000000001
+          "posts": 28,
+          "reichweite": 108,
+          "likes_pro_1000": 6.509078451524495,
+          "teilen_speichern_pro_1000": 1.027749229188078,
+          "wiedergabe_s": 6.28
         }
       ]
     },
@@ -357,11 +357,11 @@
         },
         {
           "wert": "echtes Video",
-          "posts": 16,
-          "reichweite": 108.5,
-          "likes_pro_1000": 6.75219446320054,
-          "teilen_speichern_pro_1000": 0.675219446320054,
-          "wiedergabe_s": 6.4830000000000005
+          "posts": 17,
+          "reichweite": 109,
+          "likes_pro_1000": 6.289308176100629,
+          "teilen_speichern_pro_1000": 1.2578616352201257,
+          "wiedergabe_s": 6.448
         }
       ]
     },
@@ -392,6 +392,14 @@
           "likes_pro_1000": 27.27272727272727,
           "teilen_speichern_pro_1000": 0,
           "wiedergabe_s": 9.916
+        },
+        {
+          "wert": "frage-einstieg-ohne",
+          "posts": 1,
+          "reichweite": 109,
+          "likes_pro_1000": 0,
+          "teilen_speichern_pro_1000": 9.174311926605505,
+          "wiedergabe_s": 5.686
         },
         {
           "wert": "aussage-titel",
@@ -2184,6 +2192,34 @@
       "wiedergabe_anteil": 0.19528662420382165,
       "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-12-07-drake",
+      "datum": "2026-12-07",
+      "titel": "19 Millionen bei einem Konzert: Drake bricht Rekord in Fortnite 🎮",
+      "format": "video",
+      "thema": "digital",
+      "ton": "sachlich",
+      "uhrzeit": "6 Uhr",
+      "wochentag": "Mo",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "mit Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "über 25 s",
+      "test": "frage-einstieg-ohne",
+      "symbolvideo": "echtes Video",
+      "reichweite": 109,
+      "aufrufe": 119,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 1,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 5.686,
+      "wiedergabe_anteil": 0.14807291666666667,
+      "likes_pro_1000": 0,
+      "teilen_speichern_pro_1000": 9.174311926605505
     }
   ]
 }
