@@ -57,6 +57,21 @@ Vorbild ist das Beispielvideo des Nutzers (3D-Datenvisualisierung, große Zahl o
   (`szene.js` legt `out/<id>/video-reel.mp4`, `video-music.json` und die Kopie in `docs/v/<id>/` an und trägt `format: "video"` ein).
 - Folien (`slides`) und `node render.js`/`reel.js` sind nicht mehr nötig; `caption` und `sources` wie bisher. Die Caption nennt die Fotos mit Lizenz.
 
+## Kurswechsel (vom Nutzer an Claude übertragen und am 2026-12-08 festgelegt) – gilt ab sofort für jeden Post
+
+Das Ziel vom 24.11. (Median ≥ 400 Konten oder +20 Follower bis 8.12.) wurde verfehlt: Median 109, Follower +0. Die Top 10 aller Posts sind fast nur
+**bekannte Personen** (St. Brown 393, Zverev 364, Kane 149, DFB 150) oder **Wetter-/Naturphänomene und Weltraum** (Novemberwetter 207, El Niño 205, Merkur 151);
+nur diese werden auch lange geschaut (8–12 s statt 3–6 s). Reine Statistik-, Behörden- und Firmenmeldungen fallen durch (KI 7, Meta 8, Bob Ross 7, Spritpreis 32).
+- **Themenfilter vor der Auswahl (Schritt 4):** Eine Meldung kommt nur infrage, wenn sie mindestens eins hat: (a) eine **bekannte Person** oder ein
+  bekanntes Team in einer Wendung oder einem Rekord, (b) ein **sichtbares Natur-, Wetter- oder Weltraumereignis**, (c) eine Änderung, die **ab einem Datum
+  das Geld oder den Alltag fast aller** betrifft („Ab Januar zahlst du …“). Statistiken, Umfragen, Firmenzahlen, Behördenberichte ohne (a)–(c): überspringen.
+  Prüffrage: „Würde ich das heute einem Freund erzählen?“ Der Schwerpunkt aus `schwerpunkt.js` bleibt Richtschnur, der Themenfilter geht aber vor.
+- **Bild-Einstieg:** Die **erste Einstellung ist ein `foto`** der Person, des Ortes oder des Phänomens (frei lizenziert, wenn nötig Symbolbild) mit der
+  stärksten Zahl als `big` – nicht eine 3D-Zahl auf dunklem Grund. Gibt es kein passendes Foto, `erde` oder eine andere bildstarke Einstellung.
+  Erster gesprochener Satz höchstens 12 Wörter.
+- **Neues Ziel bis 2026-12-22:** Median der Posts ab 9.12. **≥ 150 Konten** und **Ø Zuschaudauer ≥ 6 s**. Wird es verfehlt, Ergebnis und nächsten
+  Vorschlag in der Tagesnachricht nennen. Zahl der Posts, Zeiten und Schwerpunkt-Liste bleiben unverändert.
+
 ## Ablauf
 
 A. **Kommentare beantworten** (bei jedem Lauf, nur wenn `KLARTEXT_IG_TOKEN` gesetzt ist):
