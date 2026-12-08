@@ -2027,5 +2027,20 @@
       "ig_reels_video_view_total_time": 1505145
     },
     "statsAt": "2026-12-08T09:41:17.673Z"
+  },
+  {
+    "id": "2026-12-08-romanteleskop",
+    "postedAt": "2026-12-08T10:13:57.613Z",
+    "topic": "welt",
+    "tone": "locker",
+    "sourceUrl": "https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html",
+    "sourceUrls": [
+      "https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html",
+      "https://www.heise.de/news/Riesige-Aufnahmen-unzaehlige-Details-Erste-Bilder-des-Weltraumteleskops-Roman-11552428.html",
+      "https://www.deutschlandfunk.de/aufnahmen-des-carinanebels-nasa-veroeffentlicht-erste-bilder-von-neuem-weltraumteleskop-nancy-grace--102.html",
+      "https://images.nasa.gov/details/ACD26-0161-033"
+    ],
+    "mediaId": "18362488117173456",
+    "format": "video"
   }
 ]
