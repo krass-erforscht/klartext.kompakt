@@ -28,3 +28,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 2026-12-05 (mittags): szene.js liest die Post-Datei vor dem Schreiben neu ein und setzt nur Video-Felder – eine während des Baus ergänzte Caption wurde sonst überschrieben (publish.js brach deshalb ab).
 - 2026-12-08: Kurswechsel nach verfehltem Ziel (Nutzer: „du entscheidest“): Themenfilter, Foto-Einstieg, neues Ziel bis 22.12. (siehe CLAUDE.md).
 - 2026-12-08: `szene.js` schätzt vor der Sprachaufnahme die Videolänge (0,43 s pro Wort bei Tempo 1,2) und bricht bei über 46 s ab – ein zu langer Text kostete heute eine komplette zweite Aufnahme.
+- 2026-12-08: Musik nur noch von incompetech und ccMixter (CC BY), Internet Archive gesperrt – dort standen Stücke mit unsicherer Lizenz (Wunsch des Nutzers).

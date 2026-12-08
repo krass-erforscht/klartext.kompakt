@@ -17,6 +17,8 @@ const MOODS = {
   witzig: { ccmixter: ['funky', 'upbeat', 'quirky'], incompetech: /bouncy|humorous|silly|playful|quirky|light/i, archive: 'happy' },
   nuetzlich: { ccmixter: ['chill', 'lounge', 'downtempo'], incompetech: /relaxed|calming|bright|uplifting/i, archive: 'chill' },
 };
+// Nur Quellen mit geprüfter Lizenz: incompetech (Kevin MacLeod, CC BY 4.0) und ccMixter (nur CC BY, NC/ND werden aussortiert)
+const SICHER = ['incompetech', 'ccMixter'];
 const VOCALS = /vocal|singing|singer|rap|spoken|lyrics|acapella/i;
 // Keine Kirchen- und Weihnachtslieder (Sicherheitsregel Religion; passt auch nicht zu Nachrichten)
 const RELIGIOES = /bethlehem|christmas|xmas|\bnoel\b|\bcarol|hymn|church|\bholy\b|silent night|jesus|\bgods?\b|\bangels?\b|gospel|kirche|weihnacht|\badvent\b|ave maria|hallelujah|amazing grace/i;
@@ -97,10 +99,12 @@ async function pick(mood, minSec) {
   // Der Ton des Posts (sachlich, ueberraschend, locker) bestimmt die Stimmung der Musik
   mood = TOENE[mood] || mood;
   if (!MOODS[mood]) mood = 'nuetzlich';
-  const usable = lib.filter(t => t.mood === mood && t.seconds >= minSec && fs.existsSync(t.file) && !RELIGIOES.test(t.title || ''));
+  const usable = lib.filter(t => SICHER.includes(t.source) && !t.gesperrt && t.mood === mood && t.seconds >= minSec && fs.existsSync(t.file) && !RELIGIOES.test(t.title || ''));
   if (usable.length < MIN_PER_MOOD) {
     // Das Internet Archive nur, wenn sonst gar nichts da ist: dort ist nicht sicher erkennbar, ob ein Stück Gesang enthält
-    for (const src of usable.length ? [incompetech, ccmixter] : [incompetech, ccmixter, archive]) {
+    // Internet Archive gesperrt (2026-12-08, Wunsch des Nutzers: nur Musik, die wir sicher nutzen dürfen): dort kann jeder
+    // „CC0“ an fremde Stücke schreiben (gefunden: Skyrim-Soundtrack, Michael-Jackson-Cover). Nur incompetech und ccMixter (CC BY, ohne NC/ND).
+    for (const src of [incompetech, ccmixter]) {
       try {
         const known = new Set(lib.map(t => t.url));
         const fresh = (await src(mood)).filter(t => !known.has(t.url) && !RELIGIOES.test(t.title || '')).sort(() => Math.random() - 0.5);

@@ -200,6 +200,11 @@ Die Entscheidung hängt nur vom Datum ab, damit alle Läufe eines Tages überein
 - Meldungen über einzelne, namentlich genannte Privatpersonen
 - Gerüchte, Boulevard, unbestätigte Meldungen, Meldungen nur aus Social Media
 
+## Musikregeln (Nutzer, 2026-12-08: „ganz wichtig“)
+
+Nur Musik, die wir nachweislich nutzen dürfen: incompetech (Kevin MacLeod, CC BY 4.0) und ccMixter (nur CC BY, nie NC/ND), mit Nachweis in der Caption,
+oder die selbst erzeugte Klangfläche. **Internet Archive ist gesperrt** (dort kann jeder „CC0“ an fremde Stücke schreiben). `music.js` wählt nur noch aus diesen Quellen.
+
 ## Bildregeln
 
 Nur Bilder aus `find-image.js`. Erlaubt: Public Domain, CC0, CC BY, CC BY-SA. Nie „NC“ oder „ND“.
