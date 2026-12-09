@@ -7,10 +7,22 @@
   "test": "frage-einstieg-ohne",
   "format": "video",
   "sources": [
-    { "name": "ZDFheute", "url": "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-bayern-muenchen-slavia-prag-tore-ergebnis-100.html" },
-    { "name": "n-tv", "url": "https://www.n-tv.de/sport/fussball/FC-Bayern-blamiert-sich-im-eigenen-Stadion-gegen-Slavia-Prag-id31625095.html" },
-    { "name": "Sportschau", "url": "https://www.sportschau.de/fussball/championsleague/abwehr-debakel-des-fc-bayern-gegen-slavia-prag,spielbericht-bayern-muenchen-slavia-prag-100.html" },
-    { "name": "Spiegel", "url": "https://www.spiegel.de/sport/fussball/champions-league-fc-bayern-muenchen-erlebt-debakel-gegen-slavia-prag-a-c8822f4b-c5ce-4722-a6d7-82825e9d84fb" }
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-bayern-muenchen-slavia-prag-tore-ergebnis-100.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/sport/fussball/FC-Bayern-blamiert-sich-im-eigenen-Stadion-gegen-Slavia-Prag-id31625095.html"
+    },
+    {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/fussball/championsleague/abwehr-debakel-des-fc-bayern-gegen-slavia-prag,spielbericht-bayern-muenchen-slavia-prag-100.html"
+    },
+    {
+      "name": "Spiegel",
+      "url": "https://www.spiegel.de/sport/fussball/champions-league-fc-bayern-muenchen-erlebt-debakel-gegen-slavia-prag-a-c8822f4b-c5ce-4722-a6d7-82825e9d84fb"
+    }
   ],
   "image": {
     "file": "images/2026-12-09-bayernslavia.jpg",
@@ -46,18 +58,104 @@
     ],
     "voiceSpeed": 1.2,
     "szene": [
-      { "typ": "foto", "bild": "images/2026-12-09-bayernslavia.jpg", "symbolbild": true, "credit": "Richard Bartz, CC BY-SA 2.5", "big": "3:5", "sub": "FC Bayern – Slavia Prag, Champions League" },
-      { "typ": "foto", "bild": "images/2026-12-09-bayernslavia-2.jpg", "symbolbild": true, "credit": "Tadeáš Bednarz, CC BY-SA 4.0", "big": "1 Punkt", "sub": "So viel hatte Slavia vor dem Spiel" },
-      { "typ": "zahl", "wert": "1:0", "einheit": "5. Minute", "big": "1:0", "sub": "Hiroki Ito trifft früh für Bayern" },
-      { "typ": "zahl", "wert": "1:3", "einheit": "Halbzeit", "big": "1:3", "sub": "Drei Slavia-Tore bis zur Pause" },
-      { "typ": "zeitstrahl", "punkte": [ { "jahr": "49.", "text": "2:3" }, { "jahr": "64.", "text": "2:4" }, { "jahr": "76.", "text": "3:4" }, { "jahr": "78.", "text": "3:5" } ], "aktiv": 3, "big": "3:5", "sub": "Spielstände nach der Pause (Minute)" },
-      { "typ": "zeitstrahl", "punkte": [ { "jahr": "2013", "text": "2:3 gegen Man City" }, { "jahr": "2026", "text": "3:5 gegen Slavia" } ], "aktiv": 1, "big": "13 Jahre", "sub": "Erste Heimpleite in der Vorrunde seit 2013" },
-      { "typ": "foto", "bild": "images/2026-12-09-bayernslavia-3.jpg", "symbolbild": true, "credit": "hermenpaca, CC BY-SA 2.0", "sub": "Direkt ins Achtelfinale: nur noch minimale Chance" },
-      { "typ": "datum", "tag": "20", "monat": "Januar", "jahr": "2027", "big": "20.1. & 27.1.", "sub": "Bei Manchester United, gegen Betis Sevilla" },
-      { "typ": "foto", "bild": "images/2026-12-09-bayernslavia-4.jpg", "symbolbild": true, "credit": "Cro-Cop, CC BY 4.0", "big": "A oder B?", "sub": "Ausrutscher oder echte Krise?" }
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-09-bayernslavia.jpg",
+        "symbolbild": true,
+        "credit": "Richard Bartz, CC BY-SA 2.5",
+        "big": "3:5",
+        "sub": "FC Bayern – Slavia Prag, Champions League"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-09-bayernslavia-2.jpg",
+        "symbolbild": true,
+        "credit": "Tadeáš Bednarz, CC BY-SA 4.0",
+        "big": "1 Punkt",
+        "sub": "So viel hatte Slavia vor dem Spiel"
+      },
+      {
+        "typ": "zahl",
+        "wert": "1:0",
+        "einheit": "5. Minute",
+        "big": "1:0",
+        "sub": "Hiroki Ito trifft früh für Bayern"
+      },
+      {
+        "typ": "zahl",
+        "wert": "1:3",
+        "einheit": "Halbzeit",
+        "big": "1:3",
+        "sub": "Drei Slavia-Tore bis zur Pause"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          {
+            "jahr": "49.",
+            "text": "2:3"
+          },
+          {
+            "jahr": "64.",
+            "text": "2:4"
+          },
+          {
+            "jahr": "76.",
+            "text": "3:4"
+          },
+          {
+            "jahr": "78.",
+            "text": "3:5"
+          }
+        ],
+        "aktiv": 3,
+        "big": "3:5",
+        "sub": "Spielstände nach der Pause (Minute)"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          {
+            "jahr": "2013",
+            "text": "2:3 gegen Man City"
+          },
+          {
+            "jahr": "2026",
+            "text": "3:5 gegen Slavia"
+          }
+        ],
+        "aktiv": 1,
+        "big": "13 Jahre",
+        "sub": "Erste Heimpleite in der Vorrunde seit 2013"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-09-bayernslavia-3.jpg",
+        "symbolbild": true,
+        "credit": "hermenpaca, CC BY-SA 2.0",
+        "sub": "Direkt ins Achtelfinale: nur noch minimale Chance"
+      },
+      {
+        "typ": "datum",
+        "tag": "20",
+        "monat": "Januar",
+        "jahr": "2027",
+        "big": "20.1. & 27.1.",
+        "sub": "Bei Manchester United, gegen Betis Sevilla"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-09-bayernslavia-4.jpg",
+        "symbolbild": true,
+        "credit": "Cro-Cop, CC BY 4.0",
+        "big": "A oder B?",
+        "sub": "Ausrutscher oder echte Krise?"
+      }
     ],
-    "credit": "eigene 3D-Visualisierung; Fotos: Richard Bartz, CC BY-SA 2.5; Tadeáš Bednarz, CC BY-SA 4.0; hermenpaca, CC BY-SA 2.0; Cro-Cop, CC BY 4.0",
-    "license": "eigene Erstellung"
+    "credit": "eigene 3D-Visualisierung; Foto: Richard Bartz, CC BY-SA 2.5; Foto: Tadeáš Bednarz, CC BY-SA 4.0; Foto: hermenpaca, CC BY-SA 2.0; Foto: Cro-Cop, CC BY 4.0",
+    "license": "eigene Erstellung",
+    "duration": 38.3,
+    "file": "out/2026-12-09-bayernslavia/video-reel.mp4"
   },
   "caption": "FC Bayern verliert 3:5 gegen Slavia Prag – zu Hause, gegen den Vorletzten der Champions League. 😳\n\nIto brachte Bayern nach fünf Minuten in Führung, zur Pause stand es 1:3. Zweimal kamen die Münchner heran, zweimal traf Slavia wieder. Es ist Bayerns erste Heimniederlage in der Vorrunde der Königsklasse seit Dezember 2013. Der direkte Weg ins Achtelfinale ist kaum noch zu schaffen; im Januar geht es noch nach Manchester und gegen Betis Sevilla.\n\nSchick das jemandem, der Bayern-Fan ist – oder gerade heimlich grinst. 😉\nWas meinst du: nur ein Ausrutscher oder eine echte Krise? 👇\n\nQuellen: ZDFheute, n-tv, Sportschau, Spiegel (8.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos (Archiv, nicht aus diesem Spiel): Allianz Arena: Richard Bartz, CC BY-SA 2.5; Slavia-Spieler 2018: Tadeáš Bednarz, CC BY-SA 4.0; Allianz Arena im Nebel: hermenpaca, CC BY-SA 2.0 (Flickr); Spielertunnel: Cro-Cop, CC BY 4.0; sonst via Wikimedia Commons.\n\n#nachrichten #fcbayern #championsleague #slaviaprag #fussball"
 }
