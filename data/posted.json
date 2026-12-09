@@ -2079,5 +2079,20 @@
       "ig_reels_video_view_total_time": 443008
     },
     "statsAt": "2026-12-09T09:41:29.362Z"
+  },
+  {
+    "id": "2026-12-09-glatteis",
+    "postedAt": "2026-12-09T10:01:59.235Z",
+    "topic": "umwelt",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html",
+    "sourceUrls": [
+      "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html",
+      "https://www.zdfheute.de/panorama/wetter-mittwoch-glaette-glatteis-regen-frost-100.html",
+      "https://www.n-tv.de/ratgeber/Glatteis-und-Schnee-Muss-ich-trotzdem-zur-Arbeit-id31626100.html",
+      "https://www.stuttgarter-zeitung.de/panorama/winterchaos-auf-dem-arbeitsweg-was-fuer-beschaeftigte-gilt-78560337.html"
+    ],
+    "mediaId": "18135175322494231",
+    "format": "video"
   }
 ]
