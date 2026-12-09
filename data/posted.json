@@ -2053,5 +2053,20 @@
       "ig_reels_video_view_total_time": 105382
     },
     "statsAt": "2026-12-09T05:16:36.910Z"
+  },
+  {
+    "id": "2026-12-09-bayernslavia",
+    "postedAt": "2026-12-09T05:40:48.660Z",
+    "topic": "sport",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-bayern-muenchen-slavia-prag-tore-ergebnis-100.html",
+    "sourceUrls": [
+      "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-bayern-muenchen-slavia-prag-tore-ergebnis-100.html",
+      "https://www.n-tv.de/sport/fussball/FC-Bayern-blamiert-sich-im-eigenen-Stadion-gegen-Slavia-Prag-id31625095.html",
+      "https://www.sportschau.de/fussball/championsleague/abwehr-debakel-des-fc-bayern-gegen-slavia-prag,spielbericht-bayern-muenchen-slavia-prag-100.html",
+      "https://www.spiegel.de/sport/fussball/champions-league-fc-bayern-muenchen-erlebt-debakel-gegen-slavia-prag-a-c8822f4b-c5ce-4722-a6d7-82825e9d84fb"
+    ],
+    "mediaId": "17959543641342042",
+    "format": "video"
   }
 ]
