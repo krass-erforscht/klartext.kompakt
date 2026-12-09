@@ -1,0 +1,134 @@
+{
+  "id": "2026-12-09-glatteis",
+  "date": "2026-12-09T09:30:00Z",
+  "category": "Wetter",
+  "topic": "umwelt",
+  "tone": "sachlich",
+  "test": "frage-einstieg",
+  "format": "video",
+  "sources": [
+    {
+      "name": "Deutscher Wetterdienst (Warnlagebericht)",
+      "url": "https://www.dwd.de/DE/wetter/warnungen_aktuell/warnlagebericht/warnlagebericht_node.html"
+    },
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/panorama/wetter-mittwoch-glaette-glatteis-regen-frost-100.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/ratgeber/Glatteis-und-Schnee-Muss-ich-trotzdem-zur-Arbeit-id31626100.html"
+    },
+    {
+      "name": "Stuttgarter Zeitung",
+      "url": "https://www.stuttgarter-zeitung.de/panorama/winterchaos-auf-dem-arbeitsweg-was-fuer-beschaeftigte-gilt-78560337.html"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-09-glatteis.jpg",
+    "credit": "Simon A. Eugster / Wikimedia Commons",
+    "short": "Foto: Simon A. Eugster, CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_ice_on_footway.jpg",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Unwetter-Warnung vor Glatteis: Zur Arbeit musst du meist trotzdem 🧊",
+    "voice": [
+      "Glatteis auf dem Weg zur Arbeit – darfst du dann zu Hause bleiben?",
+      "Heute warnt der Wetterdienst vor Eisregen, vor allem in Rheinland-Pfalz und im Saarland.",
+      "In den Alpen soll bis Freitag stellenweise fast ein Meter Neuschnee fallen.",
+      "Was heißt das für dich? Zur Arbeit musst du meistens trotzdem.",
+      "Glätte gilt im Winter als normal, also früher losfahren.",
+      "Kommst du zu spät, darf dir der Lohn gekürzt werden.",
+      "Sag deshalb so früh wie möglich Bescheid.",
+      "Bei akuter Unwetterwarnung darfst du eventuell daheim bleiben, aber meist ohne Lohn.",
+      "Und du: lieber früher los oder nach Homeoffice fragen?"
+    ],
+    "voiceText": [
+      "Glatteis auf dem Weg zur Arbeit – darfst du dann zu Hause bleiben?",
+      "Heute warnt der Wetterdienst vor Eisregen, vor allem in Rheinland-Pfalz und im Saarland.",
+      "In den Alpen soll bis Freitag stellenweise fast 1 Meter Neuschnee fallen.",
+      "Was heißt das für dich? Zur Arbeit musst du meistens trotzdem.",
+      "Glätte gilt im Winter als normal, also früher losfahren.",
+      "Kommst du zu spät, darf dir der Lohn gekürzt werden.",
+      "Sag deshalb so früh wie möglich Bescheid.",
+      "Bei akuter Unwetterwarnung darfst du eventuell daheim bleiben, aber meist ohne Lohn.",
+      "Und du: lieber früher los oder nach Homeoffice fragen?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-09-glatteis.jpg",
+        "symbolbild": true,
+        "credit": "Simon A. Eugster, CC BY-SA 3.0",
+        "big": "Stufe 3 von 4",
+        "sub": "Unwetter-Warnung vor Glatteis (DWD)"
+      },
+      {
+        "typ": "erde",
+        "lat": 49.6,
+        "lon": 7.0,
+        "ort": "Rheinland-Pfalz & Saarland",
+        "big": "Eisregen",
+        "sub": "Gefrierender Regen, v. a. Eifel, Hunsrück, Saarland"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-09-glatteis-3.jpg",
+        "symbolbild": true,
+        "credit": "NASA/MODIS, Public Domain",
+        "big": "bis ~100 cm",
+        "sub": "Neuschnee bis Freitag in Staulagen der Alpen (DWD)"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-09-glatteis-4.jpg",
+        "symbolbild": true,
+        "credit": "Emma0mb, CC BY 4.0",
+        "big": "Trotzdem hin",
+        "sub": "Das Wegerisiko trägst du selbst"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-09-glatteis-5.jpg",
+        "symbolbild": true,
+        "credit": "aivo2010, CC BY 2.0",
+        "big": "Früher los",
+        "sub": "Glätte gilt im Winter als normal (VDAA)"
+      },
+      {
+        "typ": "zahl",
+        "wert": "0 €",
+        "einheit": "für verpasste Zeit",
+        "big": "0 €",
+        "sub": "Ohne Arbeit kein Lohn"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-09-glatteis-6.jpg",
+        "symbolbild": true,
+        "credit": "aivo2010, CC BY 2.0",
+        "big": "Früh melden",
+        "sub": "Arbeitgeber sofort informieren"
+      },
+      {
+        "typ": "zahl",
+        "wert": "Stufe 3",
+        "einheit": "akute Unwetterwarnung",
+        "big": "Ausnahme",
+        "sub": "Dann kann der Weg unzumutbar sein (DGB)"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-09-glatteis-7.jpg",
+        "symbolbild": true,
+        "credit": "Geoprofi Lars, CC BY-SA 4.0",
+        "big": "A oder B?",
+        "sub": "Früher los oder Homeoffice?"
+      }
+    ]
+  },
+  "caption": "Glatteis-Warnung heute: Musst du trotzdem zur Arbeit? In der Regel ja. 🧊\n\nDer Deutsche Wetterdienst warnt vor Eisregen, besonders in Rheinland-Pfalz und im Saarland (Unwetter, Stufe 3 von 4); in den Staulagen der Alpen sollen bis Freitag bis nahe 100 cm Neuschnee fallen. Arbeitsrechtlich gilt: Das Wegerisiko trägst du selbst. Wer wegen Glätte zu spät kommt, muss früh Bescheid geben, und die verpasste Zeit muss der Arbeitgeber nicht bezahlen. Bei akuter Unwetterwarnung kann der Weg laut DGB unzumutbar sein – Lohn gibt es dann aber meist trotzdem nicht. Einen Anspruch auf Homeoffice gibt es nur, wenn Arbeitgeber oder Vertrag es erlauben.\n\nSchick das jemandem, der morgen früh pendeln muss. 🚗\nWas machst du: lieber früher los oder nach Homeoffice fragen? 👇\n\nQuellen: Deutscher Wetterdienst, ZDFheute, n-tv (VDAA, DGB, Haufe), Stuttgarter Zeitung (IG Metall) (9.12.2026). Allgemeine Infos, keine Rechtsberatung.\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos (nicht von heute): Glatteis auf Gehweg: Simon A. Eugster, CC BY-SA 3.0; Schnee über Europa: NASA/MODIS, Public Domain; Glatte Kreuzung: Emma0mb, CC BY 4.0; beide via Wikimedia Commons; vereistes Auto und Straße: aivo2010, CC BY 2.0 (Flickr); Verschneite Straße: Geoprofi Lars, CC BY-SA 4.0, via Wikimedia Commons. Erdbild: NASA Blue Marble.\n\n#nachrichten #glatteis #wetter #arbeitsrecht #winter"
+}

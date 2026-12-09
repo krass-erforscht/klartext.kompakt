@@ -1977,7 +1977,7 @@
       "ig_reels_avg_watch_time": 5781,
       "ig_reels_video_view_total_time": 664823
     },
-    "statsAt": "2026-12-08T09:41:17.302Z"
+    "statsAt": "2026-12-09T09:41:28.720Z"
   },
   {
     "id": "2026-12-07-elftore",
@@ -2017,16 +2017,16 @@
     "mediaId": "18103022603446789",
     "format": "video",
     "stats": {
-      "reach": 119,
+      "reach": 127,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 132,
-      "ig_reels_avg_watch_time": 12755,
-      "ig_reels_video_view_total_time": 1505145
+      "views": 140,
+      "ig_reels_avg_watch_time": 12439,
+      "ig_reels_video_view_total_time": 1567334
     },
-    "statsAt": "2026-12-08T09:41:17.673Z"
+    "statsAt": "2026-12-09T09:41:29.107Z"
   },
   {
     "id": "2026-12-08-romanteleskop",
@@ -2067,6 +2067,17 @@
       "https://www.spiegel.de/sport/fussball/champions-league-fc-bayern-muenchen-erlebt-debakel-gegen-slavia-prag-a-c8822f4b-c5ce-4722-a6d7-82825e9d84fb"
     ],
     "mediaId": "17959543641342042",
-    "format": "video"
+    "format": "video",
+    "stats": {
+      "reach": 90,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 96,
+      "ig_reels_avg_watch_time": 4922,
+      "ig_reels_video_view_total_time": 443008
+    },
+    "statsAt": "2026-12-09T09:41:29.362Z"
   }
 ]
