@@ -1,0 +1,304 @@
+{
+ "duration": 37.88333333333334,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-09-glatteis.jpg",
+   "symbolbild": true,
+   "credit": "Simon A. Eugster, CC BY-SA 3.0",
+   "big": "Stufe 3 von 4",
+   "sub": "Unwetter-Warnung vor Glatteis (DWD)",
+   "start": 0,
+   "end": 4.208333333333334
+  },
+  {
+   "typ": "erde",
+   "lat": 49.6,
+   "lon": 7,
+   "ort": "Rheinland-Pfalz & Saarland",
+   "big": "Eisregen",
+   "sub": "Gefrierender Regen, v. a. Eifel, Hunsrück, Saarland",
+   "start": 4.208333333333334,
+   "end": 9.51666666666667
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-09-glatteis-3.jpg",
+   "symbolbild": true,
+   "credit": "NASA/MODIS, Public Domain",
+   "big": "bis ~100 cm",
+   "sub": "Neuschnee bis Freitag in Staulagen der Alpen (DWD)",
+   "start": 9.51666666666667,
+   "end": 14.091666666666667
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-09-glatteis-4.jpg",
+   "symbolbild": true,
+   "credit": "Emma0mb, CC BY 4.0",
+   "big": "Trotzdem hin",
+   "sub": "Das Wegerisiko trägst du selbst",
+   "start": 14.091666666666667,
+   "end": 18.1
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-09-glatteis-5.jpg",
+   "symbolbild": true,
+   "credit": "aivo2010, CC BY 2.0",
+   "big": "Früher los",
+   "sub": "Glätte gilt im Winter als normal (VDAA)",
+   "start": 18.1,
+   "end": 22.025
+  },
+  {
+   "typ": "zahl",
+   "wert": "0 €",
+   "einheit": "für verpasste Zeit",
+   "big": "0 €",
+   "sub": "Ohne Arbeit kein Lohn",
+   "start": 22.025,
+   "end": 25.35
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-09-glatteis-6.jpg",
+   "symbolbild": true,
+   "credit": "aivo2010, CC BY 2.0",
+   "big": "Früh melden",
+   "sub": "Arbeitgeber sofort informieren",
+   "start": 25.35,
+   "end": 28.425
+  },
+  {
+   "typ": "zahl",
+   "wert": "Stufe 3",
+   "einheit": "akute Unwetterwarnung",
+   "big": "Ausnahme",
+   "sub": "Dann kann der Weg unzumutbar sein (DGB)",
+   "start": 28.425,
+   "end": 33.96666666666666
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-09-glatteis-7.jpg",
+   "symbolbild": true,
+   "credit": "Geoprofi Lars, CC BY-SA 4.0",
+   "big": "A oder B?",
+   "sub": "Früher los oder Homeoffice?",
+   "start": 33.96666666666666,
+   "end": 37.88333333333334
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 4.208333333333334,
+   "big": "Stufe 3 von 4",
+   "sub": "Unwetter-Warnung vor Glatteis (DWD)"
+  },
+  {
+   "start": 4.408333333333334,
+   "end": 9.51666666666667,
+   "big": "Eisregen",
+   "sub": "Gefrierender Regen, v. a. Eifel, Hunsrück, Saarland"
+  },
+  {
+   "start": 9.716666666666669,
+   "end": 14.091666666666667,
+   "big": "bis ~100 cm",
+   "sub": "Neuschnee bis Freitag in Staulagen der Alpen (DWD)"
+  },
+  {
+   "start": 14.291666666666666,
+   "end": 18.1,
+   "big": "Trotzdem hin",
+   "sub": "Das Wegerisiko trägst du selbst"
+  },
+  {
+   "start": 18.3,
+   "end": 22.025,
+   "big": "Früher los",
+   "sub": "Glätte gilt im Winter als normal (VDAA)"
+  },
+  {
+   "start": 22.224999999999998,
+   "end": 25.35,
+   "big": "0 €",
+   "sub": "Ohne Arbeit kein Lohn"
+  },
+  {
+   "start": 25.55,
+   "end": 28.425,
+   "big": "Früh melden",
+   "sub": "Arbeitgeber sofort informieren"
+  },
+  {
+   "start": 28.625,
+   "end": 33.96666666666666,
+   "big": "Ausnahme",
+   "sub": "Dann kann der Weg unzumutbar sein (DGB)"
+  },
+  {
+   "start": 34.166666666666664,
+   "end": 37.88333333333334,
+   "big": "A oder B?",
+   "sub": "Früher los oder Homeoffice?"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Glatteis auf dem Weg",
+   "start": 0.15,
+   "end": 1.382804232804233
+  },
+  {
+   "text": "zur Arbeit – darfst",
+   "start": 1.382804232804233,
+   "end": 2.553968253968254
+  },
+  {
+   "text": "du dann zu Hause",
+   "start": 2.553968253968254,
+   "end": 3.540211640211641
+  },
+  {
+   "text": "bleiben?",
+   "start": 3.540211640211641,
+   "end": 4.033333333333334
+  },
+  {
+   "text": "Heute warnt der Wetterdienst",
+   "start": 4.408333333333334,
+   "end": 6.03343137254902
+  },
+  {
+   "text": "vor Eisregen,",
+   "start": 6.03343137254902,
+   "end": 6.787941176470589
+  },
+  {
+   "text": "vor allem in Rheinland-Pfalz",
+   "start": 6.787941176470589,
+   "end": 8.413039215686275
+  },
+  {
+   "text": "und im Saarland.",
+   "start": 8.413039215686275,
+   "end": 9.341666666666667
+  },
+  {
+   "text": "In den Alpen soll",
+   "start": 9.716666666666669,
+   "end": 10.722300469483569
+  },
+  {
+   "text": "bis Freitag stellenweise fast",
+   "start": 10.722300469483569,
+   "end": 12.437793427230048
+  },
+  {
+   "text": "1 Meter Neuschnee fallen.",
+   "start": 12.437793427230048,
+   "end": 13.916666666666668
+  },
+  {
+   "text": "Was heißt das für",
+   "start": 14.291666666666666,
+   "end": 15.338559322033896
+  },
+  {
+   "text": "dich?",
+   "start": 15.338559322033896,
+   "end": 15.64646892655367
+  },
+  {
+   "text": "Zur Arbeit musst du",
+   "start": 15.64646892655367,
+   "end": 16.81652542372881
+  },
+  {
+   "text": "meistens trotzdem.",
+   "start": 16.81652542372881,
+   "end": 17.924999999999994
+  },
+  {
+   "text": "Glätte gilt im Winter",
+   "start": 18.3,
+   "end": 19.680555555555554
+  },
+  {
+   "text": "als normal,",
+   "start": 19.680555555555554,
+   "end": 20.4037037037037
+  },
+  {
+   "text": "also früher losfahren.",
+   "start": 20.4037037037037,
+   "end": 21.849999999999998
+  },
+  {
+   "text": "Kommst du zu spät,",
+   "start": 22.224999999999998,
+   "end": 23.287
+  },
+  {
+   "text": "darf dir der Lohn",
+   "start": 23.287,
+   "end": 24.29
+  },
+  {
+   "text": "gekürzt werden.",
+   "start": 24.29,
+   "end": 25.175
+  },
+  {
+   "text": "Sag deshalb so früh",
+   "start": 25.55,
+   "end": 26.8325
+  },
+  {
+   "text": "wie möglich Bescheid.",
+   "start": 26.8325,
+   "end": 28.25
+  },
+  {
+   "text": "Bei akuter Unwetterwarnung darfst",
+   "start": 28.625,
+   "end": 30.704268292682926
+  },
+  {
+   "text": "du eventuell daheim bleiben,",
+   "start": 30.704268292682926,
+   "end": 32.46849593495935
+  },
+  {
+   "text": "aber meist ohne Lohn.",
+   "start": 32.46849593495935,
+   "end": 33.791666666666664
+  },
+  {
+   "text": "Und du:",
+   "start": 34.166666666666664,
+   "end": 34.586217948717945
+  },
+  {
+   "text": "lieber früher los oder",
+   "start": 34.586217948717945,
+   "end": 35.90480769230769
+  },
+  {
+   "text": "nach Homeoffice fragen?",
+   "start": 35.90480769230769,
+   "end": 37.28333333333334
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: Deutscher Wetterdienst, ZDFheute, n-tv, Stuttgarter Zeitung"
+}

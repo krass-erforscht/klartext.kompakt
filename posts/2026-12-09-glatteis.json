@@ -69,7 +69,7 @@
       {
         "typ": "erde",
         "lat": 49.6,
-        "lon": 7.0,
+        "lon": 7,
         "ort": "Rheinland-Pfalz & Saarland",
         "big": "Eisregen",
         "sub": "Gefrierender Regen, v. a. Eifel, Hunsrück, Saarland"
@@ -128,7 +128,11 @@
         "big": "A oder B?",
         "sub": "Früher los oder Homeoffice?"
       }
-    ]
+    ],
+    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Foto: Simon A. Eugster, CC BY-SA 3.0; Foto: NASA/MODIS, Public Domain; Foto: Emma0mb, CC BY 4.0; Foto: aivo2010, CC BY 2.0; Foto: aivo2010, CC BY 2.0; Foto: Geoprofi Lars, CC BY-SA 4.0",
+    "license": "eigene Erstellung",
+    "duration": 37.9,
+    "file": "out/2026-12-09-glatteis/video-reel.mp4"
   },
   "caption": "Glatteis-Warnung heute: Musst du trotzdem zur Arbeit? In der Regel ja. 🧊\n\nDer Deutsche Wetterdienst warnt vor Eisregen, besonders in Rheinland-Pfalz und im Saarland (Unwetter, Stufe 3 von 4); in den Staulagen der Alpen sollen bis Freitag bis nahe 100 cm Neuschnee fallen. Arbeitsrechtlich gilt: Das Wegerisiko trägst du selbst. Wer wegen Glätte zu spät kommt, muss früh Bescheid geben, und die verpasste Zeit muss der Arbeitgeber nicht bezahlen. Bei akuter Unwetterwarnung kann der Weg laut DGB unzumutbar sein – Lohn gibt es dann aber meist trotzdem nicht. Einen Anspruch auf Homeoffice gibt es nur, wenn Arbeitgeber oder Vertrag es erlauben.\n\nSchick das jemandem, der morgen früh pendeln muss. 🚗\nWas machst du: lieber früher los oder nach Homeoffice fragen? 👇\n\nQuellen: Deutscher Wetterdienst, ZDFheute, n-tv (VDAA, DGB, Haufe), Stuttgarter Zeitung (IG Metall) (9.12.2026). Allgemeine Infos, keine Rechtsberatung.\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos (nicht von heute): Glatteis auf Gehweg: Simon A. Eugster, CC BY-SA 3.0; Schnee über Europa: NASA/MODIS, Public Domain; Glatte Kreuzung: Emma0mb, CC BY 4.0; beide via Wikimedia Commons; vereistes Auto und Straße: aivo2010, CC BY 2.0 (Flickr); Verschneite Straße: Geoprofi Lars, CC BY-SA 4.0, via Wikimedia Commons. Erdbild: NASA Blue Marble.\n\n#nachrichten #glatteis #wetter #arbeitsrecht #winter"
 }
