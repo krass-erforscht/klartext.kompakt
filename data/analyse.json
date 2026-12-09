@@ -1,13 +1,14 @@
 {
-  "datum": "2026-12-08T10:14:04.405Z",
+  "datum": "2026-12-09T05:16:37.202Z",
   "hinweise": [
-    "Thema: „sport“ erreicht im Mittel 128 Konten, „geld“ nur 32 (18 bzw. 5 Posts).",
+    "Thema: „sport“ erreicht im Mittel 120 Konten, „geld“ nur 32 (19 bzw. 5 Posts).",
     "Uhrzeit: „7 Uhr“ erreicht im Mittel 132,5 Konten, „18 Uhr“ nur 52,5 (18 bzw. 8 Posts).",
     "Wochentag: „So“ erreicht im Mittel 141 Konten, „Mi“ nur 92,5 (10 bzw. 10 Posts).",
-    "Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (61 bzw. 3 Posts).",
+    "Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (62 bzw. 3 Posts).",
+    "Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „frage-einstieg“ nur 76,5 (8 bzw. 2 Posts).",
     "Zuschau-Anteil und Reichweite: Rangkorrelation 0,5 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.5103448275862069,
+  "watchCorr": 0.5270300333704115,
   "vergleich": [
     {
       "merkmal": "format",
@@ -31,11 +32,11 @@
         },
         {
           "wert": "video",
-          "posts": 29,
+          "posts": 30,
           "reichweite": 109,
-          "likes_pro_1000": 7.107540173053152,
-          "teilen_speichern_pro_1000": 0.927070457354759,
-          "wiedergabe_s": 6.175
+          "likes_pro_1000": 7.014333638304361,
+          "teilen_speichern_pro_1000": 0.9149130832570906,
+          "wiedergabe_s": 6.1370000000000005
         }
       ]
     },
@@ -45,11 +46,11 @@
       "gruppen": [
         {
           "wert": "sport",
-          "posts": 18,
-          "reichweite": 128,
-          "likes_pro_1000": 14.561339643247178,
-          "teilen_speichern_pro_1000": 0.7280669821623589,
-          "wiedergabe_s": 4.114
+          "posts": 19,
+          "reichweite": 120,
+          "likes_pro_1000": 14.336917562724015,
+          "teilen_speichern_pro_1000": 0.7168458781362007,
+          "wiedergabe_s": 4.569
         },
         {
           "wert": "welt",
@@ -99,11 +100,11 @@
       "gruppen": [
         {
           "wert": "sachlich",
-          "posts": 41,
-          "reichweite": 113,
-          "likes_pro_1000": 13.693193093867832,
-          "teilen_speichern_pro_1000": 1.1907124429450289,
-          "wiedergabe_s": 5.175
+          "posts": 42,
+          "reichweite": 112,
+          "likes_pro_1000": 13.57733175914994,
+          "teilen_speichern_pro_1000": 1.1806375442739079,
+          "wiedergabe_s": 5.146
         },
         {
           "wert": "locker",
@@ -152,20 +153,20 @@
           "wiedergabe_s": 6.28
         },
         {
-          "wert": "20 Uhr",
-          "posts": 11,
-          "reichweite": 109,
-          "likes_pro_1000": 4.995836802664447,
-          "teilen_speichern_pro_1000": 0.8326394671107411,
-          "wiedergabe_s": 6.089
-        },
-        {
           "wert": "12 Uhr",
           "posts": 11,
           "reichweite": 108,
           "likes_pro_1000": 31.872509960159363,
           "teilen_speichern_pro_1000": 0,
           "wiedergabe_s": 3.963
+        },
+        {
+          "wert": "20 Uhr",
+          "posts": 12,
+          "reichweite": 108,
+          "likes_pro_1000": 4.82315112540193,
+          "teilen_speichern_pro_1000": 0.8038585209003215,
+          "wiedergabe_s": 5.969
         },
         {
           "wert": "16 Uhr",
@@ -199,11 +200,11 @@
         },
         {
           "wert": "Mo",
-          "posts": 9,
-          "reichweite": 135,
-          "likes_pro_1000": 12.432012432012431,
-          "teilen_speichern_pro_1000": 3.108003108003108,
-          "wiedergabe_s": 4.935
+          "posts": 10,
+          "reichweite": 124,
+          "likes_pro_1000": 12.030075187969926,
+          "teilen_speichern_pro_1000": 3.0075187969924815,
+          "wiedergabe_s": 4.752
         },
         {
           "wert": "Fr",
@@ -253,11 +254,11 @@
       "gruppen": [
         {
           "wert": "lang (>45 Zeichen)",
-          "posts": 52,
+          "posts": 53,
           "reichweite": 110,
-          "likes_pro_1000": 13.948497854077255,
-          "teilen_speichern_pro_1000": 1.0729613733905579,
-          "wiedergabe_s": 4.8655
+          "likes_pro_1000": 13.842058562555456,
+          "teilen_speichern_pro_1000": 1.064773735581189,
+          "wiedergabe_s": 4.796
         },
         {
           "wert": "kurz (≤45 Zeichen)",
@@ -283,11 +284,11 @@
         },
         {
           "wert": "mit Zahl",
-          "posts": 32,
-          "reichweite": 108,
-          "likes_pro_1000": 17.664376840039257,
-          "teilen_speichern_pro_1000": 0.9813542688910696,
-          "wiedergabe_s": 5.415
+          "posts": 33,
+          "reichweite": 107,
+          "likes_pro_1000": 17.419354838709676,
+          "teilen_speichern_pro_1000": 0.967741935483871,
+          "wiedergabe_s": 5.175
         }
       ]
     },
@@ -297,11 +298,11 @@
       "gruppen": [
         {
           "wert": "Aussage",
-          "posts": 61,
+          "posts": 62,
           "reichweite": 110,
-          "likes_pro_1000": 15.976331360946745,
-          "teilen_speichern_pro_1000": 1.0355029585798816,
-          "wiedergabe_s": 4.6835
+          "likes_pro_1000": 15.87534911068646,
+          "teilen_speichern_pro_1000": 1.0289578127296781,
+          "wiedergabe_s": 4.571
         },
         {
           "wert": "Frage",
@@ -335,11 +336,11 @@
         },
         {
           "wert": "über 25 s",
-          "posts": 28,
-          "reichweite": 108,
-          "likes_pro_1000": 6.500171057133082,
-          "teilen_speichern_pro_1000": 1.0263427984946971,
-          "wiedergabe_s": 6.28
+          "posts": 29,
+          "reichweite": 107,
+          "likes_pro_1000": 6.405933917734322,
+          "teilen_speichern_pro_1000": 1.0114632501685772,
+          "wiedergabe_s": 6.2275
         }
       ]
     },
@@ -348,20 +349,20 @@
       "name": "Echtes Video oder Symbolvideo",
       "gruppen": [
         {
-          "wert": "echtes Video",
-          "posts": 17,
-          "reichweite": 110,
-          "likes_pro_1000": 6.273525721455458,
-          "teilen_speichern_pro_1000": 1.2547051442910915,
-          "wiedergabe_s": 6.448
-        },
-        {
           "wert": "Symbolvideo",
           "posts": 15,
           "reichweite": 109,
           "likes_pro_1000": 9.624197983501375,
           "teilen_speichern_pro_1000": 0.9165902841429882,
           "wiedergabe_s": 5.5969999999999995
+        },
+        {
+          "wert": "echtes Video",
+          "posts": 18,
+          "reichweite": 108.5,
+          "likes_pro_1000": 6.108735491753207,
+          "teilen_speichern_pro_1000": 1.2217470983506415,
+          "wiedergabe_s": 6.397
         }
       ]
     },
@@ -394,14 +395,6 @@
           "wiedergabe_s": 5.781
         },
         {
-          "wert": "frage-einstieg",
-          "posts": 1,
-          "reichweite": 110,
-          "likes_pro_1000": 27.27272727272727,
-          "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 9.916
-        },
-        {
           "wert": "aussage-titel",
           "posts": 3,
           "reichweite": 107,
@@ -424,6 +417,14 @@
           "likes_pro_1000": 0,
           "teilen_speichern_pro_1000": 0,
           "wiedergabe_s": 3.4105
+        },
+        {
+          "wert": "frage-einstieg",
+          "posts": 2,
+          "reichweite": 76.5,
+          "likes_pro_1000": 19.607843137254903,
+          "teilen_speichern_pro_1000": 0,
+          "wiedergabe_s": 7.2425
         }
       ]
     }
@@ -2220,6 +2221,34 @@
       "wiedergabe_anteil": 0.150546875,
       "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 8.849557522123893
+    },
+    {
+      "id": "2026-12-07-elftore",
+      "datum": "2026-12-07",
+      "titel": "11 Tore, Siegtor in Minute 99: Betis gewinnt 6:5 bei Atlético ⚽",
+      "format": "video",
+      "thema": "sport",
+      "ton": "sachlich",
+      "uhrzeit": "20 Uhr",
+      "wochentag": "Mo",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "mit Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "über 25 s",
+      "test": "frage-einstieg",
+      "symbolvideo": "echtes Video",
+      "reichweite": 43,
+      "aufrufe": 45,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 4.569,
+      "wiedergabe_anteil": 0.1085273159144893,
+      "likes_pro_1000": 0,
+      "teilen_speichern_pro_1000": 0
     }
   ]
 }
