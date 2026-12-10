@@ -48,15 +48,17 @@ Aus der YouTube-Auswertung von krass.erforscht (240 meistgesehene deutsche Wisse
 5. **Verworfen:** *Kürzeres Video (25–30 s)* (2026-12-01: 4 Posts, Median 85,5 Konten, Ø 3,4 s geschaut; Länge frei innerhalb 30–45 s) und
    *Schleife, letzter Satz = erster Satz* (2026-12-06: mit 75,5 Konten in 4 Posts, ohne 118 in 3 Posts, ohne auch länger geschaut, 7,5 gegen 6,4 s;
    letzter Satz wieder A-oder-B-Frage).
-6. **Frage-Einstieg im ersten gesprochenen Satz** – im Test (seit 2026-12-06): Neugier-Frage („Wann schießt ein Torwart schon mal selbst ein Tor?“)
-   statt Aussage/Zahl als erster Satz. Ziel: längere Zuschaudauer in den ersten Sekunden (Anbieter-Daten: ~22 % besser). Überschrift bleibt Aussage (Regel 3).
-   Test-Kurzname: `frage-einstieg` (abwechselnd mit Aussage-Einstieg, `frage-einstieg-ohne`).
+6. **Zahl-Einstieg im ersten gesprochenen Satz** – im Test (seit 2026-12-10): Der erste Satz beginnt mit der stärksten Zahl
+   („Sieben Komma zwei Millionen Dollar für …“) statt mit einer Aussage ohne Zahl am Anfang. Test-Kurzname: `zahl-einstieg`
+   (abwechselnd mit `zahl-einstieg-ohne`). Ziel: längere Zuschaudauer in den ersten Sekunden.
+   *Verworfen 2026-12-10:* **Frage-Einstieg** (`frage-einstieg`: 3 Posts, Median 43 Konten, 4,6 s; ohne: 3 Posts, Median 113 Konten, 5,8 s).
 
 ## Uhrzeit Instagram
 - Seit 2026-11-16 vier Fenster: 7:15, 12:15, 18:15 und neu 20:45 Uhr (bei krass.erforscht inzwischen das beste Fenster).
 - Verglichen wird die Reichweite im Verhältnis zum Median des Formats. Stand 2026-11-16: morgens 1,2×, mittags 0,89×, abends 0,48×, spät noch ungetestet.
 
 ## Verlauf
+- 2026-12-10 (mittags): Regel `frage-einstieg` verworfen (je 3 Posts: Median 43 gegen 113 Konten, Zuschaudauer 4,6 gegen 5,8 s). Neu im Test: `zahl-einstieg` (erster Satz beginnt mit der stärksten Zahl). Post: Dianas „Rachekleid“ für 7,2 Mio. $ versteigert (tagesschau, n-tv, ZDFheute) – Themenfilter (a) bekannte Person + Rekord, Schwerpunkt Welt (laut schwerpunkt.js beste Reichweite), Foto-Einstieg mit „7,2 Mio. $“, erster Satz 11 Wörter, mit `zahl-einstieg`.
 - 2026-12-10 (morgens): Keine Regeländerung (`frage-einstieg` 3 Posts, Median 43; ohne 2 reife Posts, Median 120 – Bayern-Post noch keine 24 h alt; mit diesem Post 3 ohne, Entscheidung beim nächsten reifen Vergleich). Themenfilter (a): BVB schlägt Inter Mailand 2:1 durch Joker Beier in der Nachspielzeit (ZDFheute, n-tv, Sportschau, Spiegel). Statt Digital (laut schwerpunkt.js zum Weiterlernen; Digital-Kandidaten wie Digitaler Euro 2029 oder Nvidia-Gehalt ohne Themenfilter-Treffer bzw. weit weg) Sport. Foto-Einstieg (Beier im BVB-Training) mit „2:1“, erster Satz 10 Wörter. **Ohne** Frage-Einstieg (`frage-einstieg-ohne`), A-oder-B-Frage am Ende, Teil-Anlass in der Caption.
 - 2026-12-09 (mittags): Keine Regeländerung (`frage-einstieg` weiter ohne 3 reife Posts je Seite). Themenfilter (b) Wetter: DWD-Unwetterwarnung vor Glatteis (Stufe 3 von 4, RLP/Saarland; Alpen bis nahe 100 cm Neuschnee bis Freitag) plus Alltagsfrage „Musst du trotzdem zur Arbeit?“ (DWD, ZDFheute, n-tv/VDAA/DGB, Stuttgarter Zeitung/IG Metall). Umwelt (laut schwerpunkt.js zum Weiterlernen), Foto-Einstieg (Glatteis) mit „Stufe 3 von 4“. **Mit** Frage-Einstieg (`frage-einstieg`, 12 Wörter), A-oder-B-Frage am Ende, Teil-Anlass in der Caption.
 - 2026-12-09 (morgens): Keine Regeländerung (`frage-einstieg` 3 Posts: Torwart 110, Elf Tore 43, Römer-Teleskop 25 nach ~15 h; ohne: Drake 113, Handballrekord 119 – Tendenz gegen Frage-Einstieg, bestätigt/verworfen erst mit 3 reifen Posts je Seite). Erster Post im Kurswechsel (bekanntes Team + Wendung, Foto-Einstieg mit großer Zahl, erster Satz 11 Wörter). Sport (laut schwerpunkt.js beste Reichweite): FC Bayern verliert 3:5 zu Hause gegen Slavia Prag (ZDFheute, n-tv, Sportschau, Spiegel). **Ohne** Frage-Einstieg (`frage-einstieg-ohne`), A-oder-B-Frage am Ende, Teil-Anlass in der Caption.

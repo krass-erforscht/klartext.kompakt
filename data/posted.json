@@ -1977,7 +1977,7 @@
       "ig_reels_avg_watch_time": 5781,
       "ig_reels_video_view_total_time": 664823
     },
-    "statsAt": "2026-12-09T09:41:28.720Z"
+    "statsAt": "2026-12-10T09:41:21.605Z"
   },
   {
     "id": "2026-12-07-elftore",
@@ -2017,7 +2017,7 @@
     "mediaId": "18103022603446789",
     "format": "video",
     "stats": {
-      "reach": 127,
+      "reach": 128,
       "likes": 2,
       "comments": 0,
       "shares": 0,
@@ -2026,7 +2026,7 @@
       "ig_reels_avg_watch_time": 12439,
       "ig_reels_video_view_total_time": 1567334
     },
-    "statsAt": "2026-12-09T09:41:29.107Z"
+    "statsAt": "2026-12-10T09:41:21.855Z"
   },
   {
     "id": "2026-12-08-romanteleskop",
@@ -2069,16 +2069,16 @@
     "mediaId": "17959543641342042",
     "format": "video",
     "stats": {
-      "reach": 90,
+      "reach": 102,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 96,
-      "ig_reels_avg_watch_time": 4922,
-      "ig_reels_video_view_total_time": 443008
+      "views": 109,
+      "ig_reels_avg_watch_time": 4675,
+      "ig_reels_video_view_total_time": 476949
     },
-    "statsAt": "2026-12-09T09:41:29.362Z"
+    "statsAt": "2026-12-10T09:41:22.107Z"
   },
   {
     "id": "2026-12-09-glatteis",
@@ -2119,6 +2119,17 @@
       "https://www.spiegel.de/sport/fussball/champions-league-borussia-dortmund-besiegt-inter-mailand-maximilian-beier-trifft-in-der-nachspielzeit-a-99337c65-a998-44bb-969c-7402bd1dfc01"
     ],
     "mediaId": "18170472520491988",
-    "format": "video"
+    "format": "video",
+    "stats": {
+      "reach": 110,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 119,
+      "ig_reels_avg_watch_time": 7904,
+      "ig_reels_video_view_total_time": 861605
+    },
+    "statsAt": "2026-12-10T09:41:22.332Z"
   }
 ]

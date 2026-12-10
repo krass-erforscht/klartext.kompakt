@@ -1,0 +1,170 @@
+{
+  "id": "2026-12-10-dianakleid",
+  "date": "2026-12-09T18:00:00Z",
+  "category": "Welt",
+  "topic": "welt",
+  "tone": "sachlich",
+  "test": "zahl-einstieg",
+  "sources": [
+    {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/leute/Prinzessin-Dianas-Rachekleid-erzielt-Rekordsumme-bei-Auktion-id31629103.html"
+    },
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/video/panorama-diana-rachekleid-versteigerung-video-100.html"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-10-dianakleid.jpg",
+    "credit": "John Mathew Smith & www.celebrity-photos.com / Wikimedia Commons",
+    "short": "Foto: John Mathew Smith, CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Diana,_Princess_of_Wales_1997_(2).jpg",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "7,2 Millionen Dollar: Dianas „Rachekleid“ bricht den Auktionsrekord 👗",
+    "voice": [
+      "Sieben Komma zwei Millionen Dollar für ein Kleid von Prinzessin Diana.",
+      "So teuer wurde noch nie ein Modestück versteigert.",
+      "Geschätzt hatte das Auktionshaus höchstens dreihunderttausend Dollar.",
+      "Diana trug das schwarze Seidenkleid vor zweiunddreißig Jahren in London.",
+      "Am selben Abend gab Prinz Charles im Fernsehen eine Affäre zu.",
+      "Britische Zeitungen nannten es danach das Rachekleid.",
+      "Den alten Rekord hielt ein Kleid von Marilyn Monroe.",
+      "Der Zuschlag fiel bei fünf Komma acht Millionen, dazu kommen Gebühren.",
+      "Wer das Kleid gekauft hat, verrät Sotheby's nicht.",
+      "Ein Stück Geschichte oder viel zu teuer, was meinst du?"
+    ],
+    "voiceText": [
+      "7,2 Millionen Dollar für ein Kleid von Prinzessin Diana.",
+      "So teuer wurde noch nie ein Modestück versteigert.",
+      "Geschätzt hatte das Auktionshaus höchstens 300.000 Dollar.",
+      "Diana trug das schwarze Seidenkleid vor 32 Jahren in London.",
+      "Am selben Abend gab Prinz Charles im Fernsehen eine Affäre zu.",
+      "Britische Zeitungen nannten es danach das Rachekleid.",
+      "Den alten Rekord hielt ein Kleid von Marilyn Monroe.",
+      "Der Zuschlag fiel bei 5,8 Millionen, dazu kommen Gebühren.",
+      "Wer das Kleid gekauft hat, verrät Sotheby's nicht.",
+      "Ein Stück Geschichte oder viel zu teuer, was meinst du?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-10-dianakleid.jpg",
+        "symbolbild": true,
+        "credit": "John Mathew Smith, CC BY-SA 2.0",
+        "big": "7,2 Mio. $",
+        "sub": "für Dianas „Rachekleid“ – inklusive Gebühren"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-10-dianakleid-3.jpg",
+        "symbolbild": true,
+        "credit": "ajay_suresh, gemeinfrei",
+        "big": "Rekord",
+        "sub": "Auktion bei Sotheby's in New York"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "Schätzung (max.)",
+            "wert": 0.3,
+            "text": "0,3 Mio. $"
+          },
+          {
+            "name": "Endpreis",
+            "wert": 7.2,
+            "text": "7,2 Mio. $"
+          }
+        ],
+        "hervor": 1,
+        "big": "0,3 → 7,2",
+        "sub": "Millionen Dollar: Schätzung und Endpreis"
+      },
+      {
+        "typ": "datum",
+        "tag": "29",
+        "monat": "Juni",
+        "jahr": "1994",
+        "big": "1994",
+        "sub": "Diana trägt das Kleid bei einer Gala in London"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-10-dianakleid-2.jpg",
+        "symbolbild": true,
+        "credit": "Newcastle Libraries, gemeinfrei",
+        "sub": "Diana 1992 bei einem Besuch in Newcastle (Archiv)"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-10-dianakleid-5.jpg",
+        "symbolbild": true,
+        "credit": "John Mathew Smith, CC BY-SA 2.0",
+        "big": "„Revenge Dress“",
+        "sub": "so tauften es britische Zeitungen"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-10-dianakleid-4.jpg",
+        "symbolbild": true,
+        "credit": "USMC History Division, CC BY 2.0",
+        "big": "4,8 Mio. $",
+        "sub": "Monroes „Happy Birthday“-Kleid, versteigert 2016"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "Zuschlag",
+            "wert": 5.8,
+            "text": "5,8 Mio. $"
+          },
+          {
+            "name": "mit Gebühren",
+            "wert": 7.2,
+            "text": "7,2 Mio. $"
+          }
+        ],
+        "hervor": 1,
+        "big": "5,8 Mio. $",
+        "sub": "Zuschlag – mit Gebühren fast 7,2 Mio. $"
+      },
+      {
+        "typ": "erde",
+        "lat": 40.77,
+        "lon": -73.95,
+        "ort": "New York",
+        "big": "Käufer: geheim",
+        "sub": "Sotheby's nennt keinen Namen"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "Monroe (2016)",
+            "wert": 4.8,
+            "text": "4,8 Mio. $"
+          },
+          {
+            "name": "Diana (2026)",
+            "wert": 7.2,
+            "text": "7,2 Mio. $"
+          }
+        ],
+        "hervor": 1,
+        "big": "Geschichte oder zu teuer?",
+        "sub": "Schreib's in die Kommentare 👇"
+      }
+    ]
+  },
+  "caption": "Dianas „Rachekleid“ ist für fast 7,2 Millionen Dollar versteigert worden – so viel wie noch nie ein Modestück. 👗\n\nSotheby's in New York hatte höchstens 300.000 Dollar erwartet. Der Zuschlag fiel bei 5,8 Millionen Dollar, mit Gebühren sind es knapp 7,2 Millionen. Diana trug das schwarze Kleid im Juni 1994 in London – am selben Abend gab Prinz Charles im Fernsehen eine Affäre zu. Den alten Rekord hielt Marilyn Monroes Kleid mit 4,8 Millionen Dollar (2016). Wer gekauft hat, sagt Sotheby's nicht.\n\nSchick das jemandem, der Mode liebt. 👗\nWas meinst du: Stück Geschichte oder viel zu teuer? 👇\n\nQuellen: tagesschau, n-tv, ZDFheute (9.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos (Archiv, nicht von der Auktion): Diana 1997: John Mathew Smith & www.celebrity-photos.com, CC BY-SA 2.0, via Wikimedia Commons; Diana 1992 in Newcastle: Newcastle Libraries, gemeinfrei, via Flickr; Sotheby's New York: ajay_suresh, gemeinfrei, via Wikimedia Commons; Marilyn Monroe 1954: Archives Branch, USMC History Division, CC BY 2.0, via Flickr.\n\n#nachrichten #prinzessindiana #ladydi #mode #auktion"
+}
