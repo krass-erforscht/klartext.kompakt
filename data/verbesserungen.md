@@ -30,3 +30,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 2026-12-08: `szene.js` schätzt vor der Sprachaufnahme die Videolänge (0,43 s pro Wort bei Tempo 1,2) und bricht bei über 46 s ab – ein zu langer Text kostete heute eine komplette zweite Aufnahme.
 - 2026-12-08: Musik nur noch von incompetech und ccMixter (CC BY), Internet Archive gesperrt – dort standen Stücke mit unsicherer Lizenz (Wunsch des Nutzers).
 - 2026-12-08: Die 18 gesperrten Internet-Archive-Stücke aus music/library.json entfernt (auf Wunsch des Nutzers). Geprüft: Das einzige je benutzte („A Grain of Wheat“, 28.10. 18:12) lief nur in einem Test von video-reel.js, in keinem veröffentlichten Post.
+- 2026-12-10: `stimme/einrichten.sh` richtet die Stimme in /tmp/cb nur ein, wenn sie fehlt (in neuen Containern jedes Mal nötig) – ein Befehl statt drei, gleich zu Beginn im Hintergrund startbar.

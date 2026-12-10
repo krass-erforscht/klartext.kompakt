@@ -2131,5 +2131,19 @@
       "ig_reels_video_view_total_time": 861605
     },
     "statsAt": "2026-12-10T09:41:22.332Z"
+  },
+  {
+    "id": "2026-12-10-dianakleid",
+    "postedAt": "2026-12-10T10:00:50.404Z",
+    "topic": "welt",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
+    "sourceUrls": [
+      "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
+      "https://www.n-tv.de/leute/Prinzessin-Dianas-Rachekleid-erzielt-Rekordsumme-bei-Auktion-id31629103.html",
+      "https://www.zdfheute.de/video/panorama-diana-rachekleid-versteigerung-video-100.html"
+    ],
+    "mediaId": "18117229622169264",
+    "format": "video"
   }
 ]

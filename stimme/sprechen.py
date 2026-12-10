@@ -3,7 +3,7 @@
 # Jeder Satz wird nach dem Sprechen automatisch abgehört (Whisper, MIT-Lizenz): Hat die Stimme Silben dazuerfunden
 # oder Wörter verschluckt, wird der Satz neu gesprochen (bis zu 5 Versuche, der beste wird genommen),
 # und Geräusche nach dem letzten Wort werden abgeschnitten.
-# Einmalig einrichten (ca. 5 Minuten):
+# Einmalig einrichten (ca. 5 Minuten), am einfachsten mit `sh stimme/einrichten.sh` (prüft erst, ob alles da ist):
 #   python3 -m venv /tmp/cb && /tmp/cb/bin/pip install -q --index-url https://download.pytorch.org/whl/cpu torch torchaudio
 #   /tmp/cb/bin/pip install -q chatterbox-tts faster-whisper
 # Aufruf: /tmp/cb/bin/python stimme/sprechen.py <text.txt> <ziel.wav>   (legt <ziel>.json mit den Satz-Zeiten daneben)
