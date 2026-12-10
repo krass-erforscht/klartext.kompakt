@@ -2105,5 +2105,20 @@
       "ig_reels_video_view_total_time": 193587
     },
     "statsAt": "2026-12-10T05:17:54.148Z"
+  },
+  {
+    "id": "2026-12-10-bvbinter",
+    "postedAt": "2026-12-10T05:40:18.482Z",
+    "topic": "sport",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-dortmund-inter-mailand-100.html",
+    "sourceUrls": [
+      "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-dortmund-inter-mailand-100.html",
+      "https://www.n-tv.de/sport/fussball/BVB-Star-Maxi-Beier-laesst-das-Westfalenstadion-komplett-ausflippen-id31629497.html",
+      "https://www.sportschau.de/fussball/championsleague/dortmunds-letztes-aufgebot-schlaegt-inter-in-letzter-sekunde,spielbericht-borussia-dortmund-inter-mailand-108.html",
+      "https://www.spiegel.de/sport/fussball/champions-league-borussia-dortmund-besiegt-inter-mailand-maximilian-beier-trifft-in-der-nachspielzeit-a-99337c65-a998-44bb-969c-7402bd1dfc01"
+    ],
+    "mediaId": "18170472520491988",
+    "format": "video"
   }
 ]
