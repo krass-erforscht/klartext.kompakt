@@ -1,0 +1,174 @@
+{
+  "id": "2026-12-10-bvbinter",
+  "date": "2026-12-09T21:55:00Z",
+  "category": "Sport",
+  "topic": "sport",
+  "tone": "sachlich",
+  "test": "frage-einstieg-ohne",
+  "format": "video",
+  "sources": [
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-dortmund-inter-mailand-100.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/sport/fussball/BVB-Star-Maxi-Beier-laesst-das-Westfalenstadion-komplett-ausflippen-id31629497.html"
+    },
+    {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/fussball/championsleague/dortmunds-letztes-aufgebot-schlaegt-inter-in-letzter-sekunde,spielbericht-borussia-dortmund-inter-mailand-108.html"
+    },
+    {
+      "name": "Spiegel",
+      "url": "https://www.spiegel.de/sport/fussball/champions-league-borussia-dortmund-besiegt-inter-mailand-maximilian-beier-trifft-in-der-nachspielzeit-a-99337c65-a998-44bb-969c-7402bd1dfc01"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-10-bvbinter.jpg",
+    "credit": "FriederRöcklerII / Wikimedia Commons",
+    "short": "Foto: FriederRöcklerII, CC0",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maximilian_Beier_training_with_Borussia_Dortmund_(2026).jpg",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "2:1 in der Nachspielzeit: Joker Beier schießt den BVB gegen Inter zum Sieg ⚽",
+    "voice": [
+      "Mit dem letzten Angriff schießt Maximilian Beier Dortmund zum Sieg.",
+      "Zwei zu eins gegen Inter Mailand, den italienischen Meister.",
+      "Dabei fehlten dem BVB sieben Spieler.",
+      "Kurz vor der Pause ging Inter in Führung.",
+      "Nach der Pause wurde Beier eingewechselt und im Strafraum gefoult.",
+      "Serhou Guirassy verwandelte den Elfmeter zum Ausgleich.",
+      "In der Nachspielzeit trifft dann Beier selbst, obwohl er erkältet war.",
+      "Über einundachtzigtausend Zuschauer im Stadion flippen aus.",
+      "Dortmund hat dreizehn Punkte, letzte Saison reichten sechzehn für die ersten acht.",
+      "Die nächste Runde ist sicher, im Januar folgen zwei Spiele.",
+      "Schafft der BVB die ersten acht, ja oder nein?"
+    ],
+    "voiceText": [
+      "Mit dem letzten Angriff schießt Maximilian Beier Dortmund zum Sieg.",
+      "2:1 gegen Inter Mailand, den italienischen Meister.",
+      "Dabei fehlten dem BVB 7 Spieler.",
+      "Kurz vor der Pause ging Inter in Führung.",
+      "Nach der Pause wurde Beier eingewechselt und im Strafraum gefoult.",
+      "Serhou Guirassy verwandelte den Elfmeter zum Ausgleich.",
+      "In der Nachspielzeit trifft dann Beier selbst, obwohl er erkältet war.",
+      "Über 81.000 Zuschauer im Stadion flippen aus.",
+      "Dortmund hat 13 Punkte, letzte Saison reichten 16 für die ersten 8.",
+      "Die nächste Runde ist sicher, im Januar folgen 2 Spiele.",
+      "Schafft der BVB die ersten 8, ja oder nein?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-10-bvbinter.jpg",
+        "symbolbild": true,
+        "credit": "FriederRöcklerII, CC0",
+        "big": "2:1",
+        "sub": "Beier trifft in der Nachspielzeit gegen Inter"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-10-bvbinter-5.jpg",
+        "symbolbild": true,
+        "credit": "Arne Müseler, CC BY-SA 3.0 de",
+        "sub": "Gegner: Italiens Meister Inter Mailand"
+      },
+      {
+        "typ": "zahl",
+        "wert": "7",
+        "einheit": "Ausfälle",
+        "big": "7 fehlten",
+        "sub": "4 Langzeitverletzte und 3 weitere Ausfälle"
+      },
+      {
+        "typ": "zahl",
+        "wert": "0:1",
+        "einheit": "44. Minute",
+        "big": "0:1",
+        "sub": "Dimarco trifft für Inter"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-10-bvbinter-2.jpg",
+        "symbolbild": true,
+        "credit": "Bryan Berlin, CC BY-SA 4.0",
+        "sub": "Joker Beier kommt – und wird gefoult"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-10-bvbinter-3.jpg",
+        "symbolbild": true,
+        "credit": "Mamadou Saliou Barry / FGF, CC0",
+        "big": "1:1",
+        "sub": "Guirassy per Elfmeter (63. Minute)"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          {
+            "jahr": "44.",
+            "text": "0:1"
+          },
+          {
+            "jahr": "63.",
+            "text": "1:1"
+          },
+          {
+            "jahr": "90.+",
+            "text": "2:1"
+          }
+        ],
+        "aktiv": 2,
+        "big": "2:1",
+        "sub": "Beier trifft in der Nachspielzeit"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-10-bvbinter-4.jpg",
+        "symbolbild": true,
+        "credit": "achimh, CC BY-SA 2.0",
+        "big": "81.365",
+        "sub": "Zuschauer im Westfalenstadion"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "BVB jetzt",
+            "wert": 13,
+            "text": "13"
+          },
+          {
+            "name": "Platz 8 letzte Saison",
+            "wert": 16,
+            "text": "16"
+          }
+        ],
+        "hervor": 0,
+        "big": "13 Punkte",
+        "sub": "Platz 6 – die ersten 8 kommen direkt weiter"
+      },
+      {
+        "typ": "datum",
+        "tag": "2×",
+        "monat": "Januar",
+        "jahr": "2027",
+        "big": "2 Spiele",
+        "sub": "Gegen Aston Villa und AEK Athen"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-10-bvbinter.jpg",
+        "symbolbild": true,
+        "credit": "FriederRöcklerII, CC0",
+        "big": "A oder B?",
+        "sub": "Schafft der BVB die Top 8?"
+      }
+    ]
+  },
+  "caption": "BVB schlägt Inter Mailand 2:1 – mit dem Siegtor von Joker Maximilian Beier in der Nachspielzeit. ⚽\n\nInter ging kurz vor der Pause durch Dimarco in Führung. Der eingewechselte Beier holte einen Elfmeter heraus, den Guirassy verwandelte (63.), und traf dann selbst – trotz Erkältung und obwohl dem BVB sieben Spieler fehlten. Mit 13 Punkten ist Dortmund Sechster und sicher in der K.-o.-Phase; die ersten acht kommen direkt ins Achtelfinale. Im Januar warten noch Aston Villa und AEK Athen.\n\nSchick das jemandem, der um 23 Uhr schon geschlafen hat. 😉\nWas meinst du: Schafft der BVB die Top 8 – ja oder nein? 👇\n\nQuellen: ZDFheute, n-tv, Sportschau, Spiegel (9.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos (Archiv, nicht aus diesem Spiel): Maximilian Beier im BVB-Training: FriederRöcklerII, CC0; Beier im DFB-Trikot: Bryan Berlin, CC BY-SA 4.0; Serhou Guirassy: Mamadou Saliou Barry/FGF, CC0; Westfalenstadion von oben: Arne Müseler, CC BY-SA 3.0 DE; Westfalenstadion bei Nacht: achimh, CC BY-SA 2.0 (Flickr); sonst via Wikimedia Commons.\n\n#nachrichten #bvb #championsleague #borussiadortmund #fussball"
+}
