@@ -1,0 +1,335 @@
+{
+ "duration": 39.141666666666666,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-10-dianakleid.jpg",
+   "symbolbild": true,
+   "credit": "John Mathew Smith, CC BY-SA 2.0",
+   "big": "7,2 Mio. $",
+   "sub": "für Dianas „Rachekleid“ – inklusive Gebühren",
+   "start": 0,
+   "end": 4.525
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-10-dianakleid-3.jpg",
+   "symbolbild": true,
+   "credit": "ajay_suresh, gemeinfrei",
+   "big": "Rekord",
+   "sub": "Auktion bei Sotheby's in New York",
+   "start": 4.525,
+   "end": 7.6000000000000005
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Schätzung (max.)",
+     "wert": 0.3,
+     "text": "0,3 Mio. $"
+    },
+    {
+     "name": "Endpreis",
+     "wert": 7.2,
+     "text": "7,2 Mio. $"
+    }
+   ],
+   "hervor": 1,
+   "big": "0,3 → 7,2",
+   "sub": "Millionen Dollar: Schätzung und Endpreis",
+   "start": 7.6000000000000005,
+   "end": 11.375000000000002
+  },
+  {
+   "typ": "datum",
+   "tag": "29",
+   "monat": "Juni",
+   "jahr": "1994",
+   "big": "1994",
+   "sub": "Diana trägt das Kleid bei einer Gala in London",
+   "start": 11.375000000000002,
+   "end": 16.01666666666667
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-10-dianakleid-2.jpg",
+   "symbolbild": true,
+   "credit": "Newcastle Libraries, gemeinfrei",
+   "sub": "Diana 1992 bei einem Besuch in Newcastle (Archiv)",
+   "start": 16.01666666666667,
+   "end": 20.075
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-10-dianakleid-5.jpg",
+   "symbolbild": true,
+   "credit": "John Mathew Smith, CC BY-SA 2.0",
+   "big": "„Revenge Dress“",
+   "sub": "so tauften es britische Zeitungen",
+   "start": 20.075,
+   "end": 23.48333333333333
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-10-dianakleid-4.jpg",
+   "symbolbild": true,
+   "credit": "USMC History Division, CC BY 2.0",
+   "big": "4,8 Mio. $",
+   "sub": "Monroes „Happy Birthday“-Kleid, versteigert 2016",
+   "start": 23.48333333333333,
+   "end": 26.825
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Zuschlag",
+     "wert": 5.8,
+     "text": "5,8 Mio. $"
+    },
+    {
+     "name": "mit Gebühren",
+     "wert": 7.2,
+     "text": "7,2 Mio. $"
+    }
+   ],
+   "hervor": 1,
+   "big": "5,8 Mio. $",
+   "sub": "Zuschlag – mit Gebühren fast 7,2 Mio. $",
+   "start": 26.825,
+   "end": 31.316666666666666
+  },
+  {
+   "typ": "erde",
+   "lat": 40.77,
+   "lon": -73.95,
+   "ort": "New York",
+   "big": "Käufer: geheim",
+   "sub": "Sotheby's nennt keinen Namen",
+   "start": 31.316666666666666,
+   "end": 34.80833333333333
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Monroe (2016)",
+     "wert": 4.8,
+     "text": "4,8 Mio. $"
+    },
+    {
+     "name": "Diana (2026)",
+     "wert": 7.2,
+     "text": "7,2 Mio. $"
+    }
+   ],
+   "hervor": 1,
+   "big": "Geschichte oder zu teuer?",
+   "sub": "Schreib's in die Kommentare 👇",
+   "start": 34.80833333333333,
+   "end": 39.141666666666666
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 4.525,
+   "big": "7,2 Mio. $",
+   "sub": "für Dianas „Rachekleid“ – inklusive Gebühren"
+  },
+  {
+   "start": 4.7250000000000005,
+   "end": 7.6000000000000005,
+   "big": "Rekord",
+   "sub": "Auktion bei Sotheby's in New York"
+  },
+  {
+   "start": 7.800000000000001,
+   "end": 11.375000000000002,
+   "big": "0,3 → 7,2",
+   "sub": "Millionen Dollar: Schätzung und Endpreis"
+  },
+  {
+   "start": 11.575000000000001,
+   "end": 16.01666666666667,
+   "big": "1994",
+   "sub": "Diana trägt das Kleid bei einer Gala in London"
+  },
+  {
+   "start": 20.275,
+   "end": 23.48333333333333,
+   "big": "„Revenge Dress“",
+   "sub": "so tauften es britische Zeitungen"
+  },
+  {
+   "start": 23.68333333333333,
+   "end": 26.825,
+   "big": "4,8 Mio. $",
+   "sub": "Monroes „Happy Birthday“-Kleid, versteigert 2016"
+  },
+  {
+   "start": 27.025,
+   "end": 31.316666666666666,
+   "big": "5,8 Mio. $",
+   "sub": "Zuschlag – mit Gebühren fast 7,2 Mio. $"
+  },
+  {
+   "start": 31.516666666666666,
+   "end": 34.80833333333333,
+   "big": "Käufer: geheim",
+   "sub": "Sotheby's nennt keinen Namen"
+  },
+  {
+   "start": 35.00833333333333,
+   "end": 39.141666666666666,
+   "big": "Geschichte oder zu teuer?",
+   "sub": "Schreib's in die Kommentare 👇"
+  }
+ ],
+ "captions": [
+  {
+   "text": "7,2 Millionen Dollar für",
+   "start": 0.15,
+   "end": 2.016666666666667
+  },
+  {
+   "text": "ein Kleid von Prinzessin",
+   "start": 2.016666666666667,
+   "end": 3.8833333333333337
+  },
+  {
+   "text": "Diana.",
+   "start": 3.8833333333333337,
+   "end": 4.3500000000000005
+  },
+  {
+   "text": "So teuer wurde noch",
+   "start": 4.7250000000000005,
+   "end": 5.771938775510205
+  },
+  {
+   "text": "nie ein Modestück versteigert.",
+   "start": 5.771938775510205,
+   "end": 7.425000000000001
+  },
+  {
+   "text": "Geschätzt hatte das Auktionshaus",
+   "start": 7.800000000000001,
+   "end": 9.708771929824563
+  },
+  {
+   "text": "höchstens 300.000 Dollar.",
+   "start": 9.708771929824563,
+   "end": 11.200000000000001
+  },
+  {
+   "text": "Diana trug das schwarze",
+   "start": 11.575000000000001,
+   "end": 13.266954022988507
+  },
+  {
+   "text": "Seidenkleid vor 32 Jahren",
+   "start": 13.266954022988507,
+   "end": 15.106034482758622
+  },
+  {
+   "text": "in London.",
+   "start": 15.106034482758622,
+   "end": 15.841666666666667
+  },
+  {
+   "text": "Am selben Abend gab",
+   "start": 16.21666666666667,
+   "end": 17.383055555555558
+  },
+  {
+   "text": "Prinz Charles im Fernsehen",
+   "start": 17.383055555555558,
+   "end": 18.979166666666668
+  },
+  {
+   "text": "eine Affäre zu.",
+   "start": 18.979166666666668,
+   "end": 19.9
+  },
+  {
+   "text": "Britische Zeitungen nannten es",
+   "start": 20.275,
+   "end": 22.025
+  },
+  {
+   "text": "danach das Rachekleid.",
+   "start": 22.025,
+   "end": 23.308333333333334
+  },
+  {
+   "text": "Den alten Rekord hielt",
+   "start": 23.68333333333333,
+   "end": 24.988666666666663
+  },
+  {
+   "text": "ein Kleid von Marilyn",
+   "start": 24.988666666666663,
+   "end": 26.234666666666666
+  },
+  {
+   "text": "Monroe.",
+   "start": 26.234666666666666,
+   "end": 26.65
+  },
+  {
+   "text": "Der Zuschlag fiel bei",
+   "start": 27.025,
+   "end": 28.568749999999998
+  },
+  {
+   "text": "5,8 Millionen,",
+   "start": 28.568749999999998,
+   "end": 29.597916666666663
+  },
+  {
+   "text": "dazu kommen Gebühren.",
+   "start": 29.597916666666663,
+   "end": 31.141666666666662
+  },
+  {
+   "text": "Wer das Kleid gekauft",
+   "start": 31.516666666666666,
+   "end": 32.880208333333336
+  },
+  {
+   "text": "hat,",
+   "start": 32.880208333333336,
+   "end": 33.13993055555556
+  },
+  {
+   "text": "verrät Sotheby's nicht.",
+   "start": 33.13993055555556,
+   "end": 34.63333333333334
+  },
+  {
+   "text": "Ein Stück Geschichte oder",
+   "start": 35.00833333333333,
+   "end": 36.675
+  },
+  {
+   "text": "viel zu teuer,",
+   "start": 36.675,
+   "end": 37.60833333333333
+  },
+  {
+   "text": "was meinst du?",
+   "start": 37.60833333333333,
+   "end": 38.54166666666666
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: tagesschau, n-tv, ZDFheute"
+}
