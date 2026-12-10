@@ -1,0 +1,344 @@
+{
+ "duration": 44.43333333333334,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-10-bvbinter.jpg",
+   "symbolbild": true,
+   "credit": "FriederRöcklerII, CC0",
+   "big": "2:1",
+   "sub": "Beier trifft in der Nachspielzeit gegen Inter",
+   "start": 0,
+   "end": 4.625000000000001
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-10-bvbinter-5.jpg",
+   "symbolbild": true,
+   "credit": "Arne Müseler, CC BY-SA 3.0 de",
+   "sub": "Gegner: Italiens Meister Inter Mailand",
+   "start": 4.625000000000001,
+   "end": 8.583333333333334
+  },
+  {
+   "typ": "zahl",
+   "wert": "7",
+   "einheit": "Ausfälle",
+   "big": "7 fehlten",
+   "sub": "4 Langzeitverletzte und 3 weitere Ausfälle",
+   "start": 8.583333333333334,
+   "end": 11.575000000000001
+  },
+  {
+   "typ": "zahl",
+   "wert": "0:1",
+   "einheit": "44. Minute",
+   "big": "0:1",
+   "sub": "Dimarco trifft für Inter",
+   "start": 11.575000000000001,
+   "end": 14.616666666666669
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-10-bvbinter-2.jpg",
+   "symbolbild": true,
+   "credit": "Bryan Berlin, CC BY-SA 4.0",
+   "sub": "Joker Beier kommt – und wird gefoult",
+   "start": 14.616666666666669,
+   "end": 18.908333333333335
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-10-bvbinter-3.jpg",
+   "symbolbild": true,
+   "credit": "Mamadou Saliou Barry / FGF, CC0",
+   "big": "1:1",
+   "sub": "Guirassy per Elfmeter (63. Minute)",
+   "start": 18.908333333333335,
+   "end": 22.75
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "44.",
+     "text": "0:1"
+    },
+    {
+     "jahr": "63.",
+     "text": "1:1"
+    },
+    {
+     "jahr": "90.+",
+     "text": "2:1"
+    }
+   ],
+   "aktiv": 2,
+   "big": "2:1",
+   "sub": "Beier trifft in der Nachspielzeit",
+   "start": 22.75,
+   "end": 27.09166666666667
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-10-bvbinter-4.jpg",
+   "symbolbild": true,
+   "credit": "achimh, CC BY-SA 2.0",
+   "big": "81.365",
+   "sub": "Zuschauer im Westfalenstadion",
+   "start": 27.09166666666667,
+   "end": 31.083333333333332
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "BVB jetzt",
+     "wert": 13,
+     "text": "13"
+    },
+    {
+     "name": "Platz 8 letzte Saison",
+     "wert": 16,
+     "text": "16"
+    }
+   ],
+   "hervor": 0,
+   "big": "13 Punkte",
+   "sub": "Platz 6 – die ersten 8 kommen direkt weiter",
+   "start": 31.083333333333332,
+   "end": 36.225
+  },
+  {
+   "typ": "datum",
+   "tag": "2×",
+   "monat": "Januar",
+   "jahr": "2027",
+   "big": "2 Spiele",
+   "sub": "Gegen Aston Villa und AEK Athen",
+   "start": 36.225,
+   "end": 40.28333333333333
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-10-bvbinter.jpg",
+   "symbolbild": true,
+   "credit": "FriederRöcklerII, CC0",
+   "big": "A oder B?",
+   "sub": "Schafft der BVB die Top 8?",
+   "start": 40.28333333333333,
+   "end": 44.43333333333334
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 4.625000000000001,
+   "big": "2:1",
+   "sub": "Beier trifft in der Nachspielzeit gegen Inter"
+  },
+  {
+   "start": 8.783333333333333,
+   "end": 11.575000000000001,
+   "big": "7 fehlten",
+   "sub": "4 Langzeitverletzte und 3 weitere Ausfälle"
+  },
+  {
+   "start": 11.775,
+   "end": 14.616666666666669,
+   "big": "0:1",
+   "sub": "Dimarco trifft für Inter"
+  },
+  {
+   "start": 19.108333333333334,
+   "end": 22.75,
+   "big": "1:1",
+   "sub": "Guirassy per Elfmeter (63. Minute)"
+  },
+  {
+   "start": 22.95,
+   "end": 27.09166666666667,
+   "big": "2:1",
+   "sub": "Beier trifft in der Nachspielzeit"
+  },
+  {
+   "start": 27.291666666666668,
+   "end": 31.083333333333332,
+   "big": "81.365",
+   "sub": "Zuschauer im Westfalenstadion"
+  },
+  {
+   "start": 31.28333333333333,
+   "end": 36.225,
+   "big": "13 Punkte",
+   "sub": "Platz 6 – die ersten 8 kommen direkt weiter"
+  },
+  {
+   "start": 36.425000000000004,
+   "end": 40.28333333333333,
+   "big": "2 Spiele",
+   "sub": "Gegen Aston Villa und AEK Athen"
+  },
+  {
+   "start": 40.483333333333334,
+   "end": 44.43333333333334,
+   "big": "A oder B?",
+   "sub": "Schafft der BVB die Top 8?"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Mit dem letzten Angriff",
+   "start": 0.15,
+   "end": 1.6715384615384619
+  },
+  {
+   "text": "schießt Maximilian Beier Dortmund",
+   "start": 1.6715384615384619,
+   "end": 3.8546153846153857
+  },
+  {
+   "text": "zum Sieg.",
+   "start": 3.8546153846153857,
+   "end": 4.450000000000001
+  },
+  {
+   "text": "2:1 gegen Inter Mailand,",
+   "start": 4.825000000000001,
+   "end": 6.545000000000002
+  },
+  {
+   "text": "den italienischen Meister.",
+   "start": 6.545000000000002,
+   "end": 8.408333333333335
+  },
+  {
+   "text": "Dabei fehlten dem BVB",
+   "start": 8.783333333333333,
+   "end": 10.555913978494624
+  },
+  {
+   "text": "7 Spieler.",
+   "start": 10.555913978494624,
+   "end": 11.4
+  },
+  {
+   "text": "Kurz vor der Pause",
+   "start": 11.775,
+   "end": 12.975
+  },
+  {
+   "text": "ging Inter in Führung.",
+   "start": 12.975,
+   "end": 14.441666666666666
+  },
+  {
+   "text": "Nach der Pause wurde",
+   "start": 14.816666666666668,
+   "end": 16.040625000000002
+  },
+  {
+   "text": "Beier eingewechselt und im",
+   "start": 16.040625000000002,
+   "end": 17.631770833333334
+  },
+  {
+   "text": "Strafraum gefoult.",
+   "start": 17.631770833333334,
+   "end": 18.733333333333334
+  },
+  {
+   "text": "Serhou Guirassy verwandelte den",
+   "start": 19.108333333333334,
+   "end": 21.098456790123457
+  },
+  {
+   "text": "Elfmeter zum Ausgleich.",
+   "start": 21.098456790123457,
+   "end": 22.575
+  },
+  {
+   "text": "In der Nachspielzeit trifft",
+   "start": 22.95,
+   "end": 24.525
+  },
+  {
+   "text": "dann Beier selbst,",
+   "start": 24.525,
+   "end": 25.575
+  },
+  {
+   "text": "obwohl er erkältet war.",
+   "start": 25.575,
+   "end": 26.916666666666664
+  },
+  {
+   "text": "Über 81.000 Zuschauer im",
+   "start": 27.291666666666668,
+   "end": 29.26439393939394
+  },
+  {
+   "text": "Stadion flippen aus.",
+   "start": 29.26439393939394,
+   "end": 30.90833333333333
+  },
+  {
+   "text": "Dortmund hat 13 Punkte,",
+   "start": 31.28333333333333,
+   "end": 32.97
+  },
+  {
+   "text": "letzte Saison reichten 16",
+   "start": 32.97,
+   "end": 34.803333333333335
+  },
+  {
+   "text": "für die ersten 8.",
+   "start": 34.803333333333335,
+   "end": 36.050000000000004
+  },
+  {
+   "text": "Die nächste Runde ist",
+   "start": 36.425000000000004,
+   "end": 37.884433962264154
+  },
+  {
+   "text": "sicher,",
+   "start": 37.884433962264154,
+   "end": 38.370911949685535
+  },
+  {
+   "text": "im Januar folgen 2",
+   "start": 38.370911949685535,
+   "end": 39.621855345911946
+  },
+  {
+   "text": "Spiele.",
+   "start": 39.621855345911946,
+   "end": 40.10833333333333
+  },
+  {
+   "text": "Schafft der BVB die",
+   "start": 40.483333333333334,
+   "end": 42.03577235772358
+  },
+  {
+   "text": "ersten 8,",
+   "start": 42.03577235772358,
+   "end": 42.771138211382116
+  },
+  {
+   "text": "ja oder nein?",
+   "start": 42.771138211382116,
+   "end": 43.833333333333336
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: ZDFheute, n-tv, Sportschau, Spiegel"
+}
