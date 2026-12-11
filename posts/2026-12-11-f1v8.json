@@ -1,0 +1,172 @@
+{
+  "id": "2026-12-11-f1v8",
+  "date": "2026-12-10T12:00:00Z",
+  "category": "Sport",
+  "topic": "sport",
+  "tone": "sachlich",
+  "test": "zahl-einstieg-ohne",
+  "format": "video",
+  "sources": [
+    {
+      "name": "FIA (Pressemitteilung World Motor Sport Council, 10.12.2026)",
+      "url": "https://www.fia.com/news/rally-super-licences-and-new-era-v8s-formula-1-confirmed-final-fia-world-motor-sport-council"
+    },
+    {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/motorsport/formel1/es-wird-wieder-laut-formel-1-kehrt-zu-v8-motoren-zurueck,f1-v8-motoren-100.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/sport/formel1/Formel-1-erfuellt-Sehnsucht-nach-droehnenden-V8-Motoren-id31632118.html"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-11-f1v8.jpg",
+    "credit": "Takayuki Suzuki / Wikimedia Commons",
+    "short": "Foto: Takayuki Suzuki, CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Winning_Run!!_(Red_Bull_Racing,_No.1_Sebastian_Vettel)_(10756595303).jpg",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Formel 1 holt den V8 zurück – ab 2030 wird es wieder laut 🏎️",
+    "voice": [
+      "Die Formel eins holt den lauten Fau-Acht-Motor zurück.",
+      "Das hat der Automobil-Weltverband gestern in Shanghai beschlossen.",
+      "Ab zweitausenddreißig sollen die Autos wieder damit fahren.",
+      "Dabei gibt es die jetzigen Motoren erst seit dieser Saison.",
+      "Sie holen fast die Hälfte ihrer Leistung aus einer Batterie.",
+      "Fahrer klagten: Auf schnellen Strecken fehlte oft Strom.",
+      "Der neue Fau-Acht hat zwei Komma eins Liter Hubraum und einen Turbo.",
+      "Strom gibt es weiter: rund hundert Kilowatt, zum Überholen hundert extra.",
+      "Mit dem letzten Fau-Acht wurde Sebastian Vettel vor dreizehn Jahren Weltmeister.",
+      "Alle Teams und Hersteller haben zugestimmt.",
+      "Was ist dir lieber: lauter Fau-Acht oder Elektro-Power?"
+    ],
+    "voiceText": [
+      "Die Formel 1 holt den lauten V8-Motor zurück.",
+      "Das hat der Automobil-Weltverband gestern in Shanghai beschlossen.",
+      "Ab 2030 sollen die Autos wieder damit fahren.",
+      "Dabei gibt es die jetzigen Motoren erst seit dieser Saison.",
+      "Sie holen fast die Hälfte ihrer Leistung aus einer Batterie.",
+      "Fahrer klagten: Auf schnellen Strecken fehlte oft Strom.",
+      "Der neue V8 hat 2,1 Liter Hubraum und einen Turbo.",
+      "Strom gibt es weiter: rund 100 Kilowatt, zum Überholen 100 extra.",
+      "Mit dem letzten V8 wurde Sebastian Vettel vor 13 Jahren Weltmeister.",
+      "Alle Teams und Hersteller haben zugestimmt.",
+      "Was ist dir lieber: lauter V8 oder Elektro-Power?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-11-f1v8.jpg",
+        "symbolbild": true,
+        "credit": "Takayuki Suzuki, CC BY-SA 2.0",
+        "big": "V8",
+        "sub": "Formel 1 holt den V8-Motor zurück"
+      },
+      {
+        "typ": "erde",
+        "lat": 31.23,
+        "lon": 121.47,
+        "ort": "Shanghai",
+        "big": "FIA-Beschluss",
+        "sub": "Weltrat des Motorsports, 10. Dezember"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          {
+            "jahr": "2013",
+            "text": "letzter V8"
+          },
+          {
+            "jahr": "2026",
+            "text": "halb Batterie"
+          },
+          {
+            "jahr": "2030",
+            "text": "V8 zurück"
+          }
+        ],
+        "aktiv": 2,
+        "big": "ab 2030",
+        "sub": "Neue Motoren-Regeln ab der Saison 2030"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-11-f1v8-3.jpg",
+        "symbolbild": true,
+        "credit": "Liauzh, CC BY 4.0",
+        "big": "seit 2026",
+        "sub": "Die jetzigen Motoren sind ganz neu"
+      },
+      {
+        "typ": "anteil",
+        "prozent": 50,
+        "text": "fast ½",
+        "big": "fast 50 %",
+        "sub": "der Leistung kommt aus der Batterie"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-11-f1v8-4.jpg",
+        "symbolbild": true,
+        "credit": "Yu Chu Chin, CC BY-SA 4.0",
+        "sub": "Kritik: Auf schnellen Strecken fehlt Strom"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-11-f1v8-5.jpg",
+        "symbolbild": true,
+        "credit": "Morio, CC BY-SA 3.0 (V8 von 2006)",
+        "big": "2,1 Liter",
+        "sub": "V8 mit Turbo und nachhaltigem Kraftstoff"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "Strom normal",
+            "wert": 100,
+            "text": "100 kW"
+          },
+          {
+            "name": "beim Überholen",
+            "wert": 200,
+            "text": "+100 kW"
+          }
+        ],
+        "hervor": 1,
+        "big": "100 kW",
+        "sub": "Strom bleibt – plus Überhol-Modus"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-11-f1v8-6.jpg",
+        "symbolbild": true,
+        "credit": "Nic Redhead, CC BY-SA 2.0",
+        "big": "2013",
+        "sub": "Vettel wird Weltmeister – im letzten V8-Jahr"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-11-f1v8-2.jpg",
+        "symbolbild": true,
+        "credit": "madagascarica, CC BY 2.0 (Archiv 1989)",
+        "big": "einstimmig",
+        "sub": "Teams und Motorenhersteller sind dafür"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-11-f1v8.jpg",
+        "symbolbild": true,
+        "credit": "Takayuki Suzuki, CC BY-SA 2.0",
+        "big": "A oder B?",
+        "sub": "Lauter V8 oder Elektro-Power?"
+      }
+    ]
+  },
+  "caption": "Formel 1: Der V8-Motor kommt zurück – ab der Saison 2030 wird es wieder laut. 🏎️\n\nDer Weltrat des Motorsports der FIA hat am 10. Dezember in Shanghai die Motoren-Regeln für 2030 beschlossen: ein 2,1-Liter-V8 mit Turbo und nachhaltigem Kraftstoff, dazu rund 100 kW Strom und 100 kW extra im Überhol-Modus. Eine Rolle rückwärts: Die aktuellen Motoren gibt es erst seit dieser Saison, sie holen fast die Hälfte ihrer Leistung aus der Batterie – viele Fahrer hatten das kritisiert. Teams und Motorenhersteller hatten im November einstimmig zugestimmt; die genauen Regeln folgen 2027.\n\nSchick das jemandem, der den V8-Sound vermisst. 🔊\nWas ist dir lieber: lauter V8 oder Elektro-Power? 👇\n\nQuellen: FIA (Pressemitteilung, 10.12.2026), Sportschau, n-tv\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos (Archiv, nicht zum Beschluss): Vettel im Red Bull 2013: Takayuki Suzuki, CC BY-SA 2.0, und Nic Redhead, CC BY-SA 2.0; Alpine 2026: Liauzh, CC BY 4.0, und Yu Chu Chin, CC BY-SA 4.0; Renault-V8 von 2006: Morio, CC BY-SA 3.0; Start Spa 1989: madagascarica, CC BY 2.0; alle via Wikimedia Commons.\n\n#nachrichten #formel1 #f1 #v8 #motorsport"
+}

@@ -1,15 +1,15 @@
-# Algorithmus-Analyse (2026-12-10)
+# Algorithmus-Analyse (2026-12-11)
 
-68 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 7.160 Konten, Median pro Post: 109,5.
+69 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
+Gesamtreichweite: 7.266 Konten, Median pro Post: 109.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
 - Thema: „sport“ erreicht im Mittel 120 Konten, „geld“ nur 32 (21 bzw. 5 Posts).
-- Ton: „sachlich“ erreicht im Mittel 112 Konten, „locker“ nur 66 (44 bzw. 8 Posts).
+- Ton: „sachlich“ erreicht im Mittel 111 Konten, „locker“ nur 66 (45 bzw. 8 Posts).
 - Uhrzeit: „7 Uhr“ erreicht im Mittel 132,5 Konten, „18 Uhr“ nur 52,5 (18 bzw. 8 Posts).
-- Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (65 bzw. 3 Posts).
-- Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „frage-einstieg“ nur 43 (8 bzw. 3 Posts).
+- Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (66 bzw. 3 Posts).
+- Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „frage-einstieg“ nur 73,5 (8 bzw. 4 Posts).
 - Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
 ## Top 3
@@ -32,7 +32,7 @@ Gesamtreichweite: 7.160 Konten, Median pro Post: 109,5.
 |---|---|---|---|---|---|
 | zusammen | 3 | 144 | 14,8 | 1,9 | 5,3 |
 | bilder | 32 | 111 | 26,9 | 1 | 3,3 |
-| video | 33 | 109 | 7,1 | 0,8 | 6,1 |
+| video | 34 | 108,5 | 6,9 | 0,8 | 6,1 |
 
 ### Thema
 
@@ -40,7 +40,7 @@ Gesamtreichweite: 7.160 Konten, Median pro Post: 109,5.
 |---|---|---|---|---|---|
 | sport | 21 | 120 | 13,9 | 0,7 | 4,6 |
 | welt | 10 | 114,5 | 10,5 | 1 | 6,8 |
-| umwelt | 12 | 112,5 | 17,3 | 0,8 | 5,2 |
+| umwelt | 13 | 110 | 16 | 0,7 | 5,5 |
 | digital | 13 | 109 | 16,5 | 2,5 | 4,2 |
 | alltag | 7 | 34 | 31,3 | 0 | 3,4 |
 | geld | 5 | 32 | 34,4 | 0 | 2,9 |
@@ -49,7 +49,7 @@ Gesamtreichweite: 7.160 Konten, Median pro Post: 109,5.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sachlich | 44 | 112 | 13,4 | 1,1 | 5,1 |
+| sachlich | 45 | 111 | 13,1 | 1,1 | 5,2 |
 | ueberraschend | 16 | 83,5 | 24,7 | 0 | 3,9 |
 | locker | 8 | 66 | 23,7 | 1,7 | 3,8 |
 
@@ -58,10 +58,10 @@ Gesamtreichweite: 7.160 Konten, Median pro Post: 109,5.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | 7 Uhr | 18 | 132,5 | 18,1 | 0,9 | 3,6 |
-| 11 Uhr | 4 | 119 | 7,5 | 0 | 7 |
-| 6 Uhr | 13 | 110 | 6,7 | 0,7 | 6,3 |
+| 6 Uhr | 13 | 111 | 6,7 | 0,7 | 6,3 |
+| 11 Uhr | 5 | 110 | 6 | 0 | 6,6 |
+| 20 Uhr | 12 | 108,5 | 4,8 | 0,8 | 6 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
-| 20 Uhr | 12 | 108 | 4,8 | 0,8 | 6 |
 | 16 Uhr | 2 | 104,5 | 9,6 | 4,8 | 5,3 |
 | 18 Uhr | 8 | 52,5 | 43 | 4,1 | 2,7 |
 
@@ -74,28 +74,28 @@ Gesamtreichweite: 7.160 Konten, Median pro Post: 109,5.
 | Fr | 8 | 113,5 | 16,2 | 0 | 3,8 |
 | Do | 10 | 111,5 | 21 | 0 | 4,6 |
 | Sa | 8 | 109,5 | 19 | 2,9 | 2,8 |
-| Di | 11 | 107 | 10,6 | 0 | 5,8 |
-| Mi | 11 | 102 | 22,3 | 0 | 4,6 |
+| Di | 11 | 108 | 10,6 | 0 | 5,8 |
+| Mi | 12 | 103 | 20 | 0 | 4,6 |
 
 ### Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| lang (>45 Zeichen) | 56 | 110 | 13,6 | 1 | 4,7 |
+| lang (>45 Zeichen) | 57 | 110 | 13,3 | 1 | 4,8 |
 | kurz (≤45 Zeichen) | 12 | 107,5 | 28,4 | 0,8 | 2,9 |
 
 ### Zahl in der Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| ohne Zahl | 32 | 111,5 | 15,8 | 1,1 | 3,6 |
-| mit Zahl | 36 | 107 | 16,7 | 0,9 | 4,9 |
+| ohne Zahl | 33 | 111 | 15,4 | 1 | 3,7 |
+| mit Zahl | 36 | 107,5 | 16,7 | 0,9 | 4,9 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 65 | 110 | 15,6 | 1 | 4,6 |
+| Aussage | 66 | 110 | 15,4 | 1 | 4,7 |
 | Frage | 3 | 34 | 60 | 0 | 3,4 |
 
 ### Videolänge
@@ -104,14 +104,14 @@ Gesamtreichweite: 7.160 Konten, Median pro Post: 109,5.
 |---|---|---|---|---|---|
 | bis 15 s | 1 | 393 | 12,7 | 2,5 | 5,1 |
 | 16–25 s | 3 | 144 | 15,2 | 0 | 5,4 |
-| über 25 s | 32 | 107 | 6,5 | 0,9 | 6,2 |
+| über 25 s | 33 | 107 | 6,3 | 0,9 | 6,2 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
-| echtes Video | 21 | 107 | 6,3 | 1,1 | 6,3 |
+| echtes Video | 22 | 106,5 | 6 | 1 | 6,4 |
 
 ### Getestete Regel (Feld „test“ im Post)
 
@@ -123,7 +123,7 @@ Gesamtreichweite: 7.160 Konten, Median pro Post: 109,5.
 | aussage-titel | 3 | 107 | 8,7 | 0 | 5,8 |
 | schleife | 5 | 102 | 12,8 | 0 | 6,3 |
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
-| frage-einstieg | 3 | 43 | 16,7 | 0 | 4,6 |
+| frage-einstieg | 4 | 73,5 | 10,5 | 0 | 5,6 |
 
 ## Alle Posts
 
@@ -181,7 +181,7 @@ Gesamtreichweite: 7.160 Konten, Median pro Post: 109,5.
 | 2026-11-25 | Senegal ist wieder Afrikameister – 10 Monate  | video | 105 | 111 | 0 | 0 | 0 | – | 4,6 s | 11 % |
 | 2026-11-26 | Neue Bilder: Sonde schlug stadiongroßen Krate | video | 111 | 115 | 0 | 0 | 0 | – | 6,2 s | 15 % |
 | 2026-12-01 | Start-up aus Bayern plant Rakete mit über 100 | video | 128 | 133 | 2 | 0 | 0 | – | 6,4 s | 15 % |
-| 2026-12-01 | Ford baut bald keine Autos mehr in Köln – nac | video | 107 | 115 | 0 | 0 | 0 | – | 6,5 s | 14 % |
+| 2026-12-01 | Ford baut bald keine Autos mehr in Köln – nac | video | 108 | 117 | 0 | 0 | 0 | – | 6,5 s | 14 % |
 | 2026-12-02 | Zweitliga-Kellerkinder werfen Köln und Gladba | video | 120 | 132 | 3 | 0 | 0 | – | 6,3 s | 15 % |
 | 2026-12-02 | Er wohnte jahrzehntelang im selben Haus: Warr | video | 118 | 135 | 0 | 0 | 0 | – | 7,5 s | 17 % |
 | 2026-12-03 | Spritpreisdeckel soll kommen – Ersparnis laut | video | 32 | 39 | 0 | 0 | 0 | – | 6,6 s | 16 % |
@@ -190,13 +190,14 @@ Gesamtreichweite: 7.160 Konten, Median pro Post: 109,5.
 | 2026-12-04 | Stärkster El Niño seit Messbeginn – 2027 könn | video | 205 | 235 | 0 | 0 | 0 | – | 11,3 s | 27 % |
 | 2026-12-05 | Handballerinnen schlagen Angstgegner Schweden | video | 102 | 110 | 0 | 0 | 0 | – | 6,3 s | 14 % |
 | 2026-12-05 | 340 km Stromautobahn ohne eigene Masten: Ultr | video | 110 | 118 | 1 | 0 | 0 | – | 7,6 s | 17 % |
-| 2026-12-06 | Torwart trifft in letzter Sekunde: Hannover h | video | 110 | 126 | 3 | 0 | 0 | – | 9,9 s | 22 % |
+| 2026-12-06 | Torwart trifft in letzter Sekunde: Hannover h | video | 111 | 127 | 3 | 0 | 0 | – | 9,8 s | 22 % |
 | 2026-12-06 | 413.000 € für ein Bob-Ross-Bild – fast 7× so  | video | 7 | 8 | 0 | 0 | 0 | – | 9,2 s | 20 % |
 | 2026-12-07 | 19 Millionen bei einem Konzert: Drake bricht  | video | 113 | 124 | 0 | 1 | 0 | – | 5,8 s | 15 % |
 | 2026-12-07 | 11 Tore, Siegtor in Minute 99: Betis gewinnt  | video | 43 | 45 | 0 | 0 | 0 | – | 4,6 s | 11 % |
 | 2026-12-08 | 22 Tore in einem Spiel: Spanierin bricht den  | video | 128 | 140 | 2 | 0 | 0 | – | 12,4 s | 28 % |
 | 2026-12-08 | Erste Bilder vom NASA-Teleskop Roman: über 1  | video | 27 | 33 | 0 | 0 | 0 | – | 4 s | 9 % |
 | 2026-12-09 | 3:5 gegen den Vorletzten: Bayern verliert zu  | video | 102 | 109 | 0 | 0 | 0 | – | 4,7 s | 12 % |
+| 2026-12-09 | Unwetter-Warnung vor Glatteis: Zur Arbeit mus | video | 104 | 110 | 0 | 0 | 0 | – | 6,6 s | 17 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.
