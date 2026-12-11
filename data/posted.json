@@ -2181,5 +2181,20 @@
       "ig_reels_video_view_total_time": 449580
     },
     "statsAt": "2026-12-11T09:41:33.456Z"
+  },
+  {
+    "id": "2026-12-11-gta6",
+    "postedAt": "2026-12-11T19:00:59.977Z",
+    "topic": "digital",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.deutschlandfunk.de/gta-6-ist-videospiel-des-jahres-102.html",
+    "sourceUrls": [
+      "https://www.deutschlandfunk.de/gta-6-ist-videospiel-des-jahres-102.html",
+      "https://www.spiegel.de/netzwelt/games/game-awards-2026-acht-preise-fuer-gta-6-ein-boykottaufruf-gegen-xbox-a-494821f2-9163-4983-b325-970a876d0e66",
+      "https://www.n-tv.de/technik/GTA-6-ist-Spiel-des-Jahres-naechster-Blockbuster-in-den-Startloechern-id31634827.html",
+      "https://www.spiegel.de/netzwelt/games/lady-gaga-popstar-uebernimmt-rolle-in-the-witcher-4-a-16ff00ee-28db-4a86-8694-8618d61ecc34"
+    ],
+    "mediaId": "18081650933772349",
+    "format": "video"
   }
 ]

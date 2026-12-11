@@ -1,14 +1,14 @@
 {
-  "datum": "2026-12-11T09:41:33.624Z",
+  "datum": "2026-12-11T19:01:00.060Z",
   "hinweise": [
     "Thema: „sport“ erreicht im Mittel 119,5 Konten, „geld“ nur 32 (22 bzw. 5 Posts).",
-    "Ton: „sachlich“ erreicht im Mittel 111 Konten, „locker“ nur 66 (46 bzw. 8 Posts).",
+    "Ton: „sachlich“ erreicht im Mittel 111 Konten, „locker“ nur 66 (47 bzw. 8 Posts).",
     "Uhrzeit: „7 Uhr“ erreicht im Mittel 132,5 Konten, „18 Uhr“ nur 52,5 (18 bzw. 8 Posts).",
-    "Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (67 bzw. 3 Posts).",
+    "Frage oder Aussage: „Aussage“ erreicht im Mittel 110,5 Konten, „Frage“ nur 34 (68 bzw. 3 Posts).",
     "Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „frage-einstieg“ nur 73,5 (8 bzw. 4 Posts).",
     "Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.5641456582633053,
+  "watchCorr": 0.5773487773487773,
   "vergleich": [
     {
       "merkmal": "format",
@@ -32,11 +32,11 @@
         },
         {
           "wert": "video",
-          "posts": 35,
+          "posts": 36,
           "reichweite": 109,
-          "likes_pro_1000": 7.4587107085775175,
-          "teilen_speichern_pro_1000": 0.7991475759190196,
-          "wiedergabe_s": 6.175
+          "likes_pro_1000": 7.220216606498195,
+          "teilen_speichern_pro_1000": 0.773594636410521,
+          "wiedergabe_s": 6.2275
         }
       ]
     },
@@ -54,11 +54,11 @@
         },
         {
           "wert": "welt",
-          "posts": 10,
-          "reichweite": 114.5,
-          "likes_pro_1000": 10.49317943336831,
-          "teilen_speichern_pro_1000": 1.0493179433368311,
-          "wiedergabe_s": 6.843
+          "posts": 11,
+          "reichweite": 118,
+          "likes_pro_1000": 9.285051067780872,
+          "teilen_speichern_pro_1000": 0.9285051067780873,
+          "wiedergabe_s": 7.511
         },
         {
           "wert": "umwelt",
@@ -100,11 +100,11 @@
       "gruppen": [
         {
           "wert": "sachlich",
-          "posts": 46,
+          "posts": 47,
           "reichweite": 111,
-          "likes_pro_1000": 13.381555153707053,
-          "teilen_speichern_pro_1000": 1.0849909584086799,
-          "wiedergabe_s": 5.204
+          "likes_pro_1000": 13.088079235939158,
+          "teilen_speichern_pro_1000": 1.0611956137247966,
+          "wiedergabe_s": 5.3095
         },
         {
           "wert": "ueberraschend",
@@ -137,20 +137,20 @@
           "wiedergabe_s": 3.639
         },
         {
+          "wert": "11 Uhr",
+          "posts": 6,
+          "reichweite": 117,
+          "likes_pro_1000": 4.784688995215311,
+          "teilen_speichern_pro_1000": 0,
+          "wiedergabe_s": 7.077500000000001
+        },
+        {
           "wert": "6 Uhr",
           "posts": 14,
           "reichweite": 111,
           "likes_pro_1000": 8.08457711442786,
           "teilen_speichern_pro_1000": 0.6218905472636815,
           "wiedergabe_s": 6.313000000000001
-        },
-        {
-          "wert": "11 Uhr",
-          "posts": 5,
-          "reichweite": 110,
-          "likes_pro_1000": 5.964214711729622,
-          "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 6.593
         },
         {
           "wert": "20 Uhr",
@@ -216,11 +216,11 @@
         },
         {
           "wert": "Do",
-          "posts": 11,
-          "reichweite": 111,
-          "likes_pro_1000": 20.657276995305164,
+          "posts": 12,
+          "reichweite": 111.5,
+          "likes_pro_1000": 18.502943650126156,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 4.85
+          "wiedergabe_s": 5.4135
         },
         {
           "wert": "Sa",
@@ -254,11 +254,11 @@
       "gruppen": [
         {
           "wert": "lang (>45 Zeichen)",
-          "posts": 58,
+          "posts": 59,
           "reichweite": 110,
-          "likes_pro_1000": 13.584288052373159,
-          "teilen_speichern_pro_1000": 0.9819967266775776,
-          "wiedergabe_s": 4.8655
+          "likes_pro_1000": 13.314084055181265,
+          "teilen_speichern_pro_1000": 0.9624639076034649,
+          "wiedergabe_s": 4.935
         },
         {
           "wert": "kurz (≤45 Zeichen)",
@@ -284,11 +284,11 @@
         },
         {
           "wert": "mit Zahl",
-          "posts": 37,
-          "reichweite": 108,
-          "likes_pro_1000": 16.99798329011812,
-          "teilen_speichern_pro_1000": 0.8643042350907519,
-          "wiedergabe_s": 5.175
+          "posts": 38,
+          "reichweite": 108.5,
+          "likes_pro_1000": 16.411682892906814,
+          "teilen_speichern_pro_1000": 0.8344923504867872,
+          "wiedergabe_s": 5.415
         }
       ]
     },
@@ -298,11 +298,11 @@
       "gruppen": [
         {
           "wert": "Aussage",
-          "posts": 67,
-          "reichweite": 110,
-          "likes_pro_1000": 15.526243473481726,
-          "teilen_speichern_pro_1000": 0.9618026930475406,
-          "wiedergabe_s": 4.724
+          "posts": 68,
+          "reichweite": 110.5,
+          "likes_pro_1000": 15.26614428532829,
+          "teilen_speichern_pro_1000": 0.9456903539583896,
+          "wiedergabe_s": 4.796
         },
         {
           "wert": "Frage",
@@ -336,11 +336,11 @@
         },
         {
           "wert": "über 25 s",
-          "posts": 34,
-          "reichweite": 107.5,
-          "likes_pro_1000": 6.974716652136007,
-          "teilen_speichern_pro_1000": 0.8718395815170009,
-          "wiedergabe_s": 6.28
+          "posts": 35,
+          "reichweite": 108,
+          "likes_pro_1000": 6.732117812061712,
+          "teilen_speichern_pro_1000": 0.841514726507714,
+          "wiedergabe_s": 6.313000000000001
         }
       ]
     },
@@ -358,11 +358,11 @@
         },
         {
           "wert": "echtes Video",
-          "posts": 23,
-          "reichweite": 108,
-          "likes_pro_1000": 7.102272727272727,
-          "teilen_speichern_pro_1000": 0.946969696969697,
-          "wiedergabe_s": 6.448
+          "posts": 24,
+          "reichweite": 109,
+          "likes_pro_1000": 6.708407871198569,
+          "teilen_speichern_pro_1000": 0.8944543828264758,
+          "wiedergabe_s": 6.4605
         }
       ]
     },
@@ -370,6 +370,14 @@
       "merkmal": "test",
       "name": "Getestete Regel (Feld „test“ im Post)",
       "gruppen": [
+        {
+          "wert": "zahl-einstieg",
+          "posts": 1,
+          "reichweite": 124,
+          "likes_pro_1000": 0,
+          "teilen_speichern_pro_1000": 0,
+          "wiedergabe_s": 10.67
+        },
         {
           "wert": "teilen-anreiz",
           "posts": 8,
@@ -2388,6 +2396,34 @@
       "wiedergabe_s": 7.849,
       "wiedergabe_anteil": 0.17677927927927928,
       "likes_pro_1000": 18.01801801801802,
+      "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-12-10-dianakleid",
+      "datum": "2026-12-10",
+      "titel": "7,2 Millionen Dollar: Dianas „Rachekleid“ bricht den Auktionsrekord 👗",
+      "format": "video",
+      "thema": "welt",
+      "ton": "sachlich",
+      "uhrzeit": "11 Uhr",
+      "wochentag": "Do",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "mit Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "über 25 s",
+      "test": "zahl-einstieg",
+      "symbolvideo": "echtes Video",
+      "reichweite": 124,
+      "aufrufe": 140,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 10.67,
+      "wiedergabe_anteil": 0.27289002557544756,
+      "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
     }
   ]
