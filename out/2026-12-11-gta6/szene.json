@@ -1,0 +1,318 @@
+{
+ "duration": 41.50833333333333,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-11-gta6.jpg",
+   "symbolbild": true,
+   "credit": "Tiomax80, CC BY 2.0",
+   "big": "8 Preise",
+   "sub": "für „GTA 6“ bei den Game Awards",
+   "start": 0,
+   "end": 3.058333333333333
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-11-gta6-2.jpg",
+   "symbolbild": true,
+   "credit": "Zion Grassl, CC BY-SA 4.0",
+   "big": "Spiel des Jahres",
+   "sub": "Game Awards in Los Angeles (Foto: Gala 2022)",
+   "start": 3.058333333333333,
+   "end": 7.300000000000001
+  },
+  {
+   "typ": "erde",
+   "lat": 34.04,
+   "lon": -118.27,
+   "ort": "Los Angeles",
+   "big": "„Oscars“ der Games",
+   "sub": "die wichtigsten Preise der Spielebranche",
+   "start": 7.300000000000001,
+   "end": 10.791666666666668
+  },
+  {
+   "typ": "menge",
+   "von": 9,
+   "markiert": 8,
+   "big": "8 von 9",
+   "sub": "Kategorien gewonnen, in denen es nominiert war",
+   "start": 10.791666666666668,
+   "end": 15.616666666666669
+  },
+  {
+   "typ": "zahl",
+   "wert": "1",
+   "einheit": "Kategorie verloren",
+   "big": "Grafikstil",
+   "sub": "ging an das Remake von „Zelda: Ocarina of Time“",
+   "start": 15.616666666666669,
+   "end": 19.258333333333336
+  },
+  {
+   "typ": "datum",
+   "tag": "19",
+   "monat": "November",
+   "jahr": "2026",
+   "big": "erst 3 Wochen",
+   "sub": "so lange ist „GTA 6“ erst erhältlich",
+   "start": 19.258333333333336,
+   "end": 23.016666666666666
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-11-gta6-4.jpg",
+   "symbolbild": true,
+   "credit": "BenGrantham, CC BY 2.0",
+   "big": "Vice City",
+   "sub": "Vorbild: Miami in Florida (echtes Foto, Ocean Drive)",
+   "start": 23.016666666666666,
+   "end": 27.841666666666665
+  },
+  {
+   "typ": "anteil",
+   "prozent": 90,
+   "text": "90 %",
+   "big": "90 % Jury",
+   "sub": "10 % der Stimmen kommen aus der Fan-Abstimmung",
+   "start": 27.841666666666665,
+   "end": 33.05
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-11-gta6-3.jpg",
+   "symbolbild": true,
+   "credit": "SMP Entertainment, CC BY 3.0",
+   "big": "Lady Gaga",
+   "sub": "spielt Aurelia in „The Witcher 4“ – soll 2028 erscheinen",
+   "start": 33.05,
+   "end": 37.891666666666666
+  },
+  {
+   "typ": "menge",
+   "von": 9,
+   "markiert": 8,
+   "big": "Verdient?",
+   "sub": "Ja oder nein – schreib's in die Kommentare 👇",
+   "start": 37.891666666666666,
+   "end": 41.50833333333333
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 3.058333333333333,
+   "big": "8 Preise",
+   "sub": "für „GTA 6“ bei den Game Awards"
+  },
+  {
+   "start": 3.2583333333333333,
+   "end": 7.300000000000001,
+   "big": "Spiel des Jahres",
+   "sub": "Game Awards in Los Angeles (Foto: Gala 2022)"
+  },
+  {
+   "start": 7.500000000000001,
+   "end": 10.791666666666668,
+   "big": "„Oscars“ der Games",
+   "sub": "die wichtigsten Preise der Spielebranche"
+  },
+  {
+   "start": 10.991666666666667,
+   "end": 15.616666666666669,
+   "big": "8 von 9",
+   "sub": "Kategorien gewonnen, in denen es nominiert war"
+  },
+  {
+   "start": 15.816666666666668,
+   "end": 19.258333333333336,
+   "big": "Grafikstil",
+   "sub": "ging an das Remake von „Zelda: Ocarina of Time“"
+  },
+  {
+   "start": 19.458333333333336,
+   "end": 23.016666666666666,
+   "big": "erst 3 Wochen",
+   "sub": "so lange ist „GTA 6“ erst erhältlich"
+  },
+  {
+   "start": 23.216666666666665,
+   "end": 27.841666666666665,
+   "big": "Vice City",
+   "sub": "Vorbild: Miami in Florida (echtes Foto, Ocean Drive)"
+  },
+  {
+   "start": 28.041666666666664,
+   "end": 33.05,
+   "big": "90 % Jury",
+   "sub": "10 % der Stimmen kommen aus der Fan-Abstimmung"
+  },
+  {
+   "start": 33.25,
+   "end": 37.891666666666666,
+   "big": "Lady Gaga",
+   "sub": "spielt Aurelia in „The Witcher 4“ – soll 2028 erscheinen"
+  },
+  {
+   "start": 38.09166666666667,
+   "end": 41.50833333333333,
+   "big": "Verdient?",
+   "sub": "Ja oder nein – schreib's in die Kommentare 👇"
+  }
+ ],
+ "captions": [
+  {
+   "text": "8 Preise in einer",
+   "start": 0.15,
+   "end": 1.558080808080808
+  },
+  {
+   "text": "Nacht für GTA 6.",
+   "start": 1.558080808080808,
+   "end": 2.8833333333333333
+  },
+  {
+   "text": "Das Spiel hat bei",
+   "start": 3.2583333333333333,
+   "end": 4.1587899543379
+  },
+  {
+   "text": "den Game Awards den",
+   "start": 4.1587899543379,
+   "end": 5.165182648401827
+  },
+  {
+   "text": "Hauptpreis gewonnen:",
+   "start": 5.165182648401827,
+   "end": 6.224543378995435
+  },
+  {
+   "text": "Spiel des Jahres.",
+   "start": 6.224543378995435,
+   "end": 7.125000000000001
+  },
+  {
+   "text": "Die Game Awards gelten",
+   "start": 7.500000000000001,
+   "end": 8.844444444444445
+  },
+  {
+   "text": "als Oscars der Spielebranche.",
+   "start": 8.844444444444445,
+   "end": 10.616666666666667
+  },
+  {
+   "text": "Nominiert war GTA 6",
+   "start": 10.991666666666667,
+   "end": 12.586949685534591
+  },
+  {
+   "text": "in 9 Kategorien,",
+   "start": 12.586949685534591,
+   "end": 13.930345911949686
+  },
+  {
+   "text": "gewonnen hat es 8.",
+   "start": 13.930345911949686,
+   "end": 15.441666666666668
+  },
+  {
+   "text": "Nur beim besten Grafikstil",
+   "start": 15.816666666666668,
+   "end": 17.515333333333334
+  },
+  {
+   "text": "siegte ein Zelda-Remake.",
+   "start": 17.515333333333334,
+   "end": 19.083333333333332
+  },
+  {
+   "text": "Dabei ist das Spiel",
+   "start": 19.458333333333336,
+   "end": 20.586111111111112
+  },
+  {
+   "text": "erst seit Mitte November",
+   "start": 20.586111111111112,
+   "end": 22.010672514619884
+  },
+  {
+   "text": "auf dem Markt.",
+   "start": 22.010672514619884,
+   "end": 22.841666666666665
+  },
+  {
+   "text": "Die Spielwelt Vice City",
+   "start": 23.216666666666665,
+   "end": 25.012280701754385
+  },
+  {
+   "text": "ist Miami in Florida",
+   "start": 25.012280701754385,
+   "end": 26.573684210526316
+  },
+  {
+   "text": "nachempfunden.",
+   "start": 26.573684210526316,
+   "end": 27.666666666666668
+  },
+  {
+   "text": "Über die Sieger entscheidet",
+   "start": 28.041666666666664,
+   "end": 29.73647186147186
+  },
+  {
+   "text": "vor allem eine Jury,",
+   "start": 29.73647186147186,
+   "end": 30.991883116883116
+  },
+  {
+   "text": "nur 10 Prozent kommen",
+   "start": 30.991883116883116,
+   "end": 32.310064935064936
+  },
+  {
+   "text": "von Fans.",
+   "start": 32.310064935064936,
+   "end": 32.875
+  },
+  {
+   "text": "Auch Lady Gaga sorgte",
+   "start": 33.25,
+   "end": 34.57112676056338
+  },
+  {
+   "text": "für Jubel:",
+   "start": 34.57112676056338,
+   "end": 35.20023474178404
+  },
+  {
+   "text": "Sie spielt in Witcher",
+   "start": 35.20023474178404,
+   "end": 36.52136150234742
+  },
+  {
+   "text": "4 eine Herrscherin.",
+   "start": 36.52136150234742,
+   "end": 37.71666666666667
+  },
+  {
+   "text": "Spiel des Jahres verdient,",
+   "start": 38.09166666666667,
+   "end": 39.96944444444444
+  },
+  {
+   "text": "ja oder nein?",
+   "start": 39.96944444444444,
+   "end": 40.90833333333333
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: Deutschlandfunk, Spiegel, n-tv"
+}

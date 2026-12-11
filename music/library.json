@@ -5052,5 +5052,33 @@
     "seconds": 185,
     "used": 0,
     "lastUsed": null
+  },
+  {
+    "source": "incompetech",
+    "title": "Rains Will Fall",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rains%20Will%20Fall.mp3",
+    "mood": "nuetzlich",
+    "file": "music/files/incompetech-Kevin_MacLeod-Rains_Will_Fall.mp3",
+    "seconds": 222,
+    "used": 1,
+    "lastUsed": "2026-12-11T09:57:50.291Z"
+  },
+  {
+    "source": "incompetech",
+    "title": "Meditation Impromptu 01",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2001.mp3",
+    "mood": "nuetzlich",
+    "file": "music/files/incompetech-Kevin_MacLeod-Meditation_Impromptu_01.mp3",
+    "seconds": 213,
+    "used": 0,
+    "lastUsed": null
   }
 ]
