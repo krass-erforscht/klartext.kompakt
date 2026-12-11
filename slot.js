@@ -28,7 +28,13 @@ const AKTIV = ['morgens', 'mittags', 'spaet'];
 const names = Object.keys(SLOTS).filter(n => AKTIV.includes(n));
 const first = choose(names, slotOf, 'uhrzeit', relative);
 const second = choose(names.filter(n => n !== first.pick), slotOf, 'uhrzeit2', relative);
-const chosen = [first, second].slice(0, POSTS_PER_DAY);
+let chosen = [first, second].slice(0, POSTS_PER_DAY);
+// Die Wahl des Tages festhalten: Neue Reichweiten-Zahlen im Laufe des Tages dürfen die Fenster nicht mehr umwerfen
+// (am 11.12. sagte der Mittagslauf „spät“, der Spätlauf dann „mittags“ – der fertige Post wäre liegen geblieben).
+const FIX = 'data/slot-heute.json', heute = berlinDate(Date.now());
+const fix = fs.existsSync(FIX) ? JSON.parse(fs.readFileSync(FIX)) : null;
+if (fix?.datum === heute) chosen = fix.fenster.map(f => ({ pick: f, why: 'heute festgelegt' }));
+else fs.writeFileSync(FIX, JSON.stringify({ datum: heute, fenster: chosen.map(c => c.pick) }, null, 2) + '\n');
 console.error(first.rows.map(r => `${r.option}: ${r.reichweite}× (${r.posts} Posts)`).join(', '));
 
 if (today.length >= POSTS_PER_DAY) { console.log('NEIN (heute schon genug gepostet)'); process.exit(0); }
