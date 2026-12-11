@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-11-gta6",
+  "date": "2026-12-11T04:00:00Z",
+  "category": "Digital",
+  "topic": "digital",
+  "tone": "sachlich",
+  "test": "zahl-einstieg",
+  "vorbereitet": true,
+  "sources": [
+    { "name": "Deutschlandfunk", "url": "https://www.deutschlandfunk.de/gta-6-ist-videospiel-des-jahres-102.html" },
+    { "name": "Spiegel", "url": "https://www.spiegel.de/netzwelt/games/game-awards-2026-acht-preise-fuer-gta-6-ein-boykottaufruf-gegen-xbox-a-494821f2-9163-4983-b325-970a876d0e66" },
+    { "name": "n-tv", "url": "https://www.n-tv.de/technik/GTA-6-ist-Spiel-des-Jahres-naechster-Blockbuster-in-den-Startloechern-id31634827.html" },
+    { "name": "Spiegel (Lady Gaga)", "url": "https://www.spiegel.de/netzwelt/games/lady-gaga-popstar-uebernimmt-rolle-in-the-witcher-4-a-16ff00ee-28db-4a86-8694-8618d61ecc34" }
+  ],
+  "image": {
+    "file": "images/2026-12-11-gta6.jpg",
+    "credit": "Tiomax80 / Flickr",
+    "short": "Foto: Tiomax80, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "page": "https://www.flickr.com/photos/69062568@N02/8315552344",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "8 von 9 Preisen: „GTA 6“ ist das Spiel des Jahres 🎮",
+    "voice": [
+      "Acht Preise in einer Nacht für Ge-Te-A sechs.",
+      "Das Spiel hat bei den Game Awards den Hauptpreis gewonnen: Spiel des Jahres.",
+      "Die Game Awards gelten als Oscars der Spielebranche.",
+      "Nominiert war Ge-Te-A sechs in neun Kategorien, gewonnen hat es acht.",
+      "Nur beim besten Grafikstil siegte ein Zelda-Remake.",
+      "Dabei ist das Spiel erst seit Mitte November auf dem Markt.",
+      "Die Spielwelt Vice City ist Miami in Florida nachempfunden.",
+      "Über die Sieger entscheidet vor allem eine Jury, nur zehn Prozent kommen von Fans.",
+      "Auch Lady Gaga sorgte für Jubel: Sie spielt in Witcher vier eine Herrscherin.",
+      "Spiel des Jahres verdient, ja oder nein?"
+    ],
+    "voiceText": [
+      "8 Preise in einer Nacht für GTA 6.",
+      "Das Spiel hat bei den Game Awards den Hauptpreis gewonnen: Spiel des Jahres.",
+      "Die Game Awards gelten als Oscars der Spielebranche.",
+      "Nominiert war GTA 6 in 9 Kategorien, gewonnen hat es 8.",
+      "Nur beim besten Grafikstil siegte ein Zelda-Remake.",
+      "Dabei ist das Spiel erst seit Mitte November auf dem Markt.",
+      "Die Spielwelt Vice City ist Miami in Florida nachempfunden.",
+      "Über die Sieger entscheidet vor allem eine Jury, nur 10 Prozent kommen von Fans.",
+      "Auch Lady Gaga sorgte für Jubel: Sie spielt in Witcher 4 eine Herrscherin.",
+      "Spiel des Jahres verdient, ja oder nein?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      { "typ": "foto", "bild": "images/2026-12-11-gta6.jpg", "symbolbild": true, "credit": "Tiomax80, CC BY 2.0",
+        "big": "8 Preise", "sub": "für „GTA 6“ bei den Game Awards" },
+      { "typ": "foto", "bild": "images/2026-12-11-gta6-2.jpg", "symbolbild": true, "credit": "Zion Grassl, CC BY-SA 4.0",
+        "big": "Spiel des Jahres", "sub": "Game Awards in Los Angeles (Foto: Gala 2022)" },
+      { "typ": "erde", "lat": 34.04, "lon": -118.27, "ort": "Los Angeles",
+        "big": "„Oscars“ der Games", "sub": "die wichtigsten Preise der Spielebranche" },
+      { "typ": "menge", "von": 9, "markiert": 8,
+        "big": "8 von 9", "sub": "Kategorien gewonnen, in denen es nominiert war" },
+      { "typ": "zahl", "wert": "1", "einheit": "Kategorie verloren",
+        "big": "Grafikstil", "sub": "ging an das Remake von „Zelda: Ocarina of Time“" },
+      { "typ": "datum", "tag": "19", "monat": "November", "jahr": "2026",
+        "big": "erst 3 Wochen", "sub": "so lange ist „GTA 6“ erst erhältlich" },
+      { "typ": "foto", "bild": "images/2026-12-11-gta6-4.jpg", "symbolbild": true, "credit": "BenGrantham, CC BY 2.0",
+        "big": "Vice City", "sub": "Vorbild: Miami in Florida (echtes Foto, Ocean Drive)" },
+      { "typ": "anteil", "prozent": 90, "text": "90 %",
+        "big": "90 % Jury", "sub": "10 % der Stimmen kommen aus der Fan-Abstimmung" },
+      { "typ": "foto", "bild": "images/2026-12-11-gta6-3.jpg", "symbolbild": true, "credit": "SMP Entertainment, CC BY 3.0",
+        "big": "Lady Gaga", "sub": "spielt Aurelia in „The Witcher 4“ – soll 2028 erscheinen" },
+      { "typ": "menge", "von": 9, "markiert": 8,
+        "big": "Verdient?", "sub": "Ja oder nein – schreib's in die Kommentare 👇" }
+    ]
+  },
+  "caption": "GTA 6 ist das Spiel des Jahres: Bei den Game Awards in Los Angeles hat „Grand Theft Auto VI“ 8 von 9 Preisen gewonnen, für die es nominiert war. 🎮\n\nDie Game Awards gelten als Oscars der Spielebranche. GTA 6 gewann unter anderem Spiel des Jahres, beste Regie, beste Erzählung und beste Musik – nur beim Grafikstil lag das Remake von „Zelda: Ocarina of Time“ vorn. Dabei ist das Spiel erst seit Mitte November erhältlich. Über die Sieger entscheidet zu 90 Prozent eine Jury, zu 10 Prozent die Fans. Außerdem verriet Lady Gaga auf der Bühne: Sie spielt in „The Witcher 4“ die Herrscherin Aurelia, das Spiel soll 2028 erscheinen.\n\nSchick das jemandem, der gerade nur noch GTA zockt. 🎮\nSpiel des Jahres verdient – ja oder nein? 👇\n\nQuellen: Deutschlandfunk, Spiegel, n-tv (11.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos (keine Bilder aus dem Spiel und nicht von der diesjährigen Gala): Ocean Drive in Miami: Tiomax80, CC BY 2.0, und BenGrantham, CC BY 2.0, via Flickr; Game Awards 2022: Zion Grassl, CC BY-SA 4.0, via Wikimedia Commons; Lady Gaga 2016: SMP Entertainment, CC BY 3.0, via Wikimedia Commons.\n\n#nachrichten #gta6 #gameawards #gaming #ladygaga"
+}

@@ -1977,7 +1977,7 @@
       "ig_reels_avg_watch_time": 5781,
       "ig_reels_video_view_total_time": 664823
     },
-    "statsAt": "2026-12-10T09:41:21.605Z"
+    "statsAt": "2026-12-11T09:41:32.178Z"
   },
   {
     "id": "2026-12-07-elftore",
@@ -2026,7 +2026,7 @@
       "ig_reels_avg_watch_time": 12439,
       "ig_reels_video_view_total_time": 1567334
     },
-    "statsAt": "2026-12-10T09:41:21.855Z"
+    "statsAt": "2026-12-11T09:41:32.490Z"
   },
   {
     "id": "2026-12-08-romanteleskop",
@@ -2069,16 +2069,16 @@
     "mediaId": "17959543641342042",
     "format": "video",
     "stats": {
-      "reach": 102,
-      "likes": 0,
+      "reach": 103,
+      "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 109,
-      "ig_reels_avg_watch_time": 4675,
-      "ig_reels_video_view_total_time": 476949
+      "views": 110,
+      "ig_reels_avg_watch_time": 4652,
+      "ig_reels_video_view_total_time": 479213
     },
-    "statsAt": "2026-12-10T09:41:22.107Z"
+    "statsAt": "2026-12-11T09:41:32.765Z"
   },
   {
     "id": "2026-12-09-glatteis",
@@ -2121,16 +2121,16 @@
     "mediaId": "18170472520491988",
     "format": "video",
     "stats": {
-      "reach": 110,
+      "reach": 111,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 119,
-      "ig_reels_avg_watch_time": 7904,
-      "ig_reels_video_view_total_time": 861605
+      "views": 120,
+      "ig_reels_avg_watch_time": 7849,
+      "ig_reels_video_view_total_time": 863418
     },
-    "statsAt": "2026-12-10T09:41:22.332Z"
+    "statsAt": "2026-12-11T09:41:33.241Z"
   },
   {
     "id": "2026-12-10-dianakleid",
@@ -2169,6 +2169,17 @@
       "https://www.n-tv.de/sport/formel1/Formel-1-erfuellt-Sehnsucht-nach-droehnenden-V8-Motoren-id31632118.html"
     ],
     "mediaId": "18151931416680797",
-    "format": "video"
+    "format": "video",
+    "stats": {
+      "reach": 72,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 79,
+      "ig_reels_avg_watch_time": 6332,
+      "ig_reels_video_view_total_time": 449580
+    },
+    "statsAt": "2026-12-11T09:41:33.456Z"
   }
 ]
