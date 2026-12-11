@@ -1,14 +1,14 @@
 # Algorithmus-Analyse (2026-12-11)
 
-69 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 7.266 Konten, Median pro Post: 109.
+70 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
+Gesamtreichweite: 7.376 Konten, Median pro Post: 109,5.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
-- Thema: „sport“ erreicht im Mittel 120 Konten, „geld“ nur 32 (21 bzw. 5 Posts).
-- Ton: „sachlich“ erreicht im Mittel 111 Konten, „locker“ nur 66 (45 bzw. 8 Posts).
+- Thema: „sport“ erreicht im Mittel 119,5 Konten, „geld“ nur 32 (22 bzw. 5 Posts).
+- Ton: „sachlich“ erreicht im Mittel 111 Konten, „locker“ nur 66 (46 bzw. 8 Posts).
 - Uhrzeit: „7 Uhr“ erreicht im Mittel 132,5 Konten, „18 Uhr“ nur 52,5 (18 bzw. 8 Posts).
-- Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (66 bzw. 3 Posts).
+- Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (67 bzw. 3 Posts).
 - Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „frage-einstieg“ nur 73,5 (8 bzw. 4 Posts).
 - Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
@@ -32,13 +32,13 @@ Gesamtreichweite: 7.266 Konten, Median pro Post: 109.
 |---|---|---|---|---|---|
 | zusammen | 3 | 144 | 14,8 | 1,9 | 5,3 |
 | bilder | 32 | 111 | 26,9 | 1 | 3,3 |
-| video | 34 | 108,5 | 6,9 | 0,8 | 6,1 |
+| video | 35 | 109 | 7,2 | 0,8 | 6,2 |
 
 ### Thema
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sport | 21 | 120 | 13,9 | 0,7 | 4,6 |
+| sport | 22 | 119,5 | 14,1 | 0,6 | 4,6 |
 | welt | 10 | 114,5 | 10,5 | 1 | 6,8 |
 | umwelt | 13 | 110 | 16 | 0,7 | 5,5 |
 | digital | 13 | 109 | 16,5 | 2,5 | 4,2 |
@@ -49,7 +49,7 @@ Gesamtreichweite: 7.266 Konten, Median pro Post: 109.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sachlich | 45 | 111 | 13,1 | 1,1 | 5,2 |
+| sachlich | 46 | 111 | 13,2 | 1,1 | 5,2 |
 | ueberraschend | 16 | 83,5 | 24,7 | 0 | 3,9 |
 | locker | 8 | 66 | 23,7 | 1,7 | 3,8 |
 
@@ -58,7 +58,7 @@ Gesamtreichweite: 7.266 Konten, Median pro Post: 109.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | 7 Uhr | 18 | 132,5 | 18,1 | 0,9 | 3,6 |
-| 6 Uhr | 13 | 111 | 6,7 | 0,7 | 6,3 |
+| 6 Uhr | 14 | 110,5 | 7,5 | 0,6 | 6,3 |
 | 11 Uhr | 5 | 110 | 6 | 0 | 6,6 |
 | 20 Uhr | 12 | 108,5 | 4,8 | 0,8 | 6 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
@@ -72,7 +72,7 @@ Gesamtreichweite: 7.266 Konten, Median pro Post: 109.
 | So | 10 | 141 | 15,8 | 0,8 | 4,8 |
 | Mo | 10 | 124 | 12 | 3 | 4,8 |
 | Fr | 8 | 113,5 | 16,2 | 0 | 3,8 |
-| Do | 10 | 111,5 | 21 | 0 | 4,6 |
+| Do | 11 | 111 | 20,7 | 0 | 4,9 |
 | Sa | 8 | 109,5 | 19 | 2,9 | 2,8 |
 | Di | 11 | 108 | 10,6 | 0 | 5,8 |
 | Mi | 12 | 103 | 20 | 0 | 4,6 |
@@ -81,7 +81,7 @@ Gesamtreichweite: 7.266 Konten, Median pro Post: 109.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| lang (>45 Zeichen) | 57 | 110 | 13,3 | 1 | 4,8 |
+| lang (>45 Zeichen) | 58 | 110 | 13,4 | 1 | 4,9 |
 | kurz (≤45 Zeichen) | 12 | 107,5 | 28,4 | 0,8 | 2,9 |
 
 ### Zahl in der Überschrift
@@ -89,13 +89,13 @@ Gesamtreichweite: 7.266 Konten, Median pro Post: 109.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | ohne Zahl | 33 | 111 | 15,4 | 1 | 3,7 |
-| mit Zahl | 36 | 107,5 | 16,7 | 0,9 | 4,9 |
+| mit Zahl | 37 | 108 | 16,7 | 0,9 | 5,2 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 66 | 110 | 15,4 | 1 | 4,7 |
+| Aussage | 67 | 110 | 15,4 | 1 | 4,7 |
 | Frage | 3 | 34 | 60 | 0 | 3,4 |
 
 ### Videolänge
@@ -104,14 +104,14 @@ Gesamtreichweite: 7.266 Konten, Median pro Post: 109.
 |---|---|---|---|---|---|
 | bis 15 s | 1 | 393 | 12,7 | 2,5 | 5,1 |
 | 16–25 s | 3 | 144 | 15,2 | 0 | 5,4 |
-| über 25 s | 33 | 107 | 6,3 | 0,9 | 6,2 |
+| über 25 s | 34 | 107,5 | 6,7 | 0,9 | 6,3 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
-| echtes Video | 22 | 106,5 | 6 | 1 | 6,4 |
+| echtes Video | 23 | 108 | 6,6 | 0,9 | 6,4 |
 
 ### Getestete Regel (Feld „test“ im Post)
 
@@ -119,7 +119,7 @@ Gesamtreichweite: 7.266 Konten, Median pro Post: 109.
 |---|---|---|---|---|---|
 | teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6 |
 | schleife-ohne | 4 | 114 | 2,3 | 0 | 7,5 |
-| frage-einstieg-ohne | 3 | 113 | 5,8 | 2,9 | 5,8 |
+| frage-einstieg-ohne | 4 | 111,5 | 8,8 | 2,2 | 6,8 |
 | aussage-titel | 3 | 107 | 8,7 | 0 | 5,8 |
 | schleife | 5 | 102 | 12,8 | 0 | 6,3 |
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
@@ -198,6 +198,7 @@ Gesamtreichweite: 7.266 Konten, Median pro Post: 109.
 | 2026-12-08 | Erste Bilder vom NASA-Teleskop Roman: über 1  | video | 27 | 33 | 0 | 0 | 0 | – | 4 s | 9 % |
 | 2026-12-09 | 3:5 gegen den Vorletzten: Bayern verliert zu  | video | 102 | 109 | 0 | 0 | 0 | – | 4,7 s | 12 % |
 | 2026-12-09 | Unwetter-Warnung vor Glatteis: Zur Arbeit mus | video | 104 | 110 | 0 | 0 | 0 | – | 6,6 s | 17 % |
+| 2026-12-10 | 2:1 in der Nachspielzeit: Joker Beier schießt | video | 110 | 119 | 2 | 0 | 0 | – | 7,9 s | 18 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.
@@ -250,3 +251,5 @@ Gesamtreichweite: 7.266 Konten, Median pro Post: 109.
 - 2026-12-10 (morgens): BVB-Post (Sport, bekanntes Team + Wendung in der Nachspielzeit, Foto-Einstieg mit „2:1“, `frage-einstieg-ohne`) um 6:37 Uhr veröffentlicht. Damit gibt es 3 Posts ohne Frage-Einstieg; sobald Bayern- und BVB-Post 24 h alt sind, wird `frage-einstieg` (bisher Median 43 Konten gegen 120 ohne) entschieden. Hypothese für morgen: Ein bekanntes Team mit Last-Minute-Wendung wird länger geschaut (≥ 6 s) als ein reiner Spielverlauf ohne bekanntes Gesicht (Elf Tore 4,6 s); Stichprobe klein.
 
 - 2026-12-10 (mittags): Diana-Post (Welt, bekannte Person + Rekord: „Rachekleid“ für 7,2 Mio. $ versteigert, Foto-Einstieg mit „7,2 Mio. $“, 39 s) um 11:00 Uhr veröffentlicht. `frage-einstieg` ist verworfen (je 3 Posts: Median 43 gegen 113 Konten); neu im Test `zahl-einstieg` (erster Satz beginnt mit der stärksten Zahl). Erkenntnis: Nicht die Form des ersten Satzes, sondern das Thema (bekanntes Gesicht, Wetter/Weltraum) trägt die Reichweite; die Frage-Einstiege hielten sogar kürzer (4,6 s). Hypothese für morgen: Eine weltbekannte Person mit Rekord-Zahl im Einstieg holt Welt über seinen Median (114,5) und wird ≥ 6 s geschaut – Gegenbeispiel Bob Ross (7 Konten) zeigt, dass ein Auktionsthema allein nicht reicht; Stichprobe 1.
+
+- 2026-12-11 (morgens): Formel-1-Post (Sport, bekannte Serie in einer Wendung: V8-Motor kommt 2030 zurück, FIA-Pressemitteilung + Sportschau + n-tv; Foto-Einstieg Vettel im V8-Red-Bull mit „V8“, 45 s, `zahl-einstieg-ohne`) um 6:55 Uhr veröffentlicht. Zwischenstand Ziel bis 22.12.: Posts ab 9.12. im Median 107 Konten (Ziel ≥ 150), Ø Zuschaudauer 7,5 s (Ziel ≥ 6 s erreicht) – Wetter, bekannte Personen und Last-Minute-Wendungen werden deutlich länger geschaut (Diana 10,7 s, BVB 7,9 s), die Reichweite bleibt aber bei ~100–125 hängen. Hypothese für morgen: Eine Wendung mit Fan-Emotion (Sound, Nostalgie) erreicht mehr Nicht-Fans als ein reines Spielergebnis; Vergleich mit BVB (110) und Bayern (102), Stichprobe 1.

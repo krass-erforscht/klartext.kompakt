@@ -1,14 +1,14 @@
 {
-  "datum": "2026-12-11T05:16:26.648Z",
+  "datum": "2026-12-11T05:57:26.744Z",
   "hinweise": [
-    "Thema: „sport“ erreicht im Mittel 120 Konten, „geld“ nur 32 (21 bzw. 5 Posts).",
-    "Ton: „sachlich“ erreicht im Mittel 111 Konten, „locker“ nur 66 (45 bzw. 8 Posts).",
+    "Thema: „sport“ erreicht im Mittel 119,5 Konten, „geld“ nur 32 (22 bzw. 5 Posts).",
+    "Ton: „sachlich“ erreicht im Mittel 111 Konten, „locker“ nur 66 (46 bzw. 8 Posts).",
     "Uhrzeit: „7 Uhr“ erreicht im Mittel 132,5 Konten, „18 Uhr“ nur 52,5 (18 bzw. 8 Posts).",
-    "Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (66 bzw. 3 Posts).",
+    "Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (67 bzw. 3 Posts).",
     "Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „frage-einstieg“ nur 73,5 (8 bzw. 4 Posts).",
     "Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.5599694423223835,
+  "watchCorr": 0.5635854341736695,
   "vergleich": [
     {
       "merkmal": "format",
@@ -32,11 +32,11 @@
         },
         {
           "wert": "video",
-          "posts": 34,
-          "reichweite": 108.5,
-          "likes_pro_1000": 6.864360241625481,
-          "teilen_speichern_pro_1000": 0.8237232289950577,
-          "wiedergabe_s": 6.1370000000000005
+          "posts": 35,
+          "reichweite": 109,
+          "likes_pro_1000": 7.196162046908316,
+          "teilen_speichern_pro_1000": 0.7995735607675906,
+          "wiedergabe_s": 6.175
         }
       ]
     },
@@ -46,11 +46,11 @@
       "gruppen": [
         {
           "wert": "sport",
-          "posts": 21,
-          "reichweite": 120,
-          "likes_pro_1000": 13.902681231380337,
-          "teilen_speichern_pro_1000": 0.66203243958954,
-          "wiedergabe_s": 4.571
+          "posts": 22,
+          "reichweite": 119.5,
+          "likes_pro_1000": 14.05301820504631,
+          "teilen_speichern_pro_1000": 0.6387735547748323,
+          "wiedergabe_s": 4.622999999999999
         },
         {
           "wert": "welt",
@@ -100,11 +100,11 @@
       "gruppen": [
         {
           "wert": "sachlich",
-          "posts": 45,
+          "posts": 46,
           "reichweite": 111,
-          "likes_pro_1000": 13.104466592838687,
-          "teilen_speichern_pro_1000": 1.1074197120708749,
-          "wiedergabe_s": 5.175
+          "likes_pro_1000": 13.205499276410999,
+          "teilen_speichern_pro_1000": 1.0853835021707672,
+          "wiedergabe_s": 5.204
         },
         {
           "wert": "ueberraschend",
@@ -138,11 +138,11 @@
         },
         {
           "wert": "6 Uhr",
-          "posts": 13,
-          "reichweite": 111,
-          "likes_pro_1000": 6.684491978609626,
-          "teilen_speichern_pro_1000": 0.6684491978609626,
-          "wiedergabe_s": 6.28
+          "posts": 14,
+          "reichweite": 110.5,
+          "likes_pro_1000": 7.471980074719801,
+          "teilen_speichern_pro_1000": 0.6226650062266501,
+          "wiedergabe_s": 6.313000000000001
         },
         {
           "wert": "11 Uhr",
@@ -216,11 +216,11 @@
         },
         {
           "wert": "Do",
-          "posts": 10,
-          "reichweite": 111.5,
-          "likes_pro_1000": 20.964360587002098,
+          "posts": 11,
+          "reichweite": 111,
+          "likes_pro_1000": 20.676691729323306,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 4.606999999999999
+          "wiedergabe_s": 4.85
         },
         {
           "wert": "Sa",
@@ -254,11 +254,11 @@
       "gruppen": [
         {
           "wert": "lang (>45 Zeichen)",
-          "posts": 57,
+          "posts": 58,
           "reichweite": 110,
-          "likes_pro_1000": 13.337779259753251,
-          "teilen_speichern_pro_1000": 1.000333444481494,
-          "wiedergabe_s": 4.796
+          "likes_pro_1000": 13.425016371971186,
+          "teilen_speichern_pro_1000": 0.9823182711198427,
+          "wiedergabe_s": 4.8655
         },
         {
           "wert": "kurz (≤45 Zeichen)",
@@ -284,11 +284,11 @@
         },
         {
           "wert": "mit Zahl",
-          "posts": 36,
-          "reichweite": 107.5,
-          "likes_pro_1000": 16.671628460851444,
-          "teilen_speichern_pro_1000": 0.8931229532598988,
-          "wiedergabe_s": 4.935
+          "posts": 37,
+          "reichweite": 108,
+          "likes_pro_1000": 16.71951571057942,
+          "teilen_speichern_pro_1000": 0.8648025367541078,
+          "wiedergabe_s": 5.175
         }
       ]
     },
@@ -298,11 +298,11 @@
       "gruppen": [
         {
           "wert": "Aussage",
-          "posts": 66,
+          "posts": 67,
           "reichweite": 110,
-          "likes_pro_1000": 15.350265140943344,
-          "teilen_speichern_pro_1000": 0.9768350544236672,
-          "wiedergabe_s": 4.675
+          "likes_pro_1000": 15.393073117097305,
+          "teilen_speichern_pro_1000": 0.9620670698185816,
+          "wiedergabe_s": 4.7355
         },
         {
           "wert": "Frage",
@@ -336,11 +336,11 @@
         },
         {
           "wert": "über 25 s",
-          "posts": 33,
-          "reichweite": 107,
-          "likes_pro_1000": 6.308200660859116,
-          "teilen_speichern_pro_1000": 0.9011715229798738,
-          "wiedergabe_s": 6.2275
+          "posts": 34,
+          "reichweite": 107.5,
+          "likes_pro_1000": 6.687990694969468,
+          "teilen_speichern_pro_1000": 0.8723466123873219,
+          "wiedergabe_s": 6.28
         }
       ]
     },
@@ -358,11 +358,11 @@
         },
         {
           "wert": "echtes Video",
-          "posts": 22,
-          "reichweite": 106.5,
-          "likes_pro_1000": 6,
-          "teilen_speichern_pro_1000": 1,
-          "wiedergabe_s": 6.397
+          "posts": 23,
+          "reichweite": 108,
+          "likes_pro_1000": 6.6350710900473935,
+          "teilen_speichern_pro_1000": 0.9478672985781991,
+          "wiedergabe_s": 6.448
         }
       ]
     },
@@ -388,11 +388,11 @@
         },
         {
           "wert": "frage-einstieg-ohne",
-          "posts": 3,
-          "reichweite": 113,
-          "likes_pro_1000": 5.830903790087463,
-          "teilen_speichern_pro_1000": 2.9154518950437316,
-          "wiedergabe_s": 5.781
+          "posts": 4,
+          "reichweite": 111.5,
+          "likes_pro_1000": 8.830022075055188,
+          "teilen_speichern_pro_1000": 2.207505518763797,
+          "wiedergabe_s": 6.842499999999999
         },
         {
           "wert": "aussage-titel",
@@ -2360,6 +2360,34 @@
       "wiedergabe_s": 6.593,
       "wiedergabe_anteil": 0.17395778364116096,
       "likes_pro_1000": 0,
+      "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-12-10-bvbinter",
+      "datum": "2026-12-10",
+      "titel": "2:1 in der Nachspielzeit: Joker Beier schießt den BVB gegen Inter zum Sieg ⚽",
+      "format": "video",
+      "thema": "sport",
+      "ton": "sachlich",
+      "uhrzeit": "6 Uhr",
+      "wochentag": "Do",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "mit Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "über 25 s",
+      "test": "frage-einstieg-ohne",
+      "symbolvideo": "echtes Video",
+      "reichweite": 110,
+      "aufrufe": 119,
+      "likes": 2,
+      "kommentare": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 7.904,
+      "wiedergabe_anteil": 0.17801801801801803,
+      "likes_pro_1000": 18.18181818181818,
       "teilen_speichern_pro_1000": 0
     }
   ]

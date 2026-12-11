@@ -2156,5 +2156,19 @@
       "ig_reels_video_view_total_time": 1312485
     },
     "statsAt": "2026-12-11T05:16:26.440Z"
+  },
+  {
+    "id": "2026-12-11-f1v8",
+    "postedAt": "2026-12-11T05:57:23.181Z",
+    "topic": "sport",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.fia.com/news/rally-super-licences-and-new-era-v8s-formula-1-confirmed-final-fia-world-motor-sport-council",
+    "sourceUrls": [
+      "https://www.fia.com/news/rally-super-licences-and-new-era-v8s-formula-1-confirmed-final-fia-world-motor-sport-council",
+      "https://www.sportschau.de/motorsport/formel1/es-wird-wieder-laut-formel-1-kehrt-zu-v8-motoren-zurueck,f1-v8-motoren-100.html",
+      "https://www.n-tv.de/sport/formel1/Formel-1-erfuellt-Sehnsucht-nach-droehnenden-V8-Motoren-id31632118.html"
+    ],
+    "mediaId": "18151931416680797",
+    "format": "video"
   }
 ]
