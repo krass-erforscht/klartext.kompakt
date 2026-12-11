@@ -1,0 +1,343 @@
+{
+ "duration": 45.166666666666664,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-11-f1v8.jpg",
+   "symbolbild": true,
+   "credit": "Takayuki Suzuki, CC BY-SA 2.0",
+   "big": "V8",
+   "sub": "Formel 1 holt den V8-Motor zurück",
+   "start": 0,
+   "end": 3.7416666666666663
+  },
+  {
+   "typ": "erde",
+   "lat": 31.23,
+   "lon": 121.47,
+   "ort": "Shanghai",
+   "big": "FIA-Beschluss",
+   "sub": "Weltrat des Motorsports, 10. Dezember",
+   "start": 3.7416666666666663,
+   "end": 7.65
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "2026",
+     "text": "halb Batterie"
+    },
+    {
+     "jahr": "2030",
+     "text": "V8 zurück"
+    }
+   ],
+   "aktiv": 1,
+   "big": "ab 2030",
+   "sub": "Neue Motoren-Regeln ab der Saison 2030",
+   "start": 7.65,
+   "end": 11.575000000000001
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-11-f1v8-3.jpg",
+   "symbolbild": true,
+   "credit": "Liauzh, CC BY 4.0",
+   "big": "seit 2026",
+   "sub": "Die jetzigen Motoren sind ganz neu",
+   "start": 11.575000000000001,
+   "end": 15.366666666666669
+  },
+  {
+   "typ": "anteil",
+   "prozent": 50,
+   "text": "fast ½",
+   "big": "fast 50 %",
+   "sub": "der Leistung kommt aus der Batterie",
+   "start": 15.366666666666669,
+   "end": 19.10833333333333
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-11-f1v8-4.jpg",
+   "symbolbild": true,
+   "credit": "Yu Chu Chin, CC BY-SA 4.0",
+   "sub": "Kritik: Auf schnellen Strecken fehlt Strom",
+   "start": 19.10833333333333,
+   "end": 23.03333333333333
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-11-f1v8-5.jpg",
+   "symbolbild": true,
+   "credit": "Morio, CC BY-SA 3.0 (V8 von 2006)",
+   "big": "2,1 Liter",
+   "sub": "V8 mit Turbo und nachhaltigem Kraftstoff",
+   "start": 23.03333333333333,
+   "end": 27.791666666666664
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Strom normal",
+     "wert": 100,
+     "text": "100 kW"
+    },
+    {
+     "name": "beim Überholen",
+     "wert": 200,
+     "text": "+100 kW"
+    }
+   ],
+   "hervor": 1,
+   "big": "100 kW",
+   "sub": "Strom bleibt – plus Überhol-Modus",
+   "start": 27.791666666666664,
+   "end": 32.55
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-11-f1v8-6.jpg",
+   "symbolbild": true,
+   "credit": "Nic Redhead, CC BY-SA 2.0",
+   "big": "2013",
+   "sub": "Vettel wird Weltmeister – im letzten V8-Jahr",
+   "start": 32.55,
+   "end": 37.94166666666667
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-11-f1v8-2.jpg",
+   "symbolbild": true,
+   "credit": "madagascarica, CC BY 2.0 (Archiv 1989)",
+   "big": "einstimmig",
+   "sub": "Teams und Motorenhersteller sind dafür",
+   "start": 37.94166666666667,
+   "end": 40.55
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-11-f1v8.jpg",
+   "symbolbild": true,
+   "credit": "Takayuki Suzuki, CC BY-SA 2.0",
+   "big": "A oder B?",
+   "sub": "Lauter V8 oder Elektro-Power?",
+   "start": 40.55,
+   "end": 45.166666666666664
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 3.7416666666666663,
+   "big": "V8",
+   "sub": "Formel 1 holt den V8-Motor zurück"
+  },
+  {
+   "start": 3.9416666666666664,
+   "end": 7.65,
+   "big": "FIA-Beschluss",
+   "sub": "Weltrat des Motorsports, 10. Dezember"
+  },
+  {
+   "start": 7.8500000000000005,
+   "end": 11.575000000000001,
+   "big": "ab 2030",
+   "sub": "Neue Motoren-Regeln ab der Saison 2030"
+  },
+  {
+   "start": 11.775,
+   "end": 15.366666666666669,
+   "big": "seit 2026",
+   "sub": "Die jetzigen Motoren sind ganz neu"
+  },
+  {
+   "start": 15.566666666666668,
+   "end": 19.10833333333333,
+   "big": "fast 50 %",
+   "sub": "der Leistung kommt aus der Batterie"
+  },
+  {
+   "start": 23.23333333333333,
+   "end": 27.791666666666664,
+   "big": "2,1 Liter",
+   "sub": "V8 mit Turbo und nachhaltigem Kraftstoff"
+  },
+  {
+   "start": 27.991666666666664,
+   "end": 32.55,
+   "big": "100 kW",
+   "sub": "Strom bleibt – plus Überhol-Modus"
+  },
+  {
+   "start": 32.75,
+   "end": 37.94166666666667,
+   "big": "2013",
+   "sub": "Vettel wird Weltmeister – im letzten V8-Jahr"
+  },
+  {
+   "start": 38.14166666666667,
+   "end": 40.55,
+   "big": "einstimmig",
+   "sub": "Teams und Motorenhersteller sind dafür"
+  },
+  {
+   "start": 40.75,
+   "end": 45.166666666666664,
+   "big": "A oder B?",
+   "sub": "Lauter V8 oder Elektro-Power?"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Die Formel 1 holt",
+   "start": 0.15,
+   "end": 1.4700757575757575
+  },
+  {
+   "text": "den lauten V8-Motor zurück.",
+   "start": 1.4700757575757575,
+   "end": 3.5666666666666664
+  },
+  {
+   "text": "Das hat der Automobil-Weltverband",
+   "start": 3.9416666666666664,
+   "end": 5.73551282051282
+  },
+  {
+   "text": "gestern in Shanghai beschlossen.",
+   "start": 5.73551282051282,
+   "end": 7.475
+  },
+  {
+   "text": "Ab 2030 sollen die",
+   "start": 7.8500000000000005,
+   "end": 9.302272727272728
+  },
+  {
+   "text": "Autos wieder damit fahren.",
+   "start": 9.302272727272728,
+   "end": 11.4
+  },
+  {
+   "text": "Dabei gibt es die",
+   "start": 11.775,
+   "end": 12.794005847953217
+  },
+  {
+   "text": "jetzigen Motoren erst seit",
+   "start": 12.794005847953217,
+   "end": 14.35248538011696
+  },
+  {
+   "text": "dieser Saison.",
+   "start": 14.35248538011696,
+   "end": 15.191666666666668
+  },
+  {
+   "text": "Sie holen fast die",
+   "start": 15.566666666666668,
+   "end": 16.611494252873566
+  },
+  {
+   "text": "Hälfte ihrer Leistung aus",
+   "start": 16.611494252873566,
+   "end": 18.06264367816092
+  },
+  {
+   "text": "einer Batterie.",
+   "start": 18.06264367816092,
+   "end": 18.933333333333334
+  },
+  {
+   "text": "Fahrer klagten:",
+   "start": 19.30833333333333,
+   "end": 20.29444444444444
+  },
+  {
+   "text": "Auf schnellen Strecken fehlte",
+   "start": 20.29444444444444,
+   "end": 22.200925925925926
+  },
+  {
+   "text": "oft Strom.",
+   "start": 22.200925925925926,
+   "end": 22.858333333333334
+  },
+  {
+   "text": "Der neue V8 hat",
+   "start": 23.23333333333333,
+   "end": 24.603125
+  },
+  {
+   "text": "2,1 Liter Hubraum und",
+   "start": 24.603125,
+   "end": 26.520833333333332
+  },
+  {
+   "text": "einen Turbo.",
+   "start": 26.520833333333332,
+   "end": 27.616666666666667
+  },
+  {
+   "text": "Strom gibt es weiter:",
+   "start": 27.991666666666664,
+   "end": 29.452777777777776
+  },
+  {
+   "text": "rund 100 Kilowatt,",
+   "start": 29.452777777777776,
+   "end": 30.70515873015873
+  },
+  {
+   "text": "zum Überholen 100 extra.",
+   "start": 30.70515873015873,
+   "end": 32.375
+  },
+  {
+   "text": "Mit dem letzten V8",
+   "start": 32.75,
+   "end": 34.11818181818182
+  },
+  {
+   "text": "wurde Sebastian Vettel vor",
+   "start": 34.11818181818182,
+   "end": 36.09444444444444
+  },
+  {
+   "text": "13 Jahren Weltmeister.",
+   "start": 36.09444444444444,
+   "end": 37.766666666666666
+  },
+  {
+   "text": "Alle Teams und Hersteller",
+   "start": 38.14166666666667,
+   "end": 39.47103174603175
+  },
+  {
+   "text": "haben zugestimmt.",
+   "start": 39.47103174603175,
+   "end": 40.375
+  },
+  {
+   "text": "Was ist dir lieber:",
+   "start": 40.75,
+   "end": 42.26076388888889
+  },
+  {
+   "text": "lauter V8 oder Elektro-Power?",
+   "start": 42.26076388888889,
+   "end": 44.56666666666666
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: FIA, Sportschau, n-tv"
+}

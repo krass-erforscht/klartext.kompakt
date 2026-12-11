@@ -78,10 +78,6 @@
         "typ": "zeitstrahl",
         "punkte": [
           {
-            "jahr": "2013",
-            "text": "letzter V8"
-          },
-          {
             "jahr": "2026",
             "text": "halb Batterie"
           },
@@ -90,7 +86,7 @@
             "text": "V8 zurück"
           }
         ],
-        "aktiv": 2,
+        "aktiv": 1,
         "big": "ab 2030",
         "sub": "Neue Motoren-Regeln ab der Saison 2030"
       },
@@ -166,7 +162,11 @@
         "big": "A oder B?",
         "sub": "Lauter V8 oder Elektro-Power?"
       }
-    ]
+    ],
+    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Foto: Takayuki Suzuki, CC BY-SA 2.0; Foto: Liauzh, CC BY 4.0; Foto: Yu Chu Chin, CC BY-SA 4.0; Foto: Morio, CC BY-SA 3.0 (V8 von 2006); Foto: Nic Redhead, CC BY-SA 2.0; Foto: madagascarica, CC BY 2.0 (Archiv 1989); Foto: Takayuki Suzuki, CC BY-SA 2.0",
+    "license": "eigene Erstellung",
+    "duration": 45.2,
+    "file": "out/2026-12-11-f1v8/video-reel.mp4"
   },
   "caption": "Formel 1: Der V8-Motor kommt zurück – ab der Saison 2030 wird es wieder laut. 🏎️\n\nDer Weltrat des Motorsports der FIA hat am 10. Dezember in Shanghai die Motoren-Regeln für 2030 beschlossen: ein 2,1-Liter-V8 mit Turbo und nachhaltigem Kraftstoff, dazu rund 100 kW Strom und 100 kW extra im Überhol-Modus. Eine Rolle rückwärts: Die aktuellen Motoren gibt es erst seit dieser Saison, sie holen fast die Hälfte ihrer Leistung aus der Batterie – viele Fahrer hatten das kritisiert. Teams und Motorenhersteller hatten im November einstimmig zugestimmt; die genauen Regeln folgen 2027.\n\nSchick das jemandem, der den V8-Sound vermisst. 🔊\nWas ist dir lieber: lauter V8 oder Elektro-Power? 👇\n\nQuellen: FIA (Pressemitteilung, 10.12.2026), Sportschau, n-tv\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos (Archiv, nicht zum Beschluss): Vettel im Red Bull 2013: Takayuki Suzuki, CC BY-SA 2.0, und Nic Redhead, CC BY-SA 2.0; Alpine 2026: Liauzh, CC BY 4.0, und Yu Chu Chin, CC BY-SA 4.0; Renault-V8 von 2006: Morio, CC BY-SA 3.0; Start Spa 1989: madagascarica, CC BY 2.0; alle via Wikimedia Commons.\n\n#nachrichten #formel1 #f1 #v8 #motorsport"
 }
