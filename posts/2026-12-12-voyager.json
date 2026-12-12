@@ -1,0 +1,146 @@
+{
+  "id": "2026-12-12-voyager",
+  "date": "2026-12-11T06:52:00Z",
+  "category": "Welt",
+  "topic": "welt",
+  "tone": "sachlich",
+  "test": "zahl-einstieg",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"
+    },
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/NASA-Voyager-1-sendet-dank-Notizen-aus-dem-Jahr-1981-wieder-Daten-11556994.html"
+    },
+    {
+      "name": "t3n",
+      "url": "https://t3n.de/news/dank-notizen-von-1981-voyager-sendet-wieder-daten-an-die-nasa-1778280/"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-12-voyager.jpg",
+    "credit": "NASA/JPL",
+    "short": "Illustration: NASA/JPL, Public Domain",
+    "license": "Public Domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Dank Notizen von 1981: Voyager 1 funkt aus 25,9 Mrd. km wieder 🛰️",
+    "voice": [
+      "Fünfundvierzig Jahre alte Notizen bringen Voyager eins wieder zum Funken.",
+      "Seit dem vierzehnten November funkte die Raumsonde nur noch ein Signal ohne Daten.",
+      "Voyager eins ist als erste Sonde einen ganzen Lichttag von uns entfernt.",
+      "Das sind fast sechsundzwanzig Milliarden Kilometer.",
+      "Ein Befehl braucht einen Tag hin, die Antwort einen Tag zurück.",
+      "Die Lösung stand in Aufzeichnungen zu einem ähnlichen Fehler von damals.",
+      "Falsch gesetzte Einstellungen im Bordcomputer hatten den Funk unterbrochen.",
+      "Seit dem achten Dezember sendet Voyager eins wieder technische Daten.",
+      "Geplant waren vier Jahre, jetzt fliegt sie schon seit neunundvierzig.",
+      "Was beeindruckt dich mehr: die Entfernung oder das Alter?"
+    ],
+    "voiceText": [
+      "45 Jahre alte Notizen bringen Voyager 1 wieder zum Funken.",
+      "Seit dem 14. November funkte die Raumsonde nur noch ein Signal ohne Daten.",
+      "Voyager 1 ist als erste Sonde einen ganzen Lichttag von uns entfernt.",
+      "Das sind fast 26 Milliarden Kilometer.",
+      "Ein Befehl braucht einen Tag hin, die Antwort einen Tag zurück.",
+      "Die Lösung stand in Aufzeichnungen zu einem ähnlichen Fehler von damals.",
+      "Falsch gesetzte Einstellungen im Bordcomputer hatten den Funk unterbrochen.",
+      "Seit dem 8. Dezember sendet Voyager 1 wieder technische Daten.",
+      "Geplant waren 4 Jahre, jetzt fliegt sie schon seit 49.",
+      "Was beeindruckt dich mehr: die Entfernung oder das Alter?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-12-voyager.jpg",
+        "symbolbild": true,
+        "credit": "Illustration: NASA/JPL, Public Domain",
+        "big": "Notizen von 1981",
+        "sub": "holen die Raumsonde Voyager 1 zurück"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-12-voyager-2.jpg",
+        "symbolbild": true,
+        "credit": "NASA/JPL, Public Domain",
+        "big": "Funkstille",
+        "sub": "ab 14. November nur ein Signal ohne Daten"
+      },
+      {
+        "typ": "zahl",
+        "wert": "1",
+        "einheit": "Lichttag",
+        "big": "Rekord",
+        "sub": "erste Raumsonde so weit von der Erde entfernt"
+      },
+      {
+        "typ": "zahl",
+        "wert": "25,9",
+        "einheit": "Milliarden km",
+        "big": "25,9 Mrd. km",
+        "sub": "Entfernung laut NASA"
+      },
+      {
+        "typ": "erde",
+        "lat": 34.2,
+        "lon": -118.17,
+        "ort": "NASA-Labor JPL, Kalifornien",
+        "big": "2 Tage",
+        "sub": "1 Tag hin, 1 Tag zurück – für jeden Befehl"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          { "jahr": "1977", "text": "Start" },
+          { "jahr": "1981", "text": "ähnlicher Fehler" },
+          { "jahr": "2023", "text": "Funkproblem" },
+          { "jahr": "2026", "text": "Funkstille" }
+        ],
+        "aktiv": 1,
+        "big": "1981",
+        "sub": "alte Aufzeichnungen zeigten den Weg"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-12-voyager-4.jpg",
+        "symbolbild": true,
+        "credit": "NASA/JPL-Caltech, Public Domain",
+        "big": "Fehler gefunden",
+        "sub": "Einstellungen im Bordcomputer korrigiert"
+      },
+      {
+        "typ": "datum",
+        "tag": "8",
+        "monat": "Dezember",
+        "jahr": "2026",
+        "big": "wieder Daten",
+        "sub": "erst technische Werte, noch keine Forschungsdaten"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          { "name": "geplant", "wert": 4, "text": "4 Jahre" },
+          { "name": "bisher", "wert": 49, "text": "49 Jahre" }
+        ],
+        "hervor": 1,
+        "big": "49 Jahre",
+        "sub": "unterwegs – gestartet am 5. September 1977"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-12-voyager-3.jpg",
+        "credit": "NASA/JPL, Public Domain",
+        "big": "Entfernung oder Alter?",
+        "sub": "Voyager vor dem Start – schreib's in die Kommentare 👇"
+      }
+    ],
+    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Fotos und Illustration: NASA/JPL bzw. NASA/JPL-Caltech (Public Domain)",
+    "license": "eigene Erstellung"
+  },
+  "caption": "Voyager 1 funkt wieder: Notizen zu einem ähnlichen Fehler von 1981 haben der NASA geholfen, die Raumsonde nach mehr als drei Wochen Funkstille zurückzuholen. 🛰️\n\nSeit dem 14. November kam von Voyager 1 nur noch ein Trägersignal ohne Daten. Die Sonde ist als erste einen ganzen Lichttag von der Erde entfernt – rund 25,9 Milliarden Kilometer. Jeder Befehl braucht einen Tag hin und einen zurück. Mit Hilfe der alten Aufzeichnungen setzte das Team den Bordcomputer zurück und korrigierte falsch gesetzte Einstellungen. Seit dem 8. Dezember sendet Voyager 1 wieder technische Daten; Forschungsdaten folgen erst, wenn die Ursache ganz geklärt ist. Das kann laut NASA Wochen oder länger dauern. Gestartet ist die Sonde 1977 – geplant waren 4 Jahre.\n\nSchick das jemandem, der nie etwas aufschreibt. 📝\nWas beeindruckt dich mehr: die Entfernung oder das Alter? 👇\n\nQuellen: NASA, heise online, t3n (10./11.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Bilder (Symbolbilder, nicht vom aktuellen Ereignis): Voyager-Illustration, Voyager vor dem Start, Antenne des Deep Space Network und Kontrollraum: NASA/JPL bzw. NASA/JPL-Caltech, Public Domain, via Wikimedia Commons und NASA Image Library. Erdbild: NASA Blue Marble, Public Domain.\n\n#nachrichten #voyager #nasa #weltraum #raumfahrt"
+}

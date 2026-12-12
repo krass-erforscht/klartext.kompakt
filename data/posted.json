@@ -1977,7 +1977,7 @@
       "ig_reels_avg_watch_time": 5781,
       "ig_reels_video_view_total_time": 664823
     },
-    "statsAt": "2026-12-11T09:41:32.178Z"
+    "statsAt": "2026-12-12T09:42:51.929Z"
   },
   {
     "id": "2026-12-07-elftore",
@@ -2026,7 +2026,7 @@
       "ig_reels_avg_watch_time": 12439,
       "ig_reels_video_view_total_time": 1567334
     },
-    "statsAt": "2026-12-11T09:41:32.490Z"
+    "statsAt": "2026-12-12T09:42:52.491Z"
   },
   {
     "id": "2026-12-08-romanteleskop",
@@ -2078,7 +2078,7 @@
       "ig_reels_avg_watch_time": 4652,
       "ig_reels_video_view_total_time": 479213
     },
-    "statsAt": "2026-12-11T09:41:32.765Z"
+    "statsAt": "2026-12-12T09:42:52.939Z"
   },
   {
     "id": "2026-12-09-glatteis",
@@ -2130,7 +2130,7 @@
       "ig_reels_avg_watch_time": 7849,
       "ig_reels_video_view_total_time": 863418
     },
-    "statsAt": "2026-12-11T09:41:33.241Z"
+    "statsAt": "2026-12-12T09:42:53.413Z"
   },
   {
     "id": "2026-12-10-dianakleid",
@@ -2171,16 +2171,16 @@
     "mediaId": "18151931416680797",
     "format": "video",
     "stats": {
-      "reach": 72,
-      "likes": 0,
+      "reach": 101,
+      "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 79,
-      "ig_reels_avg_watch_time": 6332,
-      "ig_reels_video_view_total_time": 449580
+      "views": 114,
+      "ig_reels_avg_watch_time": 6612,
+      "ig_reels_video_view_total_time": 667893
     },
-    "statsAt": "2026-12-11T09:41:33.456Z"
+    "statsAt": "2026-12-12T09:42:53.733Z"
   },
   {
     "id": "2026-12-11-gta6",
@@ -2220,6 +2220,17 @@
       "https://sports.yahoo.com/boxing/articles/joshua-beats-fury-points-win-040906330.html"
     ],
     "mediaId": "17914495014670168",
-    "format": "video"
+    "format": "video",
+    "stats": {
+      "reach": 125,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 135,
+      "ig_reels_avg_watch_time": 7341,
+      "ig_reels_video_view_total_time": 917676
+    },
+    "statsAt": "2026-12-12T09:42:54.155Z"
   }
 ]
