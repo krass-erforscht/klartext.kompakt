@@ -1,4 +1,7 @@
 {
-  "datum": "11.12.2026",
-  "fenster": ["morgens", "spaet"]
+  "datum": "12.12.2026",
+  "fenster": [
+    "morgens",
+    "mittags"
+  ]
 }

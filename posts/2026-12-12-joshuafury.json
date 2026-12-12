@@ -1,0 +1,147 @@
+{
+  "id": "2026-12-12-joshuafury",
+  "date": "2026-12-12T01:00:00Z",
+  "category": "Sport",
+  "topic": "sport",
+  "tone": "sachlich",
+  "test": "zahl-einstieg-ohne",
+  "format": "video",
+  "sources": [
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/sport/Joshua-und-Fury-schlaefern-Grossbritannien-mit-grauenhaftem-Boxkampf-ein-id31638347.html"
+    },
+    {
+      "name": "CBS Sports",
+      "url": "https://www.cbssports.com/boxing/news/tyson-fury-vs-anthony-joshua-live-updates-results-undercard-scorecard/live/"
+    },
+    {
+      "name": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/boxing/articles/joshua-beats-fury-points-win-040906330.html"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-12-joshuafury.jpg",
+    "credit": "JazzyJoeyD / Wikimedia Commons",
+    "short": "Foto: JazzyJoeyD, CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anthony_Joshua_Press_Conference.jpg",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Joshua schlägt Fury – nach fast 10 Jahren Warten, unter Buhrufen 🥊",
+    "voice": [
+      "Anthony Joshua hat Tyson Fury besiegt – unter lauten Buhrufen.",
+      "Fast zehn Jahre haben Boxfans auf dieses Duell gewartet.",
+      "Gekämpft wurde in der Nacht im großen Stadion von Cardiff in Wales.",
+      "Doch im Ring passierte wenig: Die beiden klammerten ständig.",
+      "Der Ringrichter sagte ihnen sogar, das sei langweilig.",
+      "Nach zwölf Runden entschieden drei Punktrichter.",
+      "Zwei sahen Joshua vorne, einer wertete unentschieden.",
+      "Damit holt Joshua den Weltmeistertitel des Verbands WBA.",
+      "Joshua ist siebenunddreißig, Fury achtunddreißig Jahre alt.",
+      "Was meinst du: verdienter Sieg oder große Enttäuschung?"
+    ],
+    "voiceText": [
+      "Anthony Joshua hat Tyson Fury besiegt – unter lauten Buhrufen.",
+      "Fast 10 Jahre haben Boxfans auf dieses Duell gewartet.",
+      "Gekämpft wurde in der Nacht im großen Stadion von Cardiff in Wales.",
+      "Doch im Ring passierte wenig: Die beiden klammerten ständig.",
+      "Der Ringrichter sagte ihnen sogar, das sei langweilig.",
+      "Nach 12 Runden entschieden 3 Punktrichter.",
+      "2 sahen Joshua vorne, einer wertete unentschieden.",
+      "Damit holt Joshua den Weltmeistertitel des Verbands WBA.",
+      "Joshua ist 37, Fury 38 Jahre alt.",
+      "Was meinst du: verdienter Sieg oder große Enttäuschung?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-12-joshuafury.jpg",
+        "symbolbild": true,
+        "credit": "JazzyJoeyD, CC BY-SA 4.0",
+        "big": "Joshua siegt",
+        "sub": "gegen Tyson Fury – unter Buhrufen"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-12-joshuafury-2.jpg",
+        "symbolbild": true,
+        "credit": "Mac Dreamstate, CC BY-SA 4.0 (Fury 2016)",
+        "big": "fast 10 Jahre",
+        "sub": "warteten Boxfans auf dieses Duell"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-12-joshuafury-3.jpg",
+        "symbolbild": true,
+        "credit": "Dai Lygad, CC BY 2.0",
+        "big": "Cardiff",
+        "sub": "Principality Stadium, Wales"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-12-joshuafury-4.jpg",
+        "symbolbild": true,
+        "credit": "Mike DiDomizio, CC BY-SA 4.0 (Fury 2017)",
+        "sub": "Viel Klammern, wenig Action"
+      },
+      {
+        "typ": "zahl",
+        "wert": "langweilig",
+        "einheit": "Ringrichter zu den Boxern",
+        "sub": "„Das ist langweilig“, sagte der Ringrichter"
+      },
+      {
+        "typ": "zahl",
+        "wert": "12",
+        "einheit": "Runden",
+        "big": "12 Runden",
+        "sub": "Dann entschieden 3 Punktrichter"
+      },
+      {
+        "typ": "menge",
+        "von": 3,
+        "markiert": 2,
+        "big": "2 von 3",
+        "sub": "Punktrichtern sahen Joshua vorne"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-12-joshuafury-5.jpg",
+        "symbolbild": true,
+        "credit": "Bill, CC BY 2.0 (Olympia-Gold 2012)",
+        "big": "WBA-Titel",
+        "sub": "Joshua ist wieder Weltmeister"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "Joshua",
+            "wert": 37,
+            "text": "37 Jahre"
+          },
+          {
+            "name": "Fury",
+            "wert": 38,
+            "text": "38 Jahre"
+          }
+        ],
+        "hervor": 0,
+        "big": "37 & 38",
+        "sub": "Zwei Box-Stars im späten Karriere-Alter"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-12-joshuafury.jpg",
+        "symbolbild": true,
+        "credit": "JazzyJoeyD, CC BY-SA 4.0",
+        "big": "A oder B?",
+        "sub": "Verdienter Sieg oder Enttäuschung?"
+      }
+    ]
+  },
+  "caption": "Anthony Joshua schlägt Tyson Fury – nach fast zehn Jahren Warten auf den Boxkampf, aber unter Buhrufen. 🥊\n\nIn der Nacht zu Samstag standen sich die beiden britischen Schwergewichts-Stars im Principality Stadium in Cardiff gegenüber. Der Kampf war zäh, mit viel Klammern; der Ringrichter nannte ihn sogar „langweilig“. Nach 12 Runden gewann Joshua (37) nach Punkten mit 2:1 Richterstimmen (116:112, 116:112, 114:114) und holt den WBA-Titel, den Oleksandr Usyk abgegeben hatte.\n\nSchick das jemandem, der die ganze Nacht für diesen Kampf wach geblieben ist. 😴\nWas meinst du: verdienter Sieg oder große Enttäuschung? 👇\n\nQuellen: n-tv, CBS Sports, Yahoo Sports\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Symbolfotos (Archiv, nicht vom Kampf): Joshua 2019: JazzyJoeyD, CC BY-SA 4.0; Fury 2016: Mac Dreamstate, CC BY-SA 4.0; Fury 2017: Mike DiDomizio, CC BY-SA 4.0; Joshua 2012: Bill, CC BY 2.0; alle via Wikimedia Commons; Stadion Cardiff: Dai Lygad, CC BY 2.0, via Flickr.\n\n#nachrichten #boxen #anthonyjoshua #tysonfury #joshuafury"
+}
