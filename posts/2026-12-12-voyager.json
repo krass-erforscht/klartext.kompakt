@@ -96,10 +96,22 @@
       {
         "typ": "zeitstrahl",
         "punkte": [
-          { "jahr": "1977", "text": "Start" },
-          { "jahr": "1981", "text": "ähnlicher Fehler" },
-          { "jahr": "2023", "text": "Funkproblem" },
-          { "jahr": "2026", "text": "Funkstille" }
+          {
+            "jahr": "1977",
+            "text": "Start"
+          },
+          {
+            "jahr": "1981",
+            "text": "ähnlicher Fehler"
+          },
+          {
+            "jahr": "2023",
+            "text": "Funkproblem"
+          },
+          {
+            "jahr": "2026",
+            "text": "Funkstille"
+          }
         ],
         "aktiv": 1,
         "big": "1981",
@@ -124,8 +136,16 @@
       {
         "typ": "balken",
         "werte": [
-          { "name": "geplant", "wert": 4, "text": "4 Jahre" },
-          { "name": "bisher", "wert": 49, "text": "49 Jahre" }
+          {
+            "name": "geplant",
+            "wert": 4,
+            "text": "4 Jahre"
+          },
+          {
+            "name": "bisher",
+            "wert": 49,
+            "text": "49 Jahre"
+          }
         ],
         "hervor": 1,
         "big": "49 Jahre",
@@ -139,8 +159,11 @@
         "sub": "Voyager vor dem Start – schreib's in die Kommentare 👇"
       }
     ],
-    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Fotos und Illustration: NASA/JPL bzw. NASA/JPL-Caltech (Public Domain)",
-    "license": "eigene Erstellung"
+    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Foto: Illustration: NASA/JPL, Public Domain; Foto: NASA/JPL, Public Domain; Foto: NASA/JPL-Caltech, Public Domain; Foto: NASA/JPL, Public Domain",
+    "license": "eigene Erstellung",
+    "duration": 43.5,
+    "file": "out/2026-12-12-voyager/video-reel.mp4"
   },
-  "caption": "Voyager 1 funkt wieder: Notizen zu einem ähnlichen Fehler von 1981 haben der NASA geholfen, die Raumsonde nach mehr als drei Wochen Funkstille zurückzuholen. 🛰️\n\nSeit dem 14. November kam von Voyager 1 nur noch ein Trägersignal ohne Daten. Die Sonde ist als erste einen ganzen Lichttag von der Erde entfernt – rund 25,9 Milliarden Kilometer. Jeder Befehl braucht einen Tag hin und einen zurück. Mit Hilfe der alten Aufzeichnungen setzte das Team den Bordcomputer zurück und korrigierte falsch gesetzte Einstellungen. Seit dem 8. Dezember sendet Voyager 1 wieder technische Daten; Forschungsdaten folgen erst, wenn die Ursache ganz geklärt ist. Das kann laut NASA Wochen oder länger dauern. Gestartet ist die Sonde 1977 – geplant waren 4 Jahre.\n\nSchick das jemandem, der nie etwas aufschreibt. 📝\nWas beeindruckt dich mehr: die Entfernung oder das Alter? 👇\n\nQuellen: NASA, heise online, t3n (10./11.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Bilder (Symbolbilder, nicht vom aktuellen Ereignis): Voyager-Illustration, Voyager vor dem Start, Antenne des Deep Space Network und Kontrollraum: NASA/JPL bzw. NASA/JPL-Caltech, Public Domain, via Wikimedia Commons und NASA Image Library. Erdbild: NASA Blue Marble, Public Domain.\n\n#nachrichten #voyager #nasa #weltraum #raumfahrt"
+  "caption": "Voyager 1 funkt wieder: Notizen zu einem ähnlichen Fehler von 1981 haben der NASA geholfen, die Raumsonde nach mehr als drei Wochen Funkstille zurückzuholen. 🛰️\n\nSeit dem 14. November kam von Voyager 1 nur noch ein Trägersignal ohne Daten. Die Sonde ist als erste einen ganzen Lichttag von der Erde entfernt – rund 25,9 Milliarden Kilometer. Jeder Befehl braucht einen Tag hin und einen zurück. Mit Hilfe der alten Aufzeichnungen setzte das Team den Bordcomputer zurück und korrigierte falsch gesetzte Einstellungen. Seit dem 8. Dezember sendet Voyager 1 wieder technische Daten; Forschungsdaten folgen erst, wenn die Ursache ganz geklärt ist. Das kann laut NASA Wochen oder länger dauern. Gestartet ist die Sonde 1977 – geplant waren 4 Jahre.\n\nSchick das jemandem, der nie etwas aufschreibt. 📝\nWas beeindruckt dich mehr: die Entfernung oder das Alter? 👇\n\nQuellen: NASA, heise online, t3n (10./11.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Bilder (Symbolbilder, nicht vom aktuellen Ereignis): Voyager-Illustration, Voyager vor dem Start, Antenne des Deep Space Network und Kontrollraum: NASA/JPL bzw. NASA/JPL-Caltech, Public Domain, via Wikimedia Commons und NASA Image Library. Erdbild: NASA Blue Marble, Public Domain.\n\n#nachrichten #voyager #nasa #weltraum #raumfahrt",
+  "format": "video"
 }

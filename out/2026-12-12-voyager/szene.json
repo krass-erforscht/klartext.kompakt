@@ -1,0 +1,355 @@
+{
+ "duration": 43.475,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-12-voyager.jpg",
+   "symbolbild": true,
+   "credit": "Illustration: NASA/JPL, Public Domain",
+   "big": "Notizen von 1981",
+   "sub": "holen die Raumsonde Voyager 1 zurück",
+   "start": 0,
+   "end": 4.7250000000000005
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-12-voyager-2.jpg",
+   "symbolbild": true,
+   "credit": "NASA/JPL, Public Domain",
+   "big": "Funkstille",
+   "sub": "ab 14. November nur ein Signal ohne Daten",
+   "start": 4.7250000000000005,
+   "end": 9.850000000000001
+  },
+  {
+   "typ": "zahl",
+   "wert": "1",
+   "einheit": "Lichttag",
+   "big": "Rekord",
+   "sub": "erste Raumsonde so weit von der Erde entfernt",
+   "start": 9.850000000000001,
+   "end": 14.758333333333335
+  },
+  {
+   "typ": "zahl",
+   "wert": "25,9",
+   "einheit": "Milliarden km",
+   "big": "25,9 Mrd. km",
+   "sub": "Entfernung laut NASA",
+   "start": 14.758333333333335,
+   "end": 17.85
+  },
+  {
+   "typ": "erde",
+   "lat": 34.2,
+   "lon": -118.17,
+   "ort": "NASA-Labor JPL, Kalifornien",
+   "big": "2 Tage",
+   "sub": "1 Tag hin, 1 Tag zurück – für jeden Befehl",
+   "start": 17.85,
+   "end": 22.141666666666666
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "1977",
+     "text": "Start"
+    },
+    {
+     "jahr": "1981",
+     "text": "ähnlicher Fehler"
+    },
+    {
+     "jahr": "2023",
+     "text": "Funkproblem"
+    },
+    {
+     "jahr": "2026",
+     "text": "Funkstille"
+    }
+   ],
+   "aktiv": 1,
+   "big": "1981",
+   "sub": "alte Aufzeichnungen zeigten den Weg",
+   "start": 22.141666666666666,
+   "end": 26.316666666666666
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-12-voyager-4.jpg",
+   "symbolbild": true,
+   "credit": "NASA/JPL-Caltech, Public Domain",
+   "big": "Fehler gefunden",
+   "sub": "Einstellungen im Bordcomputer korrigiert",
+   "start": 26.316666666666666,
+   "end": 30.658333333333335
+  },
+  {
+   "typ": "datum",
+   "tag": "8",
+   "monat": "Dezember",
+   "jahr": "2026",
+   "big": "wieder Daten",
+   "sub": "erst technische Werte, noch keine Forschungsdaten",
+   "start": 30.658333333333335,
+   "end": 34.98333333333333
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "geplant",
+     "wert": 4,
+     "text": "4 Jahre"
+    },
+    {
+     "name": "bisher",
+     "wert": 49,
+     "text": "49 Jahre"
+    }
+   ],
+   "hervor": 1,
+   "big": "49 Jahre",
+   "sub": "unterwegs – gestartet am 5. September 1977",
+   "start": 34.98333333333333,
+   "end": 39.141666666666666
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-12-voyager-3.jpg",
+   "credit": "NASA/JPL, Public Domain",
+   "big": "Entfernung oder Alter?",
+   "sub": "Voyager vor dem Start – schreib's in die Kommentare 👇",
+   "start": 39.141666666666666,
+   "end": 43.475
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 4.7250000000000005,
+   "big": "Notizen von 1981",
+   "sub": "holen die Raumsonde Voyager 1 zurück"
+  },
+  {
+   "start": 4.925000000000001,
+   "end": 9.850000000000001,
+   "big": "Funkstille",
+   "sub": "ab 14. November nur ein Signal ohne Daten"
+  },
+  {
+   "start": 10.05,
+   "end": 14.758333333333335,
+   "big": "Rekord",
+   "sub": "erste Raumsonde so weit von der Erde entfernt"
+  },
+  {
+   "start": 14.958333333333334,
+   "end": 17.85,
+   "big": "25,9 Mrd. km",
+   "sub": "Entfernung laut NASA"
+  },
+  {
+   "start": 18.05,
+   "end": 22.141666666666666,
+   "big": "2 Tage",
+   "sub": "1 Tag hin, 1 Tag zurück – für jeden Befehl"
+  },
+  {
+   "start": 22.341666666666665,
+   "end": 26.316666666666666,
+   "big": "1981",
+   "sub": "alte Aufzeichnungen zeigten den Weg"
+  },
+  {
+   "start": 26.516666666666666,
+   "end": 30.658333333333335,
+   "big": "Fehler gefunden",
+   "sub": "Einstellungen im Bordcomputer korrigiert"
+  },
+  {
+   "start": 30.858333333333334,
+   "end": 34.98333333333333,
+   "big": "wieder Daten",
+   "sub": "erst technische Werte, noch keine Forschungsdaten"
+  },
+  {
+   "start": 35.18333333333333,
+   "end": 39.141666666666666,
+   "big": "49 Jahre",
+   "sub": "unterwegs – gestartet am 5. September 1977"
+  },
+  {
+   "start": 39.34166666666667,
+   "end": 43.475,
+   "big": "Entfernung oder Alter?",
+   "sub": "Voyager vor dem Start – schreib's in die Kommentare 👇"
+  }
+ ],
+ "captions": [
+  {
+   "text": "45 Jahre alte Notizen",
+   "start": 0.15,
+   "end": 1.8
+  },
+  {
+   "text": "bringen Voyager 1 wieder",
+   "start": 1.8,
+   "end": 3.685714285714286
+  },
+  {
+   "text": "zum Funken.",
+   "start": 3.685714285714286,
+   "end": 4.550000000000001
+  },
+  {
+   "text": "Seit dem 14.",
+   "start": 4.925000000000001,
+   "end": 5.727816901408452
+  },
+  {
+   "text": "November funkte die Raumsonde",
+   "start": 5.727816901408452,
+   "end": 7.667957746478875
+  },
+  {
+   "text": "nur noch ein Signal",
+   "start": 7.667957746478875,
+   "end": 8.939084507042255
+  },
+  {
+   "text": "ohne Daten.",
+   "start": 8.939084507042255,
+   "end": 9.675
+  },
+  {
+   "text": "Voyager 1 ist als",
+   "start": 10.05,
+   "end": 11.200248756218906
+  },
+  {
+   "text": "erste Sonde einen ganzen",
+   "start": 11.200248756218906,
+   "end": 12.824129353233833
+  },
+  {
+   "text": "Lichttag von uns entfernt.",
+   "start": 12.824129353233833,
+   "end": 14.583333333333336
+  },
+  {
+   "text": "Das sind fast 26",
+   "start": 14.958333333333334,
+   "end": 16.133108108108107
+  },
+  {
+   "text": "Milliarden Kilometer.",
+   "start": 16.133108108108107,
+   "end": 17.675
+  },
+  {
+   "text": "Ein Befehl braucht einen",
+   "start": 18.05,
+   "end": 19.616666666666667
+  },
+  {
+   "text": "Tag hin,",
+   "start": 19.616666666666667,
+   "end": 20.13888888888889
+  },
+  {
+   "text": "die Antwort einen Tag",
+   "start": 20.13888888888889,
+   "end": 21.509722222222223
+  },
+  {
+   "text": "zurück.",
+   "start": 21.509722222222223,
+   "end": 21.96666666666667
+  },
+  {
+   "text": "Die Lösung stand in",
+   "start": 22.341666666666665,
+   "end": 23.373095238095235
+  },
+  {
+   "text": "Aufzeichnungen zu einem ähnlichen",
+   "start": 23.373095238095235,
+   "end": 25.164523809523807
+  },
+  {
+   "text": "Fehler von damals.",
+   "start": 25.164523809523807,
+   "end": 26.141666666666666
+  },
+  {
+   "text": "Falsch gesetzte Einstellungen im",
+   "start": 26.516666666666666,
+   "end": 28.255479452054793
+  },
+  {
+   "text": "Bordcomputer hatten den Funk",
+   "start": 28.255479452054793,
+   "end": 29.776940639269405
+  },
+  {
+   "text": "unterbrochen.",
+   "start": 29.776940639269405,
+   "end": 30.48333333333333
+  },
+  {
+   "text": "Seit dem 8.",
+   "start": 30.858333333333334,
+   "end": 31.582500000000003
+  },
+  {
+   "text": "Dezember sendet Voyager 1",
+   "start": 31.582500000000003,
+   "end": 33.22833333333334
+  },
+  {
+   "text": "wieder technische Daten.",
+   "start": 33.22833333333334,
+   "end": 34.80833333333334
+  },
+  {
+   "text": "Geplant waren 4 Jahre,",
+   "start": 35.18333333333333,
+   "end": 36.783974358974355
+  },
+  {
+   "text": "jetzt fliegt sie schon",
+   "start": 36.783974358974355,
+   "end": 38.38461538461538
+  },
+  {
+   "text": "seit 49.",
+   "start": 38.38461538461538,
+   "end": 38.96666666666666
+  },
+  {
+   "text": "Was beeindruckt dich mehr:",
+   "start": 39.34166666666667,
+   "end": 41.0119696969697
+  },
+  {
+   "text": "die Entfernung oder das",
+   "start": 41.0119696969697,
+   "end": 42.48954545454546
+  },
+  {
+   "text": "Alter?",
+   "start": 42.48954545454546,
+   "end": 42.875
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: NASA, heise online, t3n"
+}
