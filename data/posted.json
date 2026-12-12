@@ -2232,5 +2232,19 @@
       "ig_reels_video_view_total_time": 917676
     },
     "statsAt": "2026-12-12T09:42:54.155Z"
+  },
+  {
+    "id": "2026-12-12-voyager",
+    "postedAt": "2026-12-12T10:02:57.670Z",
+    "topic": "welt",
+    "tone": "sachlich",
+    "sourceUrl": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+    "sourceUrls": [
+      "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+      "https://www.heise.de/news/NASA-Voyager-1-sendet-dank-Notizen-aus-dem-Jahr-1981-wieder-Daten-11556994.html",
+      "https://t3n.de/news/dank-notizen-von-1981-voyager-sendet-wieder-daten-an-die-nasa-1778280/"
+    ],
+    "mediaId": "18116314667201834",
+    "format": "video"
   }
 ]
