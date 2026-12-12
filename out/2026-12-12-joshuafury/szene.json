@@ -1,0 +1,300 @@
+{
+ "duration": 40.041666666666664,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-12-joshuafury.jpg",
+   "symbolbild": true,
+   "credit": "JazzyJoeyD, CC BY-SA 4.0",
+   "big": "Joshua siegt",
+   "sub": "gegen Tyson Fury – unter Buhrufen",
+   "start": 0,
+   "end": 4.858333333333333
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-12-joshuafury-2.jpg",
+   "symbolbild": true,
+   "credit": "Mac Dreamstate, CC BY-SA 4.0 (Fury 2016)",
+   "big": "fast 10 Jahre",
+   "sub": "warteten Boxfans auf dieses Duell",
+   "start": 4.858333333333333,
+   "end": 8.583333333333334
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-12-joshuafury-3.jpg",
+   "symbolbild": true,
+   "credit": "Dai Lygad, CC BY 2.0",
+   "big": "Cardiff",
+   "sub": "Principality Stadium, Wales",
+   "start": 8.583333333333334,
+   "end": 12.591666666666669
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-12-joshuafury-4.jpg",
+   "symbolbild": true,
+   "credit": "Mike DiDomizio, CC BY-SA 4.0 (Fury 2017)",
+   "sub": "Viel Klammern, wenig Action",
+   "start": 12.591666666666669,
+   "end": 16.05
+  },
+  {
+   "typ": "zahl",
+   "wert": "langweilig",
+   "einheit": "Ringrichter zu den Boxern",
+   "sub": "„Das ist langweilig“, sagte der Ringrichter",
+   "start": 16.05,
+   "end": 19.775
+  },
+  {
+   "typ": "zahl",
+   "wert": "12",
+   "einheit": "Runden",
+   "big": "12 Runden",
+   "sub": "Dann entschieden 3 Punktrichter",
+   "start": 19.775,
+   "end": 22.816666666666666
+  },
+  {
+   "typ": "menge",
+   "von": 3,
+   "markiert": 2,
+   "big": "2 von 3",
+   "sub": "Punktrichtern sahen Joshua vorne",
+   "start": 22.816666666666666,
+   "end": 26.958333333333332
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-12-joshuafury-5.jpg",
+   "symbolbild": true,
+   "credit": "Bill, CC BY 2.0 (Olympia-Gold 2012)",
+   "big": "WBA-Titel",
+   "sub": "Joshua ist wieder Weltmeister",
+   "start": 26.958333333333332,
+   "end": 31.18333333333333
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Joshua",
+     "wert": 37,
+     "text": "37 Jahre"
+    },
+    {
+     "name": "Fury",
+     "wert": 38,
+     "text": "38 Jahre"
+    }
+   ],
+   "hervor": 0,
+   "big": "37 & 38",
+   "sub": "Zwei Box-Stars im späten Karriere-Alter",
+   "start": 31.18333333333333,
+   "end": 35.724999999999994
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-12-joshuafury.jpg",
+   "symbolbild": true,
+   "credit": "JazzyJoeyD, CC BY-SA 4.0",
+   "big": "A oder B?",
+   "sub": "Verdienter Sieg oder Enttäuschung?",
+   "start": 35.724999999999994,
+   "end": 40.041666666666664
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 4.858333333333333,
+   "big": "Joshua siegt",
+   "sub": "gegen Tyson Fury – unter Buhrufen"
+  },
+  {
+   "start": 5.058333333333334,
+   "end": 8.583333333333334,
+   "big": "fast 10 Jahre",
+   "sub": "warteten Boxfans auf dieses Duell"
+  },
+  {
+   "start": 8.783333333333333,
+   "end": 12.591666666666669,
+   "big": "Cardiff",
+   "sub": "Principality Stadium, Wales"
+  },
+  {
+   "start": 19.974999999999998,
+   "end": 22.816666666666666,
+   "big": "12 Runden",
+   "sub": "Dann entschieden 3 Punktrichter"
+  },
+  {
+   "start": 23.016666666666666,
+   "end": 26.958333333333332,
+   "big": "2 von 3",
+   "sub": "Punktrichtern sahen Joshua vorne"
+  },
+  {
+   "start": 27.15833333333333,
+   "end": 31.18333333333333,
+   "big": "WBA-Titel",
+   "sub": "Joshua ist wieder Weltmeister"
+  },
+  {
+   "start": 31.38333333333333,
+   "end": 35.724999999999994,
+   "big": "37 & 38",
+   "sub": "Zwei Box-Stars im späten Karriere-Alter"
+  },
+  {
+   "start": 35.925,
+   "end": 40.041666666666664,
+   "big": "A oder B?",
+   "sub": "Verdienter Sieg oder Enttäuschung?"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Anthony Joshua hat Tyson",
+   "start": 0.15,
+   "end": 1.9633333333333334
+  },
+  {
+   "text": "Fury besiegt – unter",
+   "start": 1.9633333333333334,
+   "end": 3.474444444444445
+  },
+  {
+   "text": "lauten Buhrufen.",
+   "start": 3.474444444444445,
+   "end": 4.683333333333334
+  },
+  {
+   "text": "Fast 10 Jahre haben",
+   "start": 5.058333333333334,
+   "end": 6.282371794871795
+  },
+  {
+   "text": "Boxfans auf dieses Duell",
+   "start": 6.282371794871795,
+   "end": 7.828525641025642
+  },
+  {
+   "text": "gewartet.",
+   "start": 7.828525641025642,
+   "end": 8.408333333333335
+  },
+  {
+   "text": "Gekämpft wurde in der",
+   "start": 8.783333333333333,
+   "end": 9.957179487179488
+  },
+  {
+   "text": "Nacht im großen Stadion",
+   "start": 9.957179487179488,
+   "end": 11.242820512820513
+  },
+  {
+   "text": "von Cardiff in Wales.",
+   "start": 11.242820512820513,
+   "end": 12.416666666666668
+  },
+  {
+   "text": "Doch im Ring passierte",
+   "start": 12.791666666666668,
+   "end": 13.961206896551726
+  },
+  {
+   "text": "wenig:",
+   "start": 13.961206896551726,
+   "end": 14.280172413793105
+  },
+  {
+   "text": "Die beiden klammerten ständig.",
+   "start": 14.280172413793105,
+   "end": 15.875000000000002
+  },
+  {
+   "text": "Der Ringrichter sagte ihnen",
+   "start": 16.25,
+   "end": 17.989423076923075
+  },
+  {
+   "text": "sogar,",
+   "start": 17.989423076923075,
+   "end": 18.375961538461535
+  },
+  {
+   "text": "das sei langweilig.",
+   "start": 18.375961538461535,
+   "end": 19.599999999999994
+  },
+  {
+   "text": "Nach 12 Runden entschieden",
+   "start": 19.974999999999998,
+   "end": 21.666056910569104
+  },
+  {
+   "text": "3 Punktrichter.",
+   "start": 21.666056910569104,
+   "end": 22.641666666666666
+  },
+  {
+   "text": "2 sahen Joshua vorne,",
+   "start": 23.016666666666666,
+   "end": 24.63095238095238
+  },
+  {
+   "text": "einer wertete unentschieden.",
+   "start": 24.63095238095238,
+   "end": 26.783333333333335
+  },
+  {
+   "text": "Damit holt Joshua den",
+   "start": 27.15833333333333,
+   "end": 28.62833333333333
+  },
+  {
+   "text": "Weltmeistertitel des Verbands WBA.",
+   "start": 28.62833333333333,
+   "end": 31.008333333333333
+  },
+  {
+   "text": "Joshua ist 37,",
+   "start": 31.38333333333333,
+   "end": 33.20625
+  },
+  {
+   "text": "Fury 38 Jahre alt.",
+   "start": 33.20625,
+   "end": 35.55
+  },
+  {
+   "text": "Was meinst du:",
+   "start": 35.925,
+   "end": 36.85393081761006
+  },
+  {
+   "text": "verdienter Sieg oder große",
+   "start": 36.85393081761006,
+   "end": 38.57908805031447
+  },
+  {
+   "text": "Enttäuschung?",
+   "start": 38.57908805031447,
+   "end": 39.44166666666667
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: n-tv, CBS Sports, Yahoo Sports"
+}
