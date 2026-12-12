@@ -115,8 +115,11 @@ async function publishReel(post, { file, musicFile, feed }) {
   // Videodatei einmal beim CDN abrufen, damit sie dort bereitliegt, wenn Instagram sie holt
   await waitCdn(url);
   // Ein Verarbeitungsfehler bei Instagram ist oft nur vorübergehend (bei uns am 7.11.) – einmal neu versuchen
+  // Zweiter Versuch über jsDelivr statt GitHub Pages: am 12.12. holte Instagram die Pages-Datei nicht (ERROR), jsDelivr ging sofort
   for (let attempt = 1; ; attempt++) {
-    const container = await call(`${IG_USER_ID}/media`, { media_type: 'REELS', video_url: url, caption: fullCaption(post, musicFile), share_to_feed: String(feed) });
+    const vurl = attempt === 1 ? url : cdnUrl(post, file);
+    if (attempt > 1 && vurl !== url) await waitCdn(vurl);
+    const container = await call(`${IG_USER_ID}/media`, { media_type: 'REELS', video_url: vurl, caption: fullCaption(post, musicFile), share_to_feed: String(feed) });
     try {
       await waitReady(container.id);
       return await publishContainer(post, container.id, 'REELS');

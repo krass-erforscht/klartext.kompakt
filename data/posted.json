@@ -2207,5 +2207,19 @@
       "ig_reels_video_view_total_time": 10798
     },
     "statsAt": "2026-12-12T05:18:00.116Z"
+  },
+  {
+    "id": "2026-12-12-joshuafury",
+    "postedAt": "2026-12-12T05:44:40.842Z",
+    "topic": "sport",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.n-tv.de/sport/Joshua-und-Fury-schlaefern-Grossbritannien-mit-grauenhaftem-Boxkampf-ein-id31638347.html",
+    "sourceUrls": [
+      "https://www.n-tv.de/sport/Joshua-und-Fury-schlaefern-Grossbritannien-mit-grauenhaftem-Boxkampf-ein-id31638347.html",
+      "https://www.cbssports.com/boxing/news/tyson-fury-vs-anthony-joshua-live-updates-results-undercard-scorecard/live/",
+      "https://sports.yahoo.com/boxing/articles/joshua-beats-fury-points-win-040906330.html"
+    ],
+    "mediaId": "17914495014670168",
+    "format": "video"
   }
 ]

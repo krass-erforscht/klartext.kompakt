@@ -33,3 +33,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 2026-12-10: `stimme/einrichten.sh` richtet die Stimme in /tmp/cb nur ein, wenn sie fehlt (in neuen Containern jedes Mal nötig) – ein Befehl statt drei, gleich zu Beginn im Hintergrund startbar.
 - 2026-12-11: Stimmprüfung trennt Buchstabe und Ziffer („V8“ → „v acht“): vorher meldete `pruefen.py` beim gesprochenen „Fau-Acht“ fälschlich „Zahl fehlt“ und brach ab, obwohl die Stimme richtig war.
 - 2026-12-11: slot.js hält die Fenster-Wahl des Tages in data/slot-heute.json fest – neue Reichweiten-Zahlen im Laufe des Tages haben die Wahl umgeworfen (Mittagslauf: spät, Spätlauf: mittags), der fertige GTA-Post wäre liegen geblieben.
+- 2026-12-12: publish.js versucht ein Reel nach „Video-Verarbeitung: ERROR“ beim zweiten Mal über jsDelivr statt GitHub Pages (heute holte Instagram die Pages-Datei nicht ab).
