@@ -1,21 +1,21 @@
 # Algorithmus-Analyse (2026-12-14)
 
-74 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 7.743 Konten, Median pro Post: 109,5.
+75 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
+Gesamtreichweite: 7.843 Konten, Median pro Post: 109.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
 - Thema: „sport“ erreicht im Mittel 119,5 Konten, „geld“ nur 32 (24 bzw. 5 Posts).
-- Ton: „sachlich“ erreicht im Mittel 111 Konten, „locker“ nur 66 (50 bzw. 8 Posts).
+- Ton: „sachlich“ erreicht im Mittel 111 Konten, „locker“ nur 66 (51 bzw. 8 Posts).
 - Uhrzeit: „7 Uhr“ erreicht im Mittel 132,5 Konten, „18 Uhr“ nur 52,5 (18 bzw. 8 Posts).
-- Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (71 bzw. 3 Posts).
-- Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „zahl-einstieg“ nur 69,5 (8 bzw. 2 Posts).
+- Frage oder Aussage: „Aussage“ erreicht im Mittel 110 Konten, „Frage“ nur 34 (72 bzw. 3 Posts).
+- Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „frage-einstieg“ nur 73,5 (8 bzw. 4 Posts).
 - Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
 ## Top 3
 
 - **So sieht ein Touchdown im Stadion aus** (2026-11-16, zusammen, sport/sachlich, 7 Uhr): 393 Konten, 5 Likes, 0 Shares, 1 Saves, Ø 5,1 s geschaut
-- **Zverev gegen Alcaraz: Heute Abend geht es um die Tennis-Krone 🎾** (2026-11-22, video, sport/sachlich, 6 Uhr): 364 Konten, 2 Likes, 0 Shares, 0 Saves, Ø 11,9 s geschaut
+- **Zverev gegen Alcaraz: Heute Abend geht es um die Tennis-Krone 🎾** (2026-11-22, video, sport/sachlich, 6 Uhr): 365 Konten, 2 Likes, 0 Shares, 0 Saves, Ø 11,9 s geschaut
 - **Wetter zum Wochenende: Nebel, Wolken und kühler** (2026-10-30, video, umwelt/sachlich, 7 Uhr): 207 Konten, 4 Likes, 0 Shares, 0 Saves, Ø 3,6 s geschaut
 
 ## Flop 3
@@ -32,14 +32,14 @@ Gesamtreichweite: 7.743 Konten, Median pro Post: 109,5.
 |---|---|---|---|---|---|
 | zusammen | 3 | 144 | 14,8 | 1,9 | 5,3 |
 | bilder | 32 | 111 | 26,9 | 1 | 3,3 |
-| video | 39 | 109 | 7,3 | 0,7 | 6,3 |
+| video | 40 | 108,5 | 7,3 | 0,7 | 6,4 |
 
 ### Thema
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | sport | 24 | 119,5 | 14 | 0,6 | 5 |
-| welt | 11 | 118 | 9,3 | 0,9 | 6,8 |
+| welt | 12 | 114,5 | 9,4 | 0,9 | 7,5 |
 | umwelt | 13 | 110 | 16 | 0,7 | 5,5 |
 | digital | 14 | 108,5 | 16,3 | 2,4 | 4,2 |
 | alltag | 7 | 34 | 31,3 | 0 | 3,4 |
@@ -49,7 +49,7 @@ Gesamtreichweite: 7.743 Konten, Median pro Post: 109,5.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sachlich | 50 | 111 | 12,9 | 1 | 5,8 |
+| sachlich | 51 | 111 | 12,8 | 1 | 5,8 |
 | ueberraschend | 16 | 83,5 | 24,7 | 0 | 3,9 |
 | locker | 8 | 66 | 23,7 | 1,7 | 3,6 |
 
@@ -58,8 +58,8 @@ Gesamtreichweite: 7.743 Konten, Median pro Post: 109,5.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | 7 Uhr | 18 | 132,5 | 18,1 | 0,9 | 3,6 |
-| 11 Uhr | 6 | 117 | 4,8 | 0 | 7,1 |
 | 6 Uhr | 16 | 111 | 8,2 | 0,5 | 6,6 |
+| 11 Uhr | 7 | 110 | 5,5 | 0 | 7,6 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
 | 20 Uhr | 13 | 108 | 4,8 | 0,8 | 6 |
 | 16 Uhr | 2 | 104,5 | 9,6 | 4,8 | 5,3 |
@@ -72,7 +72,7 @@ Gesamtreichweite: 7.743 Konten, Median pro Post: 109,5.
 | So | 10 | 141 | 15,8 | 0,8 | 4,1 |
 | Mo | 10 | 124 | 12 | 3 | 4,8 |
 | Do | 12 | 111,5 | 18,5 | 0 | 5,4 |
-| Sa | 9 | 110 | 16 | 2,5 | 4,4 |
+| Sa | 10 | 109,5 | 15,4 | 2,2 | 6,1 |
 | Di | 11 | 108 | 10,6 | 0 | 5,8 |
 | Fr | 10 | 106,5 | 16,3 | 0 | 4,1 |
 | Mi | 12 | 103,5 | 20,9 | 0 | 4,6 |
@@ -81,7 +81,7 @@ Gesamtreichweite: 7.743 Konten, Median pro Post: 109,5.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| lang (>45 Zeichen) | 62 | 110 | 13,1 | 0,9 | 5,3 |
+| lang (>45 Zeichen) | 63 | 110 | 13,1 | 0,9 | 5,4 |
 | kurz (≤45 Zeichen) | 12 | 107,5 | 28,4 | 0,8 | 2,9 |
 
 ### Zahl in der Überschrift
@@ -89,13 +89,13 @@ Gesamtreichweite: 7.743 Konten, Median pro Post: 109,5.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | ohne Zahl | 33 | 111 | 15,4 | 1 | 3,7 |
-| mit Zahl | 41 | 108 | 15,9 | 0,8 | 5,7 |
+| mit Zahl | 42 | 107,5 | 15,8 | 0,8 | 5,8 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 71 | 110 | 15 | 0,9 | 4,9 |
+| Aussage | 72 | 110 | 15 | 0,9 | 4,9 |
 | Frage | 3 | 34 | 60 | 0 | 3,4 |
 
 ### Videolänge
@@ -104,14 +104,14 @@ Gesamtreichweite: 7.743 Konten, Median pro Post: 109,5.
 |---|---|---|---|---|---|
 | bis 15 s | 1 | 393 | 12,7 | 2,5 | 5,1 |
 | 16–25 s | 3 | 144 | 15,2 | 0 | 5,4 |
-| über 25 s | 38 | 107,5 | 6,8 | 0,8 | 6,4 |
+| über 25 s | 39 | 107 | 6,9 | 0,8 | 6,5 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
-| echtes Video | 27 | 108 | 6,9 | 0,8 | 6,6 |
+| echtes Video | 28 | 106,5 | 7 | 0,8 | 6,6 |
 
 ### Getestete Regel (Feld „test“ im Post)
 
@@ -119,13 +119,13 @@ Gesamtreichweite: 7.743 Konten, Median pro Post: 109,5.
 |---|---|---|---|---|---|
 | teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6,1 |
 | schleife-ohne | 4 | 114 | 2,3 | 0 | 7,5 |
-| zahl-einstieg-ohne | 2 | 113 | 8,8 | 0 | 7 |
+| zahl-einstieg-ohne | 2 | 113,5 | 8,8 | 0 | 7 |
 | frage-einstieg-ohne | 4 | 112 | 11 | 2,2 | 7,8 |
-| aussage-titel | 3 | 107 | 8,7 | 0 | 5,8 |
+| aussage-titel | 3 | 107 | 8,6 | 0 | 5,8 |
 | schleife | 5 | 102 | 12,8 | 0 | 6,3 |
+| zahl-einstieg | 3 | 98 | 4,2 | 0 | 9,4 |
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
 | frage-einstieg | 4 | 73,5 | 10,5 | 0 | 5,6 |
-| zahl-einstieg | 2 | 69,5 | 0 | 0 | 10,7 |
 
 ## Alle Posts
 
@@ -173,7 +173,7 @@ Gesamtreichweite: 7.743 Konten, Median pro Post: 109,5.
 | 2026-11-18 | Solarstrom wächst 30-mal stärker als vorherge | video | 107 | 121 | 2 | 0 | 0 | – | 5,8 s | 14 % |
 | 2026-11-19 | Stromsteuer soll fast ganz wegfallen – so vie | video | 102 | 111 | 0 | 0 | 0 | – | 7,1 s | 17 % |
 | 2026-11-21 | KI soll 167 Jahre altes Mathe-Rätsel gelöst h | video | 109 | 116 | 1 | 0 | 0 | – | 6,1 s | 14 % |
-| 2026-11-22 | Zverev gegen Alcaraz: Heute Abend geht es um  | video | 364 | 420 | 2 | 0 | 0 | – | 11,9 s | 30 % |
+| 2026-11-22 | Zverev gegen Alcaraz: Heute Abend geht es um  | video | 365 | 421 | 2 | 0 | 0 | – | 11,9 s | 30 % |
 | 2026-11-22 | Nach 8 Jahren im All: Europas Sonde ist am Me | video | 151 | 171 | 1 | 1 | 0 | – | 8,2 s | 19 % |
 | 2026-11-23 | Bayern verliert die Spitze: Dortmund ist neue | video | 136 | 139 | 0 | 0 | 0 | – | 3 s | 9 % |
 | 2026-11-23 | Klimagipfel ohne Einigung: Kohle, Öl und Gas  | video | 102 | 110 | 1 | 0 | 1 | – | 5,2 s | 12 % |
@@ -204,7 +204,8 @@ Gesamtreichweite: 7.743 Konten, Median pro Post: 109,5.
 | 2026-12-10 | 7,2 Millionen Dollar: Dianas „Rachekleid“ bri | video | 124 | 140 | 0 | 0 | 0 | – | 10,7 s | 27 % |
 | 2026-12-11 | Formel 1 holt den V8 zurück – ab 2030 wird es | video | 101 | 114 | 2 | 0 | 0 | – | 6,6 s | 15 % |
 | 2026-12-11 | 8 von 9 Preisen: „GTA 6“ ist das Spiel des Ja | video | 15 | – | 0 | 0 | 0 | – | – | – |
-| 2026-12-12 | Joshua schlägt Fury – nach fast 10 Jahren War | video | 125 | 135 | 0 | 0 | 0 | – | 7,3 s | 18 % |
+| 2026-12-12 | Joshua schlägt Fury – nach fast 10 Jahren War | video | 126 | 140 | 0 | 0 | 0 | – | 7,3 s | 18 % |
+| 2026-12-12 | Dank Notizen von 1981: Voyager 1 funkt aus 25 | video | 98 | 113 | 1 | 0 | 0 | – | 8,1 s | 19 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.

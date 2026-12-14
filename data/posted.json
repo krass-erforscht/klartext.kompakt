@@ -1177,7 +1177,7 @@
       "ig_reels_avg_watch_time": 3657,
       "ig_reels_video_view_total_time": 501126
     },
-    "statsAt": "2026-12-12T05:17:50.117Z"
+    "statsAt": "2026-12-14T09:41:20.166Z"
   },
   {
     "id": "2026-11-15-starship",
@@ -1213,7 +1213,7 @@
       "ig_reels_avg_watch_time": 5442,
       "ig_reels_video_view_total_time": 772839
     },
-    "statsAt": "2026-12-12T05:17:50.624Z"
+    "statsAt": "2026-12-14T09:41:21.084Z"
   },
   {
     "id": "2026-11-16-stbrown",
@@ -1249,7 +1249,7 @@
       "ig_reels_avg_watch_time": 5146,
       "ig_reels_video_view_total_time": 2038130
     },
-    "statsAt": "2026-12-12T05:17:51.097Z"
+    "statsAt": "2026-12-14T09:41:21.872Z"
   },
   {
     "id": "2026-11-16-vulcan",
@@ -1287,7 +1287,7 @@
       "ig_reels_avg_watch_time": 4935,
       "ig_reels_video_view_total_time": 661339
     },
-    "statsAt": "2026-12-12T05:17:51.691Z"
+    "statsAt": "2026-12-14T09:41:23.270Z"
   },
   {
     "id": "2026-11-17-tesla",
@@ -1312,7 +1312,7 @@
       "ig_reels_avg_watch_time": 5415,
       "ig_reels_video_view_total_time": 590302
     },
-    "statsAt": "2026-12-12T05:17:52.031Z"
+    "statsAt": "2026-12-14T09:41:23.939Z"
   },
   {
     "id": "2026-11-17-dfb",
@@ -1338,7 +1338,7 @@
       "ig_reels_avg_watch_time": 5849,
       "ig_reels_video_view_total_time": 906716
     },
-    "statsAt": "2026-12-12T05:17:52.285Z"
+    "statsAt": "2026-12-14T09:41:24.199Z"
   },
   {
     "id": "2026-11-18-solar",
@@ -1364,7 +1364,7 @@
       "ig_reels_avg_watch_time": 5752,
       "ig_reels_video_view_total_time": 615467
     },
-    "statsAt": "2026-12-12T05:17:52.608Z"
+    "statsAt": "2026-12-14T09:41:24.482Z"
   },
   {
     "id": "2026-11-19-stromsteuer",
@@ -1390,7 +1390,7 @@
       "ig_reels_avg_watch_time": 7097,
       "ig_reels_video_view_total_time": 745192
     },
-    "statsAt": "2026-12-12T05:17:52.890Z"
+    "statsAt": "2026-12-14T09:41:24.981Z"
   },
   {
     "id": "2026-11-21-riemann",
@@ -1415,7 +1415,7 @@
       "ig_reels_avg_watch_time": 6089,
       "ig_reels_video_view_total_time": 681983
     },
-    "statsAt": "2026-12-12T05:17:53.098Z"
+    "statsAt": "2026-12-14T09:41:25.300Z"
   },
   {
     "id": "2026-11-22-zverev",
@@ -1432,16 +1432,16 @@
     "mediaId": "18043026416645353",
     "format": "video",
     "stats": {
-      "reach": 364,
+      "reach": 365,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 420,
-      "ig_reels_avg_watch_time": 11885,
-      "ig_reels_video_view_total_time": 4326161
+      "views": 421,
+      "ig_reels_avg_watch_time": 11891,
+      "ig_reels_video_view_total_time": 4340399
     },
-    "statsAt": "2026-12-12T05:17:53.362Z"
+    "statsAt": "2026-12-14T09:41:25.652Z"
   },
   {
     "id": "2026-11-22-merkur",
@@ -1466,7 +1466,7 @@
       "ig_reels_avg_watch_time": 8178,
       "ig_reels_video_view_total_time": 1243187
     },
-    "statsAt": "2026-12-12T05:17:53.579Z"
+    "statsAt": "2026-12-14T09:41:25.970Z"
   },
   {
     "id": "2026-11-23-bvb",
@@ -1493,7 +1493,7 @@
       "ig_reels_avg_watch_time": 2978,
       "ig_reels_video_view_total_time": 405128
     },
-    "statsAt": "2026-12-12T05:17:53.877Z"
+    "statsAt": "2026-12-14T09:41:26.283Z"
   },
   {
     "id": "2026-11-23-klimagipfel",
@@ -1519,7 +1519,7 @@
       "ig_reels_avg_watch_time": 5204,
       "ig_reels_video_view_total_time": 551643
     },
-    "statsAt": "2026-12-12T05:17:54.154Z"
+    "statsAt": "2026-12-14T09:41:26.638Z"
   },
   {
     "id": "2026-11-24-blackfriday",
@@ -1544,7 +1544,7 @@
       "ig_reels_avg_watch_time": 3324,
       "ig_reels_video_view_total_time": 59849
     },
-    "statsAt": "2026-12-12T05:17:54.479Z"
+    "statsAt": "2026-12-14T09:41:26.893Z"
   },
   {
     "id": "2026-11-24-schaltsekunde",
@@ -1568,7 +1568,7 @@
       "ig_reels_avg_watch_time": 10950,
       "ig_reels_video_view_total_time": 1511167
     },
-    "statsAt": "2026-12-12T05:17:54.794Z"
+    "statsAt": "2026-12-14T09:41:27.106Z"
   },
   {
     "id": "2026-11-25-fuehrerschein",
@@ -1592,7 +1592,7 @@
       "ig_reels_avg_watch_time": 3497,
       "ig_reels_video_view_total_time": 220372
     },
-    "statsAt": "2026-12-12T05:17:55.031Z"
+    "statsAt": "2026-12-14T09:41:27.359Z"
   },
   {
     "id": "2026-11-25-afrikacup",
@@ -1643,7 +1643,7 @@
       "ig_reels_avg_watch_time": 6175,
       "ig_reels_video_view_total_time": 691643
     },
-    "statsAt": "2026-12-12T05:17:55.587Z"
+    "statsAt": "2026-12-14T09:41:27.649Z"
   },
   {
     "id": "2026-12-01-isar",
@@ -1669,7 +1669,7 @@
       "ig_reels_avg_watch_time": 6448,
       "ig_reels_video_view_total_time": 799669
     },
-    "statsAt": "2026-12-12T05:17:55.822Z"
+    "statsAt": "2026-12-14T09:41:27.991Z"
   },
   {
     "id": "2026-12-01-ford",
@@ -1694,7 +1694,7 @@
       "ig_reels_avg_watch_time": 6473,
       "ig_reels_video_view_total_time": 718564
     },
-    "statsAt": "2026-12-12T05:17:56.152Z"
+    "statsAt": "2026-12-14T09:41:28.384Z"
   },
   {
     "id": "2026-12-02-pokal",
@@ -1721,7 +1721,7 @@
       "ig_reels_avg_watch_time": 6346,
       "ig_reels_video_view_total_time": 767948
     },
-    "statsAt": "2026-12-12T05:17:56.440Z"
+    "statsAt": "2026-12-14T09:41:28.890Z"
   },
   {
     "id": "2026-12-02-buffett",
@@ -1747,7 +1747,7 @@
       "ig_reels_avg_watch_time": 7511,
       "ig_reels_video_view_total_time": 893919
     },
-    "statsAt": "2026-12-12T05:17:56.696Z"
+    "statsAt": "2026-12-14T09:41:29.248Z"
   },
   {
     "id": "2026-12-03-spritpreisdeckel",
@@ -1774,7 +1774,7 @@
       "ig_reels_avg_watch_time": 6623,
       "ig_reels_video_view_total_time": 211965
     },
-    "statsAt": "2026-12-12T05:17:56.943Z"
+    "statsAt": "2026-12-14T09:41:29.614Z"
   },
   {
     "id": "2026-12-03-ki",
@@ -1799,7 +1799,7 @@
       "ig_reels_avg_watch_time": 4364,
       "ig_reels_video_view_total_time": 34915
     },
-    "statsAt": "2026-12-12T05:17:57.190Z"
+    "statsAt": "2026-12-14T09:41:29.886Z"
   },
   {
     "id": "2026-12-04-meta",
@@ -1825,7 +1825,7 @@
       "ig_reels_avg_watch_time": 4195,
       "ig_reels_video_view_total_time": 37760
     },
-    "statsAt": "2026-12-12T05:17:57.408Z"
+    "statsAt": "2026-12-14T09:41:30.144Z"
   },
   {
     "id": "2026-12-04-elnino",
@@ -1851,7 +1851,7 @@
       "ig_reels_avg_watch_time": 11311,
       "ig_reels_video_view_total_time": 2318920
     },
-    "statsAt": "2026-12-12T05:17:57.648Z"
+    "statsAt": "2026-12-14T09:41:30.367Z"
   },
   {
     "id": "2026-12-05-handball",
@@ -1877,7 +1877,7 @@
       "ig_reels_avg_watch_time": 6280,
       "ig_reels_video_view_total_time": 634330
     },
-    "statsAt": "2026-12-12T05:17:57.920Z"
+    "statsAt": "2026-12-14T09:41:30.715Z"
   },
   {
     "id": "2026-12-05-ultranet",
@@ -1901,7 +1901,7 @@
       "ig_reels_avg_watch_time": 7562,
       "ig_reels_video_view_total_time": 831890
     },
-    "statsAt": "2026-12-12T05:17:58.256Z"
+    "statsAt": "2026-12-14T09:41:31.179Z"
   },
   {
     "id": "2026-12-06-torwarttor",
@@ -1927,7 +1927,7 @@
       "ig_reels_avg_watch_time": 9841,
       "ig_reels_video_view_total_time": 1112119
     },
-    "statsAt": "2026-12-12T05:17:58.647Z"
+    "statsAt": "2026-12-14T09:41:31.520Z"
   },
   {
     "id": "2026-12-06-bobross",
@@ -1977,7 +1977,7 @@
       "ig_reels_avg_watch_time": 5781,
       "ig_reels_video_view_total_time": 664823
     },
-    "statsAt": "2026-12-12T09:42:51.929Z"
+    "statsAt": "2026-12-14T09:41:31.841Z"
   },
   {
     "id": "2026-12-07-elftore",
@@ -2001,7 +2001,7 @@
       "ig_reels_avg_watch_time": 4569,
       "ig_reels_video_view_total_time": 191930
     },
-    "statsAt": "2026-12-12T05:17:59.112Z"
+    "statsAt": "2026-12-14T09:41:32.245Z"
   },
   {
     "id": "2026-12-08-handballrekord",
@@ -2026,7 +2026,7 @@
       "ig_reels_avg_watch_time": 12439,
       "ig_reels_video_view_total_time": 1567334
     },
-    "statsAt": "2026-12-12T09:42:52.491Z"
+    "statsAt": "2026-12-14T09:41:32.581Z"
   },
   {
     "id": "2026-12-08-romanteleskop",
@@ -2052,7 +2052,7 @@
       "ig_reels_avg_watch_time": 4043,
       "ig_reels_video_view_total_time": 113204
     },
-    "statsAt": "2026-12-12T05:17:59.370Z"
+    "statsAt": "2026-12-14T09:41:32.843Z"
   },
   {
     "id": "2026-12-09-bayernslavia",
@@ -2104,7 +2104,7 @@
       "ig_reels_avg_watch_time": 6593,
       "ig_reels_video_view_total_time": 698957
     },
-    "statsAt": "2026-12-12T05:17:59.657Z"
+    "statsAt": "2026-12-14T09:41:33.239Z"
   },
   {
     "id": "2026-12-10-bvbinter",
@@ -2130,7 +2130,7 @@
       "ig_reels_avg_watch_time": 7849,
       "ig_reels_video_view_total_time": 863418
     },
-    "statsAt": "2026-12-12T09:42:53.413Z"
+    "statsAt": "2026-12-14T09:41:33.663Z"
   },
   {
     "id": "2026-12-10-dianakleid",
@@ -2155,7 +2155,7 @@
       "ig_reels_avg_watch_time": 10670,
       "ig_reels_video_view_total_time": 1312485
     },
-    "statsAt": "2026-12-12T05:17:59.892Z"
+    "statsAt": "2026-12-14T09:41:34.017Z"
   },
   {
     "id": "2026-12-11-f1v8",
@@ -2180,7 +2180,7 @@
       "ig_reels_avg_watch_time": 6612,
       "ig_reels_video_view_total_time": 667893
     },
-    "statsAt": "2026-12-12T09:42:53.733Z"
+    "statsAt": "2026-12-14T09:41:34.395Z"
   },
   {
     "id": "2026-12-11-gta6",
@@ -2222,16 +2222,16 @@
     "mediaId": "17914495014670168",
     "format": "video",
     "stats": {
-      "reach": 125,
+      "reach": 126,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 135,
-      "ig_reels_avg_watch_time": 7341,
-      "ig_reels_video_view_total_time": 917676
+      "views": 140,
+      "ig_reels_avg_watch_time": 7342,
+      "ig_reels_video_view_total_time": 925171
     },
-    "statsAt": "2026-12-12T09:42:54.155Z"
+    "statsAt": "2026-12-14T09:41:34.720Z"
   },
   {
     "id": "2026-12-12-voyager",
@@ -2245,7 +2245,18 @@
       "https://t3n.de/news/dank-notizen-von-1981-voyager-sendet-wieder-daten-an-die-nasa-1778280/"
     ],
     "mediaId": "18116314667201834",
-    "format": "video"
+    "format": "video",
+    "stats": {
+      "reach": 98,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 113,
+      "ig_reels_avg_watch_time": 8050,
+      "ig_reels_video_view_total_time": 797041
+    },
+    "statsAt": "2026-12-14T09:41:34.913Z"
   },
   {
     "id": "2026-12-14-bayernhoffenheim",
@@ -2260,6 +2271,17 @@
       "https://www.spiegel.de/sport/fussball/bundesliga-fc-bayern-muenchen-kassiert-gegen-die-tsg-hoffenheim-erste-saisonniederlage-a-a3b255cf-6102-4e8b-9f3a-2cd1615322a4"
     ],
     "mediaId": "18117133676268654",
-    "format": "video"
+    "format": "video",
+    "stats": {
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 0,
+      "ig_reels_avg_watch_time": 0,
+      "ig_reels_video_view_total_time": 0
+    },
+    "statsAt": "2026-12-14T09:41:35.208Z"
   }
 ]

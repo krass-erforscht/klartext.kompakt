@@ -1,0 +1,145 @@
+{
+  "id": "2026-12-14-geminiden",
+  "date": "2026-12-14T09:00:00Z",
+  "category": "Welt",
+  "topic": "welt",
+  "tone": "sachlich",
+  "test": "zahl-einstieg",
+  "vorbereitet": true,
+  "sources": [
+    {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/wissen/weltraum/sternschnuppen-geminiden-norddeutschland-100.html"
+    },
+    {
+      "name": "MDR Wissen",
+      "url": "https://www.mdr.de/wissen/astronomie-raumfahrt/geminiden-sternschnuppen-im-dezember-2026-,geminiden-sternschnuppen-2026-100.html"
+    },
+    {
+      "name": "Deutscher Wetterdienst",
+      "url": "https://www.dwd.de/DWD/wetter/wv_allg/deutschland/text/vhdl13_dwog.html"
+    },
+    {
+      "name": "Planetary Science Journal (Parker-Sonde, 2023)",
+      "url": "https://www.eurekalert.org/news-releases/992625"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-14-geminiden.jpg",
+    "credit": "Drashokk",
+    "short": "Foto: Drashokk, CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Geminid_meteor_over_old_church.jpg",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Bis zu 150 Sternschnuppen pro Stunde – doch Wolken stören ☁️",
+    "voice": [
+      "Bis zu hundertfünfzig Sternschnuppen pro Stunde: Die Geminiden sind da.",
+      "Es ist der stärkste Sternschnuppenstrom des ganzen Jahres.",
+      "Ihr Höhepunkt war heute gegen fünfzehn Uhr, leider bei Tageslicht.",
+      "Auch in der Nacht zu Dienstag fallen noch welche, der Mond geht früh unter.",
+      "Doch über Deutschland hängen fast überall dicke Wolken.",
+      "Wer eine Wolkenlücke erwischt, schaut am besten Richtung Osten.",
+      "Dort verglühen winzige Staubkörner mit fünfunddreißig Kilometern pro Sekunde.",
+      "Der Staub kommt nicht von einem Kometen, sondern vom Asteroiden Phaethon.",
+      "Daten einer NASA-Sonde deuten auf einen heftigen Knall im All hin.",
+      "Hast du schon mal eine Sternschnuppe gesehen, ja oder nein?"
+    ],
+    "voiceText": [
+      "Bis zu 150 Sternschnuppen pro Stunde: Die Geminiden sind da.",
+      "Es ist der stärkste Sternschnuppenstrom des ganzen Jahres.",
+      "Ihr Höhepunkt war heute gegen 15 Uhr, leider bei Tageslicht.",
+      "Auch in der Nacht zu Dienstag fallen noch welche, der Mond geht früh unter.",
+      "Doch über Deutschland hängen fast überall dicke Wolken.",
+      "Wer eine Wolkenlücke erwischt, schaut am besten Richtung Osten.",
+      "Dort verglühen winzige Staubkörner mit 35 Kilometern pro Sekunde.",
+      "Der Staub kommt nicht von einem Kometen, sondern vom Asteroiden Phaethon.",
+      "Daten einer NASA-Sonde deuten auf einen heftigen Knall im All hin.",
+      "Hast du schon mal eine Sternschnuppe gesehen, ja oder nein?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-14-geminiden.jpg",
+        "symbolbild": true,
+        "credit": "Drashokk, CC BY-SA 4.0",
+        "big": "150 pro Stunde",
+        "sub": "Geminiden – unter idealen Bedingungen"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-14-geminiden-2.jpg",
+        "symbolbild": true,
+        "credit": "John Flannery, CC BY-SA 2.0",
+        "big": "Nr. 1",
+        "sub": "stärkster Sternschnuppenstrom des Jahres"
+      },
+      {
+        "typ": "datum",
+        "tag": "14",
+        "monat": "Dezember",
+        "jahr": "2026",
+        "big": "15 Uhr",
+        "sub": "Höhepunkt – leider bei Tageslicht"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-14-geminiden-3.jpg",
+        "symbolbild": true,
+        "credit": "Amir Shahcheraghian, CC BY-SA 4.0",
+        "big": "Nacht zu Dienstag",
+        "sub": "Mond geht laut MDR schon gegen 20:30 Uhr unter"
+      },
+      {
+        "typ": "erde",
+        "lat": 51.2,
+        "lon": 10.4,
+        "ort": "Deutschland",
+        "big": "bedeckt",
+        "sub": "DWD: in der Nacht meist Wolken und Regen"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-14-geminiden.jpg",
+        "symbolbild": true,
+        "credit": "Drashokk, CC BY-SA 4.0",
+        "big": "Richtung Osten",
+        "sub": "dort steigt das Sternbild Zwillinge (Gemini) auf"
+      },
+      {
+        "typ": "zahl",
+        "wert": "35",
+        "einheit": "km pro Sekunde",
+        "big": "35 km/s",
+        "sub": "so schnell verglüht der Staub in der Luft"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-14-geminiden-4.jpg",
+        "symbolbild": false,
+        "credit": "NASA/JPL/Arecibo, Public Domain",
+        "big": "Phaethon",
+        "sub": "der Asteroid hinter den Geminiden (Radarbild)"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-14-geminiden-5.jpg",
+        "symbolbild": false,
+        "credit": "NASA/KSC, Public Domain",
+        "big": "Knall im All",
+        "sub": "Parker-Sonde: Staubwolke entstand wohl auf einen Schlag"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-14-geminiden-2.jpg",
+        "symbolbild": true,
+        "credit": "John Flannery, CC BY-SA 2.0",
+        "big": "Ja oder nein?",
+        "sub": "Schon mal eine Sternschnuppe gesehen? 👇"
+      }
+    ]
+  },
+  "caption": "Geminiden 2026: Der stärkste Sternschnuppenstrom des Jahres hatte heute gegen 15 Uhr seinen Höhepunkt – unter idealen Bedingungen bis zu 150 Sternschnuppen pro Stunde. 🌠\n\nAuch in der Nacht zu Dienstag sind noch Geminiden unterwegs, und der Mond geht laut MDR schon gegen 20:30 Uhr unter. Leider sagt der Deutsche Wetterdienst für die Nacht fast überall Wolken und Regen voraus. Wer eine Lücke erwischt: nach Osten schauen, dort steigt das Sternbild Zwillinge auf. Spannend ist auch die Herkunft: Der Staub stammt vom Asteroiden Phaethon. Daten der NASA-Sonde Parker deuten darauf hin, dass die Staubwolke bei einem heftigen Ereignis auf einen Schlag entstanden ist.\n\nSchick das jemandem, mit dem du gern Sternschnuppen schauen würdest. ✨\nHast du schon mal eine Sternschnuppe gesehen? 👇\n\nQuellen: tagesschau, MDR Wissen, Deutscher Wetterdienst (14.12.2026), Planetary Science Journal (2023)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Bilder (Symbolbilder, frühere Geminiden): Drashokk, CC BY-SA 4.0; John Flannery, CC BY-SA 2.0; Amir Shahcheraghian, CC BY-SA 4.0 – alle via Wikimedia Commons; Phaethon-Radarbild: NASA/JPL/Arecibo, Public Domain; Parker-Sonde: NASA/KSC, Public Domain.\n\n#nachrichten #sternschnuppen #geminiden #astronomie #weltraum"
+}
