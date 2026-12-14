@@ -27,7 +27,7 @@ async function insights(mediaId, metrics) {
     if (!p.mediaId || (p.statsAt && Date.now() - new Date(p.statsAt) < 20 * 36e5) || (p.stats && age > 30 * 864e5)) continue;
     try {
       // Beim Format „video“ ist der Hauptpost selbst ein Reel, das andere Kennzahlen hat
-      const prev = p.stats;
+      const prev = p.stats, prevReel = p.reelStats;
       p.stats = await insights(p.mediaId, p.format === 'video' ? REEL_METRICS : METRICS);
       // Karussell und Reel zum selben Thema zählen zusammen, die Reel-Zahlen stehen zusätzlich einzeln da
       if (p.reelMediaId) {
@@ -37,7 +37,7 @@ async function insights(mediaId, metrics) {
       // Reichweite kann nicht sinken: Am 14.12. meldete Instagram für fast alle Posts plötzlich 0 und hätte die echten Zahlen überschrieben
       if (prev && (prev.reach || 0) > (p.stats.reach || 0)) {
         console.error(`${p.id}: Instagram meldet ${p.stats.reach} statt ${prev.reach} Konten – alte Zahlen bleiben`);
-        p.stats = prev; continue;
+        p.stats = prev; if (prevReel) p.reelStats = prevReel; continue;
       }
       p.statsAt = new Date().toISOString();
     } catch (e) { console.error(`${p.id}: ${e.message}`); }

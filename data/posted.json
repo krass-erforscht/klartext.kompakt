@@ -1613,11 +1613,11 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 111,
-      "ig_reels_avg_watch_time": 4571,
-      "ig_reels_video_view_total_time": 484567
+      "views": 0,
+      "ig_reels_avg_watch_time": 0,
+      "ig_reels_video_view_total_time": 0
     },
-    "statsAt": "2026-12-12T05:17:55.248Z"
+    "statsAt": "2026-12-14T05:30:48.558Z"
   },
   {
     "id": "2026-11-26-hera",
@@ -1948,10 +1948,10 @@
       "shares": 0,
       "saved": 0,
       "views": 8,
-      "ig_reels_avg_watch_time": 9198,
-      "ig_reels_video_view_total_time": 73590
+      "ig_reels_avg_watch_time": 0,
+      "ig_reels_video_view_total_time": 0
     },
-    "statsAt": "2026-12-12T05:17:58.868Z"
+    "statsAt": "2026-12-14T05:31:57.122Z"
   },
   {
     "id": "2026-12-07-drake",
@@ -2074,11 +2074,11 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 110,
-      "ig_reels_avg_watch_time": 4652,
-      "ig_reels_video_view_total_time": 479213
+      "views": 0,
+      "ig_reels_avg_watch_time": 0,
+      "ig_reels_video_view_total_time": 0
     },
-    "statsAt": "2026-12-12T09:42:52.939Z"
+    "statsAt": "2026-12-14T05:32:24.334Z"
   },
   {
     "id": "2026-12-09-glatteis",
@@ -2197,16 +2197,16 @@
     "mediaId": "18081650933772349",
     "format": "video",
     "stats": {
-      "reach": 6,
+      "reach": 15,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 8,
-      "ig_reels_avg_watch_time": 1349,
-      "ig_reels_video_view_total_time": 10798
+      "views": 0,
+      "ig_reels_avg_watch_time": 0,
+      "ig_reels_video_view_total_time": 0
     },
-    "statsAt": "2026-12-12T05:18:00.116Z"
+    "statsAt": "2026-12-14T05:32:51.092Z"
   },
   {
     "id": "2026-12-12-joshuafury",
