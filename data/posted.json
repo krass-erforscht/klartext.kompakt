@@ -2246,5 +2246,20 @@
     ],
     "mediaId": "18116314667201834",
     "format": "video"
+  },
+  {
+    "id": "2026-12-14-bayernhoffenheim",
+    "postedAt": "2026-12-14T06:21:45.621Z",
+    "topic": "sport",
+    "tone": "ueberraschend",
+    "sourceUrl": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-tsg-1899-hoffenheim-fc-bayern-muenchen-spieltag-13-26-27-100.html",
+    "sourceUrls": [
+      "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-tsg-1899-hoffenheim-fc-bayern-muenchen-spieltag-13-26-27-100.html",
+      "https://www.n-tv.de/sport/fussball/FC-Bayern-kassiert-erste-Bundesliga-Niederlage-seit-Januar-id31641651.html",
+      "https://www.sportschau.de/fussball/bundesliga/hoffenheims-hlozek-bestraft-verunsicherte-bayern,spielbericht-hoffenheim-bayern-100.html",
+      "https://www.spiegel.de/sport/fussball/bundesliga-fc-bayern-muenchen-kassiert-gegen-die-tsg-hoffenheim-erste-saisonniederlage-a-a3b255cf-6102-4e8b-9f3a-2cd1615322a4"
+    ],
+    "mediaId": "18117133676268654",
+    "format": "video"
   }
 ]
