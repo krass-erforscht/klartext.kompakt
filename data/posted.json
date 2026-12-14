@@ -2283,5 +2283,20 @@
       "ig_reels_video_view_total_time": 0
     },
     "statsAt": "2026-12-14T09:41:35.208Z"
+  },
+  {
+    "id": "2026-12-14-geminiden",
+    "postedAt": "2026-12-14T19:00:44.909Z",
+    "topic": "welt",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.tagesschau.de/wissen/weltraum/sternschnuppen-geminiden-norddeutschland-100.html",
+    "sourceUrls": [
+      "https://www.tagesschau.de/wissen/weltraum/sternschnuppen-geminiden-norddeutschland-100.html",
+      "https://www.mdr.de/wissen/astronomie-raumfahrt/geminiden-sternschnuppen-im-dezember-2026-,geminiden-sternschnuppen-2026-100.html",
+      "https://www.dwd.de/DWD/wetter/wv_allg/deutschland/text/vhdl13_dwog.html",
+      "https://www.eurekalert.org/news-releases/992625"
+    ],
+    "mediaId": "17968824864239061",
+    "format": "video"
   }
 ]
