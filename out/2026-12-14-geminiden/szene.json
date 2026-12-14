@@ -1,0 +1,326 @@
+{
+ "duration": 40.89166666666667,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-14-geminiden.jpg",
+   "symbolbild": true,
+   "credit": "Drashokk, CC BY-SA 4.0",
+   "big": "150 pro Stunde",
+   "sub": "Geminiden – unter idealen Bedingungen",
+   "start": 0,
+   "end": 4.241666666666667
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-14-geminiden-2.jpg",
+   "symbolbild": true,
+   "credit": "John Flannery, CC BY-SA 2.0",
+   "big": "Nr. 1",
+   "sub": "stärkster Sternschnuppenstrom des Jahres",
+   "start": 4.241666666666667,
+   "end": 7.6000000000000005
+  },
+  {
+   "typ": "datum",
+   "tag": "14",
+   "monat": "Dezember",
+   "jahr": "2026",
+   "big": "15 Uhr",
+   "sub": "Höhepunkt – leider bei Tageslicht",
+   "start": 7.6000000000000005,
+   "end": 11.725000000000001
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-14-geminiden-3.jpg",
+   "symbolbild": true,
+   "credit": "Amir Shahcheraghian, CC BY-SA 4.0",
+   "big": "Nacht zu Dienstag",
+   "sub": "Mond geht laut MDR schon gegen 20:30 Uhr unter",
+   "start": 11.725000000000001,
+   "end": 16.166666666666668
+  },
+  {
+   "typ": "erde",
+   "lat": 51.2,
+   "lon": 10.4,
+   "ort": "Deutschland",
+   "big": "bedeckt",
+   "sub": "DWD: in der Nacht meist Wolken und Regen",
+   "start": 16.166666666666668,
+   "end": 19.258333333333336
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-14-geminiden.jpg",
+   "symbolbild": true,
+   "credit": "Drashokk, CC BY-SA 4.0",
+   "big": "Richtung Osten",
+   "sub": "dort steigt das Sternbild Zwillinge (Gemini) auf",
+   "start": 19.258333333333336,
+   "end": 22.983333333333334
+  },
+  {
+   "typ": "zahl",
+   "wert": "35",
+   "einheit": "km pro Sekunde",
+   "big": "35 km/s",
+   "sub": "so schnell verglüht der Staub in der Luft",
+   "start": 22.983333333333334,
+   "end": 28.09166666666667
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-14-geminiden-4.jpg",
+   "symbolbild": false,
+   "credit": "NASA/JPL/Arecibo, Public Domain",
+   "big": "Phaethon",
+   "sub": "der Asteroid hinter den Geminiden (Radarbild)",
+   "start": 28.09166666666667,
+   "end": 32.83333333333333
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-14-geminiden-5.jpg",
+   "symbolbild": false,
+   "credit": "NASA/KSC, Public Domain",
+   "big": "Knall im All",
+   "sub": "Parker-Sonde: Staubwolke entstand wohl auf einen Schlag",
+   "start": 32.83333333333333,
+   "end": 37.05833333333333
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-14-geminiden-2.jpg",
+   "symbolbild": true,
+   "credit": "John Flannery, CC BY-SA 2.0",
+   "big": "Ja oder nein?",
+   "sub": "Schon mal eine Sternschnuppe gesehen? 👇",
+   "start": 37.05833333333333,
+   "end": 40.89166666666667
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 4.241666666666667,
+   "big": "150 pro Stunde",
+   "sub": "Geminiden – unter idealen Bedingungen"
+  },
+  {
+   "start": 4.441666666666667,
+   "end": 7.6000000000000005,
+   "big": "Nr. 1",
+   "sub": "stärkster Sternschnuppenstrom des Jahres"
+  },
+  {
+   "start": 7.800000000000001,
+   "end": 11.725000000000001,
+   "big": "15 Uhr",
+   "sub": "Höhepunkt – leider bei Tageslicht"
+  },
+  {
+   "start": 11.925,
+   "end": 16.166666666666668,
+   "big": "Nacht zu Dienstag",
+   "sub": "Mond geht laut MDR schon gegen 20:30 Uhr unter"
+  },
+  {
+   "start": 16.366666666666667,
+   "end": 19.258333333333336,
+   "big": "bedeckt",
+   "sub": "DWD: in der Nacht meist Wolken und Regen"
+  },
+  {
+   "start": 19.458333333333336,
+   "end": 22.983333333333334,
+   "big": "Richtung Osten",
+   "sub": "dort steigt das Sternbild Zwillinge (Gemini) auf"
+  },
+  {
+   "start": 23.183333333333334,
+   "end": 28.09166666666667,
+   "big": "35 km/s",
+   "sub": "so schnell verglüht der Staub in der Luft"
+  },
+  {
+   "start": 28.291666666666668,
+   "end": 32.83333333333333,
+   "big": "Phaethon",
+   "sub": "der Asteroid hinter den Geminiden (Radarbild)"
+  },
+  {
+   "start": 33.03333333333333,
+   "end": 37.05833333333333,
+   "big": "Knall im All",
+   "sub": "Parker-Sonde: Staubwolke entstand wohl auf einen Schlag"
+  },
+  {
+   "start": 37.25833333333333,
+   "end": 40.89166666666667,
+   "big": "Ja oder nein?",
+   "sub": "Schon mal eine Sternschnuppe gesehen? 👇"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Bis zu 150 Sternschnuppen",
+   "start": 0.15,
+   "end": 1.838218390804598
+  },
+  {
+   "text": "pro Stunde:",
+   "start": 1.838218390804598,
+   "end": 2.5810344827586214
+  },
+  {
+   "text": "Die Geminiden sind da.",
+   "start": 2.5810344827586214,
+   "end": 4.066666666666668
+  },
+  {
+   "text": "Es ist der stärkste",
+   "start": 4.441666666666667,
+   "end": 5.436111111111112
+  },
+  {
+   "text": "Sternschnuppenstrom des ganzen Jahres.",
+   "start": 5.436111111111112,
+   "end": 7.425000000000001
+  },
+  {
+   "text": "Ihr Höhepunkt war heute",
+   "start": 7.800000000000001,
+   "end": 9.287068965517243
+  },
+  {
+   "text": "gegen 15 Uhr,",
+   "start": 9.287068965517243,
+   "end": 10.127586206896552
+  },
+  {
+   "text": "leider bei Tageslicht.",
+   "start": 10.127586206896552,
+   "end": 11.55
+  },
+  {
+   "text": "Auch in der Nacht",
+   "start": 11.925,
+   "end": 12.898708920187794
+  },
+  {
+   "text": "zu Dienstag fallen noch",
+   "start": 12.898708920187794,
+   "end": 14.216079812206573
+  },
+  {
+   "text": "welche,",
+   "start": 14.216079812206573,
+   "end": 14.617018779342724
+  },
+  {
+   "text": "der Mond geht früh",
+   "start": 14.617018779342724,
+   "end": 15.64800469483568
+  },
+  {
+   "text": "unter.",
+   "start": 15.64800469483568,
+   "end": 15.991666666666667
+  },
+  {
+   "text": "Doch über Deutschland hängen",
+   "start": 16.366666666666667,
+   "end": 17.775308641975307
+  },
+  {
+   "text": "fast überall dicke Wolken.",
+   "start": 17.775308641975307,
+   "end": 19.083333333333332
+  },
+  {
+   "text": "Wer eine Wolkenlücke erwischt,",
+   "start": 19.458333333333336,
+   "end": 21.105874316939893
+  },
+  {
+   "text": "schaut am besten Richtung",
+   "start": 21.105874316939893,
+   "end": 22.478825136612024
+  },
+  {
+   "text": "Osten.",
+   "start": 22.478825136612024,
+   "end": 22.808333333333334
+  },
+  {
+   "text": "Dort verglühen winzige Staubkörner",
+   "start": 23.183333333333334,
+   "end": 25.737830687830687
+  },
+  {
+   "text": "mit 35 Kilometern pro",
+   "start": 25.737830687830687,
+   "end": 27.315608465608467
+  },
+  {
+   "text": "Sekunde.",
+   "start": 27.315608465608467,
+   "end": 27.916666666666668
+  },
+  {
+   "text": "Der Staub kommt nicht",
+   "start": 28.291666666666668,
+   "end": 29.583215962441315
+  },
+  {
+   "text": "von einem Kometen,",
+   "start": 29.583215962441315,
+   "end": 30.69025821596244
+  },
+  {
+   "text": "sondern vom Asteroiden Phaethon.",
+   "start": 30.69025821596244,
+   "end": 32.65833333333333
+  },
+  {
+   "text": "Daten einer NASA-Sonde deuten",
+   "start": 33.03333333333333,
+   "end": 34.77786458333333
+  },
+  {
+   "text": "auf einen heftigen Knall",
+   "start": 34.77786458333333,
+   "end": 36.221614583333334
+  },
+  {
+   "text": "im All hin.",
+   "start": 36.221614583333334,
+   "end": 36.88333333333333
+  },
+  {
+   "text": "Hast du schon mal",
+   "start": 37.25833333333333,
+   "end": 38.163011695906434
+  },
+  {
+   "text": "eine Sternschnuppe gesehen,",
+   "start": 38.163011695906434,
+   "end": 39.599853801169594
+  },
+  {
+   "text": "ja oder nein?",
+   "start": 39.599853801169594,
+   "end": 40.29166666666667
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: tagesschau, MDR Wissen, Deutscher Wetterdienst, Planetary Science Journal"
+}
