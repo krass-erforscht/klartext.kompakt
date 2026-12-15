@@ -1,0 +1,358 @@
+{
+ "duration": 43.733333333333334,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-15-euroscheine.jpg",
+   "symbolbild": true,
+   "credit": "oudjat45, Public Domain",
+   "big": "6 Vögel",
+   "sub": "für die neuen Euro-Scheine (Bienenfresser)",
+   "start": 0,
+   "end": 3.925
+  },
+  {
+   "typ": "datum",
+   "tag": "14",
+   "monat": "Dezember",
+   "jahr": "2026",
+   "big": "entschieden",
+   "sub": "EZB-Rat wählt das Motiv „Flüsse und Vögel“",
+   "start": 3.925,
+   "end": 7.183333333333334
+  },
+  {
+   "typ": "zahl",
+   "wert": "10",
+   "einheit": "Millionen Stimmen",
+   "big": "fast 10 Mio.",
+   "sub": "machten bei der Online-Umfrage der EZB mit",
+   "start": 7.183333333333334,
+   "end": 11.025
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-15-euroscheine-2.jpg",
+   "symbolbild": true,
+   "credit": "Charles J. Sharp, CC BY-SA 4.0",
+   "big": "5 €",
+   "sub": "Mauerläufer – lebt in Felswänden im Gebirge",
+   "start": 11.025,
+   "end": 15.100000000000001
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-15-euroscheine-3.jpg",
+   "symbolbild": true,
+   "credit": "Andreas Trepte, CC BY-SA 2.5",
+   "big": "10 € · 20 €",
+   "sub": "Eisvogel und Bienenfresser",
+   "start": 15.100000000000001,
+   "end": 19.475
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-15-euroscheine-4.jpg",
+   "symbolbild": true,
+   "credit": "Jevgenijs Slihto, CC BY 2.0",
+   "big": "50 €",
+   "sub": "Weißstorch",
+   "start": 19.475,
+   "end": 22.26666666666667
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-15-euroscheine-6.jpg",
+   "symbolbild": true,
+   "credit": "Andreas Trepte, CC BY-SA 2.5",
+   "big": "100 € · 200 €",
+   "sub": "Säbelschnäbler (Foto) und Basstölpel",
+   "start": 22.26666666666667,
+   "end": 27.308333333333334
+  },
+  {
+   "typ": "menge",
+   "von": 10,
+   "markiert": 1,
+   "big": "1 von 10",
+   "sub": "Entwurf H vom Atelier Goppel-Toperngpong",
+   "start": 27.308333333333334,
+   "end": 30.6
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "2002",
+     "text": "erste Euro-Scheine"
+    },
+    {
+     "jahr": "2013",
+     "text": "zweite Serie"
+    },
+    {
+     "jahr": "2030er",
+     "text": "Vogel-Serie"
+    }
+   ],
+   "aktiv": 2,
+   "big": "Anfang 2030er",
+   "sub": "laut EZB schrittweise in Umlauf",
+   "start": 30.6,
+   "end": 35.05833333333333
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-15-euroscheine-5.jpg",
+   "symbolbild": true,
+   "credit": "Alan D. Wilson, CC BY-SA 2.5",
+   "big": "bleiben gültig",
+   "sub": "alte und neue Scheine laut EZB parallel im Umlauf",
+   "start": 35.05833333333333,
+   "end": 39.05
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-15-euroscheine.jpg",
+   "symbolbild": true,
+   "credit": "oudjat45, Public Domain",
+   "big": "Vögel oder Beethoven?",
+   "sub": "Was hättest du gewählt? 👇",
+   "start": 39.05,
+   "end": 43.733333333333334
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 3.925,
+   "big": "6 Vögel",
+   "sub": "für die neuen Euro-Scheine (Bienenfresser)"
+  },
+  {
+   "start": 4.125,
+   "end": 7.183333333333334,
+   "big": "entschieden",
+   "sub": "EZB-Rat wählt das Motiv „Flüsse und Vögel“"
+  },
+  {
+   "start": 7.383333333333334,
+   "end": 11.025,
+   "big": "fast 10 Mio.",
+   "sub": "machten bei der Online-Umfrage der EZB mit"
+  },
+  {
+   "start": 11.225,
+   "end": 15.100000000000001,
+   "big": "5 €",
+   "sub": "Mauerläufer – lebt in Felswänden im Gebirge"
+  },
+  {
+   "start": 15.3,
+   "end": 19.475,
+   "big": "10 € · 20 €",
+   "sub": "Eisvogel und Bienenfresser"
+  },
+  {
+   "start": 19.675,
+   "end": 22.26666666666667,
+   "big": "50 €",
+   "sub": "Weißstorch"
+  },
+  {
+   "start": 22.46666666666667,
+   "end": 27.308333333333334,
+   "big": "100 € · 200 €",
+   "sub": "Säbelschnäbler (Foto) und Basstölpel"
+  },
+  {
+   "start": 27.508333333333333,
+   "end": 30.6,
+   "big": "1 von 10",
+   "sub": "Entwurf H vom Atelier Goppel-Toperngpong"
+  },
+  {
+   "start": 30.8,
+   "end": 35.05833333333333,
+   "big": "Anfang 2030er",
+   "sub": "laut EZB schrittweise in Umlauf"
+  },
+  {
+   "start": 35.25833333333333,
+   "end": 39.05,
+   "big": "bleiben gültig",
+   "sub": "alte und neue Scheine laut EZB parallel im Umlauf"
+  },
+  {
+   "start": 39.25,
+   "end": 43.733333333333334,
+   "big": "Vögel oder Beethoven?",
+   "sub": "Was hättest du gewählt? 👇"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Bald sollen bunte Vögel",
+   "start": 0.15,
+   "end": 1.485483870967742
+  },
+  {
+   "text": "auf unseren Euro-Scheinen zu",
+   "start": 1.485483870967742,
+   "end": 3.111290322580645
+  },
+  {
+   "text": "sehen sein.",
+   "start": 3.111290322580645,
+   "end": 3.75
+  },
+  {
+   "text": "Das hat die Europäische",
+   "start": 4.125,
+   "end": 5.376257861635221
+  },
+  {
+   "text": "Zentralbank jetzt entschieden.",
+   "start": 5.376257861635221,
+   "end": 7.008333333333335
+  },
+  {
+   "text": "Fast 10 Millionen Menschen",
+   "start": 7.383333333333334,
+   "end": 8.937356321839081
+  },
+  {
+   "text": "hatten vorher online abgestimmt.",
+   "start": 8.937356321839081,
+   "end": 10.850000000000001
+  },
+  {
+   "text": "Auf den Fünfer kommt",
+   "start": 11.225,
+   "end": 12.458333333333334
+  },
+  {
+   "text": "der Mauerläufer,",
+   "start": 12.458333333333334,
+   "end": 13.445
+  },
+  {
+   "text": "ein Vogel aus den",
+   "start": 13.445,
+   "end": 14.493333333333334
+  },
+  {
+   "text": "Bergen.",
+   "start": 14.493333333333334,
+   "end": 14.925
+  },
+  {
+   "text": "Der Zehner zeigt den",
+   "start": 15.3,
+   "end": 16.49402985074627
+  },
+  {
+   "text": "Eisvogel,",
+   "start": 16.49402985074627,
+   "end": 17.03134328358209
+  },
+  {
+   "text": "der Zwanziger den bunten",
+   "start": 17.03134328358209,
+   "end": 18.464179104477612
+  },
+  {
+   "text": "Bienenfresser.",
+   "start": 18.464179104477612,
+   "end": 19.3
+  },
+  {
+   "text": "Auf dem Fünfziger landet",
+   "start": 19.675,
+   "end": 21.162179487179486
+  },
+  {
+   "text": "der Weißstorch.",
+   "start": 21.162179487179486,
+   "end": 22.091666666666665
+  },
+  {
+   "text": "Auf den Hunderter kommt",
+   "start": 22.46666666666667,
+   "end": 23.842735042735043
+  },
+  {
+   "text": "der Säbelschnäbler,",
+   "start": 23.842735042735043,
+   "end": 24.97948717948718
+  },
+  {
+   "text": "auf den Zweihunderter der",
+   "start": 24.97948717948718,
+   "end": 26.475213675213677
+  },
+  {
+   "text": "Basstölpel.",
+   "start": 26.475213675213677,
+   "end": 27.133333333333336
+  },
+  {
+   "text": "Gestaltet hat den Entwurf",
+   "start": 27.508333333333333,
+   "end": 28.884119496855345
+  },
+  {
+   "text": "ein Atelier aus Deutschland.",
+   "start": 28.884119496855345,
+   "end": 30.424999999999997
+  },
+  {
+   "text": "Im Portemonnaie landen die",
+   "start": 30.8,
+   "end": 32.38457711442786
+  },
+  {
+   "text": "Scheine aber erst Anfang",
+   "start": 32.38457711442786,
+   "end": 33.84726368159204
+  },
+  {
+   "text": "der 2030er-Jahre.",
+   "start": 33.84726368159204,
+   "end": 34.88333333333333
+  },
+  {
+   "text": "Deine alten Scheine bleiben",
+   "start": 35.25833333333333,
+   "end": 36.941954022988504
+  },
+  {
+   "text": "laut Zentralbank weiter gültig.",
+   "start": 36.941954022988504,
+   "end": 38.875
+  },
+  {
+   "text": "Vögel oder lieber berühmte",
+   "start": 39.25,
+   "end": 40.71328502415459
+  },
+  {
+   "text": "Köpfe wie Beethoven:",
+   "start": 40.71328502415459,
+   "end": 41.83888888888889
+  },
+  {
+   "text": "Was hättest du gewählt?",
+   "start": 41.83888888888889,
+   "end": 43.13333333333333
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: ZDFheute, Deutschlandfunk, tagesschau, Spiegel, Europäische Zentralbank · Vogelfotos: Symbolbilder, nicht die Banknoten-Entwürfe"
+}

@@ -5344,8 +5344,8 @@
     "mood": "nuetzlich",
     "file": "music/files/incompetech-Kevin_MacLeod-Music_for_Manatees.mp3",
     "seconds": 1056,
-    "used": 0,
-    "lastUsed": null
+    "used": 1,
+    "lastUsed": "2026-12-15T05:45:55.976Z"
   },
   {
     "source": "incompetech",
@@ -5358,6 +5358,48 @@
     "mood": "nuetzlich",
     "file": "music/files/incompetech-Kevin_MacLeod-Hillbilly_Swing.mp3",
     "seconds": 167,
+    "used": 0,
+    "lastUsed": null
+  },
+  {
+    "source": "incompetech",
+    "title": "Tafi Maradi",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tafi%20Maradi.mp3",
+    "mood": "nuetzlich",
+    "file": "music/files/incompetech-Kevin_MacLeod-Tafi_Maradi.mp3",
+    "seconds": 159,
+    "used": 0,
+    "lastUsed": null
+  },
+  {
+    "source": "incompetech",
+    "title": "Canon in D for Autoharp",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Canon%20in%20D%20for%20Autoharp.mp3",
+    "mood": "nuetzlich",
+    "file": "music/files/incompetech-Kevin_MacLeod-Canon_in_D_for_Autoharp.mp3",
+    "seconds": 340,
+    "used": 0,
+    "lastUsed": null
+  },
+  {
+    "source": "incompetech",
+    "title": "Devonshire Waltz Allegretto",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://incompetech.com",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Devonshire%20Waltz%20Allegretto.mp3",
+    "mood": "nuetzlich",
+    "file": "music/files/incompetech-Kevin_MacLeod-Devonshire_Waltz_Allegretto.mp3",
+    "seconds": 313,
     "used": 0,
     "lastUsed": null
   }
