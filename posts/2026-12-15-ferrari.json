@@ -1,0 +1,161 @@
+{
+  "id": "2026-12-15-ferrari",
+  "date": "2026-12-14T11:30:00Z",
+  "category": "Sport",
+  "topic": "sport",
+  "tone": "sachlich",
+  "test": "zahl-einstieg",
+  "sources": [
+    {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/motorsport/formel1/ferrari-und-teamchef-vasseur-trennen-sich-nach-zoff-saison,vasseur-ferrari-trennung-100.html"
+    },
+    {
+      "name": "Formula1.com",
+      "url": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw"
+    },
+    {
+      "name": "GrandPrix.com",
+      "url": "https://www.grandprix.com/news/vasseur-resigns-as-ferrari-team-principal-vigna-takes-interim-charge.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/sport/formel1/Schumacher-gibt-Einblicke-in-eskalierten-Ferrari-Zoff-und-wundert-sich-id31645155.html"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-15-ferrari.jpg",
+    "credit": "Dorian Schuster (XaviYuahanda)",
+    "short": "Foto: Dorian Schuster, CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Formula1Gabelhofen2022_(09).jpg",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Ferrari-Teamchef Vasseur hört auf – mit sofortiger Wirkung 🏎️",
+    "voice": [
+      "Vier Jahre, acht Siege, und jetzt ist Schluss.",
+      "Ferrari-Teamchef Fred Vasseur hört auf, mit sofortiger Wirkung.",
+      "Er nennt persönliche Gründe.",
+      "Unter ihm holte Ferrari acht Rennsiege und einundfünfzig Podestplätze.",
+      "Zweimal wurde das Team Zweiter, auch in dieser Saison, hinter Mercedes.",
+      "Dazu kam Ärger im eigenen Team: Die beiden Fahrer kämpften oft gegeneinander.",
+      "Lewis Hamilton wurde in der Fahrer-Wertung nur Fünfter.",
+      "Sein Teamkollege Charles Leclerc landete auf Platz sechs.",
+      "Bis ein Nachfolger feststeht, führt Ferrari-Chef Benedetto Vigna das Team.",
+      "Der neue Teamchef soll vor dem Saisonstart im März feststehen.",
+      "Was meinst du: Wird Ferrari mit neuem Chef endlich Weltmeister, ja oder nein?"
+    ],
+    "voiceText": [
+      "4 Jahre, 8 Siege, und jetzt ist Schluss.",
+      "Ferrari-Teamchef Fred Vasseur hört auf, mit sofortiger Wirkung.",
+      "Er nennt persönliche Gründe.",
+      "Unter ihm holte Ferrari 8 Rennsiege und 51 Podestplätze.",
+      "Zweimal wurde das Team Zweiter, auch in dieser Saison, hinter Mercedes.",
+      "Dazu kam Ärger im eigenen Team: Die beiden Fahrer kämpften oft gegeneinander.",
+      "Lewis Hamilton wurde in der Fahrer-Wertung nur Fünfter.",
+      "Sein Teamkollege Charles Leclerc landete auf Platz 6.",
+      "Bis ein Nachfolger feststeht, führt Ferrari-Chef Benedetto Vigna das Team.",
+      "Der neue Teamchef soll vor dem Saisonstart im März feststehen.",
+      "Was meinst du: Wird Ferrari mit neuem Chef endlich Weltmeister, ja oder nein?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-15-ferrari.jpg",
+        "symbolbild": true,
+        "credit": "Dorian Schuster, CC BY-SA 4.0",
+        "big": "4 Jahre · 8 Siege",
+        "sub": "Fred Vasseur, Ferrari-Teamchef seit 2023 (Archivbild)"
+      },
+      {
+        "typ": "datum",
+        "tag": "14",
+        "monat": "Dezember",
+        "jahr": "2026",
+        "big": "ab sofort",
+        "sub": "Ferrari nimmt Vasseurs Rücktritt an"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-15-ferrari-5.jpg",
+        "symbolbild": true,
+        "credit": "Liauzh, CC BY-SA 4.0",
+        "big": "persönliche Gründe",
+        "sub": "so begründet Vasseur seinen Abschied (Archivbild 2025)"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          { "name": "Rennsiege", "wert": 8, "text": "8" },
+          { "name": "Podestplätze", "wert": 51, "text": "51" }
+        ],
+        "hervor": 1,
+        "big": "51 Podien",
+        "sub": "Ferraris Bilanz unter Vasseur (2023–2026)"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          { "jahr": "2023", "text": "Start" },
+          { "jahr": "2024", "text": "Platz 2" },
+          { "jahr": "2026", "text": "Platz 2" }
+        ],
+        "aktiv": 2,
+        "big": "2× Platz 2",
+        "sub": "Team-Wertung – 2026 hinter Mercedes"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-15-ferrari-2.jpg",
+        "symbolbild": true,
+        "credit": "Interceptor73, CC BY 2.0",
+        "big": "Zoff im Team",
+        "sub": "Leclerc vs. Hamilton – Archivbild Monza 2019"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-15-ferrari-3.jpg",
+        "symbolbild": true,
+        "credit": "Liauzh, CC BY-SA 4.0",
+        "big": "Platz 5",
+        "sub": "Lewis Hamilton in der Fahrer-WM 2026"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-15-ferrari-4.jpg",
+        "symbolbild": true,
+        "credit": "Liauzh, CC BY-SA 4.0",
+        "big": "Platz 6",
+        "sub": "Charles Leclerc in der Fahrer-WM 2026"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-15-ferrari-6.jpg",
+        "symbolbild": true,
+        "credit": "Stefano Mecchia, CC BY 2.0",
+        "big": "Übergang",
+        "sub": "Ferrari-Chef Benedetto Vigna leitet das Team vorerst"
+      },
+      {
+        "typ": "datum",
+        "tag": "13",
+        "monat": "März",
+        "jahr": "2027",
+        "big": "bis zum Start",
+        "sub": "Saisonstart 2027 in Bahrain – dann soll der Neue feststehen"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-15-ferrari-3.jpg",
+        "symbolbild": true,
+        "credit": "Liauzh, CC BY-SA 4.0",
+        "big": "Ja oder nein?",
+        "sub": "Wird Ferrari mit neuem Chef Weltmeister? 👇"
+      }
+    ],
+    "szeneHinweis": "Fotos: Archiv-Symbolbilder"
+  },
+  "caption": "Ferrari ohne Teamchef: Fred Vasseur hört nach vier Jahren in der Formel 1 bei Ferrari auf – mit sofortiger Wirkung. 🏎️\n\nVasseur nennt persönliche Gründe. Unter ihm holte Ferrari 8 Rennsiege und 51 Podestplätze und wurde 2024 und 2026 Zweiter der Team-Wertung. 2026 lief es aber auch intern schwierig: Lewis Hamilton (WM-Fünfter) und Charles Leclerc (Sechster) kämpften laut Sportschau oft gegeneinander. Bis ein Nachfolger feststeht, leitet Ferrari-Chef Benedetto Vigna das Team; der neue Teamchef soll vor dem Saisonstart am 13. März 2027 feststehen.\n\nSchick das jemandem, der für Ferrari fiebert. ❤️\nWird Ferrari mit neuem Chef endlich Weltmeister – ja oder nein? 👇\n\nQuellen: Sportschau, Formula1.com, GrandPrix.com, n-tv (14./15.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Fotos sind Archiv-Symbolbilder: Vasseur: Dorian Schuster, CC BY-SA 4.0; Hamilton, Leclerc und Ferrari-Box 2025: Liauzh, CC BY-SA 4.0; Leclerc vs. Hamilton 2019: Interceptor73, CC BY 2.0 – via Wikimedia Commons; Maranello: Stefano Mecchia, CC BY 2.0 (Flickr).\n\n#nachrichten #formel1 #ferrari #hamilton #leclerc"
+}

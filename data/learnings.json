@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-15T05:17:46.844Z",
+  "aktualisiert": "2026-12-15T09:41:30.222Z",
   "ranking": [
     {
       "gruppe": "uhrzeit:18",
@@ -38,16 +38,16 @@
     },
     {
       "gruppe": "ton:ueberraschend",
-      "posts": 12,
-      "punkte": 2.49,
-      "reichweite": 98,
+      "posts": 13,
+      "punkte": 2.52,
+      "reichweite": 93,
       "follower": 0
     },
     {
       "gruppe": "uhrzeit:7",
-      "posts": 16,
-      "punkte": 2.48,
-      "reichweite": 144,
+      "posts": 17,
+      "punkte": 2.5,
+      "reichweite": 138,
       "follower": 0
     },
     {
@@ -72,17 +72,10 @@
       "follower": 0
     },
     {
-      "gruppe": "ton:sachlich",
-      "posts": 46,
-      "punkte": 1.61,
-      "reichweite": 129,
-      "follower": 0
-    },
-    {
       "gruppe": "thema:sport",
-      "posts": 24,
-      "punkte": 1.6,
-      "reichweite": 140,
+      "posts": 25,
+      "punkte": 1.66,
+      "reichweite": 136,
       "follower": 0
     },
     {
@@ -93,17 +86,24 @@
       "follower": 0
     },
     {
-      "gruppe": "uhrzeit:6",
-      "posts": 15,
-      "punkte": 1.1,
-      "reichweite": 121,
+      "gruppe": "ton:sachlich",
+      "posts": 47,
+      "punkte": 1.57,
+      "reichweite": 127,
       "follower": 0
     },
     {
       "gruppe": "format:video",
-      "posts": 34,
-      "punkte": 1.06,
-      "reichweite": 122,
+      "posts": 36,
+      "punkte": 1.08,
+      "reichweite": 117,
+      "follower": 0
+    },
+    {
+      "gruppe": "uhrzeit:6",
+      "posts": 16,
+      "punkte": 1.03,
+      "reichweite": 116,
       "follower": 0
     },
     {
@@ -129,9 +129,9 @@
     },
     {
       "gruppe": "thema:geld",
-      "posts": 3,
-      "punkte": 0.26,
-      "reichweite": 87,
+      "posts": 4,
+      "punkte": 0.2,
+      "reichweite": 76,
       "follower": 0
     }
   ]
