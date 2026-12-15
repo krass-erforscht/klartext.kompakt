@@ -2336,5 +2336,20 @@
       "ig_reels_video_view_total_time": 173347
     },
     "statsAt": "2026-12-15T09:41:30.114Z"
+  },
+  {
+    "id": "2026-12-15-ferrari",
+    "postedAt": "2026-12-15T10:07:04.667Z",
+    "topic": "sport",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.sportschau.de/motorsport/formel1/ferrari-und-teamchef-vasseur-trennen-sich-nach-zoff-saison,vasseur-ferrari-trennung-100.html",
+    "sourceUrls": [
+      "https://www.sportschau.de/motorsport/formel1/ferrari-und-teamchef-vasseur-trennen-sich-nach-zoff-saison,vasseur-ferrari-trennung-100.html",
+      "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
+      "https://www.grandprix.com/news/vasseur-resigns-as-ferrari-team-principal-vigna-takes-interim-charge.html",
+      "https://www.n-tv.de/sport/formel1/Schumacher-gibt-Einblicke-in-eskalierten-Ferrari-Zoff-und-wundert-sich-id31645155.html"
+    ],
+    "mediaId": "17995974831081624",
+    "format": "video"
   }
 ]
