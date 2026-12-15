@@ -2309,5 +2309,21 @@
       "ig_reels_video_view_total_time": 98699
     },
     "statsAt": "2026-12-15T05:17:46.721Z"
+  },
+  {
+    "id": "2026-12-15-euroscheine",
+    "postedAt": "2026-12-15T05:49:59.240Z",
+    "topic": "geld",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.zdfheute.de/wirtschaft/euro-banknoten-design-voegel-fluesse-100.html",
+    "sourceUrls": [
+      "https://www.zdfheute.de/wirtschaft/euro-banknoten-design-voegel-fluesse-100.html",
+      "https://www.deutschlandfunk.de/euroscheine-zieren-kuenftig-vogelmotive-100.html",
+      "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
+      "https://www.spiegel.de/wirtschaft/service/neue-euro-scheine-ezb-stellt-banknoten-mit-vogelmotiven-vor-a-32c80f8e-9cae-4f7e-9478-39d27c2a9e9f",
+      "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/html/design-proposals.en.html"
+    ],
+    "mediaId": "18120707897040141",
+    "format": "video"
   }
 ]
