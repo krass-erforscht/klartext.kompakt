@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-14T19:00:44.997Z",
+  "datum": "2026-12-15T05:17:46.918Z",
   "hinweise": [
     "Thema: „sport“ erreicht im Mittel 119,5 Konten, „geld“ nur 32 (24 bzw. 5 Posts).",
     "Ton: „sachlich“ erreicht im Mittel 111 Konten, „locker“ nur 66 (51 bzw. 8 Posts).",
@@ -8,7 +8,7 @@
     "Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „frage-einstieg“ nur 73,5 (8 bzw. 4 Posts).",
     "Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.6105534105534105,
+  "watchCorr": 0.5562851782363978,
   "vergleich": [
     {
       "merkmal": "format",
@@ -36,7 +36,7 @@
           "reichweite": 108.5,
           "likes_pro_1000": 7.3477127281346295,
           "teilen_speichern_pro_1000": 0.711068973690448,
-          "wiedergabe_s": 6.397
+          "wiedergabe_s": 6.313000000000001
         }
       ]
     },
@@ -50,7 +50,7 @@
           "reichweite": 119.5,
           "likes_pro_1000": 13.9839333531687,
           "teilen_speichern_pro_1000": 0.5950609937518596,
-          "wiedergabe_s": 4.971
+          "wiedergabe_s": 4.724
         },
         {
           "wert": "welt",
@@ -58,7 +58,7 @@
           "reichweite": 114.5,
           "likes_pro_1000": 9.361702127659575,
           "teilen_speichern_pro_1000": 0.851063829787234,
-          "wiedergabe_s": 7.511
+          "wiedergabe_s": 7.7805
         },
         {
           "wert": "umwelt",
@@ -74,7 +74,7 @@
           "reichweite": 108.5,
           "likes_pro_1000": 16.299918500407497,
           "teilen_speichern_pro_1000": 2.444987775061125,
-          "wiedergabe_s": 4.195
+          "wiedergabe_s": 4.2795000000000005
         },
         {
           "wert": "alltag",
@@ -104,7 +104,7 @@
           "reichweite": 111,
           "likes_pro_1000": 12.844036697247708,
           "teilen_speichern_pro_1000": 1.0008340283569641,
-          "wiedergabe_s": 5.7665
+          "wiedergabe_s": 5.5835
         },
         {
           "wert": "ueberraschend",
@@ -112,7 +112,7 @@
           "reichweite": 83.5,
           "likes_pro_1000": 24.66189339697693,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 3.917
+          "wiedergabe_s": 3.94
         },
         {
           "wert": "locker",
@@ -120,7 +120,7 @@
           "reichweite": 66,
           "likes_pro_1000": 23.688663282571913,
           "teilen_speichern_pro_1000": 1.6920473773265652,
-          "wiedergabe_s": 3.556
+          "wiedergabe_s": 3.7995
         }
       ]
     },
@@ -142,7 +142,7 @@
           "reichweite": 111,
           "likes_pro_1000": 8.169934640522877,
           "teilen_speichern_pro_1000": 0.5446623093681918,
-          "wiedergabe_s": 6.612
+          "wiedergabe_s": 6.479
         },
         {
           "wert": "11 Uhr",
@@ -166,7 +166,7 @@
           "reichweite": 108,
           "likes_pro_1000": 4.761904761904763,
           "teilen_speichern_pro_1000": 0.7936507936507936,
-          "wiedergabe_s": 5.969
+          "wiedergabe_s": 5.849
         },
         {
           "wert": "16 Uhr",
@@ -196,7 +196,7 @@
           "reichweite": 141,
           "likes_pro_1000": 15.80135440180587,
           "teilen_speichern_pro_1000": 0.7524454477050414,
-          "wiedergabe_s": 4.107
+          "wiedergabe_s": 4.7745
         },
         {
           "wert": "Mo",
@@ -236,7 +236,7 @@
           "reichweite": 106.5,
           "likes_pro_1000": 16.314779270633395,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 4.087
+          "wiedergabe_s": 4.141
         },
         {
           "wert": "Mi",
@@ -244,7 +244,7 @@
           "reichweite": 103.5,
           "likes_pro_1000": 20.937188434695912,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 4.624499999999999
+          "wiedergabe_s": 4.6114999999999995
         }
       ]
     },
@@ -258,7 +258,7 @@
           "reichweite": 110,
           "likes_pro_1000": 13.079847908745247,
           "teilen_speichern_pro_1000": 0.9125475285171103,
-          "wiedergabe_s": 5.415
+          "wiedergabe_s": 5.397
         },
         {
           "wert": "kurz (≤45 Zeichen)",
@@ -288,7 +288,7 @@
           "reichweite": 107.5,
           "likes_pro_1000": 15.756035578144854,
           "teilen_speichern_pro_1000": 0.7623888182973316,
-          "wiedergabe_s": 5.752
+          "wiedergabe_s": 5.633
         }
       ]
     },
@@ -340,7 +340,7 @@
           "reichweite": 107,
           "likes_pro_1000": 6.912442396313365,
           "teilen_speichern_pro_1000": 0.7680491551459293,
-          "wiedergabe_s": 6.4605
+          "wiedergabe_s": 6.397
         }
       ]
     },
@@ -362,7 +362,7 @@
           "reichweite": 106.5,
           "likes_pro_1000": 6.987577639751553,
           "teilen_speichern_pro_1000": 0.7763975155279502,
-          "wiedergabe_s": 6.6025
+          "wiedergabe_s": 6.5329999999999995
         }
       ]
     },
@@ -376,7 +376,7 @@
           "reichweite": 121.5,
           "likes_pro_1000": 5.060728744939271,
           "teilen_speichern_pro_1000": 2.0242914979757085,
-          "wiedergabe_s": 6.089
+          "wiedergabe_s": 5.969
         },
         {
           "wert": "schleife-ohne",
@@ -400,7 +400,7 @@
           "reichweite": 112,
           "likes_pro_1000": 10.989010989010989,
           "teilen_speichern_pro_1000": 2.197802197802198,
-          "wiedergabe_s": 7.849
+          "wiedergabe_s": 6.8149999999999995
         },
         {
           "wert": "aussage-titel",
@@ -424,7 +424,7 @@
           "reichweite": 98,
           "likes_pro_1000": 4.219409282700422,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 9.36
+          "wiedergabe_s": 8.05
         },
         {
           "wert": "kurz-video",
@@ -1834,15 +1834,15 @@
       "test": "teilen-anreiz",
       "symbolvideo": "echtes Video",
       "reichweite": 105,
-      "aufrufe": null,
+      "aufrufe": 111,
       "likes": 0,
       "kommentare": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": null,
-      "wiedergabe_anteil": null,
+      "wiedergabe_s": 4.571,
+      "wiedergabe_anteil": 0.10630232558139534,
       "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
     },
@@ -2205,8 +2205,8 @@
       "saves": 0,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": null,
-      "wiedergabe_anteil": null,
+      "wiedergabe_s": 9.198,
+      "wiedergabe_anteil": 0.19528662420382165,
       "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
     },
@@ -2338,15 +2338,15 @@
       "test": "frage-einstieg-ohne",
       "symbolvideo": "echtes Video",
       "reichweite": 103,
-      "aufrufe": null,
+      "aufrufe": 110,
       "likes": 1,
       "kommentare": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": null,
-      "wiedergabe_anteil": null,
+      "wiedergabe_s": 4.652,
+      "wiedergabe_anteil": 0.12146214099216711,
       "likes_pro_1000": 9.70873786407767,
       "teilen_speichern_pro_1000": 0
     },
@@ -2478,15 +2478,15 @@
       "test": "zahl-einstieg",
       "symbolvideo": "echtes Video",
       "reichweite": 15,
-      "aufrufe": null,
+      "aufrufe": 18,
       "likes": 0,
       "kommentare": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": null,
-      "wiedergabe_anteil": null,
+      "wiedergabe_s": 5.397,
+      "wiedergabe_anteil": 0.13004819277108434,
       "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
     },

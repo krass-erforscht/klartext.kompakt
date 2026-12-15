@@ -1,4 +1,4 @@
-# Algorithmus-Analyse (2026-12-14)
+# Algorithmus-Analyse (2026-12-15)
 
 75 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
 Gesamtreichweite: 7.843 Konten, Median pro Post: 109.
@@ -32,16 +32,16 @@ Gesamtreichweite: 7.843 Konten, Median pro Post: 109.
 |---|---|---|---|---|---|
 | zusammen | 3 | 144 | 14,8 | 1,9 | 5,3 |
 | bilder | 32 | 111 | 26,9 | 1 | 3,3 |
-| video | 40 | 108,5 | 7,3 | 0,7 | 6,4 |
+| video | 40 | 108,5 | 7,3 | 0,7 | 6,3 |
 
 ### Thema
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sport | 24 | 119,5 | 14 | 0,6 | 5 |
-| welt | 12 | 114,5 | 9,4 | 0,9 | 7,5 |
+| sport | 24 | 119,5 | 14 | 0,6 | 4,7 |
+| welt | 12 | 114,5 | 9,4 | 0,9 | 7,8 |
 | umwelt | 13 | 110 | 16 | 0,7 | 5,5 |
-| digital | 14 | 108,5 | 16,3 | 2,4 | 4,2 |
+| digital | 14 | 108,5 | 16,3 | 2,4 | 4,3 |
 | alltag | 7 | 34 | 31,3 | 0 | 3,4 |
 | geld | 5 | 32 | 34,4 | 0 | 2,9 |
 
@@ -49,19 +49,19 @@ Gesamtreichweite: 7.843 Konten, Median pro Post: 109.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sachlich | 51 | 111 | 12,8 | 1 | 5,8 |
+| sachlich | 51 | 111 | 12,8 | 1 | 5,6 |
 | ueberraschend | 16 | 83,5 | 24,7 | 0 | 3,9 |
-| locker | 8 | 66 | 23,7 | 1,7 | 3,6 |
+| locker | 8 | 66 | 23,7 | 1,7 | 3,8 |
 
 ### Uhrzeit
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | 7 Uhr | 18 | 132,5 | 18,1 | 0,9 | 3,6 |
-| 6 Uhr | 16 | 111 | 8,2 | 0,5 | 6,6 |
+| 6 Uhr | 16 | 111 | 8,2 | 0,5 | 6,5 |
 | 11 Uhr | 7 | 110 | 5,5 | 0 | 7,6 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
-| 20 Uhr | 13 | 108 | 4,8 | 0,8 | 6 |
+| 20 Uhr | 13 | 108 | 4,8 | 0,8 | 5,8 |
 | 16 Uhr | 2 | 104,5 | 9,6 | 4,8 | 5,3 |
 | 18 Uhr | 8 | 52,5 | 43 | 4,1 | 2,7 |
 
@@ -69,7 +69,7 @@ Gesamtreichweite: 7.843 Konten, Median pro Post: 109.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| So | 10 | 141 | 15,8 | 0,8 | 4,1 |
+| So | 10 | 141 | 15,8 | 0,8 | 4,8 |
 | Mo | 10 | 124 | 12 | 3 | 4,8 |
 | Do | 12 | 111,5 | 18,5 | 0 | 5,4 |
 | Sa | 10 | 109,5 | 15,4 | 2,2 | 6,1 |
@@ -89,7 +89,7 @@ Gesamtreichweite: 7.843 Konten, Median pro Post: 109.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | ohne Zahl | 33 | 111 | 15,4 | 1 | 3,7 |
-| mit Zahl | 42 | 107,5 | 15,8 | 0,8 | 5,8 |
+| mit Zahl | 42 | 107,5 | 15,8 | 0,8 | 5,6 |
 
 ### Frage oder Aussage
 
@@ -104,26 +104,26 @@ Gesamtreichweite: 7.843 Konten, Median pro Post: 109.
 |---|---|---|---|---|---|
 | bis 15 s | 1 | 393 | 12,7 | 2,5 | 5,1 |
 | 16–25 s | 3 | 144 | 15,2 | 0 | 5,4 |
-| über 25 s | 39 | 107 | 6,9 | 0,8 | 6,5 |
+| über 25 s | 39 | 107 | 6,9 | 0,8 | 6,4 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
-| echtes Video | 28 | 106,5 | 7 | 0,8 | 6,6 |
+| echtes Video | 28 | 106,5 | 7 | 0,8 | 6,5 |
 
 ### Getestete Regel (Feld „test“ im Post)
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6,1 |
+| teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6 |
 | schleife-ohne | 4 | 114 | 2,3 | 0 | 7,5 |
 | zahl-einstieg-ohne | 2 | 113,5 | 8,8 | 0 | 7 |
-| frage-einstieg-ohne | 4 | 112 | 11 | 2,2 | 7,8 |
+| frage-einstieg-ohne | 4 | 112 | 11 | 2,2 | 6,8 |
 | aussage-titel | 3 | 107 | 8,6 | 0 | 5,8 |
 | schleife | 5 | 102 | 12,8 | 0 | 6,3 |
-| zahl-einstieg | 3 | 98 | 4,2 | 0 | 9,4 |
+| zahl-einstieg | 3 | 98 | 4,2 | 0 | 8,1 |
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
 | frage-einstieg | 4 | 73,5 | 10,5 | 0 | 5,6 |
 
@@ -180,7 +180,7 @@ Gesamtreichweite: 7.843 Konten, Median pro Post: 109.
 | 2026-11-24 | Black Friday: Viele Rabatte sind kleiner, als | video | 15 | 21 | 0 | 0 | 0 | – | 3,3 s | 11 % |
 | 2026-11-24 | Die Schaltsekunde wird abgeschafft – das ände | video | 134 | 148 | 0 | 0 | 0 | – | 11 s | 29 % |
 | 2026-11-25 | Führerschein aufs Handy: Ende November soll e | video | 60 | 66 | 0 | 0 | 0 | – | 3,5 s | 10 % |
-| 2026-11-25 | Senegal ist wieder Afrikameister – 10 Monate  | video | 105 | – | 0 | 0 | 0 | – | – | – |
+| 2026-11-25 | Senegal ist wieder Afrikameister – 10 Monate  | video | 105 | 111 | 0 | 0 | 0 | – | 4,6 s | 11 % |
 | 2026-11-26 | Neue Bilder: Sonde schlug stadiongroßen Krate | video | 111 | 115 | 0 | 0 | 0 | – | 6,2 s | 15 % |
 | 2026-12-01 | Start-up aus Bayern plant Rakete mit über 100 | video | 128 | 133 | 2 | 0 | 0 | – | 6,4 s | 15 % |
 | 2026-12-01 | Ford baut bald keine Autos mehr in Köln – nac | video | 108 | 117 | 0 | 0 | 0 | – | 6,5 s | 14 % |
@@ -193,17 +193,17 @@ Gesamtreichweite: 7.843 Konten, Median pro Post: 109.
 | 2026-12-05 | Handballerinnen schlagen Angstgegner Schweden | video | 102 | 110 | 0 | 0 | 0 | – | 6,3 s | 14 % |
 | 2026-12-05 | 340 km Stromautobahn ohne eigene Masten: Ultr | video | 110 | 118 | 1 | 0 | 0 | – | 7,6 s | 17 % |
 | 2026-12-06 | Torwart trifft in letzter Sekunde: Hannover h | video | 111 | 127 | 3 | 0 | 0 | – | 9,8 s | 22 % |
-| 2026-12-06 | 413.000 € für ein Bob-Ross-Bild – fast 7× so  | video | 7 | 8 | 0 | 0 | 0 | – | – | – |
+| 2026-12-06 | 413.000 € für ein Bob-Ross-Bild – fast 7× so  | video | 7 | 8 | 0 | 0 | 0 | – | 9,2 s | 20 % |
 | 2026-12-07 | 19 Millionen bei einem Konzert: Drake bricht  | video | 113 | 124 | 0 | 1 | 0 | – | 5,8 s | 15 % |
 | 2026-12-07 | 11 Tore, Siegtor in Minute 99: Betis gewinnt  | video | 43 | 45 | 0 | 0 | 0 | – | 4,6 s | 11 % |
 | 2026-12-08 | 22 Tore in einem Spiel: Spanierin bricht den  | video | 128 | 140 | 2 | 0 | 0 | – | 12,4 s | 28 % |
 | 2026-12-08 | Erste Bilder vom NASA-Teleskop Roman: über 1  | video | 27 | 33 | 0 | 0 | 0 | – | 4 s | 9 % |
-| 2026-12-09 | 3:5 gegen den Vorletzten: Bayern verliert zu  | video | 103 | – | 1 | 0 | 0 | – | – | – |
+| 2026-12-09 | 3:5 gegen den Vorletzten: Bayern verliert zu  | video | 103 | 110 | 1 | 0 | 0 | – | 4,7 s | 12 % |
 | 2026-12-09 | Unwetter-Warnung vor Glatteis: Zur Arbeit mus | video | 104 | 110 | 0 | 0 | 0 | – | 6,6 s | 17 % |
 | 2026-12-10 | 2:1 in der Nachspielzeit: Joker Beier schießt | video | 111 | 120 | 2 | 0 | 0 | – | 7,8 s | 18 % |
 | 2026-12-10 | 7,2 Millionen Dollar: Dianas „Rachekleid“ bri | video | 124 | 140 | 0 | 0 | 0 | – | 10,7 s | 27 % |
 | 2026-12-11 | Formel 1 holt den V8 zurück – ab 2030 wird es | video | 101 | 114 | 2 | 0 | 0 | – | 6,6 s | 15 % |
-| 2026-12-11 | 8 von 9 Preisen: „GTA 6“ ist das Spiel des Ja | video | 15 | – | 0 | 0 | 0 | – | – | – |
+| 2026-12-11 | 8 von 9 Preisen: „GTA 6“ ist das Spiel des Ja | video | 15 | 18 | 0 | 0 | 0 | – | 5,4 s | 13 % |
 | 2026-12-12 | Joshua schlägt Fury – nach fast 10 Jahren War | video | 126 | 140 | 0 | 0 | 0 | – | 7,3 s | 18 % |
 | 2026-12-12 | Dank Notizen von 1981: Voyager 1 funkt aus 25 | video | 98 | 113 | 1 | 0 | 0 | – | 8,1 s | 19 % |
 
