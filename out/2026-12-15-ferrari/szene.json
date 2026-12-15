@@ -1,0 +1,375 @@
+{
+ "duration": 46.333333333333336,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-15-ferrari.jpg",
+   "symbolbild": true,
+   "credit": "Dorian Schuster, CC BY-SA 4.0",
+   "big": "4 Jahre · 8 Siege",
+   "sub": "Fred Vasseur, Ferrari-Teamchef seit 2023 (Archivbild)",
+   "start": 0,
+   "end": 3.175
+  },
+  {
+   "typ": "datum",
+   "tag": "14",
+   "monat": "Dezember",
+   "jahr": "2026",
+   "big": "ab sofort",
+   "sub": "Ferrari nimmt Vasseurs Rücktritt an",
+   "start": 3.175,
+   "end": 7.883333333333334
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-15-ferrari-5.jpg",
+   "symbolbild": true,
+   "credit": "Liauzh, CC BY-SA 4.0",
+   "big": "persönliche Gründe",
+   "sub": "so begründet Vasseur seinen Abschied (Archivbild 2025)",
+   "start": 7.883333333333334,
+   "end": 9.708333333333336
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Rennsiege",
+     "wert": 8,
+     "text": "8"
+    },
+    {
+     "name": "Podestplätze",
+     "wert": 51,
+     "text": "51"
+    }
+   ],
+   "hervor": 1,
+   "big": "51 Podien",
+   "sub": "Ferraris Bilanz unter Vasseur (2023–2026)",
+   "start": 9.708333333333336,
+   "end": 14.583333333333334
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "2023",
+     "text": "Start"
+    },
+    {
+     "jahr": "2024",
+     "text": "Platz 2"
+    },
+    {
+     "jahr": "2026",
+     "text": "Platz 2"
+    }
+   ],
+   "aktiv": 2,
+   "big": "2× Platz 2",
+   "sub": "Team-Wertung – 2026 hinter Mercedes",
+   "start": 14.583333333333334,
+   "end": 19.258333333333336
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-15-ferrari-2.jpg",
+   "symbolbild": true,
+   "credit": "Interceptor73, CC BY 2.0",
+   "big": "Zoff im Team",
+   "sub": "Leclerc vs. Hamilton – Archivbild Monza 2019",
+   "start": 19.258333333333336,
+   "end": 24.333333333333336
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-15-ferrari-3.jpg",
+   "symbolbild": true,
+   "credit": "Liauzh, CC BY-SA 4.0",
+   "big": "Platz 5",
+   "sub": "Lewis Hamilton in der Fahrer-WM 2026",
+   "start": 24.333333333333336,
+   "end": 27.791666666666664
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-15-ferrari-4.jpg",
+   "symbolbild": true,
+   "credit": "Liauzh, CC BY-SA 4.0",
+   "big": "Platz 6",
+   "sub": "Charles Leclerc in der Fahrer-WM 2026",
+   "start": 27.791666666666664,
+   "end": 31.733333333333334
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-15-ferrari-6.jpg",
+   "symbolbild": true,
+   "credit": "Stefano Mecchia, CC BY 2.0",
+   "big": "Übergang",
+   "sub": "Ferrari-Chef Benedetto Vigna leitet das Team vorerst",
+   "start": 31.733333333333334,
+   "end": 36.44166666666666
+  },
+  {
+   "typ": "datum",
+   "tag": "13",
+   "monat": "März",
+   "jahr": "2027",
+   "big": "bis zum Start",
+   "sub": "Saisonstart 2027 in Bahrain – dann soll der Neue feststehen",
+   "start": 36.44166666666666,
+   "end": 40.416666666666664
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-15-ferrari-3.jpg",
+   "symbolbild": true,
+   "credit": "Liauzh, CC BY-SA 4.0",
+   "big": "Ja oder nein?",
+   "sub": "Wird Ferrari mit neuem Chef Weltmeister? 👇",
+   "start": 40.416666666666664,
+   "end": 46.333333333333336
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 3.175,
+   "big": "4 Jahre · 8 Siege",
+   "sub": "Fred Vasseur, Ferrari-Teamchef seit 2023 (Archivbild)"
+  },
+  {
+   "start": 3.375,
+   "end": 7.883333333333334,
+   "big": "ab sofort",
+   "sub": "Ferrari nimmt Vasseurs Rücktritt an"
+  },
+  {
+   "start": 8.083333333333334,
+   "end": 9.708333333333336,
+   "big": "persönliche Gründe",
+   "sub": "so begründet Vasseur seinen Abschied (Archivbild 2025)"
+  },
+  {
+   "start": 9.908333333333335,
+   "end": 14.583333333333334,
+   "big": "51 Podien",
+   "sub": "Ferraris Bilanz unter Vasseur (2023–2026)"
+  },
+  {
+   "start": 14.783333333333333,
+   "end": 19.258333333333336,
+   "big": "2× Platz 2",
+   "sub": "Team-Wertung – 2026 hinter Mercedes"
+  },
+  {
+   "start": 19.458333333333336,
+   "end": 24.333333333333336,
+   "big": "Zoff im Team",
+   "sub": "Leclerc vs. Hamilton – Archivbild Monza 2019"
+  },
+  {
+   "start": 24.533333333333335,
+   "end": 27.791666666666664,
+   "big": "Platz 5",
+   "sub": "Lewis Hamilton in der Fahrer-WM 2026"
+  },
+  {
+   "start": 27.991666666666664,
+   "end": 31.733333333333334,
+   "big": "Platz 6",
+   "sub": "Charles Leclerc in der Fahrer-WM 2026"
+  },
+  {
+   "start": 31.933333333333334,
+   "end": 36.44166666666666,
+   "big": "Übergang",
+   "sub": "Ferrari-Chef Benedetto Vigna leitet das Team vorerst"
+  },
+  {
+   "start": 36.641666666666666,
+   "end": 40.416666666666664,
+   "big": "bis zum Start",
+   "sub": "Saisonstart 2027 in Bahrain – dann soll der Neue feststehen"
+  },
+  {
+   "start": 40.61666666666667,
+   "end": 46.333333333333336,
+   "big": "Ja oder nein?",
+   "sub": "Wird Ferrari mit neuem Chef Weltmeister? 👇"
+  }
+ ],
+ "captions": [
+  {
+   "text": "4 Jahre,",
+   "start": 0.15,
+   "end": 0.75
+  },
+  {
+   "text": "8 Siege,",
+   "start": 0.75,
+   "end": 1.35
+  },
+  {
+   "text": "und jetzt ist Schluss.",
+   "start": 1.35,
+   "end": 3
+  },
+  {
+   "text": "Ferrari-Teamchef Fred Vasseur hört",
+   "start": 3.375,
+   "end": 5.790300546448087
+  },
+  {
+   "text": "auf,",
+   "start": 5.790300546448087,
+   "end": 6.074453551912568
+  },
+  {
+   "text": "mit sofortiger Wirkung.",
+   "start": 6.074453551912568,
+   "end": 7.708333333333334
+  },
+  {
+   "text": "Er nennt persönliche Gründe.",
+   "start": 8.083333333333334,
+   "end": 9.533333333333333
+  },
+  {
+   "text": "Unter ihm holte Ferrari",
+   "start": 9.908333333333335,
+   "end": 11.825000000000001
+  },
+  {
+   "text": "8 Rennsiege und 51",
+   "start": 11.825000000000001,
+   "end": 13.325000000000001
+  },
+  {
+   "text": "Podestplätze.",
+   "start": 13.325000000000001,
+   "end": 14.408333333333335
+  },
+  {
+   "text": "Zweimal wurde das Team",
+   "start": 14.783333333333333,
+   "end": 16.17450980392157
+  },
+  {
+   "text": "Zweiter,",
+   "start": 16.17450980392157,
+   "end": 16.680392156862744
+  },
+  {
+   "text": "auch in dieser Saison,",
+   "start": 16.680392156862744,
+   "end": 18.07156862745098
+  },
+  {
+   "text": "hinter Mercedes.",
+   "start": 18.07156862745098,
+   "end": 19.083333333333332
+  },
+  {
+   "text": "Dazu kam Ärger im",
+   "start": 19.458333333333336,
+   "end": 20.538063063063063
+  },
+  {
+   "text": "eigenen Team:",
+   "start": 20.538063063063063,
+   "end": 21.36373873873874
+  },
+  {
+   "text": "Die beiden Fahrer kämpften",
+   "start": 21.36373873873874,
+   "end": 23.01509009009009
+  },
+  {
+   "text": "oft gegeneinander.",
+   "start": 23.01509009009009,
+   "end": 24.15833333333333
+  },
+  {
+   "text": "Lewis Hamilton wurde in",
+   "start": 24.533333333333335,
+   "end": 25.846604938271607
+  },
+  {
+   "text": "der Fahrer-Wertung nur Fünfter.",
+   "start": 25.846604938271607,
+   "end": 27.616666666666667
+  },
+  {
+   "text": "Sein Teamkollege Charles Leclerc",
+   "start": 27.991666666666664,
+   "end": 30.186538461538458
+  },
+  {
+   "text": "landete auf Platz 6.",
+   "start": 30.186538461538458,
+   "end": 31.55833333333333
+  },
+  {
+   "text": "Bis ein Nachfolger feststeht,",
+   "start": 31.933333333333334,
+   "end": 33.678703703703704
+  },
+  {
+   "text": "führt Ferrari-Chef Benedetto Vigna",
+   "start": 33.678703703703704,
+   "end": 35.725
+  },
+  {
+   "text": "das Team.",
+   "start": 35.725,
+   "end": 36.266666666666666
+  },
+  {
+   "text": "Der neue Teamchef soll",
+   "start": 36.641666666666666,
+   "end": 37.961666666666666
+  },
+  {
+   "text": "vor dem Saisonstart im",
+   "start": 37.961666666666666,
+   "end": 39.281666666666666
+  },
+  {
+   "text": "März feststehen.",
+   "start": 39.281666666666666,
+   "end": 40.24166666666667
+  },
+  {
+   "text": "Was meinst du:",
+   "start": 40.61666666666667,
+   "end": 41.58468468468469
+  },
+  {
+   "text": "Wird Ferrari mit neuem",
+   "start": 41.58468468468469,
+   "end": 43.10585585585586
+  },
+  {
+   "text": "Chef endlich Weltmeister,",
+   "start": 43.10585585585586,
+   "end": 44.83445945945946
+  },
+  {
+   "text": "ja oder nein?",
+   "start": 44.83445945945946,
+   "end": 45.733333333333334
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: Sportschau, Formula1.com, GrandPrix.com, n-tv · Fotos: Archiv-Symbolbilder"
+}
