@@ -1,0 +1,290 @@
+{
+ "duration": 35.475,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-16-handballhalbfinale.jpg",
+   "symbolbild": true,
+   "credit": "Steffen Prößdorf, CC BY-SA 4.0",
+   "big": "38:20",
+   "sub": "erstmals seit 2008 (Archivbild)",
+   "start": 0,
+   "end": 5.541666666666667
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Deutschland",
+     "wert": 38,
+     "text": "38"
+    },
+    {
+     "name": "Kroatien",
+     "wert": 20,
+     "text": "20"
+    }
+   ],
+   "hervor": 0,
+   "big": "+18 Tore",
+   "sub": "Hauptrunde, 15. Dezember 2026",
+   "start": 5.541666666666667,
+   "end": 10.116666666666667
+  },
+  {
+   "typ": "zahl",
+   "wert": "38",
+   "einheit": "Tore",
+   "big": "EM-Bestmarke",
+   "sub": "nie zuvor mehr als 36 Tore in einem EM-Spiel",
+   "start": 10.116666666666667,
+   "end": 14.341666666666669
+  },
+  {
+   "typ": "menge",
+   "von": 6,
+   "markiert": 6,
+   "big": "6 von 6",
+   "sub": "jedes EM-Spiel bisher gewonnen",
+   "start": 14.341666666666669,
+   "end": 17
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "1994",
+     "text": "Silber"
+    },
+    {
+     "jahr": "2008",
+     "text": "Halbfinale"
+    },
+    {
+     "jahr": "2026",
+     "text": "Halbfinale"
+    }
+   ],
+   "aktiv": 2,
+   "big": "seit 1994",
+   "sub": "wartet Deutschland auf eine EM-Medaille",
+   "start": 17,
+   "end": 21.724999999999998
+  },
+  {
+   "typ": "datum",
+   "tag": "16",
+   "monat": "Dezember",
+   "jahr": "2026",
+   "big": "18 Uhr",
+   "sub": "gegen die Niederlande um den Gruppensieg (ZDF)",
+   "start": 21.724999999999998,
+   "end": 25.683333333333334
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-05-handball.jpg",
+   "symbolbild": true,
+   "credit": "Steffen Prößdorf, CC BY-SA 4.0",
+   "big": "Remis reicht",
+   "sub": "Kapitänin Antje Döll (Archivbild 2024)",
+   "start": 25.683333333333334,
+   "end": 31.124999999999996
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-16-handballhalbfinale-2.jpg",
+   "symbolbild": true,
+   "credit": "Steffen Prößdorf, CC BY-SA 4.0",
+   "big": "Ja oder nein?",
+   "sub": "erster EM-Titel? 👇",
+   "start": 31.124999999999996,
+   "end": 35.475
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 5.541666666666667,
+   "big": "38:20",
+   "sub": "erstmals seit 2008 (Archivbild)"
+  },
+  {
+   "start": 5.741666666666667,
+   "end": 10.116666666666667,
+   "big": "+18 Tore",
+   "sub": "Hauptrunde, 15. Dezember 2026"
+  },
+  {
+   "start": 10.316666666666666,
+   "end": 14.341666666666669,
+   "big": "EM-Bestmarke",
+   "sub": "nie zuvor mehr als 36 Tore in einem EM-Spiel"
+  },
+  {
+   "start": 14.541666666666668,
+   "end": 17,
+   "big": "6 von 6",
+   "sub": "jedes EM-Spiel bisher gewonnen"
+  },
+  {
+   "start": 17.2,
+   "end": 21.724999999999998,
+   "big": "seit 1994",
+   "sub": "wartet Deutschland auf eine EM-Medaille"
+  },
+  {
+   "start": 21.924999999999997,
+   "end": 25.683333333333334,
+   "big": "18 Uhr",
+   "sub": "gegen die Niederlande um den Gruppensieg (ZDF)"
+  },
+  {
+   "start": 25.883333333333333,
+   "end": 31.124999999999996,
+   "big": "Remis reicht",
+   "sub": "Kapitänin Antje Döll (Archivbild 2024)"
+  },
+  {
+   "start": 31.324999999999996,
+   "end": 35.475,
+   "big": "Ja oder nein?",
+   "sub": "erster EM-Titel? 👇"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Deutschlands Handballerinnen stehen im",
+   "start": 0.15,
+   "end": 2.5973251028806583
+  },
+  {
+   "text": "EM-Halbfinale,",
+   "start": 2.5973251028806583,
+   "end": 3.498971193415638
+  },
+  {
+   "text": "zum ersten Mal seit",
+   "start": 3.498971193415638,
+   "end": 4.722633744855967
+  },
+  {
+   "text": "18 Jahren.",
+   "start": 4.722633744855967,
+   "end": 5.366666666666667
+  },
+  {
+   "text": "Gegen Kroatien gewannen sie",
+   "start": 5.741666666666667,
+   "end": 8.154432624113475
+  },
+  {
+   "text": "gestern Abend 38:20.",
+   "start": 8.154432624113475,
+   "end": 9.941666666666668
+  },
+  {
+   "text": "So viele Tore hat",
+   "start": 10.316666666666666,
+   "end": 11.339322916666667
+  },
+  {
+   "text": "Deutschland noch nie in",
+   "start": 11.339322916666667,
+   "end": 12.722916666666668
+  },
+  {
+   "text": "einem EM-Spiel geworfen.",
+   "start": 12.722916666666668,
+   "end": 14.166666666666668
+  },
+  {
+   "text": "Es ist der 6.",
+   "start": 14.541666666666668,
+   "end": 15.565229885057471
+  },
+  {
+   "text": "Sieg im 6.",
+   "start": 15.565229885057471,
+   "end": 16.35258620689655
+  },
+  {
+   "text": "Spiel.",
+   "start": 16.35258620689655,
+   "end": 16.825
+  },
+  {
+   "text": "Die letzte EM-Medaille gab",
+   "start": 17.2,
+   "end": 19.184210526315788
+  },
+  {
+   "text": "es vor 32 Jahren,",
+   "start": 19.184210526315788,
+   "end": 20.48157894736842
+  },
+  {
+   "text": "damals Silber.",
+   "start": 20.48157894736842,
+   "end": 21.549999999999997
+  },
+  {
+   "text": "Heute um 18 Uhr",
+   "start": 21.924999999999997,
+   "end": 22.902272727272724
+  },
+  {
+   "text": "geht es gegen die",
+   "start": 22.902272727272724,
+   "end": 24.009848484848483
+  },
+  {
+   "text": "Niederlande um Platz 1.",
+   "start": 24.009848484848483,
+   "end": 25.508333333333333
+  },
+  {
+   "text": "Schon ein Unentschieden reicht,",
+   "start": 25.883333333333333,
+   "end": 27.798780487804876
+  },
+  {
+   "text": "dann wartet im Halbfinale",
+   "start": 27.798780487804876,
+   "end": 29.343495934959346
+  },
+  {
+   "text": "nicht Topfavorit Norwegen.",
+   "start": 29.343495934959346,
+   "end": 30.949999999999996
+  },
+  {
+   "text": "Was glaubst du:",
+   "start": 31.324999999999996,
+   "end": 32.25921052631578
+  },
+  {
+   "text": "Holen sie den ersten",
+   "start": 32.25921052631578,
+   "end": 33.5048245614035
+  },
+  {
+   "text": "EM-Titel,",
+   "start": 33.5048245614035,
+   "end": 34.06535087719298
+  },
+  {
+   "text": "ja oder nein?",
+   "start": 34.06535087719298,
+   "end": 34.87499999999999
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: ZDFheute, n-tv, Sportschau, Deutschlandfunk, Spiegel · Fotos: Archiv-Symbolbilder"
+}
