@@ -2362,5 +2362,21 @@
       "ig_reels_video_view_total_time": 1099787
     },
     "statsAt": "2026-12-16T05:16:07.079Z"
+  },
+  {
+    "id": "2026-12-16-handballhalbfinale",
+    "postedAt": "2026-12-16T05:35:52.968Z",
+    "topic": "sport",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.zdfheute.de/sport/handball/em-frauen-2026-kroatien-deutschland-halbfinal-einzug-tore-ergebnis-100.html",
+    "sourceUrls": [
+      "https://www.zdfheute.de/sport/handball/em-frauen-2026-kroatien-deutschland-halbfinal-einzug-tore-ergebnis-100.html",
+      "https://www.n-tv.de/sport/handball/DHB-Frauen-erreichen-erstmals-seit-18-Jahren-EM-Halbfinale-id31649879.html",
+      "https://www.sportschau.de/handball/frauen-em/halbfinale-perfekt-deutschland-fliegt-weiter-durch-die-handball-em,spielbericht-kroatien-deutschland-106.html",
+      "https://www.deutschlandfunk.de/handball-frauen-erreichen-em-halbfinale-112.html",
+      "https://www.spiegel.de/sport/handball/handball-em-dhb-frauen-schaffen-ersten-em-halbfinaleinzug-seit-2008-a-f202ed85-06a5-4499-89b6-f95329100120"
+    ],
+    "mediaId": "17986735671135079",
+    "format": "video"
   }
 ]
