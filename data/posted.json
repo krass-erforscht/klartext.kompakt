@@ -1617,7 +1617,7 @@
       "ig_reels_avg_watch_time": 4571,
       "ig_reels_video_view_total_time": 484567
     },
-    "statsAt": "2026-12-15T05:17:45.593Z"
+    "statsAt": "2026-12-16T05:16:05.461Z"
   },
   {
     "id": "2026-11-26-hera",
@@ -1951,7 +1951,7 @@
       "ig_reels_avg_watch_time": 9198,
       "ig_reels_video_view_total_time": 73590
     },
-    "statsAt": "2026-12-15T05:17:45.852Z"
+    "statsAt": "2026-12-16T05:16:05.767Z"
   },
   {
     "id": "2026-12-07-drake",
@@ -2078,7 +2078,7 @@
       "ig_reels_avg_watch_time": 4652,
       "ig_reels_video_view_total_time": 479213
     },
-    "statsAt": "2026-12-15T05:17:46.161Z"
+    "statsAt": "2026-12-16T05:16:06.059Z"
   },
   {
     "id": "2026-12-09-glatteis",
@@ -2206,7 +2206,7 @@
       "ig_reels_avg_watch_time": 5397,
       "ig_reels_video_view_total_time": 91749
     },
-    "statsAt": "2026-12-15T05:17:46.401Z"
+    "statsAt": "2026-12-16T05:16:06.377Z"
   },
   {
     "id": "2026-12-12-joshuafury",
@@ -2299,16 +2299,16 @@
     "mediaId": "17968824864239061",
     "format": "video",
     "stats": {
-      "reach": 24,
+      "reach": 31,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "views": 26,
-      "ig_reels_avg_watch_time": 4112,
-      "ig_reels_video_view_total_time": 98699
+      "views": 33,
+      "ig_reels_avg_watch_time": 3806,
+      "ig_reels_video_view_total_time": 118012
     },
-    "statsAt": "2026-12-15T05:17:46.721Z"
+    "statsAt": "2026-12-16T05:16:06.818Z"
   },
   {
     "id": "2026-12-15-euroscheine",
@@ -2350,6 +2350,17 @@
       "https://www.n-tv.de/sport/formel1/Schumacher-gibt-Einblicke-in-eskalierten-Ferrari-Zoff-und-wundert-sich-id31645155.html"
     ],
     "mediaId": "17995974831081624",
-    "format": "video"
+    "format": "video",
+    "stats": {
+      "reach": 108,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 123,
+      "ig_reels_avg_watch_time": 10183,
+      "ig_reels_video_view_total_time": 1099787
+    },
+    "statsAt": "2026-12-16T05:16:07.079Z"
   }
 ]

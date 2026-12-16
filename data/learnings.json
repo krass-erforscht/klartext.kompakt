@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-15T09:41:30.222Z",
+  "aktualisiert": "2026-12-16T05:16:07.181Z",
   "ranking": [
     {
       "gruppe": "uhrzeit:18",
@@ -72,13 +72,6 @@
       "follower": 0
     },
     {
-      "gruppe": "thema:sport",
-      "posts": 25,
-      "punkte": 1.66,
-      "reichweite": 136,
-      "follower": 0
-    },
-    {
       "gruppe": "thema:alltag",
       "posts": 4,
       "punkte": 1.6,
@@ -86,17 +79,24 @@
       "follower": 0
     },
     {
+      "gruppe": "thema:sport",
+      "posts": 26,
+      "punkte": 1.59,
+      "reichweite": 135,
+      "follower": 0
+    },
+    {
       "gruppe": "ton:sachlich",
-      "posts": 47,
-      "punkte": 1.57,
-      "reichweite": 127,
+      "posts": 49,
+      "punkte": 1.51,
+      "reichweite": 125,
       "follower": 0
     },
     {
       "gruppe": "format:video",
-      "posts": 36,
-      "punkte": 1.08,
-      "reichweite": 117,
+      "posts": 38,
+      "punkte": 1.03,
+      "reichweite": 115,
       "follower": 0
     },
     {
@@ -108,23 +108,23 @@
     },
     {
       "gruppe": "uhrzeit:20",
-      "posts": 10,
-      "punkte": 0.82,
-      "reichweite": 123,
+      "posts": 11,
+      "punkte": 0.74,
+      "reichweite": 115,
       "follower": 0
     },
     {
       "gruppe": "thema:welt",
-      "posts": 8,
-      "punkte": 0.8,
-      "reichweite": 136,
+      "posts": 9,
+      "punkte": 0.71,
+      "reichweite": 124,
       "follower": 0
     },
     {
       "gruppe": "uhrzeit:11",
-      "posts": 6,
-      "punkte": 0.58,
-      "reichweite": 116,
+      "posts": 7,
+      "punkte": 0.5,
+      "reichweite": 115,
       "follower": 0
     },
     {

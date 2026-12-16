@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-16-handballhalbfinale",
+  "date": "2026-12-15T21:00:00Z",
+  "category": "Sport",
+  "topic": "sport",
+  "tone": "sachlich",
+  "test": "kompakt-35",
+  "sources": [
+    { "name": "ZDFheute", "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-kroatien-deutschland-halbfinal-einzug-tore-ergebnis-100.html" },
+    { "name": "n-tv", "url": "https://www.n-tv.de/sport/handball/DHB-Frauen-erreichen-erstmals-seit-18-Jahren-EM-Halbfinale-id31649879.html" },
+    { "name": "Sportschau", "url": "https://www.sportschau.de/handball/frauen-em/halbfinale-perfekt-deutschland-fliegt-weiter-durch-die-handball-em,spielbericht-kroatien-deutschland-106.html" },
+    { "name": "Deutschlandfunk", "url": "https://www.deutschlandfunk.de/handball-frauen-erreichen-em-halbfinale-112.html" },
+    { "name": "Spiegel", "url": "https://www.spiegel.de/sport/handball/handball-em-dhb-frauen-schaffen-ersten-em-halbfinaleinzug-seit-2008-a-f202ed85-06a5-4499-89b6-f95329100120" }
+  ],
+  "image": {
+    "file": "images/2026-12-16-handballhalbfinale.jpg",
+    "credit": "Steffen Prößdorf",
+    "short": "Foto: Steffen Prößdorf, CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2024-07-20_Handball,_Teamfotos_Nationalmannschaften_f%C3%BCr_die_Olympischen_Spiele_STP_1169_by_Stepro-2.jpg",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Erstmals seit 18 Jahren: Handballerinnen im EM-Halbfinale 🤾‍♀️",
+    "voice": [
+      "Deutschlands Handballerinnen stehen im EM-Halbfinale, zum ersten Mal seit achtzehn Jahren.",
+      "Gegen Kroatien gewannen sie gestern Abend achtunddreißig zu zwanzig.",
+      "So viele Tore hat Deutschland noch nie in einem EM-Spiel geworfen.",
+      "Es ist der sechste Sieg im sechsten Spiel.",
+      "Die letzte EM-Medaille gab es vor zweiunddreißig Jahren, damals Silber.",
+      "Heute um achtzehn Uhr geht es gegen die Niederlande um Platz eins.",
+      "Schon ein Unentschieden reicht, dann wartet im Halbfinale nicht Topfavorit Norwegen.",
+      "Was glaubst du: Holen sie den ersten EM-Titel, ja oder nein?"
+    ],
+    "voiceText": [
+      "Deutschlands Handballerinnen stehen im EM-Halbfinale, zum ersten Mal seit 18 Jahren.",
+      "Gegen Kroatien gewannen sie gestern Abend 38:20.",
+      "So viele Tore hat Deutschland noch nie in einem EM-Spiel geworfen.",
+      "Es ist der 6. Sieg im 6. Spiel.",
+      "Die letzte EM-Medaille gab es vor 32 Jahren, damals Silber.",
+      "Heute um 18 Uhr geht es gegen die Niederlande um Platz 1.",
+      "Schon ein Unentschieden reicht, dann wartet im Halbfinale nicht Topfavorit Norwegen.",
+      "Was glaubst du: Holen sie den ersten EM-Titel, ja oder nein?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      { "typ": "foto", "bild": "images/2026-12-16-handballhalbfinale.jpg", "symbolbild": true, "credit": "Steffen Prößdorf, CC BY-SA 4.0",
+        "big": "38:20", "sub": "Halbfinale! Erstmals seit 2008 (Archivbild Nationalteam 2024)" },
+      { "typ": "balken", "werte": [ { "name": "Deutschland", "wert": 38, "text": "38" }, { "name": "Kroatien", "wert": 20, "text": "20" } ], "hervor": 0,
+        "big": "+18 Tore", "sub": "Hauptrunde, 15. Dezember 2026" },
+      { "typ": "zahl", "wert": "38", "einheit": "Tore",
+        "big": "EM-Bestmarke", "sub": "nie zuvor mehr als 36 Tore in einem EM-Spiel" },
+      { "typ": "menge", "von": 6, "markiert": 6,
+        "big": "6 von 6", "sub": "jedes EM-Spiel bisher gewonnen" },
+      { "typ": "zeitstrahl", "punkte": [ { "jahr": "1994", "text": "Silber" }, { "jahr": "2008", "text": "Halbfinale" }, { "jahr": "2026", "text": "Halbfinale" } ], "aktiv": 2,
+        "big": "seit 1994", "sub": "wartet Deutschland auf eine EM-Medaille" },
+      { "typ": "datum", "tag": "16", "monat": "Dezember", "jahr": "2026",
+        "big": "18 Uhr", "sub": "gegen die Niederlande um den Gruppensieg (ZDF)" },
+      { "typ": "foto", "bild": "images/2026-12-05-handball.jpg", "symbolbild": true, "credit": "Steffen Prößdorf, CC BY-SA 4.0",
+        "big": "Remis reicht", "sub": "Kapitänin Antje Döll (Archivbild 2024)" },
+      { "typ": "foto", "bild": "images/2026-12-16-handballhalbfinale-2.jpg", "symbolbild": true, "credit": "Steffen Prößdorf, CC BY-SA 4.0",
+        "big": "Ja oder nein?", "sub": "Holen sie den ersten EM-Titel? 👇" }
+    ],
+    "szeneHinweis": "Fotos: Archiv-Symbolbilder"
+  },
+  "caption": "Handball-EM: Deutschlands Handballerinnen stehen zum ersten Mal seit 18 Jahren im EM-Halbfinale. 🤾‍♀️\n\nGegen Kroatien gewann das Team von Bundestrainer Markus Gaugisch 38:20 – so viele Tore hat Deutschland noch nie in einem EM-Spiel erzielt. Es ist der sechste Sieg im sechsten Spiel. Heute um 18 Uhr geht es gegen die Niederlande um Platz eins: Schon ein Remis reicht für Platz eins – dann wartet im Halbfinale nicht Topfavorit Norwegen. Als Zweiter ginge es gegen Ungarn. Die letzte EM-Medaille gab es 1994 (Silber).\n\nSchick das jemandem, der heute Abend mitfiebert. 🔥\nHolen sie den ersten EM-Titel – ja oder nein? 👇\n\nQuellen: ZDFheute, n-tv, Sportschau, Deutschlandfunk, Spiegel (15./16.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Fotos sind Archiv-Symbolbilder (nicht aus diesem Spiel): Nationalteam 2024 und Antje Döll: Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons.\n\n#nachrichten #handball #handballem #dhbfrauen #handballerinnen"
+}
