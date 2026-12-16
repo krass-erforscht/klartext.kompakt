@@ -1,0 +1,138 @@
+{
+  "id": "2026-12-16-reitsport",
+  "date": "2026-12-15T17:00:00Z",
+  "category": "Sport",
+  "topic": "sport",
+  "tone": "ueberraschend",
+  "test": "kompakt-35-ohne",
+  "vorbereitet": true,
+  "sources": [
+    {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/olympia/dressur-springreiten-und-hockey-droht-olympia-aus,pferdesport-olympia-2032-100.html"
+    },
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/sport/ioc-reitsport-streichliste-disziplinen-disziplin-springreiten-dressur-100.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/sport/olympia/Schock-fuer-deutsche-Reiter-Pferdesport-vor-Olympia-Aus-id31649365.html"
+    },
+    {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/pferdesport-auf-streichliste-fuer-olympische-spiele-106.html"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-16-reitsport.jpg",
+    "credit": "rayand",
+    "short": "Foto: rayand, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "page": "https://www.flickr.com/photos/27478478@N00/3889946419",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Ein Drittel unseres Olympia-Golds – jetzt droht Reitern das Aus 🐴",
+    "voice": [
+      "Ein Drittel unserer Olympia-Goldmedaillen holten Reiter, jetzt droht ihnen das Aus.",
+      "Für die Spiele in Australien ist der Reitsport vorerst nicht eingeplant.",
+      "In Paris gingen vier von zwölf deutschen Goldmedaillen an Reiter.",
+      "Auch Hockey und Freiwasserschwimmen stehen auf der Streichliste.",
+      "Insgesamt wackeln neun Disziplinen, auch Golf und Wasserball.",
+      "Das Olympische Komitee will günstigere Spiele, die mehr junge Leute begeistern.",
+      "Um neun freie Plätze kämpfen sie nun gegen Skateboard, Surfen, Klettern und mehr.",
+      "Entschieden werden soll Ende April.",
+      "Was gehört für dich zu Olympia: Reiten oder Skateboard?"
+    ],
+    "voiceText": [
+      "Ein Drittel unserer Olympia-Goldmedaillen holten Reiter, jetzt droht ihnen das Aus.",
+      "Für die Spiele in Australien ist der Reitsport vorerst nicht eingeplant.",
+      "In Paris gingen 4 von 12 deutschen Goldmedaillen an Reiter.",
+      "Auch Hockey und Freiwasserschwimmen stehen auf der Streichliste.",
+      "Insgesamt wackeln 9 Disziplinen, auch Golf und Wasserball.",
+      "Das Olympische Komitee will günstigere Spiele, die mehr junge Leute begeistern.",
+      "Um 9 freie Plätze kämpfen sie nun gegen Skateboard, Surfen, Klettern und mehr.",
+      "Entschieden werden soll Ende April.",
+      "Was gehört für dich zu Olympia: Reiten oder Skateboard?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-16-reitsport.jpg",
+        "symbolbild": true,
+        "credit": "rayand, CC BY 2.0",
+        "big": "1/3 des Golds",
+        "sub": "holten Deutschlands Reiter 2024 (Symbolbild)"
+      },
+      {
+        "typ": "erde",
+        "lat": -27.47,
+        "lon": 153.03,
+        "ort": "Brisbane",
+        "big": "2032",
+        "sub": "Dressur, Springreiten, Vielseitigkeit: vorerst nicht im Programm"
+      },
+      {
+        "typ": "menge",
+        "von": 12,
+        "markiert": 4,
+        "big": "4 von 12",
+        "sub": "deutsche Goldmedaillen in Paris: Reiten"
+      },
+      {
+        "typ": "zahl",
+        "wert": "2",
+        "einheit": "weitere Erfolgssportarten",
+        "big": "Hockey & Freiwasser",
+        "sub": "auch auf der Streichliste"
+      },
+      {
+        "typ": "zahl",
+        "wert": "9",
+        "einheit": "Disziplinen",
+        "big": "9 wackeln",
+        "sub": "u. a. Golf, BMX, Wasserball, Fünfkampf"
+      },
+      {
+        "typ": "zahl",
+        "wert": "38",
+        "einheit": "Disziplinen fest",
+        "big": "günstiger, jünger",
+        "sub": "so will das IOC die Spiele"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-16-reitsport-3.jpg",
+        "symbolbild": true,
+        "credit": "rafael-castillo, CC BY 2.0",
+        "big": "18 für 9 Plätze",
+        "sub": "u. a. Skateboard, Surfen, Klettern"
+      },
+      {
+        "typ": "datum",
+        "tag": "29",
+        "monat": "April",
+        "jahr": "2027",
+        "big": "Ende April",
+        "sub": "IOC-Vollversammlung soll entscheiden"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-16-reitsport-4.jpg",
+        "symbolbild": true,
+        "credit": "Just chaos, CC BY 2.0",
+        "big": "Reiten oder Skateboard?",
+        "sub": "Schreib's in die Kommentare 👇"
+      }
+    ],
+    "szeneHinweis": "Fotos: Symbolbilder",
+    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Foto: rayand, CC BY 2.0; Foto: rafael-castillo, CC BY 2.0; Foto: Just chaos, CC BY 2.0",
+    "license": "eigene Erstellung",
+    "duration": 39.3,
+    "file": "out/2026-12-16-reitsport/video-reel.mp4"
+  },
+  "caption": "Olympia ohne Reiten? Dressur, Springreiten und Vielseitigkeit stehen auf der Streichliste für die Sommerspiele 2032 in Brisbane. 🐴\n\nDie IOC-Spitze hat die drei Reit-Disziplinen vorerst nicht ins Programm aufgenommen. Für Deutschland ein Schock: In Paris 2024 kamen 4 der 12 deutschen Goldmedaillen aus dem Reitsport. Auch Hockey, Freiwasserschwimmen, Golf, BMX, Wasserball und Moderner Fünfkampf wackeln. Um 9 freie Plätze konkurrieren sie mit Disziplinen wie Skateboard, Surfen und Klettern. Das IOC will günstigere Spiele, die mehr junge Menschen anschauen. Entschieden werden soll bei der IOC-Vollversammlung Ende April 2027.\n\nSchick das jemandem, der reitet oder Hockey spielt. 🏑\nWas gehört für dich zu Olympia – Reiten oder Skateboard? 👇\n\nQuellen: Sportschau, ZDFheute, n-tv, Deutschlandfunk (15./16.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Alle Fotos sind Symbolbilder (keine Olympia-Bilder): Vielseitigkeit: rayand, CC BY 2.0; Skateboard: rafael-castillo, CC BY 2.0; Dressur: Just chaos, CC BY 2.0; alle via Flickr.\n\n#nachrichten #olympia #reitsport #dressur #springreiten",
+  "format": "video"
+}

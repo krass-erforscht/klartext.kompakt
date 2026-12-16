@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-16T05:16:07.181Z",
+  "aktualisiert": "2026-12-16T09:41:23.676Z",
   "ranking": [
     {
       "gruppe": "uhrzeit:18",
@@ -72,6 +72,13 @@
       "follower": 0
     },
     {
+      "gruppe": "thema:sport",
+      "posts": 27,
+      "punkte": 1.7,
+      "reichweite": 134,
+      "follower": 0
+    },
+    {
       "gruppe": "thema:alltag",
       "posts": 4,
       "punkte": 1.6,
@@ -79,31 +86,24 @@
       "follower": 0
     },
     {
-      "gruppe": "thema:sport",
-      "posts": 26,
-      "punkte": 1.59,
-      "reichweite": 135,
-      "follower": 0
-    },
-    {
       "gruppe": "ton:sachlich",
-      "posts": 49,
-      "punkte": 1.51,
+      "posts": 50,
+      "punkte": 1.57,
       "reichweite": 125,
       "follower": 0
     },
     {
-      "gruppe": "format:video",
-      "posts": 38,
-      "punkte": 1.03,
-      "reichweite": 115,
+      "gruppe": "uhrzeit:6",
+      "posts": 17,
+      "punkte": 1.23,
+      "reichweite": 116,
       "follower": 0
     },
     {
-      "gruppe": "uhrzeit:6",
-      "posts": 16,
-      "punkte": 1.03,
-      "reichweite": 116,
+      "gruppe": "format:video",
+      "posts": 39,
+      "punkte": 1.12,
+      "reichweite": 115,
       "follower": 0
     },
     {
@@ -131,7 +131,7 @@
       "gruppe": "thema:geld",
       "posts": 4,
       "punkte": 0.2,
-      "reichweite": 76,
+      "reichweite": 77,
       "follower": 0
     }
   ]

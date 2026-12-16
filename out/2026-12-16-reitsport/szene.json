@@ -1,0 +1,297 @@
+{
+ "duration": 39.31666666666667,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-16-reitsport.jpg",
+   "symbolbild": true,
+   "credit": "rayand, CC BY 2.0",
+   "big": "1/3 des Golds",
+   "sub": "holten Deutschlands Reiter 2024 (Symbolbild)",
+   "start": 0,
+   "end": 5.408333333333333
+  },
+  {
+   "typ": "erde",
+   "lat": -27.47,
+   "lon": 153.03,
+   "ort": "Brisbane",
+   "big": "2032",
+   "sub": "Dressur, Springreiten, Vielseitigkeit: vorerst nicht im Programm",
+   "start": 5.408333333333333,
+   "end": 10.133333333333335
+  },
+  {
+   "typ": "menge",
+   "von": 12,
+   "markiert": 4,
+   "big": "4 von 12",
+   "sub": "deutsche Goldmedaillen in Paris: Reiten",
+   "start": 10.133333333333335,
+   "end": 14.258333333333336
+  },
+  {
+   "typ": "zahl",
+   "wert": "2",
+   "einheit": "weitere Erfolgssportarten",
+   "big": "Hockey & Freiwasser",
+   "sub": "auch auf der Streichliste",
+   "start": 14.258333333333336,
+   "end": 18.03333333333333
+  },
+  {
+   "typ": "zahl",
+   "wert": "9",
+   "einheit": "Disziplinen",
+   "big": "9 wackeln",
+   "sub": "u. a. Golf, BMX, Wasserball, Fünfkampf",
+   "start": 18.03333333333333,
+   "end": 22.241666666666667
+  },
+  {
+   "typ": "zahl",
+   "wert": "38",
+   "einheit": "Disziplinen fest",
+   "big": "günstiger, jünger",
+   "sub": "so will das IOC die Spiele",
+   "start": 22.241666666666667,
+   "end": 26.916666666666668
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-16-reitsport-3.jpg",
+   "symbolbild": true,
+   "credit": "rafael-castillo, CC BY 2.0",
+   "big": "18 für 9 Plätze",
+   "sub": "u. a. Skateboard, Surfen, Klettern",
+   "start": 26.916666666666668,
+   "end": 32.44166666666666
+  },
+  {
+   "typ": "datum",
+   "tag": "29",
+   "monat": "April",
+   "jahr": "2027",
+   "big": "Ende April",
+   "sub": "IOC-Vollversammlung soll entscheiden",
+   "start": 32.44166666666666,
+   "end": 34.74999999999999
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-16-reitsport-4.jpg",
+   "symbolbild": true,
+   "credit": "Just chaos, CC BY 2.0",
+   "big": "Reiten oder Skateboard?",
+   "sub": "Schreib's in die Kommentare 👇",
+   "start": 34.74999999999999,
+   "end": 39.31666666666667
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 5.408333333333333,
+   "big": "1/3 des Golds",
+   "sub": "holten Deutschlands Reiter 2024 (Symbolbild)"
+  },
+  {
+   "start": 5.608333333333333,
+   "end": 10.133333333333335,
+   "big": "2032",
+   "sub": "Dressur, Springreiten, Vielseitigkeit: vorerst nicht im Programm"
+  },
+  {
+   "start": 10.333333333333334,
+   "end": 14.258333333333336,
+   "big": "4 von 12",
+   "sub": "deutsche Goldmedaillen in Paris: Reiten"
+  },
+  {
+   "start": 14.458333333333336,
+   "end": 18.03333333333333,
+   "big": "Hockey & Freiwasser",
+   "sub": "auch auf der Streichliste"
+  },
+  {
+   "start": 18.23333333333333,
+   "end": 22.241666666666667,
+   "big": "9 wackeln",
+   "sub": "u. a. Golf, BMX, Wasserball, Fünfkampf"
+  },
+  {
+   "start": 22.441666666666666,
+   "end": 26.916666666666668,
+   "big": "günstiger, jünger",
+   "sub": "so will das IOC die Spiele"
+  },
+  {
+   "start": 27.116666666666667,
+   "end": 32.44166666666666,
+   "big": "18 für 9 Plätze",
+   "sub": "u. a. Skateboard, Surfen, Klettern"
+  },
+  {
+   "start": 32.641666666666666,
+   "end": 34.74999999999999,
+   "big": "Ende April",
+   "sub": "IOC-Vollversammlung soll entscheiden"
+  },
+  {
+   "start": 34.949999999999996,
+   "end": 39.31666666666667,
+   "big": "Reiten oder Skateboard?",
+   "sub": "Schreib's in die Kommentare 👇"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Ein Drittel unserer Olympia-Goldmedaillen",
+   "start": 0.15,
+   "end": 2.755208333333333
+  },
+  {
+   "text": "holten Reiter,",
+   "start": 2.755208333333333,
+   "end": 3.6447916666666664
+  },
+  {
+   "text": "jetzt droht ihnen das",
+   "start": 3.6447916666666664,
+   "end": 4.979166666666666
+  },
+  {
+   "text": "Aus.",
+   "start": 4.979166666666666,
+   "end": 5.2333333333333325
+  },
+  {
+   "text": "Für die Spiele in",
+   "start": 5.608333333333333,
+   "end": 6.664761904761905
+  },
+  {
+   "text": "Australien ist der Reitsport",
+   "start": 6.664761904761905,
+   "end": 8.404761904761905
+  },
+  {
+   "text": "vorerst nicht eingeplant.",
+   "start": 8.404761904761905,
+   "end": 9.958333333333334
+  },
+  {
+   "text": "In Paris gingen 4",
+   "start": 10.333333333333334,
+   "end": 11.451754385964913
+  },
+  {
+   "text": "von 12 deutschen Goldmedaillen",
+   "start": 11.451754385964913,
+   "end": 13.425438596491228
+  },
+  {
+   "text": "an Reiter.",
+   "start": 13.425438596491228,
+   "end": 14.083333333333332
+  },
+  {
+   "text": "Auch Hockey und Freiwasserschwimmen",
+   "start": 14.458333333333336,
+   "end": 16.347222222222225
+  },
+  {
+   "text": "stehen auf der Streichliste.",
+   "start": 16.347222222222225,
+   "end": 17.858333333333334
+  },
+  {
+   "text": "Insgesamt wackeln 9 Disziplinen,",
+   "start": 18.23333333333333,
+   "end": 20.385380116959062
+  },
+  {
+   "text": "auch Golf und Wasserball.",
+   "start": 20.385380116959062,
+   "end": 22.066666666666666
+  },
+  {
+   "text": "Das Olympische Komitee will",
+   "start": 22.441666666666666,
+   "end": 23.969298245614034
+  },
+  {
+   "text": "günstigere Spiele,",
+   "start": 23.969298245614034,
+   "end": 24.987719298245615
+  },
+  {
+   "text": "die mehr junge Leute",
+   "start": 24.987719298245615,
+   "end": 26.119298245614036
+  },
+  {
+   "text": "begeistern.",
+   "start": 26.119298245614036,
+   "end": 26.741666666666667
+  },
+  {
+   "text": "Um 9 freie Plätze",
+   "start": 27.116666666666667,
+   "end": 28.299774774774775
+  },
+  {
+   "text": "kämpfen sie nun gegen",
+   "start": 28.299774774774775,
+   "end": 29.76126126126126
+  },
+  {
+   "text": "Skateboard,",
+   "start": 29.76126126126126,
+   "end": 30.526801801801803
+  },
+  {
+   "text": "Surfen,",
+   "start": 30.526801801801803,
+   "end": 31.013963963963963
+  },
+  {
+   "text": "Klettern und mehr.",
+   "start": 31.013963963963963,
+   "end": 32.266666666666666
+  },
+  {
+   "text": "Entschieden werden soll Ende",
+   "start": 32.641666666666666,
+   "end": 34.233823529411765
+  },
+  {
+   "text": "April.",
+   "start": 34.233823529411765,
+   "end": 34.575
+  },
+  {
+   "text": "Was gehört für dich",
+   "start": 34.949999999999996,
+   "end": 36.3003144654088
+  },
+  {
+   "text": "zu Olympia:",
+   "start": 36.3003144654088,
+   "end": 37.08207547169811
+  },
+  {
+   "text": "Reiten oder Skateboard?",
+   "start": 37.08207547169811,
+   "end": 38.71666666666667
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: Sportschau, ZDFheute, n-tv, Deutschlandfunk · Fotos: Symbolbilder"
+}
