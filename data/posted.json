@@ -2389,5 +2389,20 @@
       "ig_reels_video_view_total_time": 976968
     },
     "statsAt": "2026-12-16T09:41:23.561Z"
+  },
+  {
+    "id": "2026-12-16-reitsport",
+    "postedAt": "2026-12-16T19:00:47.158Z",
+    "topic": "sport",
+    "tone": "ueberraschend",
+    "sourceUrl": "https://www.sportschau.de/olympia/dressur-springreiten-und-hockey-droht-olympia-aus,pferdesport-olympia-2032-100.html",
+    "sourceUrls": [
+      "https://www.sportschau.de/olympia/dressur-springreiten-und-hockey-droht-olympia-aus,pferdesport-olympia-2032-100.html",
+      "https://www.zdfheute.de/sport/ioc-reitsport-streichliste-disziplinen-disziplin-springreiten-dressur-100.html",
+      "https://www.n-tv.de/sport/olympia/Schock-fuer-deutsche-Reiter-Pferdesport-vor-Olympia-Aus-id31649365.html",
+      "https://www.deutschlandfunk.de/pferdesport-auf-streichliste-fuer-olympische-spiele-106.html"
+    ],
+    "mediaId": "18118390796173408",
+    "format": "video"
   }
 ]
