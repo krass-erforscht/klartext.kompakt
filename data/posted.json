@@ -2415,5 +2415,19 @@
       "ig_reels_video_view_total_time": 153023
     },
     "statsAt": "2026-12-17T05:16:18.262Z"
+  },
+  {
+    "id": "2026-12-17-bayernbarca",
+    "postedAt": "2026-12-17T05:34:59.029Z",
+    "topic": "sport",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.zdfheute.de/sport/fussball-frauen-champions-league-fc-bayern-muenchen-fc-barcelona-ligaphase-100.html",
+    "sourceUrls": [
+      "https://www.zdfheute.de/sport/fussball-frauen-champions-league-fc-bayern-muenchen-fc-barcelona-ligaphase-100.html",
+      "https://www.n-tv.de/sport/fussball/Famose-Bayern-Frauen-entzaubern-Barca-id31654039.html",
+      "https://www.sportschau.de/regional/br/br-buehl-doppelpack-fc-bayern-frauen-feiern-gala-gegen-barcelona-102.html"
+    ],
+    "mediaId": "18029881448866997",
+    "format": "video"
   }
 ]
