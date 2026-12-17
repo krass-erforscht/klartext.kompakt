@@ -2440,5 +2440,20 @@
       "ig_reels_video_view_total_time": 1058533
     },
     "statsAt": "2026-12-17T09:42:22.933Z"
+  },
+  {
+    "id": "2026-12-17-gruenweihnacht",
+    "postedAt": "2026-12-17T10:06:53.635Z",
+    "topic": "umwelt",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.dwd.de/DE/wetter/thema_des_tages/2026/12/16.html",
+    "sourceUrls": [
+      "https://www.dwd.de/DE/wetter/thema_des_tages/2026/12/16.html",
+      "https://www.dwd.de/DE/wetter/thema_des_tages/2026/11/26.html",
+      "https://www.n-tv.de/wissen/Warum-wir-immer-seltener-weisse-Weihnachten-erleben-id31654471.html",
+      "https://www.zdfheute.de/panorama/weisse-weihnachten-selten-nieselregen-statt-schnee-100.html"
+    ],
+    "mediaId": "18117547391269381",
+    "format": "video"
   }
 ]
