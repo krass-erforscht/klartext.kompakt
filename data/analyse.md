@@ -1,7 +1,7 @@
-# Algorithmus-Analyse (2026-12-16)
+# Algorithmus-Analyse (2026-12-17)
 
 79 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 8.063 Konten, Median pro Post: 108.
+Gesamtreichweite: 8.064 Konten, Median pro Post: 109.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
@@ -59,7 +59,7 @@ Gesamtreichweite: 8.063 Konten, Median pro Post: 108.
 |---|---|---|---|---|---|
 | 7 Uhr | 19 | 128 | 18,3 | 0,8 | 3,6 |
 | 6 Uhr | 17 | 111 | 8 | 0,5 | 6,3 |
-| 11 Uhr | 8 | 109 | 4,8 | 0 | 7,8 |
+| 11 Uhr | 8 | 109,5 | 4,8 | 0 | 7,8 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
 | 20 Uhr | 14 | 107,5 | 4,6 | 0,8 | 5,8 |
 | 16 Uhr | 2 | 104,5 | 9,6 | 4,8 | 5,3 |
@@ -81,7 +81,7 @@ Gesamtreichweite: 8.063 Konten, Median pro Post: 108.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| lang (>45 Zeichen) | 67 | 108 | 12,8 | 0,9 | 5,4 |
+| lang (>45 Zeichen) | 67 | 109 | 12,8 | 0,9 | 5,4 |
 | kurz (≤45 Zeichen) | 12 | 107,5 | 28,4 | 0,8 | 2,9 |
 
 ### Zahl in der Überschrift
@@ -209,7 +209,7 @@ Gesamtreichweite: 8.063 Konten, Median pro Post: 108.
 | 2026-12-14 | Erste Liga-Pleite seit Januar: Bayern verlier | video | 34 | 36 | 1 | 0 | 0 | – | 5,5 s | 13 % |
 | 2026-12-14 | Bis zu 150 Sternschnuppen pro Stunde – doch W | video | 31 | 33 | 0 | 0 | 0 | – | 3,8 s | 9 % |
 | 2026-12-15 | Vögel statt Brücken: Die Euro-Scheine bekomme | video | 47 | 51 | 0 | 0 | 0 | – | 3,9 s | 9 % |
-| 2026-12-15 | Ferrari-Teamchef Vasseur hört auf – mit sofor | video | 108 | 123 | 0 | 0 | 0 | – | 10,2 s | 22 % |
+| 2026-12-15 | Ferrari-Teamchef Vasseur hört auf – mit sofor | video | 109 | 126 | 0 | 0 | 0 | – | 10,5 s | 23 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.

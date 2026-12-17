@@ -1,0 +1,137 @@
+{
+  "id": "2026-12-17-bayernbarca",
+  "date": "2026-12-16T21:00:00Z",
+  "category": "Sport",
+  "topic": "sport",
+  "tone": "sachlich",
+  "test": "kompakt-35",
+  "sources": [
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/sport/fussball-frauen-champions-league-fc-bayern-muenchen-fc-barcelona-ligaphase-100.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/sport/fussball/Famose-Bayern-Frauen-entzaubern-Barca-id31654039.html"
+    },
+    {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/regional/br/br-buehl-doppelpack-fc-bayern-frauen-feiern-gala-gegen-barcelona-102.html"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-17-bayernbarca.jpg",
+    "credit": "MichaelEmilio",
+    "short": "Foto: MichaelEmilio, CC BY 4.0",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=173442221",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Bayern-Frauen schlagen Titelverteidiger Barcelona 4:2 ⚽",
+    "voice": [
+      "Die Bayern-Frauen schlagen Titelverteidiger Barcelona mit vier zu zwei.",
+      "Nach nur achtzehn Minuten stand es schon drei zu null.",
+      "Klara Bühl traf dabei zweimal, einmal davon per Kopf.",
+      "Von sieben Duellen mit Barcelona hatte Bayern vorher nur eins gewonnen.",
+      "Barcelona stand zuletzt sechsmal in Folge im Champions-League-Finale.",
+      "Bayern beendet die Ligaphase jetzt auf Platz zwei, hinter Lyon.",
+      "Damit geht es direkt ins Viertelfinale, mit dem Rückspiel im eigenen Stadion.",
+      "Holen die Bayern-Frauen in dieser Saison den Titel, ja oder nein?"
+    ],
+    "voiceText": [
+      "Die Bayern-Frauen schlagen Titelverteidiger Barcelona mit 4:2.",
+      "Nach nur 18 Minuten stand es schon 3:0.",
+      "Klara Bühl traf dabei zweimal, einmal davon per Kopf.",
+      "Von 7 Duellen mit Barcelona hatte Bayern vorher nur eins gewonnen.",
+      "Barcelona stand zuletzt 6-mal in Folge im Champions-League-Finale.",
+      "Bayern beendet die Ligaphase jetzt auf Platz 2, hinter Lyon.",
+      "Damit geht es direkt ins Viertelfinale, mit dem Rückspiel im eigenen Stadion.",
+      "Holen die Bayern-Frauen in dieser Saison den Titel, ja oder nein?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-17-bayernbarca.jpg",
+        "symbolbild": true,
+        "credit": "MichaelEmilio, CC BY 4.0",
+        "big": "4:2",
+        "sub": "gegen Titelverteidiger Barcelona (Archivbild)"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          {
+            "jahr": "4.",
+            "text": "1:0 Tanikawa"
+          },
+          {
+            "jahr": "6.",
+            "text": "2:0 Bühl"
+          },
+          {
+            "jahr": "18.",
+            "text": "3:0 Bühl"
+          }
+        ],
+        "aktiv": 2,
+        "big": "3:0",
+        "sub": "nach 18 Minuten"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-17-bayernbarca-2.jpg",
+        "symbolbild": true,
+        "credit": "El Loko Foto, CC BY 4.0",
+        "big": "2 Tore",
+        "sub": "Klara Bühl (Archivbild 2019)"
+      },
+      {
+        "typ": "menge",
+        "von": 7,
+        "markiert": 1,
+        "big": "1 von 7",
+        "sub": "Siege gegen Barça vor diesem Spiel"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-17-bayernbarca-3.jpg",
+        "symbolbild": true,
+        "credit": "Hmickey, CC BY-SA 4.0",
+        "big": "6× Finale",
+        "sub": "Barça zuletzt in Folge (Archivbild 2024)"
+      },
+      {
+        "typ": "zahl",
+        "wert": "2",
+        "einheit": "Platz",
+        "big": "Platz 2",
+        "sub": "Ligaphase, hinter OL Lyonnes"
+      },
+      {
+        "typ": "datum",
+        "tag": "31",
+        "monat": "März",
+        "jahr": "2027",
+        "big": "Viertelfinale",
+        "sub": "23./24. März und 31. März/1. April"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-17-bayernbarca.jpg",
+        "symbolbild": true,
+        "credit": "MichaelEmilio, CC BY 4.0",
+        "big": "Ja oder nein?",
+        "sub": "Titel in dieser Saison? 👇"
+      }
+    ],
+    "szeneHinweis": "Fotos: Archiv-Symbolbilder",
+    "credit": "eigene 3D-Visualisierung; Foto: MichaelEmilio, CC BY 4.0; Foto: El Loko Foto, CC BY 4.0; Foto: Hmickey, CC BY-SA 4.0; Foto: MichaelEmilio, CC BY 4.0",
+    "license": "eigene Erstellung",
+    "duration": 35.2,
+    "file": "out/2026-12-17-bayernbarca/video-reel.mp4"
+  },
+  "caption": "FC Bayern Frauen: 4:2 gegen Champions-League-Titelverteidiger FC Barcelona – und das 3:0 stand schon nach 18 Minuten. ⚽\n\nMomoko Tanikawa traf früh, dann legte Klara Bühl doppelt nach, einmal per Kopf. Vorher hatte Bayern nur eins von sieben Duellen mit Barça gewonnen. Mit dem Sieg beenden die Münchnerinnen die Ligaphase auf Platz zwei hinter OL Lyonnes und ziehen direkt ins Viertelfinale ein (23./24. März und 31. März/1. April, Rückspiel zu Hause).\n\nSchick das jemandem, der Bayern-Fan ist. 🔴\nHolen die Bayern-Frauen in dieser Saison den Titel – ja oder nein? 👇\n\nQuellen: ZDFheute, n-tv, Sportschau (16./17.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Fotos sind Archiv-Symbolbilder (nicht aus diesem Spiel): FC Bayern 2024: MichaelEmilio, CC BY 4.0; Klara Bühl 2019: El Loko Foto, CC BY 4.0; FC Barcelona 2024: Hmickey, CC BY-SA 4.0 – alle via Wikimedia Commons.\n\n#nachrichten #fcbayernfrauen #klarabühl #championsleague #frauenfussball",
+  "format": "video"
+}
