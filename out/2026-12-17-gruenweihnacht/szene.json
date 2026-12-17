@@ -1,0 +1,328 @@
+{
+ "duration": 41.358333333333334,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-17-gruenweihnacht.jpg",
+   "symbolbild": true,
+   "credit": "erix!, CC BY 2.0",
+   "big": "Grün statt weiß",
+   "sub": "DWD-Ausblick auf Weihnachten 2026",
+   "start": 0,
+   "end": 3.791666666666667
+  },
+  {
+   "typ": "erde",
+   "lat": 47,
+   "lon": -15,
+   "ort": "Atlantik",
+   "big": "Milde Luft",
+   "sub": "vom Atlantik und aus dem Mittelmeerraum",
+   "start": 3.791666666666667,
+   "end": 7.95
+  },
+  {
+   "typ": "datum",
+   "tag": "22",
+   "monat": "Dezember",
+   "jahr": "2026",
+   "big": "ab Dienstag",
+   "sub": "Schnee nur in höheren Lagen möglich",
+   "start": 7.95,
+   "end": 11.225000000000001
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-17-gruenweihnacht-4.jpg",
+   "symbolbild": true,
+   "credit": "lavocado, CC BY 2.0",
+   "big": "25.12.",
+   "sub": "laut DWD schon wieder milder",
+   "start": 11.225000000000001,
+   "end": 14.46666666666667
+  },
+  {
+   "typ": "zahl",
+   "wert": "1",
+   "einheit": "cm Schnee",
+   "big": "1 cm",
+   "sub": "am Morgen aller 3 Festtage = weiße Weihnacht",
+   "start": 14.46666666666667,
+   "end": 19.475
+  },
+  {
+   "typ": "anteil",
+   "prozent": 20,
+   "text": "bis 20 %",
+   "big": "bis 20 %",
+   "sub": "Chance in weiten Teilen Deutschlands",
+   "start": 19.475,
+   "end": 23.95
+  },
+  {
+   "typ": "menge",
+   "von": 10,
+   "markiert": 1,
+   "big": "1 von 10",
+   "sub": "Jahre: Norddeutschland, Flusstäler im Westen",
+   "start": 23.95,
+   "end": 28.325
+  },
+  {
+   "typ": "zahl",
+   "wert": "10–20",
+   "einheit": "Prozentpunkte",
+   "big": "früher mehr",
+   "sub": "1961–1990 im Vergleich zu 1991–2020",
+   "start": 28.325,
+   "end": 33.75
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-17-gruenweihnacht-3.jpg",
+   "symbolbild": true,
+   "credit": "Schneidersphotography, CC BY 2.0",
+   "big": "90–100 %",
+   "sub": "Gipfel der Alpen und des Bayerischen Waldes",
+   "start": 33.75,
+   "end": 37.724999999999994
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-17-gruenweihnacht-2.jpg",
+   "symbolbild": true,
+   "credit": "Nandaro, CC BY-SA 3.0",
+   "big": "Weiß oder grün?",
+   "sub": "Schreib's in die Kommentare 👇",
+   "start": 37.724999999999994,
+   "end": 41.358333333333334
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 3.791666666666667,
+   "big": "Grün statt weiß",
+   "sub": "DWD-Ausblick auf Weihnachten 2026"
+  },
+  {
+   "start": 3.991666666666667,
+   "end": 7.95,
+   "big": "Milde Luft",
+   "sub": "vom Atlantik und aus dem Mittelmeerraum"
+  },
+  {
+   "start": 8.15,
+   "end": 11.225000000000001,
+   "big": "ab Dienstag",
+   "sub": "Schnee nur in höheren Lagen möglich"
+  },
+  {
+   "start": 11.425,
+   "end": 14.46666666666667,
+   "big": "25.12.",
+   "sub": "laut DWD schon wieder milder"
+  },
+  {
+   "start": 14.66666666666667,
+   "end": 19.475,
+   "big": "1 cm",
+   "sub": "am Morgen aller 3 Festtage = weiße Weihnacht"
+  },
+  {
+   "start": 19.675,
+   "end": 23.95,
+   "big": "bis 20 %",
+   "sub": "Chance in weiten Teilen Deutschlands"
+  },
+  {
+   "start": 24.15,
+   "end": 28.325,
+   "big": "1 von 10",
+   "sub": "Jahre: Norddeutschland, Flusstäler im Westen"
+  },
+  {
+   "start": 28.525,
+   "end": 33.75,
+   "big": "früher mehr",
+   "sub": "1961–1990 im Vergleich zu 1991–2020"
+  },
+  {
+   "start": 33.95,
+   "end": 37.724999999999994,
+   "big": "90–100 %",
+   "sub": "Gipfel der Alpen und des Bayerischen Waldes"
+  },
+  {
+   "start": 37.925,
+   "end": 41.358333333333334,
+   "big": "Weiß oder grün?",
+   "sub": "Schreib's in die Kommentare 👇"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Für die meisten wird",
+   "start": 0.15,
+   "end": 1.2333333333333334
+  },
+  {
+   "text": "Weihnachten dieses Jahr wohl",
+   "start": 1.2333333333333334,
+   "end": 2.75
+  },
+  {
+   "text": "grün statt weiß.",
+   "start": 2.75,
+   "end": 3.6166666666666667
+  },
+  {
+   "text": "Laut Wetterdienst hält milde",
+   "start": 3.991666666666667,
+   "end": 5.728278688524591
+  },
+  {
+   "text": "Luft vom Atlantik den",
+   "start": 5.728278688524591,
+   "end": 7.0307377049180335
+  },
+  {
+   "text": "Schnee fern.",
+   "start": 7.0307377049180335,
+   "end": 7.775
+  },
+  {
+   "text": "Bis Weihnachten schneit es",
+   "start": 8.15,
+   "end": 9.572641509433963
+  },
+  {
+   "text": "höchstens in höheren Lagen.",
+   "start": 9.572641509433963,
+   "end": 11.05
+  },
+  {
+   "text": "Und am ersten Feiertag",
+   "start": 11.425,
+   "end": 12.712074829931973
+  },
+  {
+   "text": "wird es schon wieder",
+   "start": 12.712074829931973,
+   "end": 13.882142857142856
+  },
+  {
+   "text": "milder.",
+   "start": 13.882142857142856,
+   "end": 14.291666666666666
+  },
+  {
+   "text": "Weiß heißt:",
+   "start": 14.66666666666667,
+   "end": 15.488709677419358
+  },
+  {
+   "text": "an allen 3 Festtagen",
+   "start": 15.488709677419358,
+   "end": 16.983333333333334
+  },
+  {
+   "text": "mindestens 1 Zentimeter Schnee.",
+   "start": 16.983333333333334,
+   "end": 19.3
+  },
+  {
+   "text": "In weiten Teilen Deutschlands",
+   "start": 19.675,
+   "end": 21.50423076923077
+  },
+  {
+   "text": "klappt das höchstens in",
+   "start": 21.50423076923077,
+   "end": 22.955000000000002
+  },
+  {
+   "text": "jedem 5.",
+   "start": 22.955000000000002,
+   "end": 23.459615384615386
+  },
+  {
+   "text": "Jahr.",
+   "start": 23.459615384615386,
+   "end": 23.775000000000002
+  },
+  {
+   "text": "Im Norden und in",
+   "start": 24.15,
+   "end": 25.272807017543858
+  },
+  {
+   "text": "den Flusstälern im Westen",
+   "start": 25.272807017543858,
+   "end": 27.02719298245614
+  },
+  {
+   "text": "nur in jedem 10.",
+   "start": 27.02719298245614,
+   "end": 28.15
+  },
+  {
+   "text": "Früher lagen die Chancen",
+   "start": 28.525,
+   "end": 30.232042253521126
+  },
+  {
+   "text": "in tieferen Lagen 10",
+   "start": 30.232042253521126,
+   "end": 31.654577464788733
+  },
+  {
+   "text": "bis 20 Prozentpunkte höher.",
+   "start": 31.654577464788733,
+   "end": 33.575
+  },
+  {
+   "text": "Sicher ist Schnee nur",
+   "start": 33.95,
+   "end": 35.09545454545455
+  },
+  {
+   "text": "ganz oben in den",
+   "start": 35.09545454545455,
+   "end": 35.968181818181826
+  },
+  {
+   "text": "Alpen und im Bayerischen",
+   "start": 35.968181818181826,
+   "end": 37.27727272727274
+  },
+  {
+   "text": "Wald.",
+   "start": 37.27727272727274,
+   "end": 37.55000000000001
+  },
+  {
+   "text": "Und du:",
+   "start": 37.925,
+   "end": 38.420833333333334
+  },
+  {
+   "text": "Weihnachten lieber weiß oder",
+   "start": 38.420833333333334,
+   "end": 40.40416666666667
+  },
+  {
+   "text": "grün?",
+   "start": 40.40416666666667,
+   "end": 40.75833333333333
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: Deutscher Wetterdienst, Thema des Tages „Weiße Weihnachten?“, Deutscher Wetterdienst, Thema des Tages, n-tv, ZDFheute · Fotos: Symbolbilder · Statistik: DWD, Referenz 1991–2020"
+}

@@ -1,0 +1,147 @@
+{
+  "id": "2026-12-17-gruenweihnacht",
+  "date": "2026-12-17T08:59:00Z",
+  "category": "Wetter",
+  "topic": "umwelt",
+  "tone": "sachlich",
+  "test": "kompakt-35-ohne",
+  "sources": [
+    {
+      "name": "Deutscher Wetterdienst, Thema des Tages „Weiße Weihnachten?“ (16.12.2026)",
+      "url": "https://www.dwd.de/DE/wetter/thema_des_tages/2026/12/16.html"
+    },
+    {
+      "name": "Deutscher Wetterdienst, Thema des Tages (26.11.2026, Statistik)",
+      "url": "https://www.dwd.de/DE/wetter/thema_des_tages/2026/11/26.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wissen/Warum-wir-immer-seltener-weisse-Weihnachten-erleben-id31654471.html"
+    },
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/panorama/weisse-weihnachten-selten-nieselregen-statt-schnee-100.html"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-17-gruenweihnacht.jpg",
+    "credit": "erix!",
+    "short": "Foto: erix!, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "page": "https://www.flickr.com/photos/68387408@N00/31441200467",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Wetterdienst erwartet für die meisten grüne statt weiße Weihnachten 🌧️",
+    "voice": [
+      "Für die meisten wird Weihnachten dieses Jahr wohl grün statt weiß.",
+      "Laut Wetterdienst hält milde Luft vom Atlantik den Schnee fern.",
+      "Bis Weihnachten schneit es höchstens in höheren Lagen.",
+      "Und am ersten Feiertag wird es schon wieder milder.",
+      "Weiß heißt: an allen drei Festtagen mindestens ein Zentimeter Schnee.",
+      "In weiten Teilen Deutschlands klappt das höchstens in jedem fünften Jahr.",
+      "Im Norden und in den Flusstälern im Westen nur in jedem zehnten.",
+      "Früher lagen die Chancen in tieferen Lagen zehn bis zwanzig Prozentpunkte höher.",
+      "Sicher ist Schnee nur ganz oben in den Alpen und im Bayerischen Wald.",
+      "Und du: Weihnachten lieber weiß oder grün?"
+    ],
+    "voiceText": [
+      "Für die meisten wird Weihnachten dieses Jahr wohl grün statt weiß.",
+      "Laut Wetterdienst hält milde Luft vom Atlantik den Schnee fern.",
+      "Bis Weihnachten schneit es höchstens in höheren Lagen.",
+      "Und am ersten Feiertag wird es schon wieder milder.",
+      "Weiß heißt: an allen 3 Festtagen mindestens 1 Zentimeter Schnee.",
+      "In weiten Teilen Deutschlands klappt das höchstens in jedem 5. Jahr.",
+      "Im Norden und in den Flusstälern im Westen nur in jedem 10.",
+      "Früher lagen die Chancen in tieferen Lagen 10 bis 20 Prozentpunkte höher.",
+      "Sicher ist Schnee nur ganz oben in den Alpen und im Bayerischen Wald.",
+      "Und du: Weihnachten lieber weiß oder grün?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-17-gruenweihnacht.jpg",
+        "symbolbild": true,
+        "credit": "erix!, CC BY 2.0",
+        "big": "Grün statt weiß",
+        "sub": "DWD-Ausblick auf Weihnachten 2026"
+      },
+      {
+        "typ": "erde",
+        "lat": 47,
+        "lon": -15,
+        "ort": "Atlantik",
+        "big": "Milde Luft",
+        "sub": "vom Atlantik und aus dem Mittelmeerraum"
+      },
+      {
+        "typ": "datum",
+        "tag": "22",
+        "monat": "Dezember",
+        "jahr": "2026",
+        "big": "ab Dienstag",
+        "sub": "Schnee nur in höheren Lagen möglich"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-17-gruenweihnacht-4.jpg",
+        "symbolbild": true,
+        "credit": "lavocado, CC BY 2.0",
+        "big": "25.12.",
+        "sub": "laut DWD schon wieder milder"
+      },
+      {
+        "typ": "zahl",
+        "wert": "1",
+        "einheit": "cm Schnee",
+        "big": "1 cm",
+        "sub": "am Morgen aller 3 Festtage = weiße Weihnacht"
+      },
+      {
+        "typ": "anteil",
+        "prozent": 20,
+        "text": "bis 20 %",
+        "big": "bis 20 %",
+        "sub": "Chance in weiten Teilen Deutschlands"
+      },
+      {
+        "typ": "menge",
+        "von": 10,
+        "markiert": 1,
+        "big": "1 von 10",
+        "sub": "Jahre: Norddeutschland, Flusstäler im Westen"
+      },
+      {
+        "typ": "zahl",
+        "wert": "10–20",
+        "einheit": "Prozentpunkte",
+        "big": "früher mehr",
+        "sub": "1961–1990 im Vergleich zu 1991–2020"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-17-gruenweihnacht-3.jpg",
+        "symbolbild": true,
+        "credit": "Schneidersphotography, CC BY 2.0",
+        "big": "90–100 %",
+        "sub": "Gipfel der Alpen und des Bayerischen Waldes"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-17-gruenweihnacht-2.jpg",
+        "symbolbild": true,
+        "credit": "Nandaro, CC BY-SA 3.0",
+        "big": "Weiß oder grün?",
+        "sub": "Schreib's in die Kommentare 👇"
+      }
+    ],
+    "szeneHinweis": "Fotos: Symbolbilder · Statistik: DWD, Referenz 1991–2020",
+    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Foto: erix!, CC BY 2.0; Foto: lavocado, CC BY 2.0; Foto: Schneidersphotography, CC BY 2.0; Foto: Nandaro, CC BY-SA 3.0",
+    "license": "eigene Erstellung",
+    "duration": 41.4,
+    "file": "out/2026-12-17-gruenweihnacht/video-reel.mp4"
+  },
+  "caption": "Weiße Weihnachten 2026? Für die meisten wohl nicht: Der Deutsche Wetterdienst erwartet eher grüne Feiertage. 🌧️\n\nMilde Luft vom Atlantik und aus dem Mittelmeerraum hält den Schnee fern. Ab Dienstag kann es höchstens in höheren Mittelgebirgslagen schneien, am ersten Feiertag wird es laut DWD schon wieder milder. Als weiße Weihnacht zählt nur, wenn an allen drei Festtagen mindestens 1 cm Schnee liegt – in weiten Teilen Deutschlands klappt das statistisch höchstens jedes fünfte Jahr, in Norddeutschland und den Flusstälern im Westen nur jedes zehnte. Im Zeitraum 1961–1990 lagen die Chancen in tieferen Lagen noch 10 bis 20 Prozentpunkte höher. Sicher ist Schnee nur auf den Gipfeln der Alpen und des Bayerischen Waldes (90–100 %).\n\nSchick das jemandem, der noch auf Schnee an Heiligabend hofft. ❄️\nUnd du: Weihnachten lieber weiß oder grün? 👇\n\nQuellen: Deutscher Wetterdienst (Thema des Tages 16.12. und 26.11.2026), n-tv, ZDFheute\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Erdbild: NASA Blue Marble (Public Domain). Fotos sind Symbolbilder: Weihnachtsmarkt im Regen: erix!, CC BY 2.0, via Flickr; Lichterhaus im Regen: lavocado, CC BY 2.0, via Flickr; Zugspitze: Schneidersphotography, CC BY 2.0, via Flickr; verschneiter Baum: Nandaro, CC BY-SA 3.0, via Wikimedia Commons.\n\n#nachrichten #weißeweihnachten #wetter #weihnachten #dwd",
+  "format": "video"
+}

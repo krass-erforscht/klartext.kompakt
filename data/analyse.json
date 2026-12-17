@@ -1,14 +1,14 @@
 {
-  "datum": "2026-12-17T05:35:01.786Z",
+  "datum": "2026-12-17T09:42:23.121Z",
   "hinweise": [
-    "Thema: „sport“ erreicht im Mittel 117,5 Konten, „alltag“ nur 34 (26 bzw. 7 Posts).",
-    "Ton: „sachlich“ erreicht im Mittel 110,5 Konten, „locker“ nur 66 (54 bzw. 8 Posts).",
+    "Thema: „sport“ erreicht im Mittel 117 Konten, „alltag“ nur 34 (27 bzw. 7 Posts).",
+    "Ton: „sachlich“ erreicht im Mittel 111 Konten, „locker“ nur 66 (55 bzw. 8 Posts).",
     "Uhrzeit: „7 Uhr“ erreicht im Mittel 128 Konten, „18 Uhr“ nur 52,5 (19 bzw. 8 Posts).",
-    "Frage oder Aussage: „Aussage“ erreicht im Mittel 109 Konten, „Frage“ nur 34 (76 bzw. 3 Posts).",
+    "Frage oder Aussage: „Aussage“ erreicht im Mittel 109 Konten, „Frage“ nur 34 (77 bzw. 3 Posts).",
     "Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „frage-einstieg“ nur 73,5 (8 bzw. 4 Posts).",
     "Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.6038054968287526,
+  "watchCorr": 0.6119894598155468,
   "vergleich": [
     {
       "merkmal": "format",
@@ -32,11 +32,11 @@
         },
         {
           "wert": "video",
-          "posts": 44,
-          "reichweite": 107.5,
-          "likes_pro_1000": 7.207207207207207,
-          "teilen_speichern_pro_1000": 0.6756756756756757,
-          "wiedergabe_s": 6.2275
+          "posts": 45,
+          "reichweite": 108,
+          "likes_pro_1000": 7.898200965335674,
+          "teilen_speichern_pro_1000": 0.6581834137779728,
+          "wiedergabe_s": 6.28
         }
       ]
     },
@@ -46,11 +46,11 @@
       "gruppen": [
         {
           "wert": "sport",
-          "posts": 26,
-          "reichweite": 117.5,
-          "likes_pro_1000": 13.698630136986301,
-          "teilen_speichern_pro_1000": 0.5707762557077625,
-          "wiedergabe_s": 4.971
+          "posts": 27,
+          "reichweite": 117,
+          "likes_pro_1000": 14.356709000552181,
+          "teilen_speichern_pro_1000": 0.5521811154058531,
+          "wiedergabe_s": 5.146
         },
         {
           "wert": "welt",
@@ -100,11 +100,11 @@
       "gruppen": [
         {
           "wert": "sachlich",
-          "posts": 54,
-          "reichweite": 110.5,
-          "likes_pro_1000": 12.455516014234876,
-          "teilen_speichern_pro_1000": 0.9705596894208993,
-          "wiedergabe_s": 5.415
+          "posts": 55,
+          "reichweite": 111,
+          "likes_pro_1000": 12.857142857142858,
+          "teilen_speichern_pro_1000": 0.9523809523809523,
+          "wiedergabe_s": 5.5835
         },
         {
           "wert": "ueberraschend",
@@ -138,11 +138,11 @@
         },
         {
           "wert": "6 Uhr",
-          "posts": 17,
+          "posts": 18,
           "reichweite": 111,
-          "likes_pro_1000": 7.966011683483803,
-          "teilen_speichern_pro_1000": 0.5310674455655868,
-          "wiedergabe_s": 6.346
+          "likes_pro_1000": 9.495252373813095,
+          "teilen_speichern_pro_1000": 0.49975012493753124,
+          "wiedergabe_s": 6.479
         },
         {
           "wert": "11 Uhr",
@@ -218,7 +218,7 @@
           "wert": "Di",
           "posts": 13,
           "reichweite": 108,
-          "likes_pro_1000": 9.19732441471572,
+          "likes_pro_1000": 9.189640768588136,
           "teilen_speichern_pro_1000": 0,
           "wiedergabe_s": 5.849
         },
@@ -240,11 +240,11 @@
         },
         {
           "wert": "Mi",
-          "posts": 12,
-          "reichweite": 103.5,
-          "likes_pro_1000": 20.937188434695912,
+          "posts": 13,
+          "reichweite": 104,
+          "likes_pro_1000": 22.321428571428573,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 4.6114999999999995
+          "wiedergabe_s": 4.652
         }
       ]
     },
@@ -254,11 +254,11 @@
       "gruppen": [
         {
           "wert": "lang (>45 Zeichen)",
-          "posts": 67,
+          "posts": 68,
           "reichweite": 109,
-          "likes_pro_1000": 12.801648028251913,
-          "teilen_speichern_pro_1000": 0.8828722778104767,
-          "wiedergabe_s": 5.397
+          "likes_pro_1000": 13.161700896731269,
+          "teilen_speichern_pro_1000": 0.8678044547295343,
+          "wiedergabe_s": 5.406000000000001
         },
         {
           "wert": "kurz (≤45 Zeichen)",
@@ -284,11 +284,11 @@
         },
         {
           "wert": "mit Zahl",
-          "posts": 44,
+          "posts": 45,
           "reichweite": 107,
-          "likes_pro_1000": 15.75,
-          "teilen_speichern_pro_1000": 0.75,
-          "wiedergabe_s": 5.516
+          "likes_pro_1000": 16.270033997085967,
+          "teilen_speichern_pro_1000": 0.7285089849441476,
+          "wiedergabe_s": 5.5745000000000005
         }
       ]
     },
@@ -298,11 +298,11 @@
       "gruppen": [
         {
           "wert": "Aussage",
-          "posts": 76,
+          "posts": 77,
           "reichweite": 109,
-          "likes_pro_1000": 14.691109994977397,
-          "teilen_speichern_pro_1000": 0.8789552988448016,
-          "wiedergabe_s": 4.935
+          "likes_pro_1000": 14.971541697599605,
+          "teilen_speichern_pro_1000": 0.8661222469685721,
+          "wiedergabe_s": 5.0405
         },
         {
           "wert": "Frage",
@@ -336,11 +336,11 @@
         },
         {
           "wert": "über 25 s",
-          "posts": 43,
+          "posts": 44,
           "reichweite": 107,
-          "likes_pro_1000": 6.784589290041192,
-          "teilen_speichern_pro_1000": 0.7269202810758421,
-          "wiedergabe_s": 6.313000000000001
+          "likes_pro_1000": 7.538280329799765,
+          "teilen_speichern_pro_1000": 0.7067137809187278,
+          "wiedergabe_s": 6.346
         }
       ]
     },
@@ -358,11 +358,11 @@
         },
         {
           "wert": "echtes Video",
-          "posts": 32,
-          "reichweite": 104.5,
-          "likes_pro_1000": 6.792992491955666,
-          "teilen_speichern_pro_1000": 0.7150518412584912,
-          "wiedergabe_s": 6.5329999999999995
+          "posts": 33,
+          "reichweite": 105,
+          "likes_pro_1000": 7.890222984562607,
+          "teilen_speichern_pro_1000": 0.6861063464837049,
+          "wiedergabe_s": 6.593
         }
       ]
     },
@@ -379,6 +379,14 @@
           "wiedergabe_s": 5.969
         },
         {
+          "wert": "kompakt-35",
+          "posts": 1,
+          "reichweite": 117,
+          "likes_pro_1000": 34.188034188034194,
+          "teilen_speichern_pro_1000": 0,
+          "wiedergabe_s": 8.852
+        },
+        {
           "wert": "schleife-ohne",
           "posts": 4,
           "reichweite": 114,
@@ -390,8 +398,8 @@
           "wert": "frage-einstieg-ohne",
           "posts": 4,
           "reichweite": 112,
-          "likes_pro_1000": 10.989010989010989,
-          "teilen_speichern_pro_1000": 2.197802197802198,
+          "likes_pro_1000": 10.964912280701753,
+          "teilen_speichern_pro_1000": 2.1929824561403506,
           "wiedergabe_s": 6.8149999999999995
         },
         {
@@ -2281,17 +2289,17 @@
       "videolaenge": "über 25 s",
       "test": "frage-einstieg-ohne",
       "symbolvideo": "echtes Video",
-      "reichweite": 128,
-      "aufrufe": 140,
+      "reichweite": 129,
+      "aufrufe": 141,
       "likes": 2,
       "kommentare": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": 12.439,
-      "wiedergabe_anteil": 0.2782774049217002,
-      "likes_pro_1000": 15.625,
+      "wiedergabe_s": 12.354,
+      "wiedergabe_anteil": 0.27637583892617446,
+      "likes_pro_1000": 15.503875968992247,
       "teilen_speichern_pro_1000": 0
     },
     {
@@ -2656,6 +2664,34 @@
       "wiedergabe_s": 10.47,
       "wiedergabe_anteil": 0.22613390928725705,
       "likes_pro_1000": 0,
+      "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-12-16-handballhalbfinale",
+      "datum": "2026-12-16",
+      "titel": "Erstmals seit 18 Jahren: Handballerinnen im EM-Halbfinale 🤾‍♀️",
+      "format": "video",
+      "thema": "sport",
+      "ton": "sachlich",
+      "uhrzeit": "6 Uhr",
+      "wochentag": "Mi",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "mit Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "über 25 s",
+      "test": "kompakt-35",
+      "symbolvideo": "echtes Video",
+      "reichweite": 117,
+      "aufrufe": 128,
+      "likes": 4,
+      "kommentare": 1,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 8.852,
+      "wiedergabe_anteil": 0.24935211267605634,
+      "likes_pro_1000": 34.188034188034194,
       "teilen_speichern_pro_1000": 0
     }
   ]
