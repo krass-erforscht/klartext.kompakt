@@ -1,0 +1,163 @@
+{
+  "id": "2026-12-18-supermond",
+  "date": "2026-12-17T09:36:00Z",
+  "category": "Welt",
+  "topic": "welt",
+  "tone": "ueberraschend",
+  "test": "kompakt-35-ohne",
+  "vorbereitet": true,
+  "sources": [
+    {
+      "name": "MDR Wissen",
+      "url": "https://www.mdr.de/wissen/astronomie-raumfahrt/vollmond-im-dezember-2026-,vollmond-im-dezember-2026-100.html"
+    },
+    {
+      "name": "Südostschweiz",
+      "url": "https://www.suedostschweiz.ch/panorama/erst-2045-wieder-spektakulaeres-himmelsereignis-an-weihnachten-2243132"
+    },
+    {
+      "name": "NASA (Mondphasen, Vollmond 24.12.2026, 01:28 UTC)",
+      "url": "https://science.nasa.gov/moon/moon-phases/"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-18-supermond.jpg",
+    "credit": "NASA/HQ",
+    "short": "Foto: NASA, Public Domain",
+    "license": "Public Domain (NASA)",
+    "page": "https://images.nasa.gov/details/NHQ201712030002",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Vollmond an Heiligabend – das gibt es erst 2045 wieder 🌕",
+    "voice": [
+      "Vollmond an Heiligabend: Das gibt es erst in neunzehn Jahren wieder.",
+      "Und es ist sogar ein Supermond, der größte des Jahres.",
+      "Für dich heißt das: Gegen siebzehn Uhr geht er im Nordosten auf.",
+      "Ganz voll ist er in der Nacht zum vierundzwanzigsten.",
+      "Am Morgen danach kommt er uns so nah wie nie in diesem Jahr.",
+      "Rund achtundzwanzigtausend Kilometer näher als im Durchschnitt.",
+      "Dadurch leuchtet er bis zu dreißig Prozent heller als ein ferner Vollmond.",
+      "Größer wirkt er kaum, das sieht man mit bloßem Auge nicht.",
+      "Zuletzt gab es Vollmond an Heiligabend vor neunzehn Jahren.",
+      "Und du: lieber Mondschein oder Schnee an Heiligabend?"
+    ],
+    "voiceText": [
+      "Vollmond an Heiligabend: Das gibt es erst in 19 Jahren wieder.",
+      "Und es ist sogar ein Supermond, der größte des Jahres.",
+      "Für dich heißt das: Gegen 17 Uhr geht er im Nordosten auf.",
+      "Ganz voll ist er in der Nacht zum 24.",
+      "Am Morgen danach kommt er uns so nah wie nie in diesem Jahr.",
+      "Rund 28.000 Kilometer näher als im Durchschnitt.",
+      "Dadurch leuchtet er bis zu 30 Prozent heller als ein ferner Vollmond.",
+      "Größer wirkt er kaum, das sieht man mit bloßem Auge nicht.",
+      "Zuletzt gab es Vollmond an Heiligabend vor 19 Jahren.",
+      "Und du: lieber Mondschein oder Schnee an Heiligabend?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-18-supermond.jpg",
+        "symbolbild": true,
+        "credit": "NASA, Public Domain",
+        "big": "erst 2045 wieder",
+        "sub": "Vollmond am 24. Dezember"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-18-supermond-4.jpg",
+        "symbolbild": true,
+        "credit": "Jules Verne Times Two, CC BY-SA 4.0",
+        "big": "Supermond",
+        "sub": "größter Vollmond des Jahres 2026"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-18-supermond-2.jpg",
+        "symbolbild": true,
+        "credit": "NASA, Public Domain",
+        "big": "17 Uhr",
+        "sub": "Mondaufgang im Nordosten (laut MDR)"
+      },
+      {
+        "typ": "datum",
+        "tag": "24",
+        "monat": "Dezember",
+        "jahr": "2026",
+        "big": "2:28 Uhr",
+        "sub": "exakter Vollmond (NASA-Angabe, in MEZ)"
+      },
+      {
+        "typ": "zahl",
+        "wert": "356.650",
+        "einheit": "km",
+        "big": "356.650 km",
+        "sub": "geringster Abstand 2026 – 24.12., 9:31 Uhr"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "im Schnitt",
+            "wert": 384400,
+            "text": "384.400 km"
+          },
+          {
+            "name": "24. Dezember",
+            "wert": 356650,
+            "text": "356.650 km"
+          }
+        ],
+        "hervor": 1,
+        "big": "≈ 28.000 km näher",
+        "sub": "Abstand Erde–Mond (Mittelpunkte)"
+      },
+      {
+        "typ": "anteil",
+        "prozent": 30,
+        "text": "30 %",
+        "big": "bis zu 30 % heller",
+        "sub": "als der fernste Vollmond"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-18-supermond-5.jpg",
+        "symbolbild": true,
+        "credit": "Kamalakannan PM, CC0",
+        "big": "kaum größer",
+        "sub": "bis 14 % – nur mit Instrumenten messbar"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          {
+            "jahr": "2007",
+            "text": "Vollmond am 24.12."
+          },
+          {
+            "jahr": "2026",
+            "text": "Supermond"
+          }
+        ],
+        "aktiv": 1,
+        "big": "alle 19 Jahre",
+        "sub": "Vollmond an Heiligabend: 2007, 2026 – dann 2045"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-18-supermond-3.jpg",
+        "symbolbild": true,
+        "credit": "JIP, CC BY-SA 4.0",
+        "big": "Mond oder Schnee?",
+        "sub": "Was wünschst du dir an Heiligabend? 👇"
+      }
+    ],
+    "credit": "eigene 3D-Visualisierung; Foto: NASA, Public Domain; Foto: Jules Verne Times Two, CC BY-SA 4.0; Foto: NASA, Public Domain; Foto: Kamalakannan PM, CC0; Foto: JIP, CC BY-SA 4.0",
+    "license": "eigene Erstellung",
+    "duration": 39.8,
+    "file": "out/2026-12-18-supermond/video-reel.mp4"
+  },
+  "caption": "Supermond an Heiligabend 2026: In der Nacht zum 24. Dezember ist Vollmond – und das passiert erst 2045 wieder. 🌕\n\nEs ist der größte Vollmond des Jahres: Am Morgen des 24. kommt der Mond der Erde mit rund 356.650 Kilometern so nah wie sonst nie 2026, im Schnitt sind es etwa 384.400. Ein so naher Vollmond kann bis zu 30 Prozent heller leuchten als der fernste, größer wirkt er mit bloßem Auge aber kaum. An Heiligabend geht er laut MDR gegen 17 Uhr im Nordosten auf – ob man ihn sieht, hängt natürlich von den Wolken ab.\n\nSchick das jemandem, mit dem du an Heiligabend zum Himmel schaust. ✨\nUnd du: lieber Mondschein oder Schnee an Heiligabend? 👇\n\nQuellen: MDR Wissen (17.12.2026), Südostschweiz (11.12.2026), NASA (Mondphasen)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Fotos (Symbolbilder, frühere Vollmonde): NASA, Public Domain; Jules Verne Times Two, CC BY-SA 4.0; JIP, CC BY-SA 4.0; Kamalakannan PM, CC0 – via Wikimedia Commons bzw. NASA.\n\n#nachrichten #supermond #vollmond #heiligabend #astronomie",
+  "format": "video"
+}

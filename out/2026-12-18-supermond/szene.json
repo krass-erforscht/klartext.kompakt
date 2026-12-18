@@ -1,0 +1,343 @@
+{
+ "duration": 39.84166666666667,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-18-supermond.jpg",
+   "symbolbild": true,
+   "credit": "NASA, Public Domain",
+   "big": "erst 2045 wieder",
+   "sub": "Vollmond am 24. Dezember",
+   "start": 0,
+   "end": 4.491666666666667
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-18-supermond-4.jpg",
+   "symbolbild": true,
+   "credit": "Jules Verne Times Two, CC BY-SA 4.0",
+   "big": "Supermond",
+   "sub": "größter Vollmond des Jahres 2026",
+   "start": 4.491666666666667,
+   "end": 7.933333333333333
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-18-supermond-2.jpg",
+   "symbolbild": true,
+   "credit": "NASA, Public Domain",
+   "big": "17 Uhr",
+   "sub": "Mondaufgang im Nordosten (laut MDR)",
+   "start": 7.933333333333333,
+   "end": 12.391666666666667
+  },
+  {
+   "typ": "datum",
+   "tag": "24",
+   "monat": "Dezember",
+   "jahr": "2026",
+   "big": "2:28 Uhr",
+   "sub": "exakter Vollmond (NASA-Angabe, in MEZ)",
+   "start": 12.391666666666667,
+   "end": 15.350000000000001
+  },
+  {
+   "typ": "zahl",
+   "wert": "356.650",
+   "einheit": "km",
+   "big": "356.650 km",
+   "sub": "geringster Abstand 2026 – 24.12., 9:31 Uhr",
+   "start": 15.350000000000001,
+   "end": 19.59166666666667
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "im Schnitt",
+     "wert": 384400,
+     "text": "384.400 km"
+    },
+    {
+     "name": "24. Dezember",
+     "wert": 356650,
+     "text": "356.650 km"
+    }
+   ],
+   "hervor": 1,
+   "big": "≈ 28.000 km näher",
+   "sub": "Abstand Erde–Mond (Mittelpunkte)",
+   "start": 19.59166666666667,
+   "end": 23.25
+  },
+  {
+   "typ": "anteil",
+   "prozent": 30,
+   "text": "30 %",
+   "big": "bis zu 30 % heller",
+   "sub": "als der fernste Vollmond",
+   "start": 23.25,
+   "end": 28.174999999999997
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-18-supermond-5.jpg",
+   "symbolbild": true,
+   "credit": "Kamalakannan PM, CC0",
+   "big": "kaum größer",
+   "sub": "bis 14 % – nur mit Instrumenten messbar",
+   "start": 28.174999999999997,
+   "end": 31.900000000000002
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "2007",
+     "text": "Vollmond am 24.12."
+    },
+    {
+     "jahr": "2026",
+     "text": "Supermond"
+    }
+   ],
+   "aktiv": 1,
+   "big": "alle 19 Jahre",
+   "sub": "Vollmond an Heiligabend: 2007, 2026 – dann 2045",
+   "start": 31.900000000000002,
+   "end": 35.775
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-18-supermond-3.jpg",
+   "symbolbild": true,
+   "credit": "JIP, CC BY-SA 4.0",
+   "big": "Mond oder Schnee?",
+   "sub": "Was wünschst du dir an Heiligabend? 👇",
+   "start": 35.775,
+   "end": 39.84166666666667
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 4.491666666666667,
+   "big": "erst 2045 wieder",
+   "sub": "Vollmond am 24. Dezember"
+  },
+  {
+   "start": 4.691666666666667,
+   "end": 7.933333333333333,
+   "big": "Supermond",
+   "sub": "größter Vollmond des Jahres 2026"
+  },
+  {
+   "start": 8.133333333333333,
+   "end": 12.391666666666667,
+   "big": "17 Uhr",
+   "sub": "Mondaufgang im Nordosten (laut MDR)"
+  },
+  {
+   "start": 12.591666666666667,
+   "end": 15.350000000000001,
+   "big": "2:28 Uhr",
+   "sub": "exakter Vollmond (NASA-Angabe, in MEZ)"
+  },
+  {
+   "start": 15.55,
+   "end": 19.59166666666667,
+   "big": "356.650 km",
+   "sub": "geringster Abstand 2026 – 24.12., 9:31 Uhr"
+  },
+  {
+   "start": 19.791666666666668,
+   "end": 23.25,
+   "big": "≈ 28.000 km näher",
+   "sub": "Abstand Erde–Mond (Mittelpunkte)"
+  },
+  {
+   "start": 23.45,
+   "end": 28.174999999999997,
+   "big": "bis zu 30 % heller",
+   "sub": "als der fernste Vollmond"
+  },
+  {
+   "start": 28.374999999999996,
+   "end": 31.900000000000002,
+   "big": "kaum größer",
+   "sub": "bis 14 % – nur mit Instrumenten messbar"
+  },
+  {
+   "start": 32.1,
+   "end": 35.775,
+   "big": "alle 19 Jahre",
+   "sub": "Vollmond an Heiligabend: 2007, 2026 – dann 2045"
+  },
+  {
+   "start": 35.975,
+   "end": 39.84166666666667,
+   "big": "Mond oder Schnee?",
+   "sub": "Was wünschst du dir an Heiligabend? 👇"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Vollmond an Heiligabend:",
+   "start": 0.15,
+   "end": 1.8166666666666667
+  },
+  {
+   "text": "Das gibt es erst",
+   "start": 1.8166666666666667,
+   "end": 2.927777777777778
+  },
+  {
+   "text": "in 19 Jahren wieder.",
+   "start": 2.927777777777778,
+   "end": 4.316666666666667
+  },
+  {
+   "text": "Und es ist sogar",
+   "start": 4.691666666666667,
+   "end": 5.635256410256411
+  },
+  {
+   "text": "ein Supermond,",
+   "start": 5.635256410256411,
+   "end": 6.4608974358974365
+  },
+  {
+   "text": "der größte des Jahres.",
+   "start": 6.4608974358974365,
+   "end": 7.758333333333335
+  },
+  {
+   "text": "Für dich heißt das:",
+   "start": 8.133333333333333,
+   "end": 9.51875
+  },
+  {
+   "text": "Gegen 17 Uhr geht",
+   "start": 9.51875,
+   "end": 10.758333333333335
+  },
+  {
+   "text": "er im Nordosten auf.",
+   "start": 10.758333333333335,
+   "end": 12.216666666666669
+  },
+  {
+   "text": "Ganz voll ist er",
+   "start": 12.591666666666667,
+   "end": 13.772619047619049
+  },
+  {
+   "text": "in der Nacht zum",
+   "start": 13.772619047619049,
+   "end": 14.953571428571431
+  },
+  {
+   "text": "24.",
+   "start": 14.953571428571431,
+   "end": 15.175000000000002
+  },
+  {
+   "text": "Am Morgen danach kommt",
+   "start": 15.55,
+   "end": 17.042397660818715
+  },
+  {
+   "text": "er uns so nah",
+   "start": 17.042397660818715,
+   "end": 17.924269005847954
+  },
+  {
+   "text": "wie nie in diesem",
+   "start": 17.924269005847954,
+   "end": 19.07748538011696
+  },
+  {
+   "text": "Jahr.",
+   "start": 19.07748538011696,
+   "end": 19.416666666666668
+  },
+  {
+   "text": "Rund 28.000 Kilometer näher",
+   "start": 19.791666666666668,
+   "end": 21.677836879432625
+  },
+  {
+   "text": "als im Durchschnitt.",
+   "start": 21.677836879432625,
+   "end": 23.075
+  },
+  {
+   "text": "Dadurch leuchtet er bis",
+   "start": 23.45,
+   "end": 25.01194029850746
+  },
+  {
+   "text": "zu 30 Prozent heller",
+   "start": 25.01194029850746,
+   "end": 26.37014925373134
+  },
+  {
+   "text": "als ein ferner Vollmond.",
+   "start": 26.37014925373134,
+   "end": 28
+  },
+  {
+   "text": "Größer wirkt er kaum,",
+   "start": 28.374999999999996,
+   "end": 29.631249999999998
+  },
+  {
+   "text": "das sieht man mit",
+   "start": 29.631249999999998,
+   "end": 30.648214285714285
+  },
+  {
+   "text": "bloßem Auge nicht.",
+   "start": 30.648214285714285,
+   "end": 31.725
+  },
+  {
+   "text": "Zuletzt gab es Vollmond",
+   "start": 32.1,
+   "end": 33.67843137254902
+  },
+  {
+   "text": "an Heiligabend vor 19",
+   "start": 33.67843137254902,
+   "end": 35.11960784313725
+  },
+  {
+   "text": "Jahren.",
+   "start": 35.11960784313725,
+   "end": 35.599999999999994
+  },
+  {
+   "text": "Und du:",
+   "start": 35.975,
+   "end": 36.4233660130719
+  },
+  {
+   "text": "lieber Mondschein oder Schnee",
+   "start": 36.4233660130719,
+   "end": 38.28088235294118
+  },
+  {
+   "text": "an Heiligabend?",
+   "start": 38.28088235294118,
+   "end": 39.24166666666667
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: MDR Wissen, Südostschweiz, NASA"
+}

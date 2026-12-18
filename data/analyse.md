@@ -1,7 +1,7 @@
 # Algorithmus-Analyse (2026-12-18)
 
 82 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 8.323 Konten, Median pro Post: 108,5.
+Gesamtreichweite: 8.324 Konten, Median pro Post: 108,5.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
@@ -70,7 +70,7 @@ Gesamtreichweite: 8.323 Konten, Median pro Post: 108,5.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | So | 10 | 141 | 15,8 | 0,8 | 4,8 |
-| Do | 13 | 111 | 17,8 | 0 | 6 |
+| Do | 13 | 111 | 17,7 | 0 | 6 |
 | Sa | 10 | 109,5 | 15,4 | 2,2 | 6,1 |
 | Di | 13 | 108 | 9,2 | 0 | 5,8 |
 | Mo | 12 | 107,5 | 12,2 | 2,9 | 4,8 |
@@ -104,7 +104,7 @@ Gesamtreichweite: 8.323 Konten, Median pro Post: 108,5.
 |---|---|---|---|---|---|
 | bis 15 s | 1 | 393 | 12,7 | 2,5 | 5,1 |
 | 16–25 s | 3 | 144 | 15,2 | 0 | 5,4 |
-| über 25 s | 46 | 106,5 | 8 | 0,9 | 6,5 |
+| über 25 s | 46 | 107 | 8 | 0,9 | 6,5 |
 
 ### Echtes Video oder Symbolvideo
 
@@ -120,7 +120,7 @@ Gesamtreichweite: 8.323 Konten, Median pro Post: 108,5.
 | teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6 |
 | schleife-ohne | 4 | 114 | 2,3 | 0 | 7,5 |
 | frage-einstieg-ohne | 4 | 112 | 11 | 2,2 | 6,8 |
-| kompakt-35 | 2 | 111,5 | 22,4 | 0 | 9,5 |
+| kompakt-35 | 2 | 112 | 22,3 | 0 | 9,4 |
 | aussage-titel | 3 | 107 | 8,6 | 0 | 5,8 |
 | schleife | 5 | 102 | 12,8 | 0 | 6,3 |
 | zahl-einstieg | 5 | 98 | 2,7 | 0 | 8 |
@@ -214,7 +214,7 @@ Gesamtreichweite: 8.323 Konten, Median pro Post: 108,5.
 | 2026-12-15 | Ferrari-Teamchef Vasseur hört auf – mit sofor | video | 109 | 126 | 0 | 0 | 0 | – | 10,5 s | 23 % |
 | 2026-12-16 | Erstmals seit 18 Jahren: Handballerinnen im E | video | 117 | 128 | 4 | 0 | 0 | – | 8,9 s | 25 % |
 | 2026-12-16 | Ein Drittel unseres Olympia-Golds – jetzt dro | video | 35 | 38 | 2 | 1 | 0 | – | 6,7 s | 17 % |
-| 2026-12-17 | Bayern-Frauen schlagen Titelverteidiger Barce | video | 106 | 120 | 1 | 0 | 0 | – | 10,1 s | 29 % |
+| 2026-12-17 | Bayern-Frauen schlagen Titelverteidiger Barce | video | 107 | 121 | 1 | 0 | 0 | – | 10 s | 28 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.
@@ -279,3 +279,4 @@ Gesamtreichweite: 8.323 Konten, Median pro Post: 108,5.
 - 2026-12-17 (morgens): Bayern-Frauen-Post (Sport, bekanntes Team in einer Wendung: 4:2 gegen Titelverteidiger Barcelona, 3:0 nach 18 Minuten, Bühl-Doppelpack; ZDFheute, n-tv, Sportschau; Foto-Einstieg Bayern-Spielerin mit „4:2“, 35 s, 8 Sätze, `kompakt-35`) veröffentlicht. Stand: 79 reife Posts, Median 109 Konten, Sport Median 134 (27 Posts) vor Welt 124 und Umwelt 120; Follower weiter 5. Ziel bis 22.12. (Median ≥ 150 ab 9.12.) bleibt bisher verfehlt, die Zuschaudauer (~7 s) erreicht. Erstmals ein Frauenfußball-Thema mit bekanntem Klub: Erkenntnis offen, ob Bayern/Barça auch ohne Männerteam Nicht-Follower zieht. Hypothese für morgen: Der zweite `kompakt-35`-Post wird anteilig länger zu Ende geschaut als die 40–46-s-Vergleichsposts (Reitsport); Stichprobe 2.
 - 2026-12-17 (mittags): Weihnachts-Wetter-Post (Umwelt, DWD erwartet für die meisten grüne statt weiße Weihnachten; DWD-Tagesthema 16.12. als Primärquelle plus Statistik 26.11., n-tv, ZDFheute; Foto-Einstieg Weihnachtsmarkt im Regen mit „Grün statt weiß“, 41 s, 10 Sätze, `kompakt-35-ohne`) veröffentlicht. Bayern-Frauen nach ~6 h schon bei 106 Konten und 10,1 s Zuschaudauer, der längste Wert der Woche; der Reitsport-Post (spät, 40 s) blieb nach ~15 h bei 19 Konten, obwohl er 8,5 s geschaut wurde – das Spät-Fenster wirkt erneut schwach. Ziel bis 22.12.: Median ab 9.12. 103 Konten (15 Posts, Ziel ≥ 150 verfehlt), Ø Zuschaudauer 7,2 s (erreicht). Hypothese für morgen: Ein saisonales Thema, das fast jeden betrifft (Weihnachtswetter), erreicht mehr Nicht-Follower als der Umwelt-Median (120); Stichprobe 1.
 - 2026-12-18 (morgens): TikTok-Post (Digital statt Sport – größte Nachricht des Tages mit 7 Redaktionen: EU-Kommission verhängt 1,91 Mrd. € Rekordstrafe nach dem DSA wegen süchtig machendem Design, Aktionsplan bis Ende Mai 2027, TikTok will klagen; EU-Kommission, heise, t3n, tagesschau, Deutschlandfunk, DW; Foto-Einstieg TikTok-App mit „1,91 Mrd. €“, 35,7 s, 8 Sätze, `kompakt-35`) veröffentlicht. Auffällig: Der Weihnachtswetter-Post vom 17.12. mittags steht nach ~19 h bei nur 5 Konten und 4 Aufrufen (Ø 0,8 s) – so wenig wie noch nie bei einem Mittags-Video; vermutlich wurde das Reel kaum ausgespielt oder die Zahlen hängen nach (Bayern-Frauen-Post seit 6 h unverändert bei 106). Ziel bis 22.12.: Median ab 9.12. 103 Konten (15 reife Posts, Ziel ≥ 150 verfehlt), Ø Zuschaudauer 7,1 s (erreicht). Hypothese für morgen: Eine App, die fast alle Zuschauer selbst nutzen (TikTok), wirkt wie ein Alltagsthema und erreicht mehr als die bisherigen Digital-Posts (Meta 8, KI 7) – Stichprobe 1, Digital-Median schwach.
+- 2026-12-18 (mittags): Spät-Post vorbereitet: Super-Vollmond an Heiligabend (Welt/Weltraum statt Sport, Ton überraschend; Vollmond am 24.12. erst 2045 wieder, erdnächster Vollmond 2026), `kompakt-35-ohne` (~44 s). Weltraum-/Naturthemen gehören zu den länger geschauten Posts (Merkur, Geminiden); Hypothese: ein Ereignis mit Termin in wenigen Tagen und Weihnachtsbezug wird öfter geteilt (Teil-Anlass „mit wem schaust du zum Himmel“) – Stichprobe 1.
