@@ -1,14 +1,14 @@
 {
-  "datum": "2026-12-17T10:06:58.261Z",
+  "datum": "2026-12-18T05:16:30.535Z",
   "hinweise": [
-    "Thema: „sport“ erreicht im Mittel 117 Konten, „alltag“ nur 34 (27 bzw. 7 Posts).",
+    "Thema: „sport“ erreicht im Mittel 116,5 Konten, „alltag“ nur 34 (28 bzw. 7 Posts).",
     "Ton: „sachlich“ erreicht im Mittel 111 Konten, „locker“ nur 66 (55 bzw. 8 Posts).",
     "Uhrzeit: „7 Uhr“ erreicht im Mittel 128 Konten, „18 Uhr“ nur 52,5 (19 bzw. 8 Posts).",
-    "Frage oder Aussage: „Aussage“ erreicht im Mittel 109 Konten, „Frage“ nur 34 (77 bzw. 3 Posts).",
+    "Frage oder Aussage: „Aussage“ erreicht im Mittel 109 Konten, „Frage“ nur 34 (78 bzw. 3 Posts).",
     "Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „frage-einstieg“ nur 73,5 (8 bzw. 4 Posts).",
     "Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.6119894598155468,
+  "watchCorr": 0.5929694727104533,
   "vergleich": [
     {
       "merkmal": "format",
@@ -32,11 +32,11 @@
         },
         {
           "wert": "video",
-          "posts": 45,
-          "reichweite": 108,
-          "likes_pro_1000": 7.898200965335674,
-          "teilen_speichern_pro_1000": 0.6581834137779728,
-          "wiedergabe_s": 6.28
+          "posts": 46,
+          "reichweite": 107.5,
+          "likes_pro_1000": 8.273459612453735,
+          "teilen_speichern_pro_1000": 0.8708904855214457,
+          "wiedergabe_s": 6.313000000000001
         }
       ]
     },
@@ -46,11 +46,11 @@
       "gruppen": [
         {
           "wert": "sport",
-          "posts": 27,
-          "reichweite": 117,
-          "likes_pro_1000": 14.356709000552181,
-          "teilen_speichern_pro_1000": 0.5521811154058531,
-          "wiedergabe_s": 5.146
+          "posts": 28,
+          "reichweite": 116.5,
+          "likes_pro_1000": 14.766201804757998,
+          "teilen_speichern_pro_1000": 0.8203445447087777,
+          "wiedergabe_s": 5.3309999999999995
         },
         {
           "wert": "welt",
@@ -108,11 +108,11 @@
         },
         {
           "wert": "ueberraschend",
-          "posts": 17,
-          "reichweite": 80,
-          "likes_pro_1000": 24.786986831913246,
-          "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 3.963
+          "posts": 18,
+          "reichweite": 70,
+          "likes_pro_1000": 25.64102564102564,
+          "teilen_speichern_pro_1000": 0.7541478129713424,
+          "wiedergabe_s": 4.035
         },
         {
           "wert": "locker",
@@ -162,11 +162,11 @@
         },
         {
           "wert": "20 Uhr",
-          "posts": 14,
-          "reichweite": 107.5,
-          "likes_pro_1000": 4.647560030983733,
-          "teilen_speichern_pro_1000": 0.774593338497289,
-          "wiedergabe_s": 5.8004999999999995
+          "posts": 15,
+          "reichweite": 107,
+          "likes_pro_1000": 6.033182503770739,
+          "teilen_speichern_pro_1000": 1.5082956259426847,
+          "wiedergabe_s": 5.849
         },
         {
           "wert": "16 Uhr",
@@ -240,11 +240,11 @@
         },
         {
           "wert": "Mi",
-          "posts": 13,
-          "reichweite": 104,
-          "likes_pro_1000": 22.321428571428573,
-          "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 4.652
+          "posts": 14,
+          "reichweite": 103.5,
+          "likes_pro_1000": 23.376623376623378,
+          "teilen_speichern_pro_1000": 0.8658008658008658,
+          "wiedergabe_s": 5.202
         }
       ]
     },
@@ -254,11 +254,11 @@
       "gruppen": [
         {
           "wert": "lang (>45 Zeichen)",
-          "posts": 68,
+          "posts": 69,
           "reichweite": 109,
-          "likes_pro_1000": 13.161700896731269,
-          "teilen_speichern_pro_1000": 0.8678044547295343,
-          "wiedergabe_s": 5.406000000000001
+          "likes_pro_1000": 13.383220607281624,
+          "teilen_speichern_pro_1000": 1.0073391854943157,
+          "wiedergabe_s": 5.415
         },
         {
           "wert": "kurz (≤45 Zeichen)",
@@ -276,11 +276,11 @@
       "gruppen": [
         {
           "wert": "ohne Zahl",
-          "posts": 35,
-          "reichweite": 110,
-          "likes_pro_1000": 14.763779527559056,
-          "teilen_speichern_pro_1000": 0.984251968503937,
-          "wiedergabe_s": 3.85
+          "posts": 36,
+          "reichweite": 109.5,
+          "likes_pro_1000": 15.125640400097584,
+          "teilen_speichern_pro_1000": 1.2198097096852891,
+          "wiedergabe_s": 3.9065000000000003
         },
         {
           "wert": "mit Zahl",
@@ -298,11 +298,11 @@
       "gruppen": [
         {
           "wert": "Aussage",
-          "posts": 77,
+          "posts": 78,
           "reichweite": 109,
-          "likes_pro_1000": 14.971541697599605,
-          "teilen_speichern_pro_1000": 0.8661222469685721,
-          "wiedergabe_s": 5.0405
+          "likes_pro_1000": 15.153381791302206,
+          "teilen_speichern_pro_1000": 0.9855858075643711,
+          "wiedergabe_s": 5.146
         },
         {
           "wert": "Frage",
@@ -336,11 +336,11 @@
         },
         {
           "wert": "über 25 s",
-          "posts": 44,
+          "posts": 45,
           "reichweite": 107,
-          "likes_pro_1000": 7.538280329799765,
-          "teilen_speichern_pro_1000": 0.7067137809187278,
-          "wiedergabe_s": 6.346
+          "likes_pro_1000": 7.94392523364486,
+          "teilen_speichern_pro_1000": 0.9345794392523364,
+          "wiedergabe_s": 6.4094999999999995
         }
       ]
     },
@@ -358,11 +358,11 @@
         },
         {
           "wert": "echtes Video",
-          "posts": 33,
-          "reichweite": 105,
-          "likes_pro_1000": 7.890222984562607,
-          "teilen_speichern_pro_1000": 0.6861063464837049,
-          "wiedergabe_s": 6.593
+          "posts": 34,
+          "reichweite": 104.5,
+          "likes_pro_1000": 8.474576271186441,
+          "teilen_speichern_pro_1000": 1.0169491525423728,
+          "wiedergabe_s": 6.6025
         }
       ]
     },
@@ -449,6 +449,14 @@
           "likes_pro_1000": 10.526315789473683,
           "teilen_speichern_pro_1000": 0,
           "wiedergabe_s": 5.5809999999999995
+        },
+        {
+          "wert": "kompakt-35-ohne",
+          "posts": 1,
+          "reichweite": 35,
+          "likes_pro_1000": 57.14285714285714,
+          "teilen_speichern_pro_1000": 28.57142857142857,
+          "wiedergabe_s": 6.694
         }
       ]
     }
@@ -2693,6 +2701,34 @@
       "wiedergabe_anteil": 0.24935211267605634,
       "likes_pro_1000": 34.188034188034194,
       "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-12-16-reitsport",
+      "datum": "2026-12-16",
+      "titel": "Ein Drittel unseres Olympia-Golds – jetzt droht Reitern das Aus 🐴",
+      "format": "video",
+      "thema": "sport",
+      "ton": "ueberraschend",
+      "uhrzeit": "20 Uhr",
+      "wochentag": "Mi",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "ohne Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "über 25 s",
+      "test": "kompakt-35-ohne",
+      "symbolvideo": "echtes Video",
+      "reichweite": 35,
+      "aufrufe": 38,
+      "likes": 2,
+      "kommentare": 1,
+      "shares": 1,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 6.694,
+      "wiedergabe_anteil": 0.17033078880407126,
+      "likes_pro_1000": 57.14285714285714,
+      "teilen_speichern_pro_1000": 28.57142857142857
     }
   ]
 }

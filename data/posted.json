@@ -1617,7 +1617,7 @@
       "ig_reels_avg_watch_time": 4571,
       "ig_reels_video_view_total_time": 484567
     },
-    "statsAt": "2026-12-17T05:16:16.358Z"
+    "statsAt": "2026-12-18T05:16:28.085Z"
   },
   {
     "id": "2026-11-26-hera",
@@ -1951,7 +1951,7 @@
       "ig_reels_avg_watch_time": 9198,
       "ig_reels_video_view_total_time": 73590
     },
-    "statsAt": "2026-12-17T05:16:16.800Z"
+    "statsAt": "2026-12-18T05:16:28.352Z"
   },
   {
     "id": "2026-12-07-drake",
@@ -2078,7 +2078,7 @@
       "ig_reels_avg_watch_time": 4652,
       "ig_reels_video_view_total_time": 479213
     },
-    "statsAt": "2026-12-17T05:16:17.070Z"
+    "statsAt": "2026-12-18T05:16:28.701Z"
   },
   {
     "id": "2026-12-09-glatteis",
@@ -2206,7 +2206,7 @@
       "ig_reels_avg_watch_time": 5397,
       "ig_reels_video_view_total_time": 91749
     },
-    "statsAt": "2026-12-17T05:16:17.462Z"
+    "statsAt": "2026-12-18T05:16:28.958Z"
   },
   {
     "id": "2026-12-12-joshuafury",
@@ -2308,7 +2308,7 @@
       "ig_reels_avg_watch_time": 3806,
       "ig_reels_video_view_total_time": 118012
     },
-    "statsAt": "2026-12-17T05:16:17.699Z"
+    "statsAt": "2026-12-18T05:16:29.366Z"
   },
   {
     "id": "2026-12-15-euroscheine",
@@ -2361,7 +2361,7 @@
       "ig_reels_avg_watch_time": 10470,
       "ig_reels_video_view_total_time": 1151725
     },
-    "statsAt": "2026-12-17T05:16:17.944Z"
+    "statsAt": "2026-12-18T05:16:29.643Z"
   },
   {
     "id": "2026-12-16-handballhalbfinale",
@@ -2405,16 +2405,16 @@
     "mediaId": "18118390796173408",
     "format": "video",
     "stats": {
-      "reach": 19,
+      "reach": 35,
       "likes": 2,
       "comments": 1,
       "shares": 1,
       "saved": 0,
-      "views": 22,
-      "ig_reels_avg_watch_time": 8501,
-      "ig_reels_video_view_total_time": 153023
+      "views": 38,
+      "ig_reels_avg_watch_time": 6694,
+      "ig_reels_video_view_total_time": 227623
     },
-    "statsAt": "2026-12-17T05:16:18.262Z"
+    "statsAt": "2026-12-18T05:16:29.937Z"
   },
   {
     "id": "2026-12-17-bayernbarca",
@@ -2454,6 +2454,17 @@
       "https://www.zdfheute.de/panorama/weisse-weihnachten-selten-nieselregen-statt-schnee-100.html"
     ],
     "mediaId": "18117547391269381",
-    "format": "video"
+    "format": "video",
+    "stats": {
+      "reach": 5,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 4,
+      "ig_reels_avg_watch_time": 805,
+      "ig_reels_video_view_total_time": 3223
+    },
+    "statsAt": "2026-12-18T05:16:30.336Z"
   }
 ]

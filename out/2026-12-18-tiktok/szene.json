@@ -1,0 +1,262 @@
+{
+ "duration": 35.74166666666667,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-18-tiktok.jpg",
+   "symbolbild": true,
+   "credit": "Solen Feyissa, CC BY-SA 2.0",
+   "big": "1,91 Mrd. €",
+   "sub": "Strafe der EU gegen TikTok",
+   "start": 0,
+   "end": 3.5749999999999997
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-18-tiktok-2.jpg",
+   "symbolbild": true,
+   "credit": "EmDee, CC BY-SA 4.0",
+   "big": "„Suchtgefahr“",
+   "sub": "Vorwurf der EU-Kommission",
+   "start": 3.5749999999999997,
+   "end": 7.8166666666666655
+  },
+  {
+   "typ": "zahl",
+   "wert": "∞",
+   "einheit": "Scrollen",
+   "big": "Endlos-Feed",
+   "sub": "dazu Autoplay und Push-Nachrichten",
+   "start": 7.8166666666666655,
+   "end": 13.241666666666667
+  },
+  {
+   "typ": "zahl",
+   "wert": "1,91",
+   "einheit": "Milliarden Euro",
+   "big": "Rekord",
+   "sub": "höchste Strafe nach dem EU-Digitalgesetz DSA",
+   "start": 13.241666666666667,
+   "end": 17.9
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-18-tiktok.jpg",
+   "symbolbild": true,
+   "credit": "Solen Feyissa, CC BY-SA 2.0",
+   "big": "189 Mio.",
+   "sub": "TikTok-Nutzer in der EU laut Kommission",
+   "start": 17.9,
+   "end": 21.941666666666666
+  },
+  {
+   "typ": "zahl",
+   "wert": "60",
+   "einheit": "Minuten",
+   "big": "Zeitlimits",
+   "sub": "bisher: 60 Min. Standard-Limit unter 18, wegklickbar",
+   "start": 21.941666666666666,
+   "end": 26.766666666666666
+  },
+  {
+   "typ": "datum",
+   "tag": "31",
+   "monat": "Mai",
+   "jahr": "2027",
+   "big": "bis Ende Mai",
+   "sub": "Plan fällig – TikTok will klagen",
+   "start": 26.766666666666666,
+   "end": 31.591666666666665
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-18-tiktok-2.jpg",
+   "symbolbild": true,
+   "credit": "EmDee, CC BY-SA 4.0",
+   "big": "Scrollen oder Limit?",
+   "sub": "Schreib's in die Kommentare 👇",
+   "start": 31.591666666666665,
+   "end": 35.74166666666667
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 3.5749999999999997,
+   "big": "1,91 Mrd. €",
+   "sub": "Strafe der EU gegen TikTok"
+  },
+  {
+   "start": 3.775,
+   "end": 7.8166666666666655,
+   "big": "„Suchtgefahr“",
+   "sub": "Vorwurf der EU-Kommission"
+  },
+  {
+   "start": 8.016666666666666,
+   "end": 13.241666666666667,
+   "big": "Endlos-Feed",
+   "sub": "dazu Autoplay und Push-Nachrichten"
+  },
+  {
+   "start": 13.441666666666666,
+   "end": 17.9,
+   "big": "Rekord",
+   "sub": "höchste Strafe nach dem EU-Digitalgesetz DSA"
+  },
+  {
+   "start": 18.099999999999998,
+   "end": 21.941666666666666,
+   "big": "189 Mio.",
+   "sub": "TikTok-Nutzer in der EU laut Kommission"
+  },
+  {
+   "start": 22.141666666666666,
+   "end": 26.766666666666666,
+   "big": "Zeitlimits",
+   "sub": "bisher: 60 Min. Standard-Limit unter 18, wegklickbar"
+  },
+  {
+   "start": 26.966666666666665,
+   "end": 31.591666666666665,
+   "big": "bis Ende Mai",
+   "sub": "Plan fällig – TikTok will klagen"
+  },
+  {
+   "start": 31.791666666666664,
+   "end": 35.74166666666667,
+   "big": "Scrollen oder Limit?",
+   "sub": "Schreib's in die Kommentare 👇"
+  }
+ ],
+ "captions": [
+  {
+   "text": "TikTok soll fast 2",
+   "start": 0.15,
+   "end": 1.36875
+  },
+  {
+   "text": "Milliarden Euro Strafe zahlen.",
+   "start": 1.36875,
+   "end": 3.4
+  },
+  {
+   "text": "Die EU-Kommission sagt:",
+   "start": 3.775,
+   "end": 5.122474747474747
+  },
+  {
+   "text": "Die App macht vor",
+   "start": 5.122474747474747,
+   "end": 6.118434343434344
+  },
+  {
+   "text": "allem Jugendliche süchtig.",
+   "start": 6.118434343434344,
+   "end": 7.6416666666666675
+  },
+  {
+   "text": "Gemeint sind endloses Scrollen,",
+   "start": 8.016666666666666,
+   "end": 9.77565543071161
+  },
+  {
+   "text": "automatisch startende Videos und",
+   "start": 9.77565543071161,
+   "end": 11.591385767790264
+  },
+  {
+   "text": "ständige Push-Nachrichten.",
+   "start": 11.591385767790264,
+   "end": 13.06666666666667
+  },
+  {
+   "text": "So hoch hat die",
+   "start": 13.441666666666666,
+   "end": 14.334027777777777
+  },
+  {
+   "text": "EU noch keine Plattform",
+   "start": 14.334027777777777,
+   "end": 15.702314814814814
+  },
+  {
+   "text": "nach ihrem Digitalgesetz bestraft.",
+   "start": 15.702314814814814,
+   "end": 17.724999999999998
+  },
+  {
+   "text": "Für dich heißt das:",
+   "start": 18.099999999999998,
+   "end": 19.223655913978494
+  },
+  {
+   "text": "Der endlose Feed in",
+   "start": 19.223655913978494,
+   "end": 20.34731182795699
+  },
+  {
+   "text": "der App soll sich",
+   "start": 20.34731182795699,
+   "end": 21.35268817204301
+  },
+  {
+   "text": "ändern.",
+   "start": 21.35268817204301,
+   "end": 21.766666666666666
+  },
+  {
+   "text": "Die EU verlangt wirksame",
+   "start": 22.141666666666666,
+   "end": 23.565666666666665
+  },
+  {
+   "text": "Zeitlimits und nachts eine",
+   "start": 23.565666666666665,
+   "end": 25.10833333333333
+  },
+  {
+   "text": "Sperre für Minderjährige.",
+   "start": 25.10833333333333,
+   "end": 26.591666666666665
+  },
+  {
+   "text": "TikTok soll bis Ende",
+   "start": 26.966666666666665,
+   "end": 28.256521739130434
+  },
+  {
+   "text": "Mai einen Plan vorlegen,",
+   "start": 28.256521739130434,
+   "end": 29.804347826086957
+  },
+  {
+   "text": "will aber dagegen klagen.",
+   "start": 29.804347826086957,
+   "end": 31.416666666666668
+  },
+  {
+   "text": "Und du:",
+   "start": 31.791666666666664,
+   "end": 32.25147058823529
+  },
+  {
+   "text": "lieber endlos scrollen oder",
+   "start": 32.25147058823529,
+   "end": 34.025
+  },
+  {
+   "text": "ein festes Limit?",
+   "start": 34.025,
+   "end": 35.141666666666666
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: EU-Kommission, Pressemitteilung IP, heise online, t3n, tagesschau, Deutschlandfunk, Deutsche Welle · Fotos: Symbolbilder"
+}

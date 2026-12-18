@@ -1,6 +1,13 @@
 {
-  "aktualisiert": "2026-12-17T09:42:23.042Z",
+  "aktualisiert": "2026-12-18T05:16:30.449Z",
   "ranking": [
+    {
+      "gruppe": "ton:ueberraschend",
+      "posts": 14,
+      "punkte": 4.18,
+      "reichweite": 89,
+      "follower": 0
+    },
     {
       "gruppe": "uhrzeit:18",
       "posts": 4,
@@ -23,6 +30,13 @@
       "follower": 0
     },
     {
+      "gruppe": "uhrzeit:20",
+      "posts": 12,
+      "punkte": 2.82,
+      "reichweite": 108,
+      "follower": 0
+    },
+    {
       "gruppe": "format:bilder",
       "posts": 26,
       "punkte": 2.81,
@@ -37,10 +51,10 @@
       "follower": 0
     },
     {
-      "gruppe": "ton:ueberraschend",
-      "posts": 13,
+      "gruppe": "thema:sport",
+      "posts": 29,
       "punkte": 2.52,
-      "reichweite": 93,
+      "reichweite": 130,
       "follower": 0
     },
     {
@@ -72,10 +86,10 @@
       "follower": 0
     },
     {
-      "gruppe": "thema:sport",
-      "posts": 28,
-      "punkte": 1.7,
-      "reichweite": 133,
+      "gruppe": "format:video",
+      "posts": 41,
+      "punkte": 1.73,
+      "reichweite": 113,
       "follower": 0
     },
     {
@@ -97,20 +111,6 @@
       "posts": 18,
       "punkte": 1.25,
       "reichweite": 116,
-      "follower": 0
-    },
-    {
-      "gruppe": "format:video",
-      "posts": 40,
-      "punkte": 1.13,
-      "reichweite": 115,
-      "follower": 0
-    },
-    {
-      "gruppe": "uhrzeit:20",
-      "posts": 11,
-      "punkte": 0.74,
-      "reichweite": 115,
       "follower": 0
     },
     {

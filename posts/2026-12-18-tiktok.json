@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-18-tiktok",
+  "date": "2026-12-17T12:30:00Z",
+  "category": "Digital",
+  "topic": "digital",
+  "tone": "sachlich",
+  "test": "kompakt-35",
+  "sources": [
+    {
+      "name": "EU-Kommission, Pressemitteilung IP/26/2854",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2854"
+    },
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Suchtfaktor-Videofeed-EU-verhaengt-Milliardenstrafe-gegen-TikTok-11564348.html"
+    },
+    {
+      "name": "t3n",
+      "url": "https://t3n.de/news/tiktok-muss-milliardenstrafe-zahlen-was-die-plattform-jetzt-aendern-muss-1779162/"
+    },
+    {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/eu-strafe-tiktok-100.html"
+    },
+    {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/was-die-eu-kommission-tiktok-genau-vorwirft-102.html"
+    },
+    {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-18-tiktok.jpg",
+    "credit": "Solen Feyissa",
+    "short": "Foto: Solen Feyissa, CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:TikTok_app.jpg",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "EU-Rekordstrafe: TikTok soll 1,91 Milliarden Euro zahlen 📱",
+    "voice": [
+      "TikTok soll fast zwei Milliarden Euro Strafe zahlen.",
+      "Die EU-Kommission sagt: Die App macht vor allem Jugendliche süchtig.",
+      "Gemeint sind endloses Scrollen, automatisch startende Videos und ständige Push-Nachrichten.",
+      "So hoch hat die EU noch keine Plattform nach ihrem Digitalgesetz bestraft.",
+      "Für dich heißt das: Der endlose Feed in der App soll sich ändern.",
+      "Die EU verlangt wirksame Zeitlimits und nachts eine Sperre für Minderjährige.",
+      "TikTok soll bis Ende Mai einen Plan vorlegen, will aber dagegen klagen.",
+      "Und du: lieber endlos scrollen oder ein festes Limit?"
+    ],
+    "voiceText": [
+      "TikTok soll fast 2 Milliarden Euro Strafe zahlen.",
+      "Die EU-Kommission sagt: Die App macht vor allem Jugendliche süchtig.",
+      "Gemeint sind endloses Scrollen, automatisch startende Videos und ständige Push-Nachrichten.",
+      "So hoch hat die EU noch keine Plattform nach ihrem Digitalgesetz bestraft.",
+      "Für dich heißt das: Der endlose Feed in der App soll sich ändern.",
+      "Die EU verlangt wirksame Zeitlimits und nachts eine Sperre für Minderjährige.",
+      "TikTok soll bis Ende Mai einen Plan vorlegen, will aber dagegen klagen.",
+      "Und du: lieber endlos scrollen oder ein festes Limit?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-18-tiktok.jpg",
+        "symbolbild": true,
+        "credit": "Solen Feyissa, CC BY-SA 2.0",
+        "big": "1,91 Mrd. €",
+        "sub": "Strafe der EU gegen TikTok"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-18-tiktok-2.jpg",
+        "symbolbild": true,
+        "credit": "EmDee, CC BY-SA 4.0",
+        "big": "„Suchtgefahr“",
+        "sub": "Vorwurf der EU-Kommission"
+      },
+      {
+        "typ": "zahl",
+        "wert": "∞",
+        "einheit": "Scrollen",
+        "big": "Endlos-Feed",
+        "sub": "dazu Autoplay und Push-Nachrichten"
+      },
+      {
+        "typ": "zahl",
+        "wert": "1,91",
+        "einheit": "Milliarden Euro",
+        "big": "Rekord",
+        "sub": "höchste Strafe nach dem EU-Digitalgesetz DSA"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-18-tiktok.jpg",
+        "symbolbild": true,
+        "credit": "Solen Feyissa, CC BY-SA 2.0",
+        "big": "189 Mio.",
+        "sub": "TikTok-Nutzer in der EU laut Kommission"
+      },
+      {
+        "typ": "zahl",
+        "wert": "60",
+        "einheit": "Minuten",
+        "big": "Zeitlimits",
+        "sub": "bisher: 60 Min. Standard-Limit unter 18, wegklickbar"
+      },
+      {
+        "typ": "datum",
+        "tag": "31",
+        "monat": "Mai",
+        "jahr": "2027",
+        "big": "bis Ende Mai",
+        "sub": "Plan fällig – TikTok will klagen"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-18-tiktok-2.jpg",
+        "symbolbild": true,
+        "credit": "EmDee, CC BY-SA 4.0",
+        "big": "Scrollen oder Limit?",
+        "sub": "Schreib's in die Kommentare 👇"
+      }
+    ],
+    "szeneHinweis": "Fotos: Symbolbilder",
+    "credit": "eigene 3D-Visualisierung; Foto: Solen Feyissa, CC BY-SA 2.0; Foto: EmDee, CC BY-SA 4.0; Foto: Solen Feyissa, CC BY-SA 2.0; Foto: EmDee, CC BY-SA 4.0",
+    "license": "eigene Erstellung",
+    "duration": 35.7,
+    "file": "out/2026-12-18-tiktok/video-reel.mp4"
+  },
+  "caption": "TikTok soll 1,91 Milliarden Euro Strafe zahlen – so viel wie noch nie nach dem EU-Digitalgesetz DSA. 📱\n\nDie EU-Kommission wirft der App ein süchtig machendes Design vor, besonders für Jugendliche: endloses Scrollen, automatisch startende Videos, viele Push-Nachrichten. TikTok soll den endlosen Feed ändern, wirksame Zeitlimits und eine nächtliche Sperre für Minderjährige einführen und bis Ende Mai 2027 einen Plan vorlegen – sonst drohen Zwangsgelder. TikTok weist die Vorwürfe zurück und will vor den EU-Gerichten klagen. Gegen Instagram und Facebook laufen ähnliche Verfahren.\n\nSchick das jemandem, der abends „nur noch ein Video“ schaut. 😉\nUnd du: lieber endlos scrollen oder ein festes Limit? 👇\n\nQuellen: EU-Kommission, heise online, t3n, tagesschau, Deutschlandfunk, Deutsche Welle\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Fotos sind Symbolbilder: TikTok-App: Solen Feyissa, CC BY-SA 2.0, via Wikimedia Commons; Berlaymont-Gebäude der EU-Kommission: EmDee, CC BY-SA 4.0, via Wikimedia Commons.\n\n#nachrichten #tiktok #eu #socialmedia #bildschirmzeit",
+  "format": "video"
+}
