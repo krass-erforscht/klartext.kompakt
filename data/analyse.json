@@ -1,14 +1,14 @@
 {
-  "datum": "2026-12-18T09:41:46.152Z",
+  "datum": "2026-12-18T19:01:00.600Z",
   "hinweise": [
     "Thema: „sport“ erreicht im Mittel 116 Konten, „alltag“ nur 34 (29 bzw. 7 Posts).",
-    "Ton: „sachlich“ erreicht im Mittel 110,5 Konten, „locker“ nur 66 (56 bzw. 8 Posts).",
+    "Ton: „sachlich“ erreicht im Mittel 110 Konten, „locker“ nur 66 (57 bzw. 8 Posts).",
     "Uhrzeit: „7 Uhr“ erreicht im Mittel 128 Konten, „18 Uhr“ nur 52,5 (19 bzw. 8 Posts).",
-    "Frage oder Aussage: „Aussage“ erreicht im Mittel 109 Konten, „Frage“ nur 34 (79 bzw. 3 Posts).",
-    "Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „frage-einstieg“ nur 73,5 (8 bzw. 4 Posts).",
+    "Frage oder Aussage: „Aussage“ erreicht im Mittel 109 Konten, „Frage“ nur 34 (80 bzw. 3 Posts).",
+    "Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „kompakt-35-ohne“ nur 20 (8 bzw. 2 Posts).",
     "Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.5815217391304348,
+  "watchCorr": 0.6071428571428572,
   "vergleich": [
     {
       "merkmal": "format",
@@ -32,11 +32,11 @@
         },
         {
           "wert": "video",
-          "posts": 47,
+          "posts": 48,
           "reichweite": 107,
-          "likes_pro_1000": 8.297872340425531,
-          "teilen_speichern_pro_1000": 0.851063829787234,
-          "wiedergabe_s": 6.346
+          "likes_pro_1000": 8.289054197662061,
+          "teilen_speichern_pro_1000": 0.8501594048884166,
+          "wiedergabe_s": 6.313000000000001
         }
       ]
     },
@@ -62,11 +62,11 @@
         },
         {
           "wert": "umwelt",
-          "posts": 13,
-          "reichweite": 110,
-          "likes_pro_1000": 16.005567153792622,
-          "teilen_speichern_pro_1000": 0.6958942240779402,
-          "wiedergabe_s": 5.478
+          "posts": 14,
+          "reichweite": 109.5,
+          "likes_pro_1000": 15.9500693481276,
+          "teilen_speichern_pro_1000": 0.6934812760055479,
+          "wiedergabe_s": 5.204
         },
         {
           "wert": "digital",
@@ -100,11 +100,11 @@
       "gruppen": [
         {
           "wert": "sachlich",
-          "posts": 56,
-          "reichweite": 110.5,
-          "likes_pro_1000": 12.798501638832526,
-          "teilen_speichern_pro_1000": 0.9364757296706727,
-          "wiedergabe_s": 5.752
+          "posts": 57,
+          "reichweite": 110,
+          "likes_pro_1000": 12.788521522145976,
+          "teilen_speichern_pro_1000": 0.9357454772301934,
+          "wiedergabe_s": 5.5835
         },
         {
           "wert": "ueberraschend",
@@ -146,11 +146,11 @@
         },
         {
           "wert": "11 Uhr",
-          "posts": 8,
-          "reichweite": 109.5,
-          "likes_pro_1000": 4.796163069544364,
+          "posts": 9,
+          "reichweite": 109,
+          "likes_pro_1000": 4.767580452920143,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 7.7705
+          "wiedergabe_s": 7.562
         },
         {
           "wert": "12 Uhr",
@@ -200,11 +200,11 @@
         },
         {
           "wert": "Do",
-          "posts": 13,
+          "posts": 14,
           "reichweite": 111,
-          "likes_pro_1000": 17.74691358024691,
+          "likes_pro_1000": 17.678708685626443,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 5.977
+          "wiedergabe_s": 5.4135
         },
         {
           "wert": "Sa",
@@ -254,11 +254,11 @@
       "gruppen": [
         {
           "wert": "lang (>45 Zeichen)",
-          "posts": 70,
-          "reichweite": 108.5,
-          "likes_pro_1000": 13.321995464852607,
-          "teilen_speichern_pro_1000": 0.992063492063492,
-          "wiedergabe_s": 5.4655000000000005
+          "posts": 71,
+          "reichweite": 108,
+          "likes_pro_1000": 13.312561960062315,
+          "teilen_speichern_pro_1000": 0.9913609970259171,
+          "wiedergabe_s": 5.415
         },
         {
           "wert": "kurz (≤45 Zeichen)",
@@ -276,11 +276,11 @@
       "gruppen": [
         {
           "wert": "ohne Zahl",
-          "posts": 36,
-          "reichweite": 109.5,
-          "likes_pro_1000": 15.125640400097584,
-          "teilen_speichern_pro_1000": 1.2198097096852891,
-          "wiedergabe_s": 3.9065000000000003
+          "posts": 37,
+          "reichweite": 109,
+          "likes_pro_1000": 15.107212475633528,
+          "teilen_speichern_pro_1000": 1.2183235867446394,
+          "wiedergabe_s": 3.85
         },
         {
           "wert": "mit Zahl",
@@ -298,11 +298,11 @@
       "gruppen": [
         {
           "wert": "Aussage",
-          "posts": 79,
+          "posts": 80,
           "reichweite": 109,
-          "likes_pro_1000": 15.077821011673151,
-          "teilen_speichern_pro_1000": 0.9727626459143969,
-          "wiedergabe_s": 5.175
+          "likes_pro_1000": 15.068659618422652,
+          "teilen_speichern_pro_1000": 0.9721715882853323,
+          "wiedergabe_s": 5.146
         },
         {
           "wert": "Frage",
@@ -336,11 +336,11 @@
         },
         {
           "wert": "über 25 s",
-          "posts": 46,
+          "posts": 47,
           "reichweite": 107,
-          "likes_pro_1000": 7.978117164349213,
-          "teilen_speichern_pro_1000": 0.9117848187827673,
-          "wiedergabe_s": 6.473
+          "likes_pro_1000": 7.9690346083788715,
+          "teilen_speichern_pro_1000": 0.9107468123861566,
+          "wiedergabe_s": 6.4094999999999995
         }
       ]
     },
@@ -358,11 +358,11 @@
         },
         {
           "wert": "echtes Video",
-          "posts": 35,
-          "reichweite": 105,
-          "likes_pro_1000": 8.50507033038927,
-          "teilen_speichern_pro_1000": 0.9813542688910696,
-          "wiedergabe_s": 6.612
+          "posts": 36,
+          "reichweite": 104.5,
+          "likes_pro_1000": 8.491182233834095,
+          "teilen_speichern_pro_1000": 0.9797517962116264,
+          "wiedergabe_s": 6.6025
         }
       ]
     },
@@ -452,11 +452,11 @@
         },
         {
           "wert": "kompakt-35-ohne",
-          "posts": 1,
-          "reichweite": 35,
-          "likes_pro_1000": 57.14285714285714,
-          "teilen_speichern_pro_1000": 28.57142857142857,
-          "wiedergabe_s": 6.694
+          "posts": 2,
+          "reichweite": 20,
+          "likes_pro_1000": 50,
+          "teilen_speichern_pro_1000": 25,
+          "wiedergabe_s": 3.7495
         }
       ]
     }
@@ -2756,6 +2756,34 @@
       "wiedergabe_s": 9.993,
       "wiedergabe_anteil": 0.28389204545454544,
       "likes_pro_1000": 9.345794392523365,
+      "teilen_speichern_pro_1000": 0
+    },
+    {
+      "id": "2026-12-17-gruenweihnacht",
+      "datum": "2026-12-17",
+      "titel": "Wetterdienst erwartet für die meisten grüne statt weiße Weihnachten 🌧️",
+      "format": "video",
+      "thema": "umwelt",
+      "ton": "sachlich",
+      "uhrzeit": "11 Uhr",
+      "wochentag": "Do",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "ohne Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "über 25 s",
+      "test": "kompakt-35-ohne",
+      "symbolvideo": "echtes Video",
+      "reichweite": 5,
+      "aufrufe": 4,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 0.805,
+      "wiedergabe_anteil": 0.019444444444444445,
+      "likes_pro_1000": 0,
       "teilen_speichern_pro_1000": 0
     }
   ]

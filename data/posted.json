@@ -2494,5 +2494,19 @@
       "ig_reels_video_view_total_time": 79279
     },
     "statsAt": "2026-12-18T09:41:45.825Z"
+  },
+  {
+    "id": "2026-12-18-supermond",
+    "postedAt": "2026-12-18T19:01:00.522Z",
+    "topic": "welt",
+    "tone": "ueberraschend",
+    "sourceUrl": "https://www.mdr.de/wissen/astronomie-raumfahrt/vollmond-im-dezember-2026-,vollmond-im-dezember-2026-100.html",
+    "sourceUrls": [
+      "https://www.mdr.de/wissen/astronomie-raumfahrt/vollmond-im-dezember-2026-,vollmond-im-dezember-2026-100.html",
+      "https://www.suedostschweiz.ch/panorama/erst-2045-wieder-spektakulaeres-himmelsereignis-an-weihnachten-2243132",
+      "https://science.nasa.gov/moon/moon-phases/"
+    ],
+    "mediaId": "18130779517920351",
+    "format": "video"
   }
 ]
