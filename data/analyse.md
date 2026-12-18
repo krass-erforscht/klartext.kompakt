@@ -1,14 +1,14 @@
 # Algorithmus-Analyse (2026-12-18)
 
-81 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 8.217 Konten, Median pro Post: 109.
+82 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
+Gesamtreichweite: 8.323 Konten, Median pro Post: 108,5.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
-- Thema: „sport“ erreicht im Mittel 116,5 Konten, „alltag“ nur 34 (28 bzw. 7 Posts).
-- Ton: „sachlich“ erreicht im Mittel 111 Konten, „locker“ nur 66 (55 bzw. 8 Posts).
+- Thema: „sport“ erreicht im Mittel 116 Konten, „alltag“ nur 34 (29 bzw. 7 Posts).
+- Ton: „sachlich“ erreicht im Mittel 110,5 Konten, „locker“ nur 66 (56 bzw. 8 Posts).
 - Uhrzeit: „7 Uhr“ erreicht im Mittel 128 Konten, „18 Uhr“ nur 52,5 (19 bzw. 8 Posts).
-- Frage oder Aussage: „Aussage“ erreicht im Mittel 109 Konten, „Frage“ nur 34 (78 bzw. 3 Posts).
+- Frage oder Aussage: „Aussage“ erreicht im Mittel 109 Konten, „Frage“ nur 34 (79 bzw. 3 Posts).
 - Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „frage-einstieg“ nur 73,5 (8 bzw. 4 Posts).
 - Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
@@ -32,13 +32,13 @@ Gesamtreichweite: 8.217 Konten, Median pro Post: 109.
 |---|---|---|---|---|---|
 | zusammen | 3 | 144 | 14,8 | 1,9 | 5,3 |
 | bilder | 32 | 111 | 26,9 | 1 | 3,3 |
-| video | 46 | 107,5 | 8,3 | 0,9 | 6,3 |
+| video | 47 | 107 | 8,3 | 0,9 | 6,3 |
 
 ### Thema
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sport | 28 | 116,5 | 14,8 | 0,8 | 5,3 |
+| sport | 29 | 116 | 14,6 | 0,8 | 5,5 |
 | welt | 13 | 111 | 9,1 | 0,8 | 7,5 |
 | umwelt | 13 | 110 | 16 | 0,7 | 5,5 |
 | digital | 14 | 108,5 | 16,3 | 2,4 | 4,3 |
@@ -49,7 +49,7 @@ Gesamtreichweite: 8.217 Konten, Median pro Post: 109.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sachlich | 55 | 111 | 12,9 | 1 | 5,6 |
+| sachlich | 56 | 110,5 | 12,8 | 0,9 | 5,8 |
 | ueberraschend | 18 | 70 | 25,6 | 0,8 | 4 |
 | locker | 8 | 66 | 23,7 | 1,7 | 3,8 |
 
@@ -58,7 +58,7 @@ Gesamtreichweite: 8.217 Konten, Median pro Post: 109.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | 7 Uhr | 19 | 128 | 18,3 | 0,8 | 3,6 |
-| 6 Uhr | 18 | 111 | 9,5 | 0,5 | 6,5 |
+| 6 Uhr | 19 | 111 | 9,5 | 0,5 | 6,6 |
 | 11 Uhr | 8 | 109,5 | 4,8 | 0 | 7,8 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
 | 20 Uhr | 15 | 107 | 6 | 1,5 | 5,8 |
@@ -70,7 +70,7 @@ Gesamtreichweite: 8.217 Konten, Median pro Post: 109.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | So | 10 | 141 | 15,8 | 0,8 | 4,8 |
-| Do | 12 | 111,5 | 18,5 | 0 | 5,4 |
+| Do | 13 | 111 | 17,8 | 0 | 6 |
 | Sa | 10 | 109,5 | 15,4 | 2,2 | 6,1 |
 | Di | 13 | 108 | 9,2 | 0 | 5,8 |
 | Mo | 12 | 107,5 | 12,2 | 2,9 | 4,8 |
@@ -81,7 +81,7 @@ Gesamtreichweite: 8.217 Konten, Median pro Post: 109.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| lang (>45 Zeichen) | 69 | 109 | 13,4 | 1 | 5,4 |
+| lang (>45 Zeichen) | 70 | 108,5 | 13,3 | 1 | 5,5 |
 | kurz (≤45 Zeichen) | 12 | 107,5 | 28,4 | 0,8 | 2,9 |
 
 ### Zahl in der Überschrift
@@ -89,13 +89,13 @@ Gesamtreichweite: 8.217 Konten, Median pro Post: 109.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | ohne Zahl | 36 | 109,5 | 15,1 | 1,2 | 3,9 |
-| mit Zahl | 45 | 107 | 16,3 | 0,7 | 5,6 |
+| mit Zahl | 46 | 107 | 16,1 | 0,7 | 5,6 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 78 | 109 | 15,2 | 1 | 5,1 |
+| Aussage | 79 | 109 | 15,1 | 1 | 5,2 |
 | Frage | 3 | 34 | 60 | 0 | 3,4 |
 
 ### Videolänge
@@ -104,23 +104,23 @@ Gesamtreichweite: 8.217 Konten, Median pro Post: 109.
 |---|---|---|---|---|---|
 | bis 15 s | 1 | 393 | 12,7 | 2,5 | 5,1 |
 | 16–25 s | 3 | 144 | 15,2 | 0 | 5,4 |
-| über 25 s | 45 | 107 | 7,9 | 0,9 | 6,4 |
+| über 25 s | 46 | 106,5 | 8 | 0,9 | 6,5 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
-| echtes Video | 34 | 104,5 | 8,5 | 1 | 6,6 |
+| echtes Video | 35 | 105 | 8,5 | 1 | 6,6 |
 
 ### Getestete Regel (Feld „test“ im Post)
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | teilen-anreiz | 8 | 121,5 | 5,1 | 2 | 6 |
-| kompakt-35 | 1 | 117 | 34,2 | 0 | 8,9 |
 | schleife-ohne | 4 | 114 | 2,3 | 0 | 7,5 |
 | frage-einstieg-ohne | 4 | 112 | 11 | 2,2 | 6,8 |
+| kompakt-35 | 2 | 111,5 | 22,4 | 0 | 9,5 |
 | aussage-titel | 3 | 107 | 8,6 | 0 | 5,8 |
 | schleife | 5 | 102 | 12,8 | 0 | 6,3 |
 | zahl-einstieg | 5 | 98 | 2,7 | 0 | 8 |
@@ -214,6 +214,7 @@ Gesamtreichweite: 8.217 Konten, Median pro Post: 109.
 | 2026-12-15 | Ferrari-Teamchef Vasseur hört auf – mit sofor | video | 109 | 126 | 0 | 0 | 0 | – | 10,5 s | 23 % |
 | 2026-12-16 | Erstmals seit 18 Jahren: Handballerinnen im E | video | 117 | 128 | 4 | 0 | 0 | – | 8,9 s | 25 % |
 | 2026-12-16 | Ein Drittel unseres Olympia-Golds – jetzt dro | video | 35 | 38 | 2 | 1 | 0 | – | 6,7 s | 17 % |
+| 2026-12-17 | Bayern-Frauen schlagen Titelverteidiger Barce | video | 106 | 120 | 1 | 0 | 0 | – | 10,1 s | 29 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.
@@ -277,3 +278,4 @@ Gesamtreichweite: 8.217 Konten, Median pro Post: 109.
 - 2026-12-16 (morgens): Handball-Post (Sport, DHB-Frauen erstmals seit 18 Jahren im EM-Halbfinale, 38:20 gegen Kroatien mit deutscher EM-Torbestmarke; ZDFheute, n-tv, Sportschau, Deutschlandfunk, Spiegel; Foto-Einstieg Nationalspielerin mit „38:20“, 35 s) veröffentlicht. `zahl-einstieg` ist verworfen (Median 64,5 gegen 101 Konten); neu im Test `kompakt-35` (30–36 s, 8 Sätze), weil der Zuschau-Anteil am stärksten mit der Reichweite zusammenhängt (Rangkorrelation 0,6). Stand Ziel bis 22.12.: Median der reifen Posts ab 9.12. rund 103 Konten (Ziel ≥ 150 bisher verfehlt), Zuschaudauer ~7 s (erreicht). Hypothese für morgen: Das kürzere 35-s-Video wird zu einem größeren Anteil zu Ende geschaut und erreicht mehr als die Sport-Posts der Woche (Bayern 102–103); Stichprobe 1.
 - 2026-12-17 (morgens): Bayern-Frauen-Post (Sport, bekanntes Team in einer Wendung: 4:2 gegen Titelverteidiger Barcelona, 3:0 nach 18 Minuten, Bühl-Doppelpack; ZDFheute, n-tv, Sportschau; Foto-Einstieg Bayern-Spielerin mit „4:2“, 35 s, 8 Sätze, `kompakt-35`) veröffentlicht. Stand: 79 reife Posts, Median 109 Konten, Sport Median 134 (27 Posts) vor Welt 124 und Umwelt 120; Follower weiter 5. Ziel bis 22.12. (Median ≥ 150 ab 9.12.) bleibt bisher verfehlt, die Zuschaudauer (~7 s) erreicht. Erstmals ein Frauenfußball-Thema mit bekanntem Klub: Erkenntnis offen, ob Bayern/Barça auch ohne Männerteam Nicht-Follower zieht. Hypothese für morgen: Der zweite `kompakt-35`-Post wird anteilig länger zu Ende geschaut als die 40–46-s-Vergleichsposts (Reitsport); Stichprobe 2.
 - 2026-12-17 (mittags): Weihnachts-Wetter-Post (Umwelt, DWD erwartet für die meisten grüne statt weiße Weihnachten; DWD-Tagesthema 16.12. als Primärquelle plus Statistik 26.11., n-tv, ZDFheute; Foto-Einstieg Weihnachtsmarkt im Regen mit „Grün statt weiß“, 41 s, 10 Sätze, `kompakt-35-ohne`) veröffentlicht. Bayern-Frauen nach ~6 h schon bei 106 Konten und 10,1 s Zuschaudauer, der längste Wert der Woche; der Reitsport-Post (spät, 40 s) blieb nach ~15 h bei 19 Konten, obwohl er 8,5 s geschaut wurde – das Spät-Fenster wirkt erneut schwach. Ziel bis 22.12.: Median ab 9.12. 103 Konten (15 Posts, Ziel ≥ 150 verfehlt), Ø Zuschaudauer 7,2 s (erreicht). Hypothese für morgen: Ein saisonales Thema, das fast jeden betrifft (Weihnachtswetter), erreicht mehr Nicht-Follower als der Umwelt-Median (120); Stichprobe 1.
+- 2026-12-18 (morgens): TikTok-Post (Digital statt Sport – größte Nachricht des Tages mit 7 Redaktionen: EU-Kommission verhängt 1,91 Mrd. € Rekordstrafe nach dem DSA wegen süchtig machendem Design, Aktionsplan bis Ende Mai 2027, TikTok will klagen; EU-Kommission, heise, t3n, tagesschau, Deutschlandfunk, DW; Foto-Einstieg TikTok-App mit „1,91 Mrd. €“, 35,7 s, 8 Sätze, `kompakt-35`) veröffentlicht. Auffällig: Der Weihnachtswetter-Post vom 17.12. mittags steht nach ~19 h bei nur 5 Konten und 4 Aufrufen (Ø 0,8 s) – so wenig wie noch nie bei einem Mittags-Video; vermutlich wurde das Reel kaum ausgespielt oder die Zahlen hängen nach (Bayern-Frauen-Post seit 6 h unverändert bei 106). Ziel bis 22.12.: Median ab 9.12. 103 Konten (15 reife Posts, Ziel ≥ 150 verfehlt), Ø Zuschaudauer 7,1 s (erreicht). Hypothese für morgen: Eine App, die fast alle Zuschauer selbst nutzen (TikTok), wirkt wie ein Alltagsthema und erreicht mehr als die bisherigen Digital-Posts (Meta 8, KI 7) – Stichprobe 1, Digital-Median schwach.

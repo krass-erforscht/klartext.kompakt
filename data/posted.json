@@ -2466,5 +2466,22 @@
       "ig_reels_video_view_total_time": 3223
     },
     "statsAt": "2026-12-18T05:16:30.336Z"
+  },
+  {
+    "id": "2026-12-18-tiktok",
+    "postedAt": "2026-12-18T05:36:36.081Z",
+    "topic": "digital",
+    "tone": "sachlich",
+    "sourceUrl": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2854",
+    "sourceUrls": [
+      "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2854",
+      "https://www.heise.de/news/Suchtfaktor-Videofeed-EU-verhaengt-Milliardenstrafe-gegen-TikTok-11564348.html",
+      "https://t3n.de/news/tiktok-muss-milliardenstrafe-zahlen-was-die-plattform-jetzt-aendern-muss-1779162/",
+      "https://www.tagesschau.de/wirtschaft/eu-strafe-tiktok-100.html",
+      "https://www.deutschlandfunk.de/was-die-eu-kommission-tiktok-genau-vorwirft-102.html",
+      "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042"
+    ],
+    "mediaId": "18118933720862253",
+    "format": "video"
   }
 ]
