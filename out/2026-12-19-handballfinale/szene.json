@@ -1,0 +1,286 @@
+{
+ "duration": 34.69166666666666,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-19-handballfinale.jpg",
+   "symbolbild": true,
+   "credit": "Steffen Prößdorf, CC BY-SA 4.0",
+   "big": "32 Jahre",
+   "sub": "erstes EM-Finale seit 1994 (Archivbild)",
+   "start": 0,
+   "end": 5.458333333333334
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Deutschland",
+     "wert": 29,
+     "text": "29"
+    },
+    {
+     "name": "Ungarn",
+     "wert": 25,
+     "text": "25"
+    }
+   ],
+   "hervor": 0,
+   "big": "29:25",
+   "sub": "Halbfinale, 18. Dezember 2026",
+   "start": 5.458333333333334,
+   "end": 10.600000000000001
+  },
+  {
+   "typ": "zahl",
+   "wert": "8",
+   "einheit": "Tore",
+   "big": "Viola Leuchter",
+   "sub": "beste deutsche Werferin im Halbfinale",
+   "start": 10.600000000000001,
+   "end": 14.841666666666669
+  },
+  {
+   "typ": "menge",
+   "von": 8,
+   "markiert": 8,
+   "big": "8 von 8",
+   "sub": "jedes EM-Spiel bisher gewonnen",
+   "start": 14.841666666666669,
+   "end": 18.15
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "1994",
+     "text": "Finale"
+    },
+    {
+     "jahr": "2026",
+     "text": "Finale"
+    }
+   ],
+   "aktiv": 1,
+   "big": "noch nie Gold",
+   "sub": "erster EM-Titel wäre eine Premiere",
+   "start": 18.15,
+   "end": 21.425
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Frankreich",
+     "wert": 33,
+     "text": "33"
+    },
+    {
+     "name": "Norwegen",
+     "wert": 32,
+     "text": "32"
+    }
+   ],
+   "hervor": 0,
+   "big": "33:32 n. V.",
+   "sub": "Frankreich wirft Titelverteidiger Norwegen raus",
+   "start": 21.425,
+   "end": 27.216666666666665
+  },
+  {
+   "typ": "datum",
+   "tag": "20",
+   "monat": "Dezember",
+   "jahr": "2026",
+   "big": "18 Uhr",
+   "sub": "Finale gegen Frankreich (ARD)",
+   "start": 27.216666666666665,
+   "end": 31.124999999999996
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-19-handballfinale-2.jpg",
+   "symbolbild": true,
+   "credit": "Steffen Prößdorf, CC BY-SA 4.0",
+   "big": "Ja oder nein?",
+   "sub": "erster EM-Titel? 👇",
+   "start": 31.124999999999996,
+   "end": 34.69166666666666
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 5.458333333333334,
+   "big": "32 Jahre",
+   "sub": "erstes EM-Finale seit 1994 (Archivbild)"
+  },
+  {
+   "start": 5.658333333333334,
+   "end": 10.600000000000001,
+   "big": "29:25",
+   "sub": "Halbfinale, 18. Dezember 2026"
+  },
+  {
+   "start": 10.8,
+   "end": 14.841666666666669,
+   "big": "Viola Leuchter",
+   "sub": "beste deutsche Werferin im Halbfinale"
+  },
+  {
+   "start": 15.041666666666668,
+   "end": 18.15,
+   "big": "8 von 8",
+   "sub": "jedes EM-Spiel bisher gewonnen"
+  },
+  {
+   "start": 18.349999999999998,
+   "end": 21.425,
+   "big": "noch nie Gold",
+   "sub": "erster EM-Titel wäre eine Premiere"
+  },
+  {
+   "start": 21.625,
+   "end": 27.216666666666665,
+   "big": "33:32 n. V.",
+   "sub": "Frankreich wirft Titelverteidiger Norwegen raus"
+  },
+  {
+   "start": 27.416666666666664,
+   "end": 31.124999999999996,
+   "big": "18 Uhr",
+   "sub": "Finale gegen Frankreich (ARD)"
+  },
+  {
+   "start": 31.324999999999996,
+   "end": 34.69166666666666,
+   "big": "Ja oder nein?",
+   "sub": "erster EM-Titel? 👇"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Deutschlands Handballerinnen stehen im",
+   "start": 0.15,
+   "end": 2.6833333333333336
+  },
+  {
+   "text": "EM-Finale,",
+   "start": 2.6833333333333336,
+   "end": 3.3500000000000005
+  },
+  {
+   "text": "zum ersten Mal seit",
+   "start": 3.3500000000000005,
+   "end": 4.616666666666667
+  },
+  {
+   "text": "32 Jahren.",
+   "start": 4.616666666666667,
+   "end": 5.283333333333334
+  },
+  {
+   "text": "Im Halbfinale schlugen sie",
+   "start": 5.658333333333334,
+   "end": 7.9966981132075485
+  },
+  {
+   "text": "Ungarn gestern Abend 29:25.",
+   "start": 7.9966981132075485,
+   "end": 10.425
+  },
+  {
+   "text": "Beste deutsche Werferin war",
+   "start": 10.8,
+   "end": 12.76981132075472
+  },
+  {
+   "text": "Viola Leuchter mit 8",
+   "start": 12.76981132075472,
+   "end": 14.228930817610067
+  },
+  {
+   "text": "Toren.",
+   "start": 14.228930817610067,
+   "end": 14.666666666666671
+  },
+  {
+   "text": "Es ist der 8.",
+   "start": 15.041666666666668,
+   "end": 16.019444444444446
+  },
+  {
+   "text": "Sieg im 8.",
+   "start": 16.019444444444446,
+   "end": 16.7715811965812
+  },
+  {
+   "text": "Spiel dieser EM.",
+   "start": 16.7715811965812,
+   "end": 17.975
+  },
+  {
+   "text": "Europameister waren die deutschen",
+   "start": 18.349999999999998,
+   "end": 20.303061224489795
+  },
+  {
+   "text": "Frauen noch nie.",
+   "start": 20.303061224489795,
+   "end": 21.25
+  },
+  {
+   "text": "Im Finale wartet Frankreich,",
+   "start": 21.625,
+   "end": 23.368295019157088
+  },
+  {
+   "text": "das Titelverteidiger Norwegen nach",
+   "start": 23.368295019157088,
+   "end": 25.485153256704983
+  },
+  {
+   "text": "Verlängerung besiegt hat.",
+   "start": 25.485153256704983,
+   "end": 27.041666666666668
+  },
+  {
+   "text": "Angepfiffen wird am Sonntag",
+   "start": 27.416666666666664,
+   "end": 29.36360544217687
+  },
+  {
+   "text": "um 18 Uhr in",
+   "start": 29.36360544217687,
+   "end": 30.22891156462585
+  },
+  {
+   "text": "Kattowitz.",
+   "start": 30.22891156462585,
+   "end": 30.95
+  },
+  {
+   "text": "Holen sie den ersten",
+   "start": 31.324999999999996,
+   "end": 32.64246031746031
+  },
+  {
+   "text": "EM-Titel,",
+   "start": 32.64246031746031,
+   "end": 33.235317460317454
+  },
+  {
+   "text": "ja oder nein?",
+   "start": 33.235317460317454,
+   "end": 34.09166666666666
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: ZDFheute, n-tv, Sportschau, Deutschlandfunk, Spiegel · Fotos: Archiv-Symbolbilder"
+}

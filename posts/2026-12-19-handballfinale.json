@@ -70,8 +70,16 @@
       {
         "typ": "balken",
         "werte": [
-          { "name": "Deutschland", "wert": 29, "text": "29" },
-          { "name": "Ungarn", "wert": 25, "text": "25" }
+          {
+            "name": "Deutschland",
+            "wert": 29,
+            "text": "29"
+          },
+          {
+            "name": "Ungarn",
+            "wert": 25,
+            "text": "25"
+          }
         ],
         "hervor": 0,
         "big": "29:25",
@@ -94,8 +102,14 @@
       {
         "typ": "zeitstrahl",
         "punkte": [
-          { "jahr": "1994", "text": "Finale" },
-          { "jahr": "2026", "text": "Finale" }
+          {
+            "jahr": "1994",
+            "text": "Finale"
+          },
+          {
+            "jahr": "2026",
+            "text": "Finale"
+          }
         ],
         "aktiv": 1,
         "big": "noch nie Gold",
@@ -104,8 +118,16 @@
       {
         "typ": "balken",
         "werte": [
-          { "name": "Frankreich", "wert": 33, "text": "33" },
-          { "name": "Norwegen", "wert": 32, "text": "32" }
+          {
+            "name": "Frankreich",
+            "wert": 33,
+            "text": "33"
+          },
+          {
+            "name": "Norwegen",
+            "wert": 32,
+            "text": "32"
+          }
         ],
         "hervor": 0,
         "big": "33:32 n. V.",
@@ -128,7 +150,12 @@
         "sub": "erster EM-Titel? 👇"
       }
     ],
-    "szeneHinweis": "Fotos: Archiv-Symbolbilder"
+    "szeneHinweis": "Fotos: Archiv-Symbolbilder",
+    "credit": "eigene 3D-Visualisierung; Foto: Steffen Prößdorf, CC BY-SA 4.0; Foto: Steffen Prößdorf, CC BY-SA 4.0",
+    "license": "eigene Erstellung",
+    "duration": 34.7,
+    "file": "out/2026-12-19-handballfinale/video-reel.mp4"
   },
-  "caption": "Handball-EM: Deutschlands Handballerinnen stehen zum ersten Mal seit 32 Jahren im EM-Finale. 🤾‍♀️\n\nIm Halbfinale in Kattowitz gewann das Team von Bundestrainer Markus Gaugisch 29:25 gegen Ungarn, Viola Leuchter traf achtmal. Es ist der achte Sieg im achten Spiel. Europameister waren die DHB-Frauen noch nie. Finalgegner ist Frankreich, das Titelverteidiger Norwegen 33:32 nach Verlängerung schlug. Gegen Frankreich gewann Deutschland zuletzt auch im WM-Halbfinale vor einem Jahr (29:23) und in der Hauptrunde dieser EM. Anpfiff: Sonntag, 18 Uhr (ARD).\n\nSchick das jemandem, mit dem du am Sonntag mitfieberst. 🔥\nHolen sie den ersten EM-Titel – ja oder nein? 👇\n\nQuellen: ZDFheute, n-tv, Sportschau, Deutschlandfunk, Spiegel (18./19.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Fotos sind Archiv-Symbolbilder (nicht aus diesem Spiel): Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons.\n\n#nachrichten #handball #handballem #dhbfrauen #handballerinnen"
+  "caption": "Handball-EM: Deutschlands Handballerinnen stehen zum ersten Mal seit 32 Jahren im EM-Finale. 🤾‍♀️\n\nIm Halbfinale in Kattowitz gewann das Team von Bundestrainer Markus Gaugisch 29:25 gegen Ungarn, Viola Leuchter traf achtmal. Es ist der achte Sieg im achten Spiel. Europameister waren die DHB-Frauen noch nie. Finalgegner ist Frankreich, das Titelverteidiger Norwegen 33:32 nach Verlängerung schlug. Gegen Frankreich gewann Deutschland zuletzt auch im WM-Halbfinale vor einem Jahr (29:23) und in der Hauptrunde dieser EM. Anpfiff: Sonntag, 18 Uhr (ARD).\n\nSchick das jemandem, mit dem du am Sonntag mitfieberst. 🔥\nHolen sie den ersten EM-Titel – ja oder nein? 👇\n\nQuellen: ZDFheute, n-tv, Sportschau, Deutschlandfunk, Spiegel (18./19.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Fotos sind Archiv-Symbolbilder (nicht aus diesem Spiel): Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons.\n\n#nachrichten #handball #handballem #dhbfrauen #handballerinnen",
+  "format": "video"
 }
