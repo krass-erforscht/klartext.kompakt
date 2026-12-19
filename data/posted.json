@@ -2519,5 +2519,21 @@
       "ig_reels_video_view_total_time": 1066550
     },
     "statsAt": "2026-12-19T05:16:37.973Z"
+  },
+  {
+    "id": "2026-12-19-handballfinale",
+    "postedAt": "2026-12-19T05:35:36.362Z",
+    "topic": "sport",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.zdfheute.de/sport/handball/em-frauen-2026-halbfinale-deutschland-ungarn-100.html",
+    "sourceUrls": [
+      "https://www.zdfheute.de/sport/handball/em-frauen-2026-halbfinale-deutschland-ungarn-100.html",
+      "https://www.n-tv.de/sport/handball/Deutschlands-Handballerinnen-ziehen-dominant-ins-erste-EM-Finale-seit-32-Jahren-ein-id31662455.html",
+      "https://www.sportschau.de/handball/frauen-em/dhb-frauen-im-em-finale-gegen-frankreich,norwegen-frankreich-deutscher-finalgegner-100.html",
+      "https://www.deutschlandfunk.de/deutsche-handballerinnen-erreichen-mit-sieg-gegen-ungarn-finale-gegner-ist-frankreich-102.html",
+      "https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-siegt-ueber-ungarn-und-steht-im-finale-a-389976a1-a58b-4d36-86de-b5a1db333274"
+    ],
+    "mediaId": "18073382600795446",
+    "format": "video"
   }
 ]
