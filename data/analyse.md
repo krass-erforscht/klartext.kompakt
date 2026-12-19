@@ -1,7 +1,7 @@
-# Algorithmus-Analyse (2026-12-18)
+# Algorithmus-Analyse (2026-12-19)
 
 83 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 8.329 Konten, Median pro Post: 108.
+Gesamtreichweite: 8.331 Konten, Median pro Post: 108.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
@@ -9,7 +9,7 @@ Gesamtreichweite: 8.329 Konten, Median pro Post: 108.
 - Ton: „sachlich“ erreicht im Mittel 110 Konten, „locker“ nur 66 (57 bzw. 8 Posts).
 - Uhrzeit: „7 Uhr“ erreicht im Mittel 128 Konten, „18 Uhr“ nur 52,5 (19 bzw. 8 Posts).
 - Frage oder Aussage: „Aussage“ erreicht im Mittel 109 Konten, „Frage“ nur 34 (80 bzw. 3 Posts).
-- Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „kompakt-35-ohne“ nur 20 (8 bzw. 2 Posts).
+- Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „kompakt-35-ohne“ nur 21 (8 bzw. 2 Posts).
 - Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
 ## Top 3
@@ -21,7 +21,7 @@ Gesamtreichweite: 8.329 Konten, Median pro Post: 108.
 ## Flop 3
 
 - **So hat sich die Erde seit 1880 erwärmt** (2026-11-07, zusammen, umwelt/sachlich, 7 Uhr): 3 Konten, 1 Likes
-- **Wetterdienst erwartet für die meisten grüne statt weiße Weihnachten 🌧️** (2026-12-17, video, umwelt/sachlich, 11 Uhr): 5 Konten, 0 Likes
+- **Wetterdienst erwartet für die meisten grüne statt weiße Weihnachten 🌧️** (2026-12-17, video, umwelt/sachlich, 11 Uhr): 7 Konten, 0 Likes
 - **413.000 € für ein Bob-Ross-Bild – fast 7× so viel wie geschätzt 🎨** (2026-12-06, video, welt/ueberraschend, 20 Uhr): 7 Konten, 0 Likes
 
 ## Vergleich nach Merkmalen (Median)
@@ -32,7 +32,7 @@ Gesamtreichweite: 8.329 Konten, Median pro Post: 108.
 |---|---|---|---|---|---|
 | zusammen | 3 | 144 | 14,8 | 1,9 | 5,3 |
 | bilder | 32 | 111 | 26,9 | 1 | 3,3 |
-| video | 48 | 107 | 8,3 | 0,9 | 6,3 |
+| video | 48 | 107 | 8,3 | 0,8 | 6,3 |
 
 ### Thema
 
@@ -40,7 +40,7 @@ Gesamtreichweite: 8.329 Konten, Median pro Post: 108.
 |---|---|---|---|---|---|
 | sport | 29 | 116 | 14,6 | 0,8 | 5,5 |
 | welt | 13 | 111 | 9,1 | 0,8 | 7,5 |
-| umwelt | 14 | 109,5 | 16 | 0,7 | 5,2 |
+| umwelt | 14 | 109,5 | 15,9 | 0,7 | 5,2 |
 | digital | 14 | 108,5 | 16,3 | 2,4 | 4,3 |
 | geld | 6 | 39,5 | 29,6 | 0 | 3,4 |
 | alltag | 7 | 34 | 31,3 | 0 | 3,4 |
@@ -127,7 +127,7 @@ Gesamtreichweite: 8.329 Konten, Median pro Post: 108.
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
 | zahl-einstieg-ohne | 4 | 74 | 9,7 | 0 | 6,1 |
 | frage-einstieg | 4 | 73,5 | 10,5 | 0 | 5,6 |
-| kompakt-35-ohne | 2 | 20 | 50 | 25 | 3,7 |
+| kompakt-35-ohne | 2 | 21 | 47,6 | 23,8 | 3,7 |
 
 ## Alle Posts
 
@@ -215,7 +215,7 @@ Gesamtreichweite: 8.329 Konten, Median pro Post: 108.
 | 2026-12-16 | Erstmals seit 18 Jahren: Handballerinnen im E | video | 117 | 128 | 4 | 0 | 0 | – | 8,9 s | 25 % |
 | 2026-12-16 | Ein Drittel unseres Olympia-Golds – jetzt dro | video | 35 | 38 | 2 | 1 | 0 | – | 6,7 s | 17 % |
 | 2026-12-17 | Bayern-Frauen schlagen Titelverteidiger Barce | video | 107 | 121 | 1 | 0 | 0 | – | 10 s | 28 % |
-| 2026-12-17 | Wetterdienst erwartet für die meisten grüne s | video | 5 | 4 | 0 | 0 | 0 | – | 0,8 s | 2 % |
+| 2026-12-17 | Wetterdienst erwartet für die meisten grüne s | video | 7 | 6 | 0 | 0 | 0 | – | 0,8 s | 2 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.

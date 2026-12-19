@@ -1,0 +1,134 @@
+{
+  "id": "2026-12-19-handballfinale",
+  "date": "2026-12-18T19:00:00Z",
+  "category": "Sport",
+  "topic": "sport",
+  "tone": "sachlich",
+  "test": "kompakt-35",
+  "sources": [
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-halbfinale-deutschland-ungarn-100.html"
+    },
+    {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/sport/handball/Deutschlands-Handballerinnen-ziehen-dominant-ins-erste-EM-Finale-seit-32-Jahren-ein-id31662455.html"
+    },
+    {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/handball/frauen-em/dhb-frauen-im-em-finale-gegen-frankreich,norwegen-frankreich-deutscher-finalgegner-100.html"
+    },
+    {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/deutsche-handballerinnen-erreichen-mit-sieg-gegen-ungarn-finale-gegner-ist-frankreich-102.html"
+    },
+    {
+      "name": "Spiegel",
+      "url": "https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-siegt-ueber-ungarn-und-steht-im-finale-a-389976a1-a58b-4d36-86de-b5a1db333274"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-19-handballfinale.jpg",
+    "credit": "Steffen Prößdorf",
+    "short": "Foto: Steffen Prößdorf, CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2024-07-20_Handball,_Teamfotos_Nationalmannschaften_f%C3%BCr_die_Olympischen_Spiele_STP_1169_by_Stepro-2.jpg",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Erstmals seit 32 Jahren: Handballerinnen im EM-Finale 🤾‍♀️",
+    "voice": [
+      "Deutschlands Handballerinnen stehen im EM-Finale, zum ersten Mal seit zweiunddreißig Jahren.",
+      "Im Halbfinale schlugen sie Ungarn gestern Abend neunundzwanzig zu fünfundzwanzig.",
+      "Beste deutsche Werferin war Viola Leuchter mit acht Toren.",
+      "Es ist der achte Sieg im achten Spiel dieser EM.",
+      "Europameister waren die deutschen Frauen noch nie.",
+      "Im Finale wartet Frankreich, das Titelverteidiger Norwegen nach Verlängerung besiegt hat.",
+      "Angepfiffen wird am Sonntag um achtzehn Uhr in Kattowitz.",
+      "Holen sie den ersten EM-Titel, ja oder nein?"
+    ],
+    "voiceText": [
+      "Deutschlands Handballerinnen stehen im EM-Finale, zum ersten Mal seit 32 Jahren.",
+      "Im Halbfinale schlugen sie Ungarn gestern Abend 29:25.",
+      "Beste deutsche Werferin war Viola Leuchter mit 8 Toren.",
+      "Es ist der 8. Sieg im 8. Spiel dieser EM.",
+      "Europameister waren die deutschen Frauen noch nie.",
+      "Im Finale wartet Frankreich, das Titelverteidiger Norwegen nach Verlängerung besiegt hat.",
+      "Angepfiffen wird am Sonntag um 18 Uhr in Kattowitz.",
+      "Holen sie den ersten EM-Titel, ja oder nein?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-19-handballfinale.jpg",
+        "symbolbild": true,
+        "credit": "Steffen Prößdorf, CC BY-SA 4.0",
+        "big": "32 Jahre",
+        "sub": "erstes EM-Finale seit 1994 (Archivbild)"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          { "name": "Deutschland", "wert": 29, "text": "29" },
+          { "name": "Ungarn", "wert": 25, "text": "25" }
+        ],
+        "hervor": 0,
+        "big": "29:25",
+        "sub": "Halbfinale, 18. Dezember 2026"
+      },
+      {
+        "typ": "zahl",
+        "wert": "8",
+        "einheit": "Tore",
+        "big": "Viola Leuchter",
+        "sub": "beste deutsche Werferin im Halbfinale"
+      },
+      {
+        "typ": "menge",
+        "von": 8,
+        "markiert": 8,
+        "big": "8 von 8",
+        "sub": "jedes EM-Spiel bisher gewonnen"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          { "jahr": "1994", "text": "Finale" },
+          { "jahr": "2026", "text": "Finale" }
+        ],
+        "aktiv": 1,
+        "big": "noch nie Gold",
+        "sub": "erster EM-Titel wäre eine Premiere"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          { "name": "Frankreich", "wert": 33, "text": "33" },
+          { "name": "Norwegen", "wert": 32, "text": "32" }
+        ],
+        "hervor": 0,
+        "big": "33:32 n. V.",
+        "sub": "Frankreich wirft Titelverteidiger Norwegen raus"
+      },
+      {
+        "typ": "datum",
+        "tag": "20",
+        "monat": "Dezember",
+        "jahr": "2026",
+        "big": "18 Uhr",
+        "sub": "Finale gegen Frankreich (ARD)"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-19-handballfinale-2.jpg",
+        "symbolbild": true,
+        "credit": "Steffen Prößdorf, CC BY-SA 4.0",
+        "big": "Ja oder nein?",
+        "sub": "erster EM-Titel? 👇"
+      }
+    ],
+    "szeneHinweis": "Fotos: Archiv-Symbolbilder"
+  },
+  "caption": "Handball-EM: Deutschlands Handballerinnen stehen zum ersten Mal seit 32 Jahren im EM-Finale. 🤾‍♀️\n\nIm Halbfinale in Kattowitz gewann das Team von Bundestrainer Markus Gaugisch 29:25 gegen Ungarn, Viola Leuchter traf achtmal. Es ist der achte Sieg im achten Spiel. Europameister waren die DHB-Frauen noch nie. Finalgegner ist Frankreich, das Titelverteidiger Norwegen 33:32 nach Verlängerung schlug. Gegen Frankreich gewann Deutschland zuletzt auch im WM-Halbfinale vor einem Jahr (29:23) und in der Hauptrunde dieser EM. Anpfiff: Sonntag, 18 Uhr (ARD).\n\nSchick das jemandem, mit dem du am Sonntag mitfieberst. 🔥\nHolen sie den ersten EM-Titel – ja oder nein? 👇\n\nQuellen: ZDFheute, n-tv, Sportschau, Deutschlandfunk, Spiegel (18./19.12.2026)\nText und Stimme mit KI erstellt. 3D-Visualisierung: tagesbild.kompakt. Fotos sind Archiv-Symbolbilder (nicht aus diesem Spiel): Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons.\n\n#nachrichten #handball #handballem #dhbfrauen #handballerinnen"
+}
