@@ -13,6 +13,16 @@ Der Instagram-Schlüssel heißt hier **`KLARTEXT_IG_TOKEN`** (nicht `IG_TOKEN`, 
 `publish.js` und `comments.js` prüfen, dass der Schlüssel zu @tagesbild.kompakt gehört, und brechen sonst ab.
 Name, Repository, Farben, Schwerpunkte und Töne stehen zentral in `config.js`.
 
+## Sparsam arbeiten (Wunsch des Nutzers, 2026-12-19: „so wenig Nutzungslimit wie möglich, dauerhaft“)
+
+- **Bei „NEIN“ von `slot.js` sofort aufhören**, nichts weiter lesen oder rechnen. Nachricht nur, wenn Kommentare beantwortet wurden.
+- Nur lesen, was der Schritt braucht: Dateien gezielt mit `grep`/`sed -n` statt ganz, Ausgaben mit `tail`/`head` kürzen, nichts doppelt lesen.
+- Mehrere Befehle in einem Aufruf bündeln; lange Wartezeiten (Bauen, 20-Uhr-Warten) im Hintergrund, nicht abfragen.
+- Nur einen Standbild-Bogen pro Post ansehen (`out/<id>/pruefung.jpg`), keine Probe-Bilder ohne Grund.
+- Websuche nur, wenn Feeds und gelesene Artikel nicht reichen; höchstens 2 Artikel ganz lesen.
+- Analyse, Strategie und „Selbst verbessern“ nur einmal am Tag (im ersten Lauf mit Post), nicht in jedem Lauf.
+- Nachrichten an den Nutzer: höchstens 2–3 kurze Sätze, keine Wiederholungen.
+
 ## Richtung (vom Nutzer festgelegt, 2026-11-16) – gilt für jeden Post
 
 Ziel ist **Reichweite, Likes und Follower**. Wir gehen **komplett** in die Richtung erfolgreicher Kurzvideos (wie krass.erforscht,
