@@ -1,0 +1,301 @@
+{
+ "duration": 36.53333333333333,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-23-eastwood.jpg",
+   "credit": "Gail Harvey / Canadian Film Centre, CC BY 2.0",
+   "big": "96 Jahre",
+   "sub": "Clint Eastwood, 1930–2026",
+   "start": 0,
+   "end": 4.125
+  },
+  {
+   "typ": "erde",
+   "lat": 36.55,
+   "lon": -121.92,
+   "ort": "Carmel",
+   "big": "Kalifornien",
+   "sub": "Er starb auf seiner Ranch in Carmel",
+   "start": 4.125,
+   "end": 8.233333333333334
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-23-eastwood-2.jpg",
+   "credit": "Universal-International, Public Domain",
+   "big": "1955",
+   "sub": "frühe Filmrolle: „Francis in the Navy“",
+   "start": 8.233333333333334,
+   "end": 12.208333333333336
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-23-eastwood-3.jpg",
+   "credit": "Francesc Fort, CC BY-SA 4.0",
+   "big": "1960er",
+   "sub": "Western-Drehort Sad Hill in Spanien, heute",
+   "symbolbild": true,
+   "start": 12.208333333333336,
+   "end": 16.366666666666667
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-23-eastwood-4.jpg",
+   "credit": "Warner Bros., Public Domain",
+   "big": "1971",
+   "sub": "Kino-Anzeige für „Dirty Harry“",
+   "start": 16.366666666666667,
+   "end": 20.158333333333335
+  },
+  {
+   "typ": "menge",
+   "von": 11,
+   "markiert": 4,
+   "big": "4 Oscars",
+   "sub": "bei 11 Nominierungen, dazu ein Ehrenpreis",
+   "start": 20.158333333333335,
+   "end": 23.96666666666667
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-23-eastwood-5.jpg",
+   "credit": "Burkhard Mücke, CC BY-SA 4.0",
+   "big": "ab 1986",
+   "sub": "Bürgermeister von Carmel (Foto: seine Mission Ranch)",
+   "start": 23.96666666666667,
+   "end": 27.925
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "1959",
+     "text": "Serie „Rawhide“"
+    },
+    {
+     "jahr": "1971",
+     "text": "„Dirty Harry“"
+    },
+    {
+     "jahr": "1992",
+     "text": "„Erbarmungslos“"
+    },
+    {
+     "jahr": "2024",
+     "text": "„Juror #2“"
+    }
+   ],
+   "aktiv": 3,
+   "big": "mit 94 Jahren",
+   "sub": "Regie beim Gerichtsdrama „Juror #2“",
+   "start": 27.925,
+   "end": 32.699999999999996
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-23-eastwood-6.jpg",
+   "credit": "United Press, Public Domain",
+   "big": "Dein Film?",
+   "sub": "Schreib ihn in die Kommentare",
+   "start": 32.699999999999996,
+   "end": 36.53333333333333
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 4.125,
+   "big": "96 Jahre",
+   "sub": "Clint Eastwood, 1930–2026"
+  },
+  {
+   "start": 4.325,
+   "end": 8.233333333333334,
+   "big": "Kalifornien",
+   "sub": "Er starb auf seiner Ranch in Carmel"
+  },
+  {
+   "start": 8.433333333333334,
+   "end": 12.208333333333336,
+   "big": "1955",
+   "sub": "frühe Filmrolle: „Francis in the Navy“"
+  },
+  {
+   "start": 12.408333333333335,
+   "end": 16.366666666666667,
+   "big": "1960er",
+   "sub": "Western-Drehort Sad Hill in Spanien, heute"
+  },
+  {
+   "start": 16.566666666666666,
+   "end": 20.158333333333335,
+   "big": "1971",
+   "sub": "Kino-Anzeige für „Dirty Harry“"
+  },
+  {
+   "start": 20.358333333333334,
+   "end": 23.96666666666667,
+   "big": "4 Oscars",
+   "sub": "bei 11 Nominierungen, dazu ein Ehrenpreis"
+  },
+  {
+   "start": 24.166666666666668,
+   "end": 27.925,
+   "big": "ab 1986",
+   "sub": "Bürgermeister von Carmel (Foto: seine Mission Ranch)"
+  },
+  {
+   "start": 28.125,
+   "end": 32.699999999999996,
+   "big": "mit 94 Jahren",
+   "sub": "Regie beim Gerichtsdrama „Juror #2“"
+  },
+  {
+   "start": 32.9,
+   "end": 36.53333333333333,
+   "big": "Dein Film?",
+   "sub": "Schreib ihn in die Kommentare"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Clint Eastwood ist tot,",
+   "start": 0.15,
+   "end": 2.1363636363636362
+  },
+  {
+   "text": "er wurde 96 Jahre",
+   "start": 2.1363636363636362,
+   "end": 3.6045454545454545
+  },
+  {
+   "text": "alt.",
+   "start": 3.6045454545454545,
+   "end": 3.95
+  },
+  {
+   "text": "Laut Familie starb er",
+   "start": 4.325,
+   "end": 5.589516129032258
+  },
+  {
+   "text": "friedlich auf seiner Ranch",
+   "start": 5.589516129032258,
+   "end": 7.155107526881721
+  },
+  {
+   "text": "in Kalifornien.",
+   "start": 7.155107526881721,
+   "end": 8.058333333333334
+  },
+  {
+   "text": "Bevor er berühmt wurde,",
+   "start": 8.433333333333334,
+   "end": 9.911904761904761
+  },
+  {
+   "text": "war er Schwimmlehrer beim",
+   "start": 9.911904761904761,
+   "end": 11.519047619047619
+  },
+  {
+   "text": "Militär.",
+   "start": 11.519047619047619,
+   "end": 12.033333333333333
+  },
+  {
+   "text": "Dann machten ihn Western",
+   "start": 12.408333333333335,
+   "end": 14.059242424242425
+  },
+  {
+   "text": "in den 60er Jahren",
+   "start": 14.059242424242425,
+   "end": 15.297424242424244
+  },
+  {
+   "text": "zum Weltstar.",
+   "start": 15.297424242424244,
+   "end": 16.191666666666666
+  },
+  {
+   "text": "Später spielte er den",
+   "start": 16.566666666666666,
+   "end": 17.920440251572327
+  },
+  {
+   "text": "harten Polizisten „Dirty Harry“.",
+   "start": 17.920440251572327,
+   "end": 19.983333333333334
+  },
+  {
+   "text": "Er gewann 4 Oscars,",
+   "start": 20.358333333333334,
+   "end": 21.54439393939394
+  },
+  {
+   "text": "und zwar als Regisseur",
+   "start": 21.54439393939394,
+   "end": 22.917727272727276
+  },
+  {
+   "text": "und Produzent.",
+   "start": 22.917727272727276,
+   "end": 23.79166666666667
+  },
+  {
+   "text": "Zwischendurch war er sogar",
+   "start": 24.166666666666668,
+   "end": 25.599999999999998
+  },
+  {
+   "text": "2 Jahre lang Bürgermeister",
+   "start": 25.599999999999998,
+   "end": 27.033333333333328
+  },
+  {
+   "text": "seiner Stadt.",
+   "start": 27.033333333333328,
+   "end": 27.749999999999993
+  },
+  {
+   "text": "Und noch mit 94",
+   "start": 28.125,
+   "end": 29.262931034482758
+  },
+  {
+   "text": "Jahren brachte er einen",
+   "start": 29.262931034482758,
+   "end": 31.007758620689653
+  },
+  {
+   "text": "neuen Film ins Kino.",
+   "start": 31.007758620689653,
+   "end": 32.525
+  },
+  {
+   "text": "Welcher Film von Clint",
+   "start": 32.9,
+   "end": 34.11333333333333
+  },
+  {
+   "text": "Eastwood bleibt dir in",
+   "start": 34.11333333333333,
+   "end": 35.32666666666666
+  },
+  {
+   "text": "Erinnerung?",
+   "start": 35.32666666666666,
+   "end": 35.93333333333333
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: tagesschau, ZDFheute, Deutschlandfunk"
+}
