@@ -2546,5 +2546,19 @@
       "ig_reels_video_view_total_time": 953059
     },
     "statsAt": "2026-12-23T05:17:40.116Z"
+  },
+  {
+    "id": "2026-12-23-eastwood",
+    "postedAt": "2026-12-23T05:33:37.890Z",
+    "topic": "welt",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html",
+    "sourceUrls": [
+      "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html",
+      "https://www.zdfheute.de/panorama/prominente/hollywoodstar-clint-eastwood-tot-100.html",
+      "https://www.deutschlandfunk.de/hollywoodstar-clint-eastwood-im-alter-von-96-jahren-gestorben-100.html"
+    ],
+    "mediaId": "17921469756556202",
+    "format": "video"
   }
 ]
