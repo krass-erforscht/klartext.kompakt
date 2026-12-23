@@ -1,11 +1,11 @@
 {
-  "aktualisiert": "2026-12-19T05:16:38.085Z",
+  "aktualisiert": "2026-12-23T05:17:40.194Z",
   "ranking": [
     {
       "gruppe": "ton:ueberraschend",
       "posts": 15,
-      "punkte": 4.43,
-      "reichweite": 92,
+      "punkte": 4.41,
+      "reichweite": 93,
       "follower": 0
     },
     {
@@ -17,16 +17,16 @@
     },
     {
       "gruppe": "thema:digital",
-      "posts": 11,
-      "punkte": 3.5,
-      "reichweite": 109,
+      "posts": 12,
+      "punkte": 3.21,
+      "reichweite": 103,
       "follower": 0
     },
     {
       "gruppe": "uhrzeit:20",
       "posts": 13,
-      "punkte": 3.21,
-      "reichweite": 110,
+      "punkte": 3.19,
+      "reichweite": 111,
       "follower": 0
     },
     {
@@ -52,9 +52,9 @@
     },
     {
       "gruppe": "thema:sport",
-      "posts": 29,
-      "punkte": 2.52,
-      "reichweite": 130,
+      "posts": 30,
+      "punkte": 2.53,
+      "reichweite": 129,
       "follower": 0
     },
     {
@@ -72,17 +72,17 @@
       "follower": 0
     },
     {
-      "gruppe": "format:video",
-      "posts": 42,
-      "punkte": 1.87,
-      "reichweite": 113,
-      "follower": 0
-    },
-    {
       "gruppe": "thema:umwelt",
       "posts": 12,
       "punkte": 1.85,
       "reichweite": 120,
+      "follower": 0
+    },
+    {
+      "gruppe": "format:video",
+      "posts": 44,
+      "punkte": 1.84,
+      "reichweite": 112,
       "follower": 0
     },
     {
@@ -101,23 +101,23 @@
     },
     {
       "gruppe": "ton:sachlich",
-      "posts": 51,
-      "punkte": 1.57,
-      "reichweite": 125,
+      "posts": 53,
+      "punkte": 1.56,
+      "reichweite": 123,
       "follower": 0
     },
     {
       "gruppe": "thema:welt",
       "posts": 10,
-      "punkte": 1.43,
-      "reichweite": 124,
+      "punkte": 1.4,
+      "reichweite": 126,
       "follower": 0
     },
     {
       "gruppe": "uhrzeit:6",
-      "posts": 18,
-      "punkte": 1.25,
-      "reichweite": 116,
+      "posts": 20,
+      "punkte": 1.26,
+      "reichweite": 112,
       "follower": 0
     },
     {
@@ -131,7 +131,7 @@
       "gruppe": "thema:geld",
       "posts": 4,
       "punkte": 0.2,
-      "reichweite": 77,
+      "reichweite": 78,
       "follower": 0
     }
   ]

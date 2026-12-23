@@ -1,0 +1,142 @@
+{
+  "id": "2026-12-23-eastwood",
+  "date": "2026-12-23T04:06:05Z",
+  "category": "Welt",
+  "topic": "welt",
+  "tone": "sachlich",
+  "test": "offene-frage",
+  "sources": [
+    {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html"
+    },
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/panorama/prominente/hollywoodstar-clint-eastwood-tot-100.html"
+    },
+    {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/hollywoodstar-clint-eastwood-im-alter-von-96-jahren-gestorben-100.html"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-23-eastwood.jpg",
+    "credit": "Gail Harvey / Canadian Film Centre, CC BY 2.0",
+    "short": "Foto: Gail Harvey / CFC, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_(48198950847).jpg"
+  },
+  "video": {
+    "headline": "Clint Eastwood ist tot: Abschied von einer Kinolegende 🎬",
+    "voice": [
+      "Clint Eastwood ist tot, er wurde sechsundneunzig Jahre alt.",
+      "Laut Familie starb er friedlich auf seiner Ranch in Kalifornien.",
+      "Bevor er berühmt wurde, war er Schwimmlehrer beim Militär.",
+      "Dann machten ihn Western in den sechziger Jahren zum Weltstar.",
+      "Später spielte er den harten Polizisten Dirty Harry.",
+      "Er gewann vier Oscars, und zwar als Regisseur und Produzent.",
+      "Zwischendurch war er sogar zwei Jahre lang Bürgermeister seiner Stadt.",
+      "Und noch mit vierundneunzig Jahren brachte er einen neuen Film ins Kino.",
+      "Welcher Film von Clint Eastwood bleibt dir in Erinnerung?"
+    ],
+    "voiceText": [
+      "Clint Eastwood ist tot, er wurde 96 Jahre alt.",
+      "Laut Familie starb er friedlich auf seiner Ranch in Kalifornien.",
+      "Bevor er berühmt wurde, war er Schwimmlehrer beim Militär.",
+      "Dann machten ihn Western in den 60er Jahren zum Weltstar.",
+      "Später spielte er den harten Polizisten „Dirty Harry“.",
+      "Er gewann 4 Oscars, und zwar als Regisseur und Produzent.",
+      "Zwischendurch war er sogar 2 Jahre lang Bürgermeister seiner Stadt.",
+      "Und noch mit 94 Jahren brachte er einen neuen Film ins Kino.",
+      "Welcher Film von Clint Eastwood bleibt dir in Erinnerung?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-23-eastwood.jpg",
+        "credit": "Gail Harvey / Canadian Film Centre, CC BY 2.0",
+        "big": "96 Jahre",
+        "sub": "Clint Eastwood, 1930–2026"
+      },
+      {
+        "typ": "erde",
+        "lat": 36.55,
+        "lon": -121.92,
+        "ort": "Carmel",
+        "big": "Kalifornien",
+        "sub": "Er starb auf seiner Ranch in Carmel"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-23-eastwood-2.jpg",
+        "credit": "Universal-International, Public Domain",
+        "big": "1955",
+        "sub": "frühe Filmrolle: „Francis in the Navy“"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-23-eastwood-3.jpg",
+        "credit": "Francesc Fort, CC BY-SA 4.0",
+        "big": "1960er",
+        "sub": "Western-Drehort Sad Hill in Spanien, heute",
+        "symbolbild": true
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-23-eastwood-4.jpg",
+        "credit": "Warner Bros., Public Domain",
+        "big": "1971",
+        "sub": "Kino-Anzeige für „Dirty Harry“"
+      },
+      {
+        "typ": "menge",
+        "von": 11,
+        "markiert": 4,
+        "big": "4 Oscars",
+        "sub": "bei 11 Nominierungen, dazu ein Ehrenpreis"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-23-eastwood-5.jpg",
+        "credit": "Burkhard Mücke, CC BY-SA 4.0",
+        "big": "ab 1986",
+        "sub": "Bürgermeister von Carmel (Foto: seine Ranch)"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          {
+            "jahr": "1959",
+            "text": "Serie „Rawhide“"
+          },
+          {
+            "jahr": "1971",
+            "text": "„Dirty Harry“"
+          },
+          {
+            "jahr": "1992",
+            "text": "„Erbarmungslos“"
+          },
+          {
+            "jahr": "2024",
+            "text": "„Juror #2“"
+          }
+        ],
+        "aktiv": 3,
+        "big": "mit 94 Jahren",
+        "sub": "Regie beim Gerichtsdrama „Juror #2“"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-23-eastwood-6.jpg",
+        "credit": "United Press, Public Domain",
+        "big": "Dein Film?",
+        "sub": "Schreib ihn in die Kommentare"
+      }
+    ],
+    "credit": "eigene 3D-Visualisierung; Fotos: Gail Harvey / Canadian Film Centre, CC BY 2.0; Universal-International, Public Domain; Francesc Fort, CC BY-SA 4.0; Warner Bros., Public Domain; Burkhard Mücke, CC BY-SA 4.0; United Press, Public Domain",
+    "license": "eigene Erstellung"
+  },
+  "caption": "Clint Eastwood ist tot. Der Schauspieler und Regisseur wurde 96 Jahre alt. 🎬\n\nLaut einer Sprecherin der Familie starb er friedlich auf seiner Ranch in Carmel, Kalifornien. Bekannt wurde er mit der Serie „Rawhide“ und mit Western wie „Für eine Handvoll Dollar“, später als „Dirty Harry“. Als Regisseur und Produzent gewann er vier Oscars: zwei für „Erbarmungslos“, zwei für „Million Dollar Baby“. Noch 2024 kam „Juror #2“ heraus, da war er 94.\n\nWelcher Film von ihm bleibt dir in Erinnerung? Schick das jemandem, mit dem du seine Filme geschaut hast.\n\nQuellen: tagesschau, ZDFheute, Deutschlandfunk\nText und Stimme mit KI erstellt.\nFotos (teils zugeschnitten): Gail Harvey / Canadian Film Centre, CC BY 2.0; Universal-International, Public Domain; Francesc Fort, CC BY-SA 4.0 (Symbolbild); Warner Bros., Public Domain; Burkhard Mücke, CC BY-SA 4.0; United Press, Public Domain; alle via Wikimedia Commons. Erdbild: NASA.\n\n#clinteastwood #kino #hollywood #western #nachrichten"
+}
