@@ -1,10 +1,10 @@
 {
-  "aktualisiert": "2026-12-23T05:17:40.194Z",
+  "aktualisiert": "2026-12-24T05:18:42.575Z",
   "ranking": [
     {
       "gruppe": "ton:ueberraschend",
       "posts": 15,
-      "punkte": 4.41,
+      "punkte": 4.4,
       "reichweite": 93,
       "follower": 0
     },
@@ -25,7 +25,7 @@
     {
       "gruppe": "uhrzeit:20",
       "posts": 13,
-      "punkte": 3.19,
+      "punkte": 3.18,
       "reichweite": 111,
       "follower": 0
     },
@@ -72,6 +72,13 @@
       "follower": 0
     },
     {
+      "gruppe": "format:video",
+      "posts": 45,
+      "punkte": 1.94,
+      "reichweite": 112,
+      "follower": 0
+    },
+    {
       "gruppe": "thema:umwelt",
       "posts": 12,
       "punkte": 1.85,
@@ -79,10 +86,10 @@
       "follower": 0
     },
     {
-      "gruppe": "format:video",
-      "posts": 44,
+      "gruppe": "thema:welt",
+      "posts": 11,
       "punkte": 1.84,
-      "reichweite": 112,
+      "reichweite": 128,
       "follower": 0
     },
     {
@@ -93,6 +100,13 @@
       "follower": 0
     },
     {
+      "gruppe": "ton:sachlich",
+      "posts": 54,
+      "punkte": 1.65,
+      "reichweite": 123,
+      "follower": 0
+    },
+    {
       "gruppe": "thema:alltag",
       "posts": 4,
       "punkte": 1.6,
@@ -100,24 +114,10 @@
       "follower": 0
     },
     {
-      "gruppe": "ton:sachlich",
-      "posts": 53,
-      "punkte": 1.56,
-      "reichweite": 123,
-      "follower": 0
-    },
-    {
-      "gruppe": "thema:welt",
-      "posts": 10,
-      "punkte": 1.4,
-      "reichweite": 126,
-      "follower": 0
-    },
-    {
       "gruppe": "uhrzeit:6",
-      "posts": 20,
-      "punkte": 1.26,
-      "reichweite": 112,
+      "posts": 21,
+      "punkte": 1.5,
+      "reichweite": 114,
       "follower": 0
     },
     {

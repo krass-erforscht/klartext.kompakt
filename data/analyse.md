@@ -1,7 +1,7 @@
-# Algorithmus-Analyse (2026-12-23)
+# Algorithmus-Analyse (2026-12-24)
 
 86 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 8.626 Konten, Median pro Post: 108,5.
+Gesamtreichweite: 8.629 Konten, Median pro Post: 108,5.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
@@ -39,7 +39,7 @@ Gesamtreichweite: 8.626 Konten, Median pro Post: 108,5.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | sport | 30 | 115,5 | 14,9 | 0,8 | 5,7 |
-| welt | 14 | 114,5 | 10,4 | 2,2 | 7,7 |
+| welt | 14 | 114,5 | 10,3 | 2,2 | 7,7 |
 | umwelt | 14 | 109,5 | 15,9 | 0,7 | 5,2 |
 | digital | 15 | 108 | 15,9 | 2,4 | 4,2 |
 | geld | 6 | 40 | 29,5 | 0 | 3,7 |
@@ -50,7 +50,7 @@ Gesamtreichweite: 8.626 Konten, Median pro Post: 108,5.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | sachlich | 59 | 110 | 12,9 | 0,9 | 5,6 |
-| ueberraschend | 19 | 80 | 25,2 | 2 | 4,1 |
+| ueberraschend | 19 | 80 | 25,1 | 2 | 4,1 |
 | locker | 8 | 66 | 23,7 | 1,7 | 3,8 |
 
 ### Uhrzeit
@@ -127,7 +127,7 @@ Gesamtreichweite: 8.626 Konten, Median pro Post: 108,5.
 | kurz-video | 4 | 85,5 | 0 | 0 | 3,4 |
 | zahl-einstieg-ohne | 4 | 74,5 | 9,7 | 0 | 6,1 |
 | frage-einstieg | 4 | 73,5 | 10,5 | 0 | 5,6 |
-| kompakt-35-ohne | 3 | 35 | 26,9 | 16,1 | 6,7 |
+| kompakt-35-ohne | 3 | 35 | 26,5 | 15,9 | 6,7 |
 
 ## Alle Posts
 
@@ -217,7 +217,7 @@ Gesamtreichweite: 8.626 Konten, Median pro Post: 108,5.
 | 2026-12-17 | Bayern-Frauen schlagen Titelverteidiger Barce | video | 107 | 121 | 1 | 0 | 0 | – | 10 s | 28 % |
 | 2026-12-17 | Wetterdienst erwartet für die meisten grüne s | video | 7 | 6 | 0 | 0 | 0 | – | 0,8 s | 2 % |
 | 2026-12-18 | EU-Rekordstrafe: TikTok soll 1,91 Milliarden  | video | 34 | 36 | 0 | 0 | 0 | – | 2,7 s | 8 % |
-| 2026-12-18 | Vollmond an Heiligabend – das gibt es erst 20 | video | 144 | 172 | 3 | 0 | 2 | – | 8,5 s | 21 % |
+| 2026-12-18 | Vollmond an Heiligabend – das gibt es erst 20 | video | 147 | 175 | 3 | 0 | 2 | – | 8,5 s | 21 % |
 | 2026-12-19 | Erstmals seit 32 Jahren: Handballerinnen im E | video | 115 | 126 | 3 | 0 | 0 | – | 8,4 s | 24 % |
 
 ## Erkenntnisse

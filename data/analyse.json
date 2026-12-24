@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-23T05:17:40.259Z",
+  "datum": "2026-12-24T05:18:42.668Z",
   "hinweise": [
     "Thema: „sport“ erreicht im Mittel 115,5 Konten, „alltag“ nur 34 (30 bzw. 7 Posts).",
     "Ton: „sachlich“ erreicht im Mittel 110 Konten, „locker“ nur 66 (59 bzw. 8 Posts).",
@@ -34,8 +34,8 @@
           "wert": "video",
           "posts": 51,
           "reichweite": 107,
-          "likes_pro_1000": 8.99640143942423,
-          "teilen_speichern_pro_1000": 1.1995201919232308,
+          "likes_pro_1000": 8.991008991008991,
+          "teilen_speichern_pro_1000": 1.1988011988011988,
           "wiedergabe_s": 6.346
         }
       ]
@@ -56,8 +56,8 @@
           "wert": "welt",
           "posts": 14,
           "reichweite": 114.5,
-          "likes_pro_1000": 10.37037037037037,
-          "teilen_speichern_pro_1000": 2.2222222222222223,
+          "likes_pro_1000": 10.347376201034738,
+          "teilen_speichern_pro_1000": 2.2172949002217295,
           "wiedergabe_s": 7.745
         },
         {
@@ -110,8 +110,8 @@
           "wert": "ueberraschend",
           "posts": 19,
           "reichweite": 80,
-          "likes_pro_1000": 25.170068027210885,
-          "teilen_speichern_pro_1000": 2.0408163265306123,
+          "likes_pro_1000": 25.118805159538354,
+          "teilen_speichern_pro_1000": 2.0366598778004072,
           "wiedergabe_s": 4.107
         },
         {
@@ -164,8 +164,8 @@
           "wert": "20 Uhr",
           "posts": 16,
           "reichweite": 107.5,
-          "likes_pro_1000": 7.482993197278911,
-          "teilen_speichern_pro_1000": 2.7210884353741496,
+          "likes_pro_1000": 7.46775288526816,
+          "teilen_speichern_pro_1000": 2.715546503733876,
           "wiedergabe_s": 5.969
         },
         {
@@ -234,8 +234,8 @@
           "wert": "Fr",
           "posts": 12,
           "reichweite": 106.5,
-          "likes_pro_1000": 16.393442622950822,
-          "teilen_speichern_pro_1000": 1.639344262295082,
+          "likes_pro_1000": 16.35322976287817,
+          "teilen_speichern_pro_1000": 1.635322976287817,
           "wiedergabe_s": 4.141
         },
         {
@@ -256,8 +256,8 @@
           "wert": "lang (>45 Zeichen)",
           "posts": 74,
           "reichweite": 108.5,
-          "likes_pro_1000": 13.59064963305246,
-          "teilen_speichern_pro_1000": 1.2231584669747215,
+          "likes_pro_1000": 13.585110718652357,
+          "teilen_speichern_pro_1000": 1.2226599646787122,
           "wiedergabe_s": 5.4655000000000005
         },
         {
@@ -286,8 +286,8 @@
           "wert": "mit Zahl",
           "posts": 49,
           "reichweite": 107,
-          "likes_pro_1000": 16.375304270856383,
-          "teilen_speichern_pro_1000": 1.1064394777605664,
+          "likes_pro_1000": 16.364440513047324,
+          "teilen_speichern_pro_1000": 1.1057054400707653,
           "wiedergabe_s": 5.6925
         }
       ]
@@ -300,8 +300,8 @@
           "wert": "Aussage",
           "posts": 83,
           "reichweite": 109,
-          "likes_pro_1000": 15.247478301665494,
-          "teilen_speichern_pro_1000": 1.172882946281961,
+          "likes_pro_1000": 15.242115136592801,
+          "teilen_speichern_pro_1000": 1.172470395122523,
           "wiedergabe_s": 5.175
         },
         {
@@ -338,8 +338,8 @@
           "wert": "über 25 s",
           "posts": 50,
           "reichweite": 107,
-          "likes_pro_1000": 8.74386862870548,
-          "teilen_speichern_pro_1000": 1.2795905310300704,
+          "likes_pro_1000": 8.738277919863597,
+          "teilen_speichern_pro_1000": 1.278772378516624,
           "wiedergabe_s": 6.473
         }
       ]
@@ -360,8 +360,8 @@
           "wert": "echtes Video",
           "posts": 39,
           "reichweite": 105,
-          "likes_pro_1000": 9.526644834772254,
-          "teilen_speichern_pro_1000": 1.4885382554331645,
+          "likes_pro_1000": 9.518143961927425,
+          "teilen_speichern_pro_1000": 1.4872099940511598,
           "wiedergabe_s": 6.612
         }
       ]
@@ -454,8 +454,8 @@
           "wert": "kompakt-35-ohne",
           "posts": 3,
           "reichweite": 35,
-          "likes_pro_1000": 26.881720430107528,
-          "teilen_speichern_pro_1000": 16.129032258064516,
+          "likes_pro_1000": 26.455026455026452,
+          "teilen_speichern_pro_1000": 15.873015873015872,
           "wiedergabe_s": 6.694
         }
       ]
@@ -2829,18 +2829,18 @@
       "videolaenge": "über 25 s",
       "test": "kompakt-35-ohne",
       "symbolvideo": "echtes Video",
-      "reichweite": 144,
-      "aufrufe": 172,
+      "reichweite": 147,
+      "aufrufe": 175,
       "likes": 3,
       "kommentare": 0,
       "shares": 0,
       "saves": 2,
       "follows": null,
       "profilbesuche": null,
-      "wiedergabe_s": 8.541,
-      "wiedergabe_anteil": 0.21459798994974877,
-      "likes_pro_1000": 20.833333333333332,
-      "teilen_speichern_pro_1000": 13.888888888888888
+      "wiedergabe_s": 8.5,
+      "wiedergabe_anteil": 0.2135678391959799,
+      "likes_pro_1000": 20.408163265306122,
+      "teilen_speichern_pro_1000": 13.605442176870747
     },
     {
       "id": "2026-12-19-handballfinale",

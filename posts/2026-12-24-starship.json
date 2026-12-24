@@ -1,0 +1,140 @@
+{
+  "id": "2026-12-24-starship",
+  "date": "2026-12-23T15:52:00Z",
+  "category": "Welt",
+  "topic": "welt",
+  "tone": "sachlich",
+  "test": "offene-frage-ohne",
+  "sources": [
+    {
+      "name": "Spiegel",
+      "url": "https://www.spiegel.de/wissenschaft/spacex-erstmals-landen-beide-starship-komponenten-erfolgreich-a-bef3008f-900e-4c3a-89ef-49a8b5e2c705"
+    },
+    {
+      "name": "t3n",
+      "url": "https://t3n.de/news/wiederverwendbare-rakete-was-der-16-starship-testflug-fuer-die-raumfahrt-bedeutet-1779932/"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-24-starship.jpg",
+    "credit": "Steve Jurvetson, CC BY 2.0",
+    "short": "Foto: Steve Jurvetson, CC BY 2.0",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_ignition_during_IFT-5.jpg",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Erstmals beide Teile der Riesenrakete Starship aufgefangen 🚀",
+    "voice": [
+      "Diese Riesenrakete kam zum ersten Mal komplett heil zurück.",
+      "Das Starship von Elon Musk startete am Montag in Texas.",
+      "Schon wenige Minuten später fingen zwei Greifarme die untere Stufe auf.",
+      "Die obere Stufe blieb rund zweiundzwanzig Stunden im All.",
+      "Dort setzte sie vierundzwanzig Satelliten für das Internet aus.",
+      "Danach fing der Turm auch sie auf, so hoch wie siebzehn Stockwerke.",
+      "Beim allerersten Testflug war die Rakete noch nach wenigen Minuten explodiert.",
+      "Später soll das Starship Menschen zum Mond bringen.",
+      "Wohin würdest du lieber fliegen, zum Mond oder zum Mars?"
+    ],
+    "voiceText": [
+      "Diese Riesenrakete kam zum ersten Mal komplett heil zurück.",
+      "Das Starship von Elon Musk startete am Montag in Texas.",
+      "Schon wenige Minuten später fingen 2 Greifarme die untere Stufe auf.",
+      "Die obere Stufe blieb rund 22 Stunden im All.",
+      "Dort setzte sie 24 Satelliten für das Internet aus.",
+      "Danach fing der Turm auch sie auf, so hoch wie 17 Stockwerke.",
+      "Beim allerersten Testflug war die Rakete noch nach wenigen Minuten explodiert.",
+      "Später soll das Starship Menschen zum Mond bringen.",
+      "Wohin würdest du lieber fliegen, zum Mond oder zum Mars?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-24-starship.jpg",
+        "symbolbild": true,
+        "credit": "Steve Jurvetson, CC BY 2.0",
+        "big": "zum 1. Mal",
+        "sub": "Starship: beide Stufen eines Flugs aufgefangen"
+      },
+      {
+        "typ": "erde",
+        "lat": 25.997,
+        "lon": -97.157,
+        "ort": "Starbase",
+        "big": "Texas",
+        "sub": "16. Testflug, Start am 21. Dezember"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-24-starship-2.jpg",
+        "symbolbild": true,
+        "credit": "Hotel Pika, CC BY-SA 2.0",
+        "big": "2 Greifarme",
+        "sub": "am Startturm fangen die Rakete aus der Luft"
+      },
+      {
+        "typ": "zahl",
+        "wert": "22",
+        "einheit": "Stunden im All",
+        "big": "22 Stunden",
+        "sub": "mehrere Runden um die Erde"
+      },
+      {
+        "typ": "menge",
+        "von": 24,
+        "markiert": 24,
+        "big": "24 Satelliten",
+        "sub": "für das Starlink-Internet"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-24-starship-3.jpg",
+        "symbolbild": true,
+        "credit": "Lars Plougmann, CC BY-SA 2.0",
+        "big": "17 Stockwerke",
+        "sub": "hoch ist die obere Stufe (hier ein älterer Prototyp)"
+      },
+      {
+        "typ": "zeitstrahl",
+        "punkte": [
+          {
+            "jahr": "2023",
+            "text": "1. Testflug: Explosion"
+          },
+          {
+            "jahr": "Nov. 2026",
+            "text": "nur obere Stufe gefangen"
+          },
+          {
+            "jahr": "Dez. 2026",
+            "text": "beide Stufen gefangen"
+          }
+        ],
+        "aktiv": 0,
+        "big": "April 2023",
+        "sub": "der erste Testflug endete mit einer Explosion"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-24-starship-4.jpg",
+        "symbolbild": true,
+        "credit": "NASA, Public Domain",
+        "big": "Nächstes Ziel: Mond",
+        "sub": "Die NASA plant Flüge mit dem Starship"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-24-starship-5.jpg",
+        "symbolbild": true,
+        "credit": "NASA/JPL-Caltech/USGS, Public Domain",
+        "big": "Mond oder Mars?",
+        "sub": "Schreib es in die Kommentare"
+      }
+    ],
+    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Fotos: Steve Jurvetson, CC BY 2.0; Hotel Pika, CC BY-SA 2.0; Lars Plougmann, CC BY-SA 2.0; NASA; NASA/JPL-Caltech/USGS, Public Domain",
+    "license": "eigene Erstellung"
+  },
+  "caption": "Starship: SpaceX hat zum ersten Mal beide Stufen seiner Riesenrakete nach demselben Flug wieder aufgefangen. 🚀\n\nAm Montag startete in Texas der 16. Testflug. Wenige Minuten später war die untere Stufe zurück am Startturm. Die obere Stufe setzte 24 Starlink-Satelliten aus, blieb rund 22 Stunden im All und wurde dann ebenfalls von den Greifarmen gefangen. Laut SpaceX ist damit erstmals eine Orbitalrakete vollständig geborgen worden. Das Ziel: Raketen mehrfach nutzen und Flüge ins All viel billiger machen.\n\nMond oder Mars: Wohin würdest du lieber fliegen? Schick das jemandem, der sofort einsteigen würde.\n\nQuellen: Spiegel, t3n\nText und Stimme mit KI erstellt.\nFotos (Archiv, Symbolbilder, nicht von diesem Flug, teils zugeschnitten): Steve Jurvetson, CC BY 2.0; Hotel Pika, CC BY-SA 2.0; Lars Plougmann, CC BY-SA 2.0; alle via Wikimedia Commons. Mond: NASA, Mars: NASA/JPL-Caltech/USGS, Erdbild: NASA (Public Domain).\n\n#starship #spacex #raumfahrt #weltraum #nachrichten",
+  "format": "video"
+}
