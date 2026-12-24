@@ -2571,5 +2571,18 @@
       "ig_reels_video_view_total_time": 1820242
     },
     "statsAt": "2026-12-24T05:18:42.482Z"
+  },
+  {
+    "id": "2026-12-24-starship",
+    "postedAt": "2026-12-24T05:35:11.195Z",
+    "topic": "welt",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.spiegel.de/wissenschaft/spacex-erstmals-landen-beide-starship-komponenten-erfolgreich-a-bef3008f-900e-4c3a-89ef-49a8b5e2c705",
+    "sourceUrls": [
+      "https://www.spiegel.de/wissenschaft/spacex-erstmals-landen-beide-starship-komponenten-erfolgreich-a-bef3008f-900e-4c3a-89ef-49a8b5e2c705",
+      "https://t3n.de/news/wiederverwendbare-rakete-was-der-16-starship-testflug-fuer-die-raumfahrt-bedeutet-1779932/"
+    ],
+    "mediaId": "18117780707132612",
+    "format": "video"
   }
 ]

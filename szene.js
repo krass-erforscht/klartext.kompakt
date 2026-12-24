@@ -26,6 +26,8 @@ const voiceLines = v.voice || [], plan = v.szene || [];
 if (!voiceLines.length) throw new Error('"video.voice" fehlt');
 if (plan.length !== voiceLines.length) throw new Error(`"video.szene" hat ${plan.length} Einstellungen, "voice" ${voiceLines.length} Sätze – pro Satz genau eine`);
 const show = Array.isArray(v.voiceText) && v.voiceText.length === voiceLines.length ? v.voiceText : voiceLines;
+// Zeitstrahl: lange Texte überlappen den nächsten Punkt (2026-12-24)
+for (const s of plan) if (s.typ === 'zeitstrahl') for (const p of s.punkte || []) if ((p.text || '').length > 17) throw new Error(`Zeitstrahl-Text zu lang (höchstens 17 Zeichen, sonst überlappt er): „${p.text}“`);
 for (const s of plan) if (s.typ === 'foto' && !fs.existsSync(s.bild)) throw new Error(`Foto fehlt: ${s.bild}`);
 
 const dir = path.join('out', post.id), py = process.env.STIMME_PY || '/tmp/cb/bin/python';

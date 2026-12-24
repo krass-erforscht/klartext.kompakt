@@ -35,3 +35,5 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 2026-12-11: slot.js hält die Fenster-Wahl des Tages in data/slot-heute.json fest – neue Reichweiten-Zahlen im Laufe des Tages haben die Wahl umgeworfen (Mittagslauf: spät, Spätlauf: mittags), der fertige GTA-Post wäre liegen geblieben.
 - 2026-12-12: publish.js versucht ein Reel nach „Video-Verarbeitung: ERROR“ beim zweiten Mal über jsDelivr statt GitHub Pages (heute holte Instagram die Pages-Datei nicht ab).
 - 2026-12-14: insights.js bricht jeden Instagram-Abruf nach 30 s ab (hing heute ohne Ende) und übernimmt keine gesunkene Reichweite mehr (Instagram meldete plötzlich 0 für fast alle Posts und hätte die echten Zahlen überschrieben).
+
+- 2026-12-24: szene.js meldet zu lange Zeitstrahl-Texte (über 17 Zeichen) sofort, statt sie überlappend zu rendern.
