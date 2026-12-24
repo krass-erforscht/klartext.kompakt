@@ -1,0 +1,311 @@
+{
+ "duration": 36.56666666666666,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-24-starship.jpg",
+   "symbolbild": true,
+   "credit": "Steve Jurvetson, CC BY 2.0",
+   "big": "zum 1. Mal",
+   "sub": "Starship: beide Stufen eines Flugs aufgefangen",
+   "start": 0,
+   "end": 3.841666666666667
+  },
+  {
+   "typ": "erde",
+   "lat": 25.997,
+   "lon": -97.157,
+   "ort": "Starbase",
+   "big": "Texas",
+   "sub": "16. Testflug, Start am 21. Dezember",
+   "start": 3.841666666666667,
+   "end": 7.666666666666667
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-24-starship-2.jpg",
+   "symbolbild": true,
+   "credit": "Hotel Pika, CC BY-SA 2.0",
+   "big": "2 Greifarme",
+   "sub": "am Startturm fangen die Rakete aus der Luft",
+   "start": 7.666666666666667,
+   "end": 12.358333333333336
+  },
+  {
+   "typ": "zahl",
+   "wert": "22",
+   "einheit": "Stunden im All",
+   "big": "22 Stunden",
+   "sub": "mehrere Runden um die Erde",
+   "start": 12.358333333333336,
+   "end": 16.3
+  },
+  {
+   "typ": "menge",
+   "von": 24,
+   "markiert": 24,
+   "big": "24 Satelliten",
+   "sub": "für das Starlink-Internet",
+   "start": 16.3,
+   "end": 20.125
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-24-starship-3.jpg",
+   "symbolbild": true,
+   "credit": "Lars Plougmann, CC BY-SA 2.0",
+   "big": "17 Stockwerke",
+   "sub": "hoch ist die obere Stufe (hier ein älterer Prototyp)",
+   "start": 20.125,
+   "end": 24.55
+  },
+  {
+   "typ": "zeitstrahl",
+   "punkte": [
+    {
+     "jahr": "2023",
+     "text": "Explosion"
+    },
+    {
+     "jahr": "11/2026",
+     "text": "1 Stufe"
+    },
+    {
+     "jahr": "12/2026",
+     "text": "2 Stufen"
+    }
+   ],
+   "aktiv": 0,
+   "big": "April 2023",
+   "sub": "der erste Testflug endete mit einer Explosion",
+   "start": 24.55,
+   "end": 29.358333333333334
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-24-starship-4.jpg",
+   "symbolbild": true,
+   "credit": "NASA, Public Domain",
+   "big": "Nächstes Ziel: Mond",
+   "sub": "Die NASA plant Flüge mit dem Starship",
+   "start": 29.358333333333334,
+   "end": 32.56666666666666
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-24-starship-5.jpg",
+   "symbolbild": true,
+   "credit": "NASA/JPL-Caltech/USGS, Public Domain",
+   "big": "Mond oder Mars?",
+   "sub": "Schreib es in die Kommentare",
+   "start": 32.56666666666666,
+   "end": 36.56666666666666
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 3.841666666666667,
+   "big": "zum 1. Mal",
+   "sub": "Starship: beide Stufen eines Flugs aufgefangen"
+  },
+  {
+   "start": 4.041666666666667,
+   "end": 7.666666666666667,
+   "big": "Texas",
+   "sub": "16. Testflug, Start am 21. Dezember"
+  },
+  {
+   "start": 7.866666666666667,
+   "end": 12.358333333333336,
+   "big": "2 Greifarme",
+   "sub": "am Startturm fangen die Rakete aus der Luft"
+  },
+  {
+   "start": 12.558333333333335,
+   "end": 16.3,
+   "big": "22 Stunden",
+   "sub": "mehrere Runden um die Erde"
+  },
+  {
+   "start": 16.5,
+   "end": 20.125,
+   "big": "24 Satelliten",
+   "sub": "für das Starlink-Internet"
+  },
+  {
+   "start": 20.325,
+   "end": 24.55,
+   "big": "17 Stockwerke",
+   "sub": "hoch ist die obere Stufe (hier ein älterer Prototyp)"
+  },
+  {
+   "start": 24.75,
+   "end": 29.358333333333334,
+   "big": "April 2023",
+   "sub": "der erste Testflug endete mit einer Explosion"
+  },
+  {
+   "start": 29.558333333333334,
+   "end": 32.56666666666666,
+   "big": "Nächstes Ziel: Mond",
+   "sub": "Die NASA plant Flüge mit dem Starship"
+  },
+  {
+   "start": 32.766666666666666,
+   "end": 36.56666666666666,
+   "big": "Mond oder Mars?",
+   "sub": "Schreib es in die Kommentare"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Diese Riesenrakete kam zum",
+   "start": 0.15,
+   "end": 1.754093567251462
+  },
+  {
+   "text": "ersten Mal komplett heil",
+   "start": 1.754093567251462,
+   "end": 3.234795321637427
+  },
+  {
+   "text": "zurück.",
+   "start": 3.234795321637427,
+   "end": 3.666666666666667
+  },
+  {
+   "text": "Das Starship von Elon",
+   "start": 4.041666666666667,
+   "end": 5.408647798742139
+  },
+  {
+   "text": "Musk startete am Montag",
+   "start": 5.408647798742139,
+   "end": 6.905817610062894
+  },
+  {
+   "text": "in Texas.",
+   "start": 6.905817610062894,
+   "end": 7.491666666666668
+  },
+  {
+   "text": "Schon wenige Minuten später",
+   "start": 7.866666666666667,
+   "end": 9.632575757575758
+  },
+  {
+   "text": "fingen 2 Greifarme die",
+   "start": 9.632575757575758,
+   "end": 11.071464646464646
+  },
+  {
+   "text": "untere Stufe auf.",
+   "start": 11.071464646464646,
+   "end": 12.183333333333334
+  },
+  {
+   "text": "Die obere Stufe blieb",
+   "start": 12.558333333333335,
+   "end": 14.300193798449614
+  },
+  {
+   "text": "rund 22 Stunden im",
+   "start": 14.300193798449614,
+   "end": 15.793217054263566
+  },
+  {
+   "text": "All.",
+   "start": 15.793217054263566,
+   "end": 16.125
+  },
+  {
+   "text": "Dort setzte sie 24",
+   "start": 16.5,
+   "end": 17.76734693877551
+  },
+  {
+   "text": "Satelliten für das Internet",
+   "start": 17.76734693877551,
+   "end": 19.668367346938776
+  },
+  {
+   "text": "aus.",
+   "start": 19.668367346938776,
+   "end": 19.95
+  },
+  {
+   "text": "Danach fing der Turm",
+   "start": 20.325,
+   "end": 21.72155172413793
+  },
+  {
+   "text": "auch sie auf,",
+   "start": 21.72155172413793,
+   "end": 22.629310344827587
+  },
+  {
+   "text": "so hoch wie 17",
+   "start": 22.629310344827587,
+   "end": 23.606896551724137
+  },
+  {
+   "text": "Stockwerke.",
+   "start": 23.606896551724137,
+   "end": 24.375
+  },
+  {
+   "text": "Beim allerersten Testflug war",
+   "start": 24.75,
+   "end": 26.44166666666667
+  },
+  {
+   "text": "die Rakete noch nach",
+   "start": 26.44166666666667,
+   "end": 27.608333333333338
+  },
+  {
+   "text": "wenigen Minuten explodiert.",
+   "start": 27.608333333333338,
+   "end": 29.18333333333334
+  },
+  {
+   "text": "Später soll das Starship",
+   "start": 29.558333333333334,
+   "end": 30.918333333333333
+  },
+  {
+   "text": "Menschen zum Mond bringen.",
+   "start": 30.918333333333333,
+   "end": 32.391666666666666
+  },
+  {
+   "text": "Wohin würdest du lieber",
+   "start": 32.766666666666666,
+   "end": 34.15534591194968
+  },
+  {
+   "text": "fliegen,",
+   "start": 34.15534591194968,
+   "end": 34.63836477987421
+  },
+  {
+   "text": "zum Mond oder zum",
+   "start": 34.63836477987421,
+   "end": 35.66477987421383
+  },
+  {
+   "text": "Mars?",
+   "start": 35.66477987421383,
+   "end": 35.966666666666654
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: Spiegel, t3n"
+}

@@ -100,15 +100,15 @@
         "punkte": [
           {
             "jahr": "2023",
-            "text": "1. Testflug: Explosion"
+            "text": "Explosion"
           },
           {
-            "jahr": "Nov. 2026",
-            "text": "nur obere Stufe gefangen"
+            "jahr": "11/2026",
+            "text": "1 Stufe"
           },
           {
-            "jahr": "Dez. 2026",
-            "text": "beide Stufen gefangen"
+            "jahr": "12/2026",
+            "text": "2 Stufen"
           }
         ],
         "aktiv": 0,
@@ -132,8 +132,10 @@
         "sub": "Schreib es in die Kommentare"
       }
     ],
-    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Fotos: Steve Jurvetson, CC BY 2.0; Hotel Pika, CC BY-SA 2.0; Lars Plougmann, CC BY-SA 2.0; NASA; NASA/JPL-Caltech/USGS, Public Domain",
-    "license": "eigene Erstellung"
+    "credit": "eigene 3D-Visualisierung; Erdbild: NASA Blue Marble (Public Domain); Foto: Steve Jurvetson, CC BY 2.0; Foto: Hotel Pika, CC BY-SA 2.0; Foto: Lars Plougmann, CC BY-SA 2.0; Foto: NASA, Public Domain; Foto: NASA/JPL-Caltech/USGS, Public Domain",
+    "license": "eigene Erstellung",
+    "duration": 36.6,
+    "file": "out/2026-12-24-starship/video-reel.mp4"
   },
   "caption": "Starship: SpaceX hat zum ersten Mal beide Stufen seiner Riesenrakete nach demselben Flug wieder aufgefangen. 🚀\n\nAm Montag startete in Texas der 16. Testflug. Wenige Minuten später war die untere Stufe zurück am Startturm. Die obere Stufe setzte 24 Starlink-Satelliten aus, blieb rund 22 Stunden im All und wurde dann ebenfalls von den Greifarmen gefangen. Laut SpaceX ist damit erstmals eine Orbitalrakete vollständig geborgen worden. Das Ziel: Raketen mehrfach nutzen und Flüge ins All viel billiger machen.\n\nMond oder Mars: Wohin würdest du lieber fliegen? Schick das jemandem, der sofort einsteigen würde.\n\nQuellen: Spiegel, t3n\nText und Stimme mit KI erstellt.\nFotos (Archiv, Symbolbilder, nicht von diesem Flug, teils zugeschnitten): Steve Jurvetson, CC BY 2.0; Hotel Pika, CC BY-SA 2.0; Lars Plougmann, CC BY-SA 2.0; alle via Wikimedia Commons. Mond: NASA, Mars: NASA/JPL-Caltech/USGS, Erdbild: NASA (Public Domain).\n\n#starship #spacex #raumfahrt #weltraum #nachrichten",
   "format": "video"
