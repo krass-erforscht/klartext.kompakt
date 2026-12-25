@@ -1,0 +1,125 @@
+{
+  "id": "2026-12-25-iss-weihnachten",
+  "date": "2026-12-24T18:42:00Z",
+  "category": "Welt",
+  "topic": "welt",
+  "tone": "sachlich",
+  "test": "offene-frage",
+  "sources": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
+    },
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+    },
+    {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/astronauten-absolvieren-an-heiligabend-ausseneinsatz-zur-reparatur-der-iss-104.html"
+    },
+    {
+      "name": "MDR",
+      "url": "https://www.mdr.de/wissen/astronomie-raumfahrt/schoene-bescherung-iss-muss-an-weihnachten-repariert-werden,iss-reparatur-104.html"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-25-iss-weihnachten.jpg",
+    "credit": "NASA, Public Domain",
+    "short": "Foto: NASA",
+    "license": "Public Domain",
+    "page": "https://images.nasa.gov/details/iss075e0011109",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Heiligabend im All: Astronauten müssen die ISS reparieren 🛠️",
+    "voice": [
+      "An Heiligabend mussten zwei Astronauten raus ins offene All.",
+      "Auf der Internationalen Raumstation war am Montag plötzlich eine Kühlung ausgefallen.",
+      "Mehr als sechs Stunden arbeiteten die beiden, rund vierhundert Kilometer über uns.",
+      "Doch eine Klammer klemmte, und die kaputte Pumpe sitzt noch fest.",
+      "Die Crew ist laut NASA sicher, denn ein zweiter Kühlkreislauf läuft normal.",
+      "Frühestens am Sonntag sollen die beiden noch einmal aussteigen.",
+      "Dann wollen sie die Ersatzpumpe einbauen, die schon oben bereitliegt.",
+      "Was würdest du an Weihnachten im All am meisten vermissen?"
+    ],
+    "voiceText": [
+      "An Heiligabend mussten zwei Astronauten raus ins offene All.",
+      "Auf der Internationalen Raumstation war am Montag plötzlich eine Kühlung ausgefallen.",
+      "Mehr als 6 Stunden arbeiteten die beiden, rund 400 Kilometer über uns.",
+      "Doch eine Klammer klemmte, und die kaputte Pumpe sitzt noch fest.",
+      "Die Crew ist laut NASA sicher, denn ein zweiter Kühlkreislauf läuft normal.",
+      "Frühestens am Sonntag sollen die beiden noch einmal aussteigen.",
+      "Dann wollen sie die Ersatzpumpe einbauen, die schon oben bereitliegt.",
+      "Was würdest du an Weihnachten im All am meisten vermissen?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-25-iss-weihnachten.jpg",
+        "symbolbild": true,
+        "credit": "NASA, Public Domain",
+        "big": "24. Dezember",
+        "sub": "Reparatur außen an der Raumstation ISS"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-25-iss-weihnachten-2.jpg",
+        "symbolbild": true,
+        "credit": "NASA, Public Domain",
+        "big": "Kühlung aus",
+        "sub": "Ausfall am Montag, 21. Dezember"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-25-iss-weihnachten-3.jpg",
+        "symbolbild": true,
+        "credit": "NASA, Public Domain",
+        "big": "6 Std. 20 Min.",
+        "sub": "dauerte der Einsatz im All"
+      },
+      {
+        "typ": "menge",
+        "von": 4,
+        "markiert": 2,
+        "big": "2 von 4",
+        "sub": "Leitungen der Pumpe sind gelöst"
+      },
+      {
+        "typ": "menge",
+        "von": 2,
+        "markiert": 1,
+        "big": "1 von 2",
+        "sub": "Kühlkreisläufen läuft weiter"
+      },
+      {
+        "typ": "datum",
+        "tag": "27",
+        "monat": "Dezember",
+        "jahr": "2026",
+        "big": "Sonntag",
+        "sub": "frühester Termin für den 2. Einsatz"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-25-iss-weihnachten-4.jpg",
+        "symbolbild": true,
+        "credit": "NASA, Public Domain",
+        "big": "Ersatzpumpe",
+        "sub": "So wurde 2011 ein Pumpenmodul transportiert"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-25-iss-weihnachten-5.jpg",
+        "symbolbild": true,
+        "credit": "NASA, Public Domain",
+        "big": "Weihnachten im All",
+        "sub": "Schreib es in die Kommentare"
+      }
+    ],
+    "credit": "eigene 3D-Visualisierung; Fotos: NASA, Public Domain",
+    "license": "eigene Erstellung"
+  },
+  "caption": "ISS-Reparatur an Heiligabend: Während wir gefeiert haben, sind zwei Astronauten ins offene All ausgestiegen. 🛠️\n\nAm Montag war auf der Internationalen Raumstation einer der beiden äußeren Kühlkreisläufe ausgefallen. Anil Menon (NASA) und Joshua Kutryk (kanadische Raumfahrtagentur) arbeiteten 6 Stunden und 20 Minuten an der defekten Pumpe. Zwei von vier Leitungen sind ab, dann klemmte eine Klammer. Frühestens am Sonntag, 27. Dezember, soll es weitergehen. Laut NASA ist die Crew sicher, weil der zweite Kreislauf normal läuft.\n\nWas würdest du an Weihnachten im All am meisten vermissen? Schick das jemandem, der heute auch arbeiten muss.\n\nQuellen: NASA, Deutschlandfunk, MDR\nText und Stimme mit KI erstellt.\nFotos: NASA (Public Domain), Archivbilder von früheren Einsätzen, nicht vom 24. Dezember.\n\n#iss #nasa #weltraum #weihnachten #nachrichten"
+}

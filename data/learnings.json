@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-24T05:18:42.575Z",
+  "aktualisiert": "2026-12-25T05:16:20.942Z",
   "ranking": [
     {
       "gruppe": "ton:ueberraschend",
@@ -73,9 +73,9 @@
     },
     {
       "gruppe": "format:video",
-      "posts": 45,
-      "punkte": 1.94,
-      "reichweite": 112,
+      "posts": 46,
+      "punkte": 1.9,
+      "reichweite": 111,
       "follower": 0
     },
     {
@@ -86,13 +86,6 @@
       "follower": 0
     },
     {
-      "gruppe": "thema:welt",
-      "posts": 11,
-      "punkte": 1.84,
-      "reichweite": 128,
-      "follower": 0
-    },
-    {
       "gruppe": "format:zusammen",
       "posts": 2,
       "punkte": 1.84,
@@ -100,10 +93,17 @@
       "follower": 0
     },
     {
+      "gruppe": "thema:welt",
+      "posts": 12,
+      "punkte": 1.69,
+      "reichweite": 120,
+      "follower": 0
+    },
+    {
       "gruppe": "ton:sachlich",
-      "posts": 54,
-      "punkte": 1.65,
-      "reichweite": 123,
+      "posts": 55,
+      "punkte": 1.62,
+      "reichweite": 121,
       "follower": 0
     },
     {
@@ -115,9 +115,9 @@
     },
     {
       "gruppe": "uhrzeit:6",
-      "posts": 21,
-      "punkte": 1.5,
-      "reichweite": 114,
+      "posts": 22,
+      "punkte": 1.43,
+      "reichweite": 110,
       "follower": 0
     },
     {
