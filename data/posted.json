@@ -2595,5 +2595,20 @@
       "ig_reels_video_view_total_time": 201754
     },
     "statsAt": "2026-12-25T05:16:20.832Z"
+  },
+  {
+    "id": "2026-12-25-iss-weihnachten",
+    "postedAt": "2026-12-25T05:32:54.553Z",
+    "topic": "welt",
+    "tone": "sachlich",
+    "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+    "sourceUrls": [
+      "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+      "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+      "https://www.deutschlandfunk.de/astronauten-absolvieren-an-heiligabend-ausseneinsatz-zur-reparatur-der-iss-104.html",
+      "https://www.mdr.de/wissen/astronomie-raumfahrt/schoene-bescherung-iss-muss-an-weihnachten-repariert-werden,iss-reparatur-104.html"
+    ],
+    "mediaId": "18006345255011811",
+    "format": "video"
   }
 ]
