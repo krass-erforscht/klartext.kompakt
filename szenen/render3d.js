@@ -11,7 +11,11 @@ const { launch } = require('../browser');
   const [dir, cfgFile, out] = process.argv.slice(2);
   const cfg = JSON.parse(fs.readFileSync(cfgFile, 'utf8'));
   const fps = cfg.fps || 30, frames = Math.ceil(cfg.duration * fps);
-  const browser = await launch();
+  // Mehrere Browser rechnen abwechselnd je ein Bild (jedes Bild hängt nur von der Zeit ab, 2026-12-25); RENDER_JOBS=1 = nacheinander
+  const jobs = Math.max(1, +process.env.RENDER_JOBS || Math.min(3, require('os').cpus().length - 1));
+  const browsers = [];
+  const openPage = async () => {
+  const browser = await launch(); browsers.push(browser);
   const page = await browser.newPage({ viewport: { width: 720, height: 1280 } });
   // Dateien über eine Schein-Adresse ausliefern, damit ES-Module funktionieren
   await page.route('http://szene.local/**', route => {
@@ -30,18 +34,21 @@ const { launch } = require('../browser');
   await page.goto('http://szene.local/scene.html');
   await page.waitForFunction(() => window.ready === true, null, { timeout: 60000 });
   await page.evaluate(c => window.setup(c), cfg);
+  return page;
+  };
+  const pages = await Promise.all(Array.from({ length: jobs }, openPage));
+  const shoot = async (page, i) => { await page.evaluate(t => window.frame(t), i / fps); return page.screenshot({ type: 'jpeg', quality: 92 }); };
 
   const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-',
     '-vf', 'scale=1080:1920:flags=lanczos,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-r', String(fps), out], { stdio: ['pipe', 'inherit', 'inherit'] });
   const t0 = Date.now();
-  for (let i = 0; i < frames; i++) {
-    await page.evaluate(t => window.frame(t), i / fps);
-    const buf = await page.screenshot({ type: 'jpeg', quality: 92 });
-    if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
-    if (i % (fps * 5) === 0) console.error(`  ${Math.round(i / fps)} s von ${cfg.duration.toFixed(0)} s (${((Date.now() - t0) / 1000).toFixed(0)} s Rechenzeit)`);
+  for (let i = 0; i < frames; i += jobs) {
+    const bufs = await Promise.all(pages.slice(0, frames - i).map((page, n) => shoot(page, i + n)));
+    for (const buf of bufs) if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
+    if (Math.floor(i / (fps * 5)) !== Math.floor((i - jobs) / (fps * 5))) console.error(`  ${Math.round(i / fps)} s von ${cfg.duration.toFixed(0)} s (${((Date.now() - t0) / 1000).toFixed(0)} s Rechenzeit)`);
   }
   ff.stdin.end();
   await new Promise(r => ff.on('close', r));
-  await browser.close();
+  await Promise.all(browsers.map(b => b.close()));
   console.log(`${frames} Bilder -> ${out}`);
 })().catch(e => { console.error(e); process.exit(1); });

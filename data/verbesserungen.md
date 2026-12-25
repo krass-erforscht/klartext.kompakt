@@ -37,3 +37,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 - 2026-12-14: insights.js bricht jeden Instagram-Abruf nach 30 s ab (hing heute ohne Ende) und übernimmt keine gesunkene Reichweite mehr (Instagram meldete plötzlich 0 für fast alle Posts und hätte die echten Zahlen überschrieben).
 
 - 2026-12-24: szene.js meldet zu lange Zeitstrahl-Texte (über 17 Zeichen) sofort, statt sie überlappend zu rendern.
+- 2026-12-25: szenen/render3d.js rechnet die 3D-Bilder mit bis zu 3 Browsern gleichzeitig (RENDER_JOBS), im Test bildgenau gleich und rund 30 % schneller.
