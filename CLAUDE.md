@@ -63,6 +63,7 @@ Vorbild ist das Beispielvideo des Nutzers (3D-Datenvisualisierung, große Zahl o
 - **Pflicht vor jedem Post:** `szene.js` hört das fertige Video komplett ab (`stimme/pruefen.py`) und bricht bei Fehlern ab.
   Nur bei „PRÜFUNG OK“ posten. Danach `out/<id>/pruefung.jpg` (12 Standbilder) **ansehen**: Text lesbar, nichts verdeckt, Szene passt.
   Bei FEHLER: betroffenen Satz umformulieren, neu bauen (die Stimme wird nur neu aufgenommen, wenn sich der Text ändert).
+- Schneller: vor `szene.js` erst `python3 stimme/parallel.py posts/<datei>.json` (nimmt die Stimme in zwei Hälften gleichzeitig auf, `szene.js` übernimmt sie).
 - Rechenzeit: Stimme ca. 10 Minuten, 3D-Bild ca. 10 Minuten für 40 s. Gepostet wird wie bisher mit `node publish.js posts/<datei>.json --video`
   (`szene.js` legt `out/<id>/video-reel.mp4`, `video-music.json` und die Kopie in `docs/v/<id>/` an und trägt `format: "video"` ein).
 - Folien (`slides`) und `node render.js`/`reel.js` sind nicht mehr nötig; `caption` und `sources` wie bisher. Die Caption nennt die Fotos mit Lizenz.

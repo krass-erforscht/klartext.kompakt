@@ -1,14 +1,14 @@
-# Algorithmus-Analyse (2026-12-25)
+# Algorithmus-Analyse (2026-12-26)
 
-87 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
-Gesamtreichweite: 8.769 Konten, Median pro Post: 109.
+88 Posts ausgewertet (mind. 1 Tag alt). Follower: 5 (seit 2026-11-16: +0).
+Gesamtreichweite: 8.804 Konten, Median pro Post: 108,5.
 
 ## Deutlichste Unterschiede (Hinweise, noch wenig Daten)
 
-- Thema: „welt“ erreicht im Mittel 118 Konten, „alltag“ nur 34 (15 bzw. 7 Posts).
-- Ton: „sachlich“ erreicht im Mittel 110,5 Konten, „locker“ nur 66 (60 bzw. 8 Posts).
+- Thema: „sport“ erreicht im Mittel 115,5 Konten, „alltag“ nur 34 (30 bzw. 7 Posts).
+- Ton: „sachlich“ erreicht im Mittel 110 Konten, „locker“ nur 66 (61 bzw. 8 Posts).
 - Uhrzeit: „7 Uhr“ erreicht im Mittel 128 Konten, „18 Uhr“ nur 52,5 (19 bzw. 8 Posts).
-- Frage oder Aussage: „Aussage“ erreicht im Mittel 109 Konten, „Frage“ nur 34 (84 bzw. 3 Posts).
+- Frage oder Aussage: „Aussage“ erreicht im Mittel 109 Konten, „Frage“ nur 34 (85 bzw. 3 Posts).
 - Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „kompakt-35-ohne“ nur 35 (8 bzw. 3 Posts).
 - Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter).
 
@@ -32,14 +32,14 @@ Gesamtreichweite: 8.769 Konten, Median pro Post: 109.
 |---|---|---|---|---|---|
 | zusammen | 3 | 144 | 14,8 | 1,9 | 5,3 |
 | bilder | 32 | 111 | 26,9 | 1 | 3,3 |
-| video | 52 | 107,5 | 9,5 | 1,4 | 6,4 |
+| video | 53 | 107 | 9,5 | 1,4 | 6,3 |
 
 ### Thema
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| welt | 15 | 118 | 12,1 | 2,7 | 8 |
 | sport | 30 | 115,5 | 14,9 | 0,8 | 5,7 |
+| welt | 16 | 114,5 | 11,8 | 2,6 | 7,7 |
 | umwelt | 14 | 109,5 | 15,9 | 0,7 | 5,2 |
 | digital | 15 | 108 | 15,9 | 2,4 | 4,2 |
 | geld | 6 | 40 | 29,5 | 0 | 3,7 |
@@ -49,7 +49,7 @@ Gesamtreichweite: 8.769 Konten, Median pro Post: 109.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| sachlich | 60 | 110,5 | 13,3 | 1 | 5,8 |
+| sachlich | 61 | 110 | 13,2 | 1 | 5,8 |
 | ueberraschend | 19 | 80 | 25,1 | 2 | 4,1 |
 | locker | 8 | 66 | 23,7 | 1,7 | 3,8 |
 
@@ -58,7 +58,7 @@ Gesamtreichweite: 8.769 Konten, Median pro Post: 109.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | 7 Uhr | 19 | 128 | 18,3 | 0,8 | 3,6 |
-| 6 Uhr | 22 | 111 | 11,3 | 0,8 | 6,6 |
+| 6 Uhr | 23 | 111 | 11,1 | 0,8 | 6,6 |
 | 11 Uhr | 9 | 109 | 4,8 | 0 | 7,6 |
 | 12 Uhr | 11 | 108 | 31,9 | 0 | 4 |
 | 20 Uhr | 16 | 107,5 | 7,5 | 2,7 | 6 |
@@ -70,7 +70,7 @@ Gesamtreichweite: 8.769 Konten, Median pro Post: 109.
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | So | 10 | 141 | 15,8 | 0,8 | 4,8 |
-| Do | 14 | 111 | 17,7 | 0 | 5,4 |
+| Do | 15 | 111 | 17,2 | 0 | 5,8 |
 | Sa | 11 | 110 | 16,6 | 2 | 6,2 |
 | Di | 13 | 108 | 9,2 | 0 | 5,8 |
 | Mo | 12 | 107,5 | 12,2 | 2,9 | 4,8 |
@@ -81,21 +81,21 @@ Gesamtreichweite: 8.769 Konten, Median pro Post: 109.
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| lang (>45 Zeichen) | 75 | 109 | 13,9 | 1,3 | 5,5 |
+| lang (>45 Zeichen) | 76 | 108,5 | 13,8 | 1,3 | 5,6 |
 | kurz (≤45 Zeichen) | 12 | 107,5 | 28,4 | 0,8 | 2,9 |
 
 ### Zahl in der Überschrift
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| ohne Zahl | 38 | 109,5 | 15,5 | 1,4 | 4 |
+| ohne Zahl | 39 | 109 | 15,4 | 1,4 | 4,1 |
 | mit Zahl | 49 | 107 | 16,4 | 1,1 | 5,7 |
 
 ### Frage oder Aussage
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
-| Aussage | 84 | 109 | 15,5 | 1,3 | 5,2 |
+| Aussage | 85 | 109 | 15,4 | 1,3 | 5,3 |
 | Frage | 3 | 34 | 60 | 0 | 3,4 |
 
 ### Videolänge
@@ -104,14 +104,14 @@ Gesamtreichweite: 8.769 Konten, Median pro Post: 109.
 |---|---|---|---|---|---|
 | bis 15 s | 1 | 393 | 12,7 | 2,5 | 5,1 |
 | 16–25 s | 3 | 144 | 15,2 | 0 | 5,4 |
-| über 25 s | 51 | 107 | 9,3 | 1,4 | 6,5 |
+| über 25 s | 52 | 107 | 9,2 | 1,4 | 6,5 |
 
 ### Echtes Video oder Symbolvideo
 
 | Ausprägung | Posts | Reichweite (Median) | Likes je 1000 erreichte | Teilen+Speichern je 1000 | Ø geschaut im Reel (s) |
 |---|---|---|---|---|---|
 | Symbolvideo | 15 | 109 | 9,6 | 0,9 | 5,6 |
-| echtes Video | 40 | 106 | 10,3 | 1,7 | 6,6 |
+| echtes Video | 41 | 105 | 10,2 | 1,7 | 6,6 |
 
 ### Getestete Regel (Feld „test“ im Post)
 
@@ -129,6 +129,7 @@ Gesamtreichweite: 8.769 Konten, Median pro Post: 109.
 | zahl-einstieg-ohne | 4 | 74,5 | 9,7 | 0 | 6,1 |
 | frage-einstieg | 4 | 73,5 | 10,5 | 0 | 5,6 |
 | kompakt-35-ohne | 3 | 35 | 26,5 | 15,9 | 6,7 |
+| offene-frage-ohne | 1 | 35 | 0 | 0 | 5,8 |
 
 ## Alle Posts
 
@@ -221,6 +222,7 @@ Gesamtreichweite: 8.769 Konten, Median pro Post: 109.
 | 2026-12-18 | Vollmond an Heiligabend – das gibt es erst 20 | video | 147 | 175 | 3 | 0 | 2 | – | 8,5 s | 21 % |
 | 2026-12-19 | Erstmals seit 32 Jahren: Handballerinnen im E | video | 115 | 126 | 3 | 0 | 0 | – | 8,4 s | 24 % |
 | 2026-12-23 | Clint Eastwood ist tot: Abschied von einer Ki | video | 140 | 172 | 4 | 1 | 0 | – | 13,1 s | 36 % |
+| 2026-12-24 | Erstmals beide Teile der Riesenrakete Starshi | video | 35 | 42 | 0 | 0 | 0 | – | 5,8 s | 16 % |
 
 ## Erkenntnisse
 - 2026-11-10: Erste Auswertung. Sport und Umwelt führen bei der Reichweite, Geld und Welt liegen deutlich zurück. Das erste echte Video (Format video) erreichte 207 Konten, mehr als Bilder-Posts (Ø 89), aber nur 1 Post. Follower-Zahlen fehlen noch in den Daten (alle 0). Hypothese: weitere Video-Posts testen, ob Reels dauerhaft mehr Nicht-Follower erreichen.
@@ -290,3 +292,4 @@ Gesamtreichweite: 8.769 Konten, Median pro Post: 109.
 - 2026-12-23 (morgens): Clint-Eastwood-Post (Welt statt Sport, größte Nachricht des Tages; tagesschau, ZDFheute, Deutschlandfunk; Foto-Einstieg „96 Jahre“, 36,5 s, 9 Sätze, `offene-frage`) veröffentlicht. Zwischenziel verfehlt: Median ab 9.12. 103 Konten (19 Posts, Ziel ≥ 150), Zuschaudauer Ø 6,7 s (Ziel erreicht), Follower weiter 5. Länger geschaut werden bekannte Personen und Teams (Diana 10,7 s, Ferrari 10,5 s, Bayern-Frauen 10,0 s). Hypothese für morgen: Eine offene Frage zu einer persönlichen Erinnerung bringt mehr Kommentare als eine A-oder-B-Frage (Stichprobe 1).
 - 2026-12-24 (morgens): Eastwood liegt nach einem Tag bei 140 Konten und Ø 13,1 s Zuschaudauer, dem längsten Wert seit dem 9.12. (Supermond: 147 Konten, 8,5 s). Bekannte Person und Weltraum tragen also weiter. Seit 9.12.: Median 103,5 Konten (20 Posts), Ø 7,0 s; das Reichweiten-Ziel (150) bleibt verfehlt. Hypothese für morgen: Weltraum mit klarer Wendung (Starship) schafft wieder über 120 Konten; kleine Stichprobe.
 - 2026-12-25 (morgens): Starship blieb nach knapp 24 h bei 35 Konten und Ø 5,9 s: Die Hypothese „Weltraum mit Wendung schafft über 120“ ist nicht eingetreten; Supermond (147) hatte dagegen einen Bezug zum eigenen Alltag. Seit 9.12.: Median 103 Konten (21 Posts), Ø 7,0 s, Ziel 150 verfehlt. Hypothese für morgen: Weltraum mit Menschen und Weihnachtsbezug (ISS-Reparatur an Heiligabend) läuft besser als reine Raketentechnik (> 100 Konten, ≥ 7 s); Stichprobe 1.
+- 2026-12-26 (morgens): Seit 9.12.: Median 103 Konten (21 reife Posts), Ziel 150 weiter verfehlt. Sport hält sich stabil (Handballerinnen 115, Bayern-Frauen 107), reine Behörden- und Firmenmeldungen fallen durch (TikTok 34). Heute ein Sport-Post mit Premiere, bekannter Favoritin und Termin in zwei Tagen (Frauen-Vierschanzentournee), Fotos aus dem laufenden Winter. Hypothese für morgen: „Zum ersten Mal“ plus nahes Datum bringt über 110 Konten und mindestens 8 s; Stichprobe 1.

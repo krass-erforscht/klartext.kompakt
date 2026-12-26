@@ -1,0 +1,131 @@
+{
+  "id": "2026-12-26-tournee",
+  "date": "2026-12-25T09:05:00Z",
+  "category": "Sport",
+  "topic": "sport",
+  "tone": "sachlich",
+  "test": "offene-frage-ohne",
+  "sources": [
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/sport/wintersport/vierschanzentournee-2026-27-faq-100.html"
+    },
+    {
+      "name": "Sportschau",
+      "url": "https://www.sportschau.de/wintersport/skispringen/zeitplan-favoriten-preisgelder-alles-zur-vierschanzentournee,vierschanzentournee-2026-27-faq-favoriten-preisgeld-zeitplan-100.html"
+    },
+    {
+      "name": "web.de/SID",
+      "url": "https://web.de/magazine/sport/wintersport/skispringen/vierschanzentournee/75-vierschanzentournee-termine-favoriten-preisgeld-43079670"
+    }
+  ],
+  "image": {
+    "file": "images/2026-12-26-tournee.jpg",
+    "credit": "Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons",
+    "short": "Foto: Steffen Prößdorf",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2022-03-13_Wintersport,_Skisprung-Weltcup_der_Frauen_in_Oberhof_1DX_7113_by_Stepro.jpg",
+    "symbolbild": true
+  },
+  "video": {
+    "headline": "Premiere: Frauen springen erstmals die Vierschanzentournee ⛷️",
+    "voice": [
+      "Die Vierschanzentournee bekommt am Montag etwas, das es noch nie gab.",
+      "Bei der fünfundsiebzigsten Ausgabe springen erstmals auch die Frauen um den Gesamtsieg.",
+      "Lange scheiterte das auch am Licht, denn in Innsbruck fehlte eine Flutlichtanlage.",
+      "Topfavoritin ist Nika Preuz aus Slowenien, erst einundzwanzig Jahre alt.",
+      "Ihr Bruder Domen hat die Tournee der Männer im vergangenen Winter gewonnen.",
+      "Deutschlands Hoffnung ist Agnes Reisch, zuletzt Zweite beim Weltcup in Engelberg.",
+      "Beim Preisgeld bleibt ein Unterschied: dreißigtausend Euro für die Siegerin, hunderttausend für den Sieger.",
+      "Was sagst du dazu: Ist das fair oder unfair?"
+    ],
+    "voiceText": [
+      "Die Vierschanzentournee bekommt am Montag etwas, das es noch nie gab.",
+      "Bei der 75. Ausgabe springen erstmals auch die Frauen um den Gesamtsieg.",
+      "Lange scheiterte das auch am Licht, denn in Innsbruck fehlte eine Flutlichtanlage.",
+      "Topfavoritin ist Nika Prevc aus Slowenien, erst 21 Jahre alt.",
+      "Ihr Bruder Domen hat die Tournee der Männer im vergangenen Winter gewonnen.",
+      "Deutschlands Hoffnung ist Agnes Reisch, zuletzt Zweite beim Weltcup in Engelberg.",
+      "Beim Preisgeld bleibt ein Unterschied: 30.000 Euro für die Siegerin, 100.000 für den Sieger.",
+      "Was sagst du dazu: Ist das fair oder unfair?"
+    ],
+    "voiceSpeed": 1.2,
+    "szene": [
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-26-tournee.jpg",
+        "symbolbild": true,
+        "credit": "Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons",
+        "big": "Zum 1. Mal",
+        "sub": "Frauen-Tournee auf allen 4 Schanzen"
+      },
+      {
+        "typ": "datum",
+        "tag": "28",
+        "monat": "Dezember",
+        "jahr": "2026",
+        "big": "75. Tournee",
+        "sub": "Montag: Start der Frauen in Oberstdorf"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-26-tournee-2.jpg",
+        "symbolbild": true,
+        "credit": "Andrew Bone, CC BY 2.0, via Wikimedia Commons",
+        "big": "4,8 Mio. €",
+        "sub": "kostet das Flutlicht in Innsbruck"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-26-tournee-3.jpg",
+        "symbolbild": true,
+        "credit": "Tournasol7, CC BY-SA 4.0, via Wikimedia Commons",
+        "big": "21 Jahre",
+        "sub": "Nika Prevc führt im Gesamtweltcup"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-26-tournee-4.jpg",
+        "symbolbild": true,
+        "credit": "Tournasol7, CC BY-SA 4.0, via Wikimedia Commons",
+        "big": "Geschwister",
+        "sub": "Nika und Domen Prevc aus Slowenien"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-26-tournee-5.jpg",
+        "symbolbild": true,
+        "credit": "Granada, CC BY-SA 4.0, via Wikimedia Commons",
+        "big": "Platz 7",
+        "sub": "Agnes Reisch im Gesamtweltcup"
+      },
+      {
+        "typ": "balken",
+        "werte": [
+          {
+            "name": "Siegerin",
+            "wert": 30000,
+            "text": "30.000 €"
+          },
+          {
+            "name": "Sieger",
+            "wert": 100000,
+            "text": "100.000 €"
+          }
+        ],
+        "hervor": 0,
+        "big": "30.000 €",
+        "sub": "gegen 100.000 € für den Gesamtsieg"
+      },
+      {
+        "typ": "foto",
+        "bild": "images/2026-12-26-tournee-6.jpg",
+        "symbolbild": true,
+        "credit": "Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons",
+        "big": "Fair oder unfair?",
+        "sub": "Schreib es in die Kommentare"
+      }
+    ]
+  },
+  "caption": "Vierschanzentournee der Frauen: Am Montag geht es zum allerersten Mal los, auf denselben vier Schanzen wie bei den Männern. ⛷️\n\nZur 75. Ausgabe springen auch die Frauen um den Gesamtsieg, jeweils einen Tag vor den Männern:\n📍 Oberstdorf: 28. Dezember (Männer 29.)\n📍 Garmisch-Partenkirchen: 31. Dezember (Männer 1. Januar)\n📍 Innsbruck: 2. Januar (Männer 3.)\n📍 Bischofshofen: 5. Januar (Männer 6.)\n\nTopfavoritin ist Nika Prevc aus Slowenien, Schwester von Vorjahressieger Domen Prevc. Die Gesamtsiegerin bekommt 30.000 Euro, der Gesamtsieger 100.000 Euro.\n\nFair oder unfair, was meinst du? Schick die Termine jemandem, der an Neujahr immer Skispringen schaut.\n\nQuellen: Sportschau, ZDFheute, web.de/SID\nText und Stimme mit KI erstellt.\nFotos (Symbol- und Archivbilder): Steffen Prößdorf, CC BY-SA 4.0; Andrew Bone, CC BY 2.0; Tournasol7, CC BY-SA 4.0; Granada, CC BY-SA 4.0; Arne Müseler, CC BY-SA 3.0 de; alle via Wikimedia Commons\n\n#vierschanzentournee #skispringen #nikaprevc #wintersport #nachrichten"
+}

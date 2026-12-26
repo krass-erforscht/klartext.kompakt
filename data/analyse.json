@@ -1,14 +1,14 @@
 {
-  "datum": "2026-12-25T05:16:21.032Z",
+  "datum": "2026-12-26T05:16:18.408Z",
   "hinweise": [
-    "Thema: „welt“ erreicht im Mittel 118 Konten, „alltag“ nur 34 (15 bzw. 7 Posts).",
-    "Ton: „sachlich“ erreicht im Mittel 110,5 Konten, „locker“ nur 66 (60 bzw. 8 Posts).",
+    "Thema: „sport“ erreicht im Mittel 115,5 Konten, „alltag“ nur 34 (30 bzw. 7 Posts).",
+    "Ton: „sachlich“ erreicht im Mittel 110 Konten, „locker“ nur 66 (61 bzw. 8 Posts).",
     "Uhrzeit: „7 Uhr“ erreicht im Mittel 128 Konten, „18 Uhr“ nur 52,5 (19 bzw. 8 Posts).",
-    "Frage oder Aussage: „Aussage“ erreicht im Mittel 109 Konten, „Frage“ nur 34 (84 bzw. 3 Posts).",
+    "Frage oder Aussage: „Aussage“ erreicht im Mittel 109 Konten, „Frage“ nur 34 (85 bzw. 3 Posts).",
     "Getestete Regel (Feld „test“ im Post): „teilen-anreiz“ erreicht im Mittel 121,5 Konten, „kompakt-35-ohne“ nur 35 (8 bzw. 3 Posts).",
     "Zuschau-Anteil und Reichweite: Rangkorrelation 0,6 (deutlicher Zusammenhang – Videos, die bis zum Ende geschaut werden, verbreiten sich weiter)."
   ],
-  "watchCorr": 0.6414240587381541,
+  "watchCorr": 0.6311078858248669,
   "vergleich": [
     {
       "merkmal": "format",
@@ -32,11 +32,11 @@
         },
         {
           "wert": "video",
-          "posts": 52,
-          "reichweite": 107.5,
-          "likes_pro_1000": 9.523809523809526,
-          "teilen_speichern_pro_1000": 1.3605442176870748,
-          "wiedergabe_s": 6.4094999999999995
+          "posts": 53,
+          "reichweite": 107,
+          "likes_pro_1000": 9.45945945945946,
+          "teilen_speichern_pro_1000": 1.3513513513513513,
+          "wiedergabe_s": 6.346
         }
       ]
     },
@@ -45,20 +45,20 @@
       "name": "Thema",
       "gruppen": [
         {
-          "wert": "welt",
-          "posts": 15,
-          "reichweite": 118,
-          "likes_pro_1000": 12.056262558606832,
-          "teilen_speichern_pro_1000": 2.6791694574681846,
-          "wiedergabe_s": 7.979
-        },
-        {
           "wert": "sport",
           "posts": 30,
           "reichweite": 115.5,
           "likes_pro_1000": 14.948453608247423,
           "teilen_speichern_pro_1000": 0.7731958762886597,
           "wiedergabe_s": 5.6825
+        },
+        {
+          "wert": "welt",
+          "posts": 16,
+          "reichweite": 114.5,
+          "likes_pro_1000": 11.780104712041885,
+          "teilen_speichern_pro_1000": 2.617801047120419,
+          "wiedergabe_s": 7.745
         },
         {
           "wert": "umwelt",
@@ -100,11 +100,11 @@
       "gruppen": [
         {
           "wert": "sachlich",
-          "posts": 60,
-          "reichweite": 110.5,
-          "likes_pro_1000": 13.273676360924682,
-          "teilen_speichern_pro_1000": 1.0439970171513795,
-          "wiedergabe_s": 5.752
+          "posts": 61,
+          "reichweite": 110,
+          "likes_pro_1000": 13.204747774480712,
+          "teilen_speichern_pro_1000": 1.0385756676557862,
+          "wiedergabe_s": 5.7665
         },
         {
           "wert": "ueberraschend",
@@ -138,11 +138,11 @@
         },
         {
           "wert": "6 Uhr",
-          "posts": 22,
+          "posts": 23,
           "reichweite": 111,
-          "likes_pro_1000": 11.254689453939141,
-          "teilen_speichern_pro_1000": 0.8336807002917883,
-          "wiedergabe_s": 6.6175
+          "likes_pro_1000": 11.092851273623664,
+          "teilen_speichern_pro_1000": 0.8216926869350862,
+          "wiedergabe_s": 6.612
         },
         {
           "wert": "11 Uhr",
@@ -200,11 +200,11 @@
         },
         {
           "wert": "Do",
-          "posts": 14,
+          "posts": 15,
           "reichweite": 111,
-          "likes_pro_1000": 17.651573292402148,
+          "likes_pro_1000": 17.189835575485798,
           "teilen_speichern_pro_1000": 0,
-          "wiedergabe_s": 5.4135
+          "wiedergabe_s": 5.791
         },
         {
           "wert": "Sa",
@@ -254,11 +254,11 @@
       "gruppen": [
         {
           "wert": "lang (>45 Zeichen)",
-          "posts": 75,
-          "reichweite": 109,
-          "likes_pro_1000": 13.86481802426343,
-          "teilen_speichern_pro_1000": 1.3331555792560992,
-          "wiedergabe_s": 5.516
+          "posts": 76,
+          "reichweite": 108.5,
+          "likes_pro_1000": 13.800424628450106,
+          "teilen_speichern_pro_1000": 1.326963906581741,
+          "wiedergabe_s": 5.5745000000000005
         },
         {
           "wert": "kurz (≤45 Zeichen)",
@@ -276,11 +276,11 @@
       "gruppen": [
         {
           "wert": "ohne Zahl",
-          "posts": 38,
-          "reichweite": 109.5,
-          "likes_pro_1000": 15.540381445726396,
-          "teilen_speichern_pro_1000": 1.4127619496114903,
-          "wiedergabe_s": 4.025
+          "posts": 39,
+          "reichweite": 109,
+          "likes_pro_1000": 15.413358243811302,
+          "teilen_speichern_pro_1000": 1.4012143858010278,
+          "wiedergabe_s": 4.087
         },
         {
           "wert": "mit Zahl",
@@ -298,11 +298,11 @@
       "gruppen": [
         {
           "wert": "Aussage",
-          "posts": 84,
+          "posts": 85,
           "reichweite": 109,
-          "likes_pro_1000": 15.457376860076133,
-          "teilen_speichern_pro_1000": 1.2688891452301303,
-          "wiedergabe_s": 5.204
+          "likes_pro_1000": 15.395220588235295,
+          "teilen_speichern_pro_1000": 1.2637867647058825,
+          "wiedergabe_s": 5.3004999999999995
         },
         {
           "wert": "Frage",
@@ -336,11 +336,11 @@
         },
         {
           "wert": "über 25 s",
-          "posts": 51,
+          "posts": 52,
           "reichweite": 107,
-          "likes_pro_1000": 9.312913907284768,
-          "teilen_speichern_pro_1000": 1.4486754966887418,
-          "wiedergabe_s": 6.5329999999999995
+          "likes_pro_1000": 9.245942058763099,
+          "teilen_speichern_pro_1000": 1.4382576535853708,
+          "wiedergabe_s": 6.473
         }
       ]
     },
@@ -358,11 +358,11 @@
         },
         {
           "wert": "echtes Video",
-          "posts": 40,
-          "reichweite": 106,
-          "likes_pro_1000": 10.279840091376355,
-          "teilen_speichern_pro_1000": 1.7133066818960594,
-          "wiedergabe_s": 6.6175
+          "posts": 41,
+          "reichweite": 105,
+          "likes_pro_1000": 10.178117048346056,
+          "teilen_speichern_pro_1000": 1.6963528413910094,
+          "wiedergabe_s": 6.612
         }
       ]
     },
@@ -465,6 +465,14 @@
           "likes_pro_1000": 26.455026455026452,
           "teilen_speichern_pro_1000": 15.873015873015872,
           "wiedergabe_s": 6.694
+        },
+        {
+          "wert": "offene-frage-ohne",
+          "posts": 1,
+          "reichweite": 35,
+          "likes_pro_1000": 0,
+          "teilen_speichern_pro_1000": 0,
+          "wiedergabe_s": 5.791
         }
       ]
     }
@@ -2905,6 +2913,34 @@
       "wiedergabe_anteil": 0.35876712328767124,
       "likes_pro_1000": 28.57142857142857,
       "teilen_speichern_pro_1000": 7.142857142857142
+    },
+    {
+      "id": "2026-12-24-starship",
+      "datum": "2026-12-24",
+      "titel": "Erstmals beide Teile der Riesenrakete Starship aufgefangen 🚀",
+      "format": "video",
+      "thema": "welt",
+      "ton": "sachlich",
+      "uhrzeit": "6 Uhr",
+      "wochentag": "Do",
+      "ueberschrift": "lang (>45 Zeichen)",
+      "zahl_im_titel": "ohne Zahl",
+      "frage_im_titel": "Aussage",
+      "videolaenge": "über 25 s",
+      "test": "offene-frage-ohne",
+      "symbolvideo": "echtes Video",
+      "reichweite": 35,
+      "aufrufe": 42,
+      "likes": 0,
+      "kommentare": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "profilbesuche": null,
+      "wiedergabe_s": 5.791,
+      "wiedergabe_anteil": 0.158224043715847,
+      "likes_pro_1000": 0,
+      "teilen_speichern_pro_1000": 0
     }
   ]
 }

@@ -38,3 +38,4 @@ Hier hält die App fest, was sie selbst verbessert hat (Datum, ein Satz).
 
 - 2026-12-24: szene.js meldet zu lange Zeitstrahl-Texte (über 17 Zeichen) sofort, statt sie überlappend zu rendern.
 - 2026-12-25: szenen/render3d.js rechnet die 3D-Bilder mit bis zu 3 Browsern gleichzeitig (RENDER_JOBS), im Test bildgenau gleich und rund 30 % schneller.
+- 2026-12-26: stimme/parallel.py nimmt die Stimme in zwei Hälften gleichzeitig auf (vor szene.js aufrufen), etwa halbe Wartezeit.

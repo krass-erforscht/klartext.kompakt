@@ -1,1565 +1,24 @@
 [
   {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
-    "summary": "Mindestens 115 Menschen sind in den vergangenen Tagen in Kinshasa nach heftigen Regenfällen gestorben. Neben Angst vor neuen Unwettern wächst in der Hauptstadt der Demokratischen Republik Kongo die Sorge vor Krankheiten.",
-    "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
-    "date": "2026-12-24T20:11:33.000Z",
-    "auchBei": [
-      "Deutschlandfunk",
-      "Deutsche Welle",
-      "MDR",
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "Merzen: Familie durch giftiges Kohlenmonoxid schwer verletzt",
-    "summary": "Die drei wurden von ihrem Hof im Landkreis Osnabrück in eine Klinik nach NRW gebracht. Ein Verwandter hatte sie entdeckt.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/defekte-heizung-familie-durch-kohlenmonoxid-in-lebensgefahr,merzen-114.html",
-    "date": "2026-12-24T08:52:05.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "MDR",
-      "Spiegel",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Außenhandel: USA und China verlängern Pause im Zollstreit",
-    "summary": "Die USA und China verlängern die Pause im Zoll- und Handelsstreit. Nachdem US-Präsident Trump dies ankündigt hatte, bestätigte China später, dass der sogenannte Handelsfrieden bis zum 10. Juli kommenden Jahres dauern soll.",
-    "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
-    "date": "2026-12-24T05:26:01.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "Deutschlandfunk",
-      "Deutsche Welle",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Waffenruhe wird weitgehend eingehalten",
-    "summary": "Trotz der zweitägigen Waffenruhe hat es in der Ukraine in der Nacht vereinzelt Luftalarm gegeben. Betroffen waren laut der offiziellen Warn-App mehrere Regionen im Süden und Osten, darunter Mykolajiw, Teile von Dnipropetrowsk, Charkiw und die teilweise von Russland besetzten Gebiete Donezk und Saporischschja. Nach Angaben beider Seiten wird die Waffenruhe aber weitgehend eingehalten.",
-    "url": "https://www.deutschlandfunk.de/vereinzelt-luftalarm-in-der-ukraine-waffenruhe-wird-weitgehend-eingehalten-100.html",
-    "date": "2026-12-25T05:11:56.000Z",
-    "auchBei": [
-      "NDR",
-      "ZDFheute",
-      "MDR"
-    ]
-  },
-  {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "El Niño - Zahl der Toten nach Erdrutsch in Peru gestiegen - Hochwasserlage in Südamerika weiter angespannt",
-    "summary": "Die Zahl der Toten nach dem Erdrutsch in den peruanischen Anden ist auf 64 gestiegen.",
-    "url": "https://www.deutschlandfunk.de/zahl-der-toten-nach-erdrutsch-in-peru-gestiegen-hochwasserlage-in-suedamerika-weiter-angespannt-100.html",
-    "date": "2026-12-25T05:11:56.000Z",
-    "auchBei": [
-      "tagesschau",
-      "ZDFheute",
-      "MDR"
-    ]
-  },
-  {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "Wirtschaft - Trump will Exportkontrollgesetz unterschreiben",
-    "summary": "US-Präsident Trump hat seine Unterschrift unter das von der EU kritisierte Exportkontrollgesetz für Hochleistungschips angekündigt.",
-    "url": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-unterschreiben-108.html",
-    "date": "2026-12-25T05:11:56.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Deutsche Welle",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "Wetter - Bedeckt, teilweise Regen, 7 bis 13 Grad",
-    "summary": "Das Wetter: Meist bedeckt mit leichtem Regen, später vermehrt trocken. In den Alpen in höheren Lagen Schnee. Höchsttemperaturen von 7 Grad im Südosten bis 13 Grad am Niederrhein.",
-    "url": "https://www.deutschlandfunk.de/bedeckt-teilweise-regen-7-bis-13-grad-100.html",
-    "date": "2026-12-25T05:11:56.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "NDR",
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Peking droht mit Vergeltung: Trump will trotz Bedenken Ausfuhrregeln für KI-Chips verschärfen",
-    "summary": "Washington zieht im KI-Wettstreit mit China die Zügel an. Der Export von Hochleistungschips soll künftig strenger reguliert werden. Auch Verbündete der USA wären betroffen.",
-    "url": "https://www.n-tv.de/politik/Trump-will-trotz-Bedenken-Ausfuhrregeln-fuer-KI-Chips-verschaerfen-id31678167.html",
-    "date": "2026-12-24T21:00:21.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Deutschlandfunk",
-      "Deutsche Welle"
-    ]
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-    "summary": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-    "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-    "date": "2026-12-24T16:31:03.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Deutschlandfunk",
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Konzern kündigt Berufung an: Niederlande verbieten Meta Verkauf von KI-Brillen",
-    "summary": "Heimliche Videos mitten im Alltag: Für Verbraucherschützer sind Metas Ki-Brillen eine Zumutung. Ein Gericht in Amsterdam folgt ihrer Argumentation und verhängt ein Verkaufsverbot in den Niederlanden. Der Konzern will juristisch gegen das Urteil vorgehen.",
-    "url": "https://www.n-tv.de/wirtschaft/Niederlande-verbieten-Meta-Verkauf-von-KI-Brillen-id31678023.html",
-    "date": "2026-12-24T15:37:08.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Spiegel",
-      "heise online"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Wetter an Weihnachten: Regen in Deutschland, Unwetter am Alpenrand möglich",
-    "summary": "An den meisten Orten in Deutschland sind wässrige statt weiße Weihnachten angesagt. Am Alpenrand drohen Unwetter.",
-    "url": "https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich-a-27c1425d-5ca2-4621-8558-c637a46c6f39#ref=rss",
-    "date": "2026-12-24T14:34:00.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "Deutschlandfunk",
-      "NDR"
-    ]
-  },
-  {
-    "source": "heise online",
-    "schwerpunkt": "digital",
-    "title": "Niederlande: Verkaufsverbot für Meta-Brillen, Verarbeitungsverbot für Bilddaten",
-    "summary": "Wegen schwerer DSGVO-Verstöße und Risiken für die Privatsphäre stoppt ein Gericht in Amsterdam den Verkauf von Metas smarten Brillen.",
-    "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-    "date": "2026-12-24T14:19:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Spiegel",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
-    "summary": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
-    "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
-    "date": "2026-12-24T14:16:26.000Z",
-    "auchBei": [
-      "Spiegel",
-      "n-tv",
-      "heise online"
-    ]
-  },
-  {
     "source": "ZDFheute",
     "schwerpunkt": null,
-    "title": "Sturmb en und heftiger Regen: Weihnachten wird ungem tlich",
-    "summary": "Weihnachten wird vor allem eines: ziemlich nass. Nur wer Gl ck hat, sieht in Deutschland auch mal einen Sonnenstrahl oder in h heren Regionen Schnee. Davon dann aber recht viel.",
-    "url": "https://www.zdfheute.de/panorama/wetter-weihnachten-102.html",
-    "date": "2026-12-24T13:05:00.000Z",
-    "auchBei": [
-      "Deutschlandfunk",
-      "NDR",
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Smart Glasses: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
-    "summary": "Niederländische Richter haben den Verkauf von Metas KI-Brillen untersagt. Die Geräte seien eine unzumutbare Bedrohung für die Privatsphäre. Bei einem Verstoß drohen dem Konzern 100.000 Euro Bußgeld – je Tag.",
-    "url": "https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss",
-    "date": "2026-12-24T12:10:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "n-tv",
-      "heise online"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Chefin von Münchner Sicherheitskonferenz warnt vor Wladimir Putin: Kein Verhandlungswille",
-    "summary": "»Es ist noch zu wenig präsent, wie groß die Gefahr ist«: Die Diplomatin Helga Schmid glaubt nicht, dass Kremlchef Wladimir Putin bald einlenkt im Ukrainekrieg. Und sie hat Pläne für die Sicherheitskonferenz in München.",
-    "url": "https://www.spiegel.de/ausland/chefin-von-muenchner-sicherheitskonferenz-warnt-vor-wladimir-putin-kein-verhandlungswille-a-ae56fb5a-9377-497a-9a9e-a24f403d1d1f#ref=rss",
-    "date": "2026-12-24T11:57:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "NDR",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "Deutsche Welle",
-    "schwerpunkt": null,
-    "title": "Ausblick 2027: Die Rivalität zwischen den USA und China",
-    "summary": "Nach dem Machtwechsel im Kongress steuern die USA 2027 auf einen härteren Umgang mit China zu. Präsident Trump verliert an politischem Einfluss, während sich Xi seine vierte Amtszeit bis 2032 sichert.",
-    "url": "https://www.dw.com/de/ausblick-2027-die-rivalität-zwischen-den-usa-und-china/a-80277840?maca=de-rss-de-all-1119-rdf",
-    "date": "2026-12-24T10:36:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Deutschlandfunk",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "Wetter in Norddeutschland: Regen statt Schnee zu Weihnachten",
-    "summary": "Meteorologen rechnen mit Regen statt Schnee an den Festtagen. Weißes Winterwetter wird es bis Silvester wohl nicht geben.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/regnerisch-und-sehr-mild-so-wird-wetter-zu-weihnachten-im-norden,wetter-7508.html",
-    "date": "2026-12-24T09:40:54.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "Deutschlandfunk",
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "Waffenstillstand in der Ukraine: Wenig Hoffnung auf Frieden",
-    "summary": "Über Weihnachten sollen die Waffen schweigen. Dass daraus mehr wird, glaubt in der Ukraine glaubt kaum jemand.",
-    "url": "https://www.ndr.de/nachrichten/info/weihnachten-in-der-ukraine-und-waffenstillstand,audio-3675864.html",
-    "date": "2026-12-24T07:59:00.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "MDR",
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "Deutsche Welle",
-    "schwerpunkt": null,
-    "title": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
-    "summary": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
-    "url": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-rdf",
-    "date": "2026-12-24T01:00:00.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "Spiegel",
-      "t3n"
-    ]
-  },
-  {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "Warnung an Havanna - Trump erhöht Druck auf Kuba",
-    "summary": "​US-Präsident Trump schließt ein militärisches Eingreifen der Vereinigten Staaten in Kuba nicht explizit ⁠aus.",
-    "url": "https://www.deutschlandfunk.de/trump-erhoeht-druck-auf-kuba-100.html",
-    "date": "2026-12-25T05:11:56.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Deutsche Welle"
-    ]
-  },
-  {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "Tabakbranche - 36-Milliarden-Übernahme: Macher von Marlboro und Camel wollen Gauloises-Hersteller schlucken",
-    "summary": "In der Tabakbranche bahnt sich eine Übernahme im Volumen von umgerechnet rund 36 Milliarden Euro an.",
-    "url": "https://www.deutschlandfunk.de/36-milliarden-uebernahme-macher-von-marlboro-und-camel-wollen-gauloises-hersteller-schlucken-104.html",
-    "date": "2026-12-25T05:11:56.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "Weihnachtsansprache - Bundespräsident Steinmeier würdigt gesellschaftliches Engagement",
-    "summary": "Bundespräsident Steinmeier hat in seiner Weihnachtsansprache den Wert gesellschaftlichen Engagements für die Demokratie gewürdigt. Es ist seine letzte Ansprache als Staatsoberhaupt. Steinmeiers Amtszeit endet im März.",
-    "url": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wuerdigt-gesellschaftliches-engagement-102.html",
-    "date": "2026-12-25T05:11:56.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Deutsche Welle"
-    ]
-  },
-  {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "Flug- und Straßenverkehr - Schneestürme in den USA durchkreuzen an Weihnachten Reisepläne von Millionen Menschen",
-    "summary": "Schwere Unwetter beeinträchtigen den Reiseverkehr in den USA auch an Heiligabend.",
-    "url": "https://www.deutschlandfunk.de/schneestuerme-in-den-usa-durchkreuzen-an-weihnachten-reiseplaene-von-millionen-menschen-102.html",
-    "date": "2026-12-25T05:11:56.000Z",
-    "auchBei": [
-      "tagesschau",
-      "ZDFheute"
-    ]
-  },
-  {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "Afrika - 115 Tote diese Woche bei Überschwemmungen in Kongos Hauptstadt Kinshasa",
-    "summary": "Bei Überschwemmungen in der Demokratischen Republik ⁠Kongo sind mindestens 115 Menschen ums Leben gekommen.",
-    "url": "https://www.deutschlandfunk.de/115-tote-diese-woche-bei-ueberschwemmungen-in-kongos-hauptstadt-kinshasa-106.html",
-    "date": "2026-12-25T05:11:56.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Zahl der Opfer steigt nach Erdrutsch in Peru",
-    "summary": "Nach dem schweren Erdrutsch in den peruanischen Anden steigt die Zahl der Toten Medienberichten zufolge auf mindestens 64. Mehrere Dutzend Menschen werden noch vermisst.",
-    "url": "https://www.zdfheute.de/panorama/peru-opferzahl-erdrutsch-anden-100.html",
-    "date": "2026-12-25T04:23:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Deutschlandfunk"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Ukraine-News: Luftalarm in den Regionen Donezk und Saporischschja",
-    "summary": "In der zweiten Nacht der Weihnachtswaffenruhe galt in Teilen der Ukraine Warnstufe Gelb. Sie weist meist auf die Gefahr von Drohnenangriffen hin.",
-    "url": "https://www.mdr.de/nachrichten/welt/osteuropa/politik/russland-krieg-luftalarm-weihnachtswaffenruhe-donezk-saporischschja-,ukraine-news-kw-52-100.html",
-    "date": "2026-12-25T04:19:48.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "Deutschlandfunk"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Wenn Konzertkarten zum Luxus werden – und kleinere Künstler leer ausgehen",
-    "summary": "Konzerttickets kosten rund 30 Prozent mehr als vor Corona. Während Fans viel Geld für Mega-Acts ausgeben, kämpfen kleinere Künstlerinnen und Künstler um Publikum und Chancen, auf der Bühne zu stehen.",
-    "url": "https://www.mdr.de/nachrichten/deutschland/gesellschaft/konzert-tickets-newcomer-energiepreise-teuer,tickets-mifri-106.html",
-    "date": "2026-12-25T04:00:01.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Papst Leo XIV. feiert Christmette im Vatikan",
-    "summary": "In den sp ten Abendstunden des Heiligabends feierte Papst Leo XIV. die Christmette im Petersdom. Damit erinnert er an die Geburt Jesu Christi vor mehr als 2.000 Jahren.",
-    "url": "https://www.zdfheute.de/video/zdfheute-xpress/papst-leo-xiv-christmette-heiligabend-vatikan-100.html",
-    "date": "2026-12-25T01:03:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Deutschlandfunk"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
-    "summary": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Apelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
-    "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
-    "date": "2026-12-25T01:00:15.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "Deutschlandfunk"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Demokratische Republik Kongo: Mindestens 115 Tote nach Überschwemmungen in Kinshasa",
-    "summary": "Heftige Regenfälle und Erdrutsche haben die kongolesische Hauptstadt Kinshasa verwüstet. Mindestens 115 Menschen kamen ums Leben, Tausende Haushalte sind betroffen. Die Behörden warnen vor der Gefahr eines Choleraausbruchs.",
-    "url": "https://www.spiegel.de/ausland/demokratische-republik-kongo-mindestens-115-tote-nach-ueberschwemmungen-in-kinshasa-a-66fc7987-4cc2-4318-b0e7-d1aec99c0057#ref=rss",
-    "date": "2026-12-24T20:03:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Deutschlandfunk"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "Bundespräsident Steinmeier würdigt in kommender Weihnachtsansprache die Vielfalt der Gesellschaft",
-    "summary": "Bundespräsident Steinmeier würdigt in kommender Weihnachtsansprache die Vielfalt der Gesellschaft",
-    "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706638.html",
-    "date": "2026-12-24T19:43:48.000Z",
-    "auchBei": [
-      "Deutschlandfunk",
-      "Deutsche Welle"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Tabakindustrie: Marlboro-Konzern will Gauloises-Mutter kaufen",
-    "summary": "Nummer zwei möchte Nummer fünf übernehmen, die Tabakindustrie könnte sich neu ordnen. Zuvor hatte der Gauloises-Konzern die Offerte mehrmals abgelehnt.",
-    "url": "https://www.spiegel.de/wirtschaft/unternehmen/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-773942fa-91cd-44a8-b21b-fc482196ec46#ref=rss",
-    "date": "2026-12-24T19:26:00.000Z",
-    "auchBei": [
-      "Deutschlandfunk",
-      "MDR"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Leo XIV.: Ein Jahr zwischen KI, Reisen und Streit mit Trump",
-    "summary": "Der Papst pr gt 2026 mit klaren Positionen zu Frieden, Gerechtigkeit und KI. Innerkirchlich setzt er auf Dialog statt schneller Ver nderungen. Deutschlandbesuch offen.",
-    "url": "https://www.zdfheute.de/panorama/papst-kirche-weihnachten-rueckblick-100.html",
-    "date": "2026-12-24T18:53:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "NDR"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
-    "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza pr sent - alle Entwicklungen im Liveblog.",
-    "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-    "date": "2026-12-24T18:47:00.000Z",
-    "auchBei": [
-      "Deutsche Welle",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "USA: Sturm sorgt an Weihnachten für Chaos im Flugverkehr",
-    "summary": "Starke Winde und drohende Unwetter sorgen für Chaos im Flugverkehr an der US-Ostküste. Der Bundesstaat New Jersey hat bereits den Notstand ausgerufen – als vorbeugende Maßnahme.",
-    "url": "https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr-a-395fd4e6-6d54-4b5c-8cee-3de6c13b664d#ref=rss",
-    "date": "2026-12-24T17:52:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "ZDFheute"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Eine Person in Jülich vermisst: Explosion verwüstet Einfamilienhaus an Heiligabend",
-    "summary": "Ein Haus im rheinischen Jülich wird durch eine Explosion zerstört. Während ein Bewohner verletzt geborgen wird, suchen Einsatzkräfte nach einem Vermissten. Ob die Person unter den Trümmern liegt, prüfen die Retter noch.",
-    "url": "https://www.n-tv.de/panorama/Explosion-verwuestet-Einfamilienhaus-an-Heiligabend-id31678081.html",
-    "date": "2026-12-24T17:29:22.000Z",
-    "auchBei": [
-      "tagesschau",
-      "NDR"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Flughafen Cochstedt: Drohnenverkehr hat sich innerhalb eines Jahres fast verdoppelt",
-    "summary": "Der Flughafen Cochstedt wird immer mehr zum wichtigen Zentrum der Drohnenforschung. Die Zahl der Flugbewegungen ist deutlich gestiegen.",
-    "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/salzland/flughafen-forschung,cochstedt-drohnen-116.html",
-    "date": "2026-12-24T17:28:52.000Z",
-    "auchBei": [
-      "Deutschlandfunk",
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "Sportschau",
-    "schwerpunkt": "sport",
-    "title": "Gummersbachs Häseler fällt für die WM aus",
-    "summary": "Die deutsche Handball-Nationalmannschaft muss bei der Heim-WM im Januar auf Mathis Häseler vom VfL Gummersbach verzichten.",
-    "url": "https://www.sportschau.de/regional/wdr/wdr-gummersbachs-haeseler-faellt-fuer-die-wm-aus-100.html",
-    "date": "2026-12-24T17:12:00.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
-    "summary": "Dreimal sollen über die Weihnachts- und Neujahrstage die Waffen in der Ukraine schweigen. Trotz erster Verstöße dagegen beschwichtigt Präsident Selenskyj.",
-    "url": "https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor-a-2ed3e78f-f9cb-4d1f-b125-bfe60c119f5f#ref=rss",
-    "date": "2026-12-24T16:18:00.000Z",
-    "auchBei": [
-      "NDR",
-      "Deutsche Welle"
-    ]
-  },
-  {
-    "source": "Deutsche Welle",
-    "schwerpunkt": null,
-    "title": "Bethlehem empfängt den Patriarchen zu Weihnachten",
-    "summary": "Trotz erster Anzeichen einer leichten Erholung im Tourismus stehen die Feierlichkeiten nach wie vor im Schatten der katastrophalen Lage im Gazastreifen. Der Patriarch von Jerusalem sieht dennoch Anlass zur Hoffnung.",
-    "url": "https://www.dw.com/de/bethlehem-empfängt-den-patriarchen-zu-weihnachten/a-80292504?maca=de-rss-de-all-1119-rdf",
-    "date": "2026-12-24T14:23:00.000Z",
-    "auchBei": [
-      "NDR",
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Griechenland: Riesiges Mosaik aus der Zeit Alexanders des Großen in antiker Sportstätte freigelegt",
-    "summary": "In Nordgriechenland ist ein 150 Quadratmeter großes Kieselsteinmosaik aus dem vierten Jahrhundert vor Christus entdeckt worden. Es befindet sich an einem Ort, an dem einst Alexander der Große von Aristoteles unterrichtet wurde.",
-    "url": "https://www.spiegel.de/wissenschaft/griechenland-riesiges-mosaik-aus-der-zeit-alexanders-des-grossen-in-antiker-sportstaette-freigelegt-a-97e615b9-6ae4-4754-8ea8-391a56fa0a0f#ref=rss",
-    "date": "2026-12-24T14:21:00.000Z",
-    "auchBei": [
-      "Deutschlandfunk",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Selenskyj schl gt Ausweitung von Feuerpause vor",
-    "summary": "Die erste von drei geplanten Waffenruhen zwischen der Ukraine und Russland hat in der Nacht begonnen. Pr sident Selenskyj sprach sich f r eine l ngere, durchgehende Feuerpause aus.",
-    "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html",
-    "date": "2026-12-24T14:17:00.000Z",
-    "auchBei": [
-      "Deutschlandfunk",
-      "Deutsche Welle"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Selbstmordanschlag auf Trauerfeier in Pakistan",
-    "summary": "In Pakistan sind bei einem Selbstmordanschlag auf eine Trauerfeier mindestens 27 Menschen ums Leben gekommen. Dutzende weitere wurden verletzt. Zun chst bekannte sich niemand dazu.",
-    "url": "https://www.zdfheute.de/politik/ausland/pakistan-anschlag-tote-verletzte-100.html",
-    "date": "2026-12-24T13:59:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "NDR"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Bittere Nachricht an Heiligabend: \"Tut uns extrem leid\": Häseler fehlt DHB-Team bei Heim-WM",
-    "summary": "Mathis Häseler fällt wegen einer Fußverletzung für die Handball-WM im eigenen Land aus und muss direkt unters Messer. Einen Ersatz für den Gummersbacher Rechtsaußen hat das DHB-Team bereits gefunden.",
-    "url": "https://www.n-tv.de/sport/Tut-uns-extrem-leid-Haeseler-fehlt-DHB-Team-bei-Heim-WM-id31677870.html",
-    "date": "2026-12-24T13:33:52.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "Sportschau"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Jeder Zehnte muss ran: Wo an Heiligabend am meisten gearbeitet wird",
-    "summary": "Während die einen schon Geschenke auspacken und mit der Familie feiern, müssen andere noch arbeiten. Eine neue WSI-Umfrage zeigt, wie unterschiedlich Beschäftigte in Deutschland Heiligabend erleben - und welche Branchen besonders gefordert sind.",
-    "url": "https://www.n-tv.de/wirtschaft/Wo-an-Heiligabend-am-meisten-gearbeitet-wird-id31668405.html",
-    "date": "2026-12-24T13:03:15.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "MDR"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Bolivien: Bergleute aus berfluteter Goldmine gerettet",
-    "summary": "In Bolivien hat die Armee eingeschlossene Bergleute aus einer Goldmine gerettet. Heftige Regenf lle hatten die Stollen berflutet.",
-    "url": "https://www.zdfheute.de/video/panorama-bolivien-bergleute-rettung-goldmine-video-100.html",
-    "date": "2026-12-24T13:03:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Deutsche Welle"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Haus rzte kritisieren Druck auf Krankengeldbezieher",
-    "summary": "Haus rzte kritisieren das Vorgehen von Krankenkassen gegen ber Versicherten im Krankengeld. So w rden Patienten angerufen und \"dabei teilweise unter Druck gesetzt\", hei t es.",
-    "url": "https://www.zdfheute.de/politik/deutschland/hausaerzte-krankengeld-versicherte-druck-krankenkassen-100.html",
-    "date": "2026-12-24T13:00:00.000Z",
-    "auchBei": [
-      "NDR",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Fu verletzung: WM-Aus f r Mathis H seler",
-    "summary": "Mathis H seler wird den deutschen Handballern bei der anstehenden Heim-WM fehlen. Der 24-J hrige zog sich im letzten Ligaspiel vor der WM-Pause eine schwere Fu verletzung zu.",
-    "url": "https://www.zdfheute.de/sport/handball-gummersbach-fuechse-mathis-haeseler-verletzung-wm-aus-100.html",
-    "date": "2026-12-24T12:58:00.000Z",
-    "auchBei": [
-      "n-tv",
-      "Sportschau"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Frankreich: Mann wirft Zwillingsbabys seiner Ex-Partnerin aus drittem Stock",
-    "summary": "Ein Baby ist tot, seine Zwillingsschwester schwer verletzt. Eine Gewalttat erschüttert die Menschen in einem Vorort von Paris.",
-    "url": "https://www.spiegel.de/panorama/justiz/frankreich-mann-wirft-zwillingsbabys-seiner-ex-partnerin-aus-drittem-stock-a-01caa90e-1d4b-4109-8b8e-d95bb42493bb#ref=rss",
-    "date": "2026-12-24T12:50:00.000Z",
-    "auchBei": [
-      "NDR",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Voller Optimismus für 2027: Thomas Gottschalk blickt auf \"Jahr der Arzttermine\" zurück",
-    "summary": "Ende 2025 macht Thomas Gottschalk öffentlich, dass er an Krebs erkrankt ist. In der Folge unterzieht sich der Entertainer mehreren Operationen und Bestrahlungen. Entsprechend fällt sein persönlicher Jahresrückblick aus.",
-    "url": "https://www.n-tv.de/leute/Thomas-Gottschalk-blickt-auf-Jahr-der-Arzttermine-zurueck-id31677842.html",
-    "date": "2026-12-24T12:49:39.000Z",
-    "auchBei": [
-      "Spiegel",
-      "t3n"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Thomas Gottschalk: Moderator nennt 2026 »Jahr der Arzttermine und Physiotherapien«",
-    "summary": "Vor rund einem Jahr gab Thomas Gottschalk seine Krebserkrankung öffentlich bekannt. Nun meldet sich der Moderator per Video bei seinen Fans. Trotz eines schwierigen Jahres blicke er mit Optimismus nach vorn.",
-    "url": "https://www.spiegel.de/panorama/leute/thomas-gottschalk-moderator-nennt-2026-jahr-der-arzttermine-und-physiotherapien-a-ae57f85a-0b1b-43f5-ac4a-20d3a1020438#ref=rss",
-    "date": "2026-12-24T12:39:00.000Z",
-    "auchBei": [
-      "MDR",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
-    "summary": "Im Nordwesten Pakistans hat ein Attentäter während einer Trauerfeier in einem Dorf eine Sprengstoffweste gezündet. Noch schwanken die Angaben zu Toten und Verletzten. Auch wer für die Tat verantwortlich ist, ist noch unklar.",
-    "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
-    "date": "2026-12-24T11:51:01.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Deutsche Bahn, Flixtrain und Co.: Mehr als 3100 Angriffe auf Bahn-Beschäftigte gezählt bis Oktober",
-    "summary": "Die Bundespolizei meldet eine deutliche Steigerung bei Attacken auf Bahnpersonal. In den ersten zehn Monaten des Jahres registrierten die Beamten zahlreiche Fälle von Körperverletzung und Bedrohung.",
-    "url": "https://www.spiegel.de/panorama/justiz/deutsche-bahn-flixtrain-und-co-mehr-als-3100-angriffe-auf-bahn-beschaeftigte-gezaehlt-bis-oktober-a-91e5faf8-1766-43f1-95be-d8a6e8dbebf5#ref=rss",
-    "date": "2026-12-24T11:49:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "MDR"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Abscheuliche Tat nahe Paris: Mann wirft drei Monate alte Zwillinge seiner Ex aus dem dritten Stock",
-    "summary": "Kurz vor Weihnachten versetzt eine abscheuliche Tat Frankreich in Schock: Ein 48-jähriger Mann wirft die kleinen Zwillinge seiner früheren Partnerin aus dem Fenster. Ein Säugling stirbt, der andere kämpft auf der Intensivstation um sein Leben. Augenzeugen schlagen den Täter krankenhausreif.",
-    "url": "https://www.n-tv.de/panorama/Mann-wirft-drei-Monate-alte-Zwillinge-seiner-Ex-aus-dem-dritten-Stock-id31677718.html",
-    "date": "2026-12-24T11:48:08.000Z",
-    "auchBei": [
-      "Spiegel",
-      "Sportschau"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Pflegekosten: Wirtschaftsweise Monika Schnitzer hält Hausverkauf für Pflege für »zumutbar«",
-    "summary": "Wer soll künftig für steigende Pflegekosten aufkommen? Wirtschaftsweisen-Chefin Monika Schnitzer hält den Hausverkauf im Pflegefall für vertretbar – und lehnt eine Deckelung der Eigenanteile im Heim ab.",
-    "url": "https://www.spiegel.de/wirtschaft/soziales/pflegekosten-wirtschaftsweise-monika-schnitzer-haelt-hausverkauf-fuer-pflege-fuer-zumutbar-a-f215dd8b-16b0-4aee-b1c0-c49620361c40#ref=rss",
-    "date": "2026-12-24T11:44:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "Beinhorn: 40 Jahre Punk-Skandal beim Ministerpräsidenten",
-    "summary": "Im Haus des damaligen Ministerpräsidenten Ernst Albrecht (CDU) spielten Die Toten Hosen ein Wohnzimmerkonzert. Hollow Skai war dabei.",
-    "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/beinhorn-40-jahre-punk-skandal-beim-ministerpraesidenten,hallonds-12576.html",
-    "date": "2026-12-24T11:43:38.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "n-tv"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-    "summary": "Gestrichene Flüge, geflutete oder verschneite Straßen: Unwetter sorgen in den USA kurz vor Weihnachten für große Probleme im Reiseverkehr. In New Jersey wurde der Notstand ausgerufen. Die Menschen sollen zu Hause bleiben.",
-    "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
-    "date": "2026-12-24T11:35:39.000Z",
-    "auchBei": [
-      "Deutschlandfunk",
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "Deutsche Welle",
-    "schwerpunkt": null,
-    "title": "Mindestens 25 Bergleute in Bolivien aus Goldmine gerettet",
-    "summary": "Wie der Verteidigungsminister des südamerikanischen Landes, Ernesto Justiniano, mitteilte, war die Mine nach heftigen Regenfällen überflutet worden. Bei der Rettungsaktion kamen auch Taucher zum Einsatz.",
-    "url": "https://www.dw.com/de/mindestens-25-bergleute-in-bolivien-aus-goldmine-gerettet/a-80291908?maca=de-rss-de-all-1119-rdf",
-    "date": "2026-12-24T11:34:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "ZDFheute"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Wie eine Blutspende der Depressionsforschung half",
-    "summary": "Die Hoffnung der ungewöhnlichen Geschichten: Ein Forscher beobachtete beim Blutabnehmen, wie Angst entsteht – und entwickelte daraus einen neuen Ansatz gegen Depressionen.",
-    "url": "https://www.mdr.de/wissen/medizin-gesundheit/neuer-ansatz-depressionen-forschung,hoffnung-arzt-neuer-ansatz-depressionsforschung-100.html",
-    "date": "2026-12-24T10:36:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "NDR"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "USA: Unwetter wirbeln Reisepl ne durcheinander",
-    "summary": "Schwere Unwetter in Teilen der USA st ren den Weihnachtsreiseverkehr. Hunderte Fl ge fallen aus, Tausende sind versp tet. In New Jersey gilt der Notstand.",
-    "url": "https://www.zdfheute.de/video/panorama-usa-unwetter-schnee-sturm-regen-video-100.html",
-    "date": "2026-12-24T10:07:00.000Z",
-    "auchBei": [
-      "Deutschlandfunk",
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
-    "summary": "Mehr als 30 Bergleute wurden in Bolivien infolge einer Sturzflut in einer Goldmine eingeschlossen. Einsatzkräfte konnten bisher mindestens 25 Kumpel retten. Das Unglück wird auf die Auswirkungen von El Niño zurückgeführt.",
-    "url": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html",
-    "date": "2026-12-24T08:03:46.000Z",
-    "auchBei": [
-      "ZDFheute",
-      "Deutsche Welle"
-    ]
-  },
-  {
-    "source": "Deutsche Welle",
-    "schwerpunkt": null,
-    "title": "USA und China verlängern Pause im Zollstreit um sechs Monate",
-    "summary": "Der Handelsstreit zwischen den beiden größten Volkswirtschaften war im April 2025 eskaliert. Damals überzogen sie sich gegenseitig mit Zusatzzöllen. Doch es zeichnet sich Entspannung ab.",
-    "url": "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-all-1119-rdf",
-    "date": "2026-12-24T07:23:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "ZDFheute"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "USA und China verl ngern Pause im Zollstreit um sechs Monate",
-    "summary": "Die USA und China haben sich auf eine Verl ngerung ihrer Handelsstreit-Pause bis zum 10. Juli 2027 verst ndigt. Die zuletzt vereinbarte Frist w re im Januar ausgelaufen.",
-    "url": "https://www.zdfheute.de/wirtschaft/usa-trump-handelsstreit-pause-china-verlaengert-100.html",
-    "date": "2026-12-24T07:17:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Deutsche Welle"
-    ]
-  },
-  {
-    "source": "Deutsche Welle",
-    "schwerpunkt": null,
-    "title": "Steinmeier: \"Demokratie ist stärker, als manche glauben\"",
-    "summary": "Es ist seine letzte Weihnachtsansprache im Amt des deutschen Bundespräsidenten: Hass und Wut würden das gesellschaftliche Klima vergiften, so Frank-Walter Steinmeier. Aber er zeigt sich auch hoffnungsvoll.",
-    "url": "https://www.dw.com/de/steinmeier-demokratie-ist-stärker-als-manche-glauben/a-80286670?maca=de-rss-de-all-1119-rdf",
-    "date": "2026-12-24T05:13:00.000Z",
-    "auchBei": [
-      "tagesschau",
-      "Deutschlandfunk"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "\"Kein Programm zum Erbenschutz\": Ökonomin Schnitzer hält Hausverkauf im Pflegefall für zumutbar",
-    "summary": "Die Pflegeversicherung sei stets \"als Teilversicherung gedacht\", mahnt Monika Schnitzer mit Blick auf die geplanten Reformen. Die Deckelung der Heim-Eigenanteile sei \"nicht zu bezahlen\". Bereits in wenigen Tagen sieht die Ökonomin zudem weitere Belastungen auf die Bürger zukommen.",
-    "url": "https://www.n-tv.de/politik/Schnitzer-haelt-Hausverkauf-fuer-Pflegekosten-fuer-zumutbar-id31677159.html",
-    "date": "2026-12-24T04:29:54.000Z",
-    "auchBei": [
-      "MDR",
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "Weihnachten - Millionen Christen feiern weltweit Heiligabend",
-    "summary": "Christen auf der ganzen Welt haben Heiligabend gefeiert. In vielen Ländern erinnertern sie mit Gottesdiensten und Prozessionen an die Geburt Jesu Christi. In Bethlehem im Westjordanland kam eine traditionelle Prozession aus Jerusalem an. Angeführt wurde sie vom Lateinischen Patriarchen, Kardinal Pierbattista Pizzaballa. Bethlehem gilt der Überlieferung nach als Geburtsort Jesu.",
-    "url": "https://www.deutschlandfunk.de/millionen-christen-feiern-weltweit-heiligabend-116.html",
-    "date": "2026-12-25T05:11:56.000Z",
-    "auchBei": [
-      "ZDFheute"
-    ]
-  },
-  {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "Kurdin aus Syrien - Seit Wochen am Flughafen München gestrandet: UNO fordert Einreise für Mutter und Kind nach Deutschland",
-    "summary": "Der UNO-Kinderrechtsausschuss hat Deutschland aufgefordert, die Einreise einer kurdischen Frau aus Syrien und ihrem Kind zu ermöglichen.",
-    "url": "https://www.deutschlandfunk.de/seit-wochen-am-flughafen-muenchen-gestrandet-uno-fordert-einreise-fuer-mutter-und-kind-nach-deutschl-102.html",
-    "date": "2026-12-25T05:11:56.000Z",
-    "auchBei": [
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "Familienstreit, Einsamkeit, psychische Krise - Weihnachten ist für viele eine sehr schwere Zeit: Hilfsangebote erwarten großen Zulauf",
-    "summary": "Einsamkeit oder Probleme mit der Familie beschäftigen viele Menschen rund um Weihnachten.",
-    "url": "https://www.deutschlandfunk.de/weihnachten-ist-fuer-viele-eine-sehr-schwere-zeit-hilfsangebote-erwarten-grossen-zulauf-102.html",
-    "date": "2026-12-25T05:11:56.000Z",
-    "auchBei": [
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "Stadtteil Mazza - Drei Tote bei Sprengstoff-Explosion in syrischer Hauptstadt Damaskus",
-    "summary": "In der syrischen Hauptstadt Damaskus sind bei der Explosion eines Autos drei Menschen getötet worden.",
-    "url": "https://www.deutschlandfunk.de/drei-tote-bei-sprengstoff-explosion-in-syrischer-hauptstadt-damaskus-104.html",
-    "date": "2026-12-25T05:11:56.000Z",
-    "auchBei": [
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "Belgien - Ungewöhnlich deutliche Worte: König Philippe fordert in Weihnachtsansprache Ende der Krise",
-    "summary": "Belgiens König Philippe hat in seiner Weihnachtsansprache ein rasches Ende der politischen Krise im Land gefordert.",
-    "url": "https://www.deutschlandfunk.de/ungewoehnlich-deutliche-worte-koenig-philippe-fordert-in-weihnachtsansprache-ende-der-krise-104.html",
-    "date": "2026-12-25T05:11:56.000Z",
-    "auchBei": [
-      "tagesschau"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Biolumineszenz: Wie Pilze Holz zum Leuchten bringen",
-    "summary": "Schweizer Forscher haben herausgefunden, wie Holz durch die Biolumineszenz von Pilzen zum Leuchten gebracht werden kann. Leuchtender Holzschmuck oder Skulpturen, die einen Raum erleuchten, sind denkbar.",
-    "url": "https://www.mdr.de/wissen/naturwissenschaften-technik/biolumineszenz-holz-pilze-pilz-hallimasch,leuchtendes-holz-100.html",
-    "date": "2026-12-25T04:13:00.000Z",
-    "auchBei": [
-      "NDR"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-    "summary": "An der Frontlinie scheint es sporadisch zu Kampfhandlungen zu kommen - sowohl Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es zudem vereinzelt Luftalarm.",
-    "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
-    "date": "2026-12-25T04:05:58.000Z",
-    "auchBei": [
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Wie Oberweißbach Thüringens größte Dorfkirche bekam",
-    "summary": "Die Hoffnungskirche in Oberweißbach ist zur größten Dorfkirche Thüringens geworden. Ihr Reichtum stammt aus dem Olitätenhandel. Heute bleibt der Dom von Südthüringen ein offenes Gotteshaus.",
-    "url": "https://www.mdr.de/nachrichten/thueringen/ost-thueringen/saalfeld-rudolstadt/oberweissbach-hoffnungskirche-dorfkirche-architektur-fuersten,hoffnungskirche-100.html",
-    "date": "2026-12-25T04:00:00.000Z",
-    "auchBei": [
-      "n-tv"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Wie Lokomotiven vom Traum zur Lebensaufgabe werden",
-    "summary": "Kleine Bahnunternehmen bringen alte DDR-Lokomotiven auf die Schiene. Ihre Auftraggeber ist oft die Deutsche Bahn, gefahren wird mit eigener Technik – und mit viel persönlichem Einsatz. Zwei Beispiele aus Sachsen.",
-    "url": "https://www.mdr.de/nachrichten/sachsen/hobby-beruf,eisenbahn-166.html",
-    "date": "2026-12-25T04:00:00.000Z",
-    "auchBei": [
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "300 Jahre alte Weihnachtslieder in Dresden entdeckt – und neu belebt",
-    "summary": "In Dresden wurde zufällig eine Notensammlung aus dem Barock entdeckt – mit 300 Jahre alten Liedern für Weihnachten. Zwei Dresdner Ensembles haben die Lieder bearbeitet und zu neuem Leben erweckt.",
-    "url": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/weihnachten-musik-geschichte-tradition,sammlung-slub-aelbgut-kultur-news-100.html",
-    "date": "2026-12-25T02:00:00.000Z",
-    "auchBei": [
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Stollen zu Weihnachten: Eine Familie aus Jena erzählt von ihrer Tradition",
-    "summary": "Stollen gehört einfach zu Weihnachten dazu – seit mehr als 30 Jahren auch für die Familie Zimmermann aus Jena. Das Rezept stammt ursprünglich aus einer Bäckerei in Sachsen. Das ist ihnen beim Backen besonders wichtig.",
-    "url": "https://www.mdr.de/nachrichten/thueringen/ost-thueringen/jena/weihnachten-rezept-backen-essen,stollen-tradition-kultur-news-100.html",
-    "date": "2026-12-25T02:00:00.000Z",
+    "title": "KI-Agenten: Diese drei Wirtschaftsbranchen profitieren",
+    "summary": "Mehr Effizienz, weniger Aufwand f r die Mitarbeitenden - so die Hoffnung der Unternehmen, die KI-Agenten einsetzen. Drei Branchen zeigen, was agentische KI schon kann.",
+    "url": "https://www.zdfheute.de/wirtschaft/ki-agenten-arbeitsmarkt-unternehmen-profitierende-branchen-100.html",
+    "date": "2026-12-25T15:56:00.000Z",
     "auchBei": [
       "t3n"
     ]
   },
   {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-    "summary": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
-    "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-    "date": "2026-12-25T00:40:22.000Z",
-    "auchBei": [
-      "Deutschlandfunk"
-    ]
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "\"Gruß an Bord\": Radio-Klassiker für Seeleute und Daheimgebliebene",
-    "summary": "Seit mehr als 70 Jahren dankt \"Gruß an Bord\" all denjenigen, die Weihnachten auf See arbeiten. Hier können Sie die ganze Sendung noch einmal hören.",
-    "url": "https://www.ndr.de/nachrichten/info/gruss-an-bord-2026-heiligabend-auf-ndr-info,grussanbord-168.html",
-    "date": "2026-12-24T21:00:00.000Z",
-    "auchBei": [
-      "tagesschau"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "Weihnachtspost über den Ozean: NDR sendet „Gruß an Bord“ an Seeleute weltweit",
-    "summary": "Weihnachtspost über den Ozean: NDR sendet „Gruß an Bord“ an Seeleute weltweit",
-    "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706646.html",
-    "date": "2026-12-24T19:32:36.000Z",
-    "auchBei": [
-      "NDR"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "alltag",
-    "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
-    "summary": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls auch Schritte der Bundesregierung erfordere.",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
-    "date": "2026-12-24T19:26:32.000Z",
-    "auchBei": [
-      "n-tv"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "tagesschau 20:00 Uhr",
-    "summary": "Waffenruhe im russischen Angriffskrieg gegen die Ukraine scheint weitgehend zu halten, Schleppendes Weihnachtsgeschäft für den Einzelhandel, Starkregen und Überflutungen in mehreren Ländern Südamerikas, In Bethlehem wird wieder Weihnachten gefeiert, Bundespräsident Steinmeier hält Weihnachtsansprache, Etwa 600 Wohnungslose feiern Weihnacht im Münchner Hofbräuhaus, Weihnachten erleben mit dem Thomanerchor aus Leipzig, \"Gruß an Bord\" vom NDR erreicht Seeleute an Weihnachten auf der ganzen Welt, Se",
-    "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706648.html",
-    "date": "2026-12-24T19:17:33.000Z",
-    "auchBei": [
-      "NDR"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Aktuelles zum Krieg in der Ukraine",
-    "summary": "Seit Februar 2022 f hrt Russland einen Angriffskrieg gegen die Ukraine, die K mpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
-    "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
-    "date": "2026-12-24T18:27:00.000Z",
-    "auchBei": [
-      "n-tv"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Bundeswehr: Sie wollen den Kriegsdienst verweigern, bevor es ernst wird – hier lassen sich Männer beraten",
-    "summary": "Bislang genügt es, der Bundeswehr kein Interesse zu erklären. Falls sich das ändern sollte, wollen viele vorsorglich den Dienst aus Gewissensgründen ablehnen. Beratungsstellen zeigen, wie es geht.",
-    "url": "https://www.spiegel.de/politik/deutschland/bundeswehr-viele-junge-maenner-wollen-vorsorglich-den-kriegsdienst-verweigern-wie-das-geht-a-41368635-91a8-4c2d-ad06-3de7a1644c38#ref=rss",
-    "date": "2026-12-24T18:08:00.000Z",
-    "auchBei": [
-      "Deutsche Welle"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Bethlehem: \"Die Menschen haben die Hoffnung\"",
-    "summary": "W hrend in Bethlehem der Frieden br chig ist, berichtet ZDF-Korrespondent Torge Bode dar ber, wie die Menschen in dieser aufw hlenden Zeit in die Zukunft schauen.",
-    "url": "https://www.zdfheute.de/video/heute-nachrichten/sgs-bode-weihnachten-bethlehem-video-100.html",
-    "date": "2026-12-24T18:00:00.000Z",
-    "auchBei": [
-      "NDR"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Kirchen gegen Hass und Spaltung",
-    "summary": "Viele Menschen suchen beim Gottesdienst an Heiligabend nach Halt, Ruhe und Gemeinschaft. Auch die gro en Kirchen wenden sich an diesem Abend gegen Hass und gesellschaftliche Spaltung.",
-    "url": "https://www.zdfheute.de/video/heute-nachrichten/kirchen-gegen-hass-spaltung-video-100.html",
-    "date": "2026-12-24T18:00:00.000Z",
-    "auchBei": [
-      "NDR"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Feiern an verschiedenen Tagen: Weihnachtsfragen: Wann hat Jesus Geburtstag?",
-    "summary": "Weihnachten - und alles klar? Weit gefehlt. Bis heute bleibt es rätselhaft, warum sich die christliche Kirche auf das Datum 25. Dezember festlegte. Und dann gibt es auch noch ein paar Rechenfehler.",
-    "url": "https://www.n-tv.de/panorama/Weihnachtsfragen-Wann-hat-Jesus-Geburtstag-id31674261.html",
-    "date": "2026-12-24T17:46:46.000Z",
-    "auchBei": [
-      "MDR"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "München: Mutter und vierjährige Tochter sitzen seit rund fünf Wochen am Flughafen fest",
-    "summary": "Sie kamen aus Syrien und durften nicht zum Vater nach Deutschland einreisen: Nun fordert ein Uno-Gremium, die Abschiebung einer Frau und ihrer Tochter vorerst auszusetzen.",
-    "url": "https://www.spiegel.de/panorama/muenchen-mutter-und-vierjaehrige-tochter-sitzen-seit-rund-fuenf-wochen-am-flughafen-fest-a-596ab4d9-6922-442f-b166-25c8cd1a6da2#ref=rss",
-    "date": "2026-12-24T17:39:00.000Z",
-    "auchBei": [
-      "Deutschlandfunk"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Berlin Tag & Macht: Jahresrückblick 2026: Hurra, hurra, die Brandmauer brennt!",
-    "summary": "Die Nationalelf scheitert an Paraguay, Friedrich Merz an der Halbierung der AfD und die SPD an ihrer eigenen Tofu-Wurst. Von Till Brönner bis zur Brandmauerapokalypse in Magdeburg: Ein Rückblick auf das zweite Halbjahr 2026. Spoiler: Es ist sehr viel Schnee geschmolzen.",
-    "url": "https://www.n-tv.de/politik/Jahresrueckblick-2026-Hurra-hurra-die-Brandmauer-brennt-id31675095.html",
-    "date": "2026-12-24T17:12:39.000Z",
-    "auchBei": [
-      "MDR"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Stahlkonzern Megasa will Stahlwerk Thüringen übernehmen",
-    "summary": "Das Stahlwerk Thüringen in Unterwellenborn soll für 550 Millionen Euro an den spanischen Konzern Megasa verkauft werden. Noch müssen die Behörden zustimmen.",
-    "url": "https://www.mdr.de/nachrichten/thueringen/ost-thueringen/saalfeld-rudolstadt/stahlwerk-investor-verkauft,unterwellenborn-100.html",
-    "date": "2026-12-24T15:13:06.000Z",
-    "auchBei": [
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Überdurchschnittlich viele Ostdeutsche müssen Heiligabend arbeiten",
-    "summary": "Heiligabend ist kein Feiertag, auch wenn viele das meinen. Rein rechtlich ist der 24. Dezember ein normaler Arbeitstag. Deshalb geht jeder Vierte an Heiligabend arbeiten. In Ostdeutschland sind es sogar noch mehr.",
-    "url": "https://www.mdr.de/nachrichten/deutschland/panorama/heiliger-abend-arbeitstag-feiertag-ostdeutschland,heiligabend-arbeit-102.html",
-    "date": "2026-12-24T14:48:00.000Z",
-    "auchBei": [
-      "n-tv"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Ruhe finden und Kraft sammeln: ntv wünscht Ihnen frohe und friedvolle Weihnachten",
-    "summary": "Nach einem aufregenden Nachrichtenjahr ist Weihnachten die Zeit, um zur Ruhe zu kommen und neue Kraft zu tanken. ntv wünscht Ihnen und Ihren Liebsten ein frohes und friedvolles Weihnachtsfest.",
-    "url": "https://www.n-tv.de/panorama/ntv-wuenscht-Ihnen-frohe-und-friedvolle-Weihnachten-id31672288.html",
-    "date": "2026-12-24T14:32:28.000Z",
-    "auchBei": [
-      "MDR"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Darts-WM: Wie gro kann die Party noch werden?",
-    "summary": "Neue Halle, 180.000 Tickets und trotzdem ausverkauft: Der Hype um die Darts-WM kennt kaum Grenzen. Doch was steckt hinter dem Partyph nomen Ally Pally?",
-    "url": "https://www.zdfheute.de/sport/darts-wm-2027-ally-pally-alexandra-stadium-100.html",
-    "date": "2026-12-24T14:27:00.000Z",
-    "auchBei": [
-      "n-tv"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Was Trumps Feiertagsruhe leisten kann",
-    "summary": "Drei kurze Feuerpausen im Ukraine-Krieg sollen weitere Verhandlungen erleichtern. Geb ndelte Angriffe k nnten die ukrainische Flugabwehr danach jedoch st rker belasten.",
-    "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-nutzen-ukraine-krieg-russland-100.html",
-    "date": "2026-12-24T14:22:00.000Z",
-    "auchBei": [
-      "Deutsche Welle"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Großbritannien: Zwölfjährige entdeckt 700.000 Jahre alten Zahn von Steppenmammut am Strand",
-    "summary": "Ein hübscher Stein entpuppt sich als wertvoll: Forscher haben ein von einer Schülerin gefundenes Fossil dem riesigen Steppenmammut zugeordnet.",
-    "url": "https://www.spiegel.de/wissenschaft/grossbritannien-zwoelfjaehrige-entdeckt-700-000-jahre-alten-zahn-von-steppenmammut-am-strand-a-ed3615df-3305-4e45-b929-8cb4e5f0f827#ref=rss",
-    "date": "2026-12-24T14:09:00.000Z",
-    "auchBei": [
-      "MDR"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Nach Restaurierung: Bischofsfiguren kehren in Halberstädter Dom zurück",
-    "summary": "Elf Bischofsfiguren im Halberstädter Dom warten seit Jahren auf ihre Sanierung. Zwei von ihnen sind nun runderneuert an ihren alten Platz zurückgekehrt.",
-    "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/harz/dom-halberstadt,bischofsfiguren-100.html",
-    "date": "2026-12-24T13:50:49.000Z",
-    "auchBei": [
-      "n-tv"
-    ]
-  },
-  {
-    "source": "Sportschau",
-    "schwerpunkt": "sport",
-    "title": "El Mala geht voran - Acht-Millionen-Mann außen vor",
-    "summary": "Der 1. FC Köln hat wechselhafte Monate hinter sich. Zur Winterpause lassen sich dennoch klare Gewinner und Verlierer ausmachen.",
-    "url": "https://www.sportschau.de/regional/wdr/wdr-el-mala-geht-voran-acht-millionen-mann-aussen-vor-100.html",
-    "date": "2026-12-24T13:43:00.000Z",
-    "auchBei": [
-      "n-tv"
-    ]
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "Weihnachts-Botschaften der Kirchen: \"Es braucht unseren Freudentrotz\"",
-    "summary": "Auch in diesem Jahr dürfe man die Hoffnung auf Frieden und Gerechtigkeit nicht aufgeben, betonen die Kirchen des Nordens in ihren weihnachtlichen Botschaften.",
-    "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/weihnachtsbotschaften-der-kirchen-dieses-weihnachten-braucht-unseren-freudentrotz,weihnachtsbotschaft-102.html",
-    "date": "2026-12-24T13:39:14.000Z",
-    "auchBei": [
-      "ZDFheute"
-    ]
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "Forschungszentrum DESY plant weltweit stärkste Röntgenlichtquelle",
-    "summary": "Beim Forschungszentrum DESY will die Bundesregierung zusammen mit der Stadt Hamburg die leistungsstärkste Röntgenstrahlenanlage der Welt bauen.",
-    "url": "https://www.ndr.de/nachrichten/hamburg/forschungszentrum-desy-plant-weltweit-staerkste-roentgenlichtquelle,desy-108.html",
-    "date": "2026-12-24T13:16:20.000Z",
-    "auchBei": [
-      "tagesschau"
-    ]
-  },
-  {
     "source": "t3n",
     "schwerpunkt": "digital",
-    "title": "Die Offenheit gegenüber KI-Inhalten nimmt zu – die Ablehnung wächst allerdings noch stärker",
-    "summary": "Immer mehr Menschen geben an, bewusst keine KI-generierten Formate konsumieren zu wollen. Das gilt insbesondere für jüngere Menschen, die oft auch ihre Zukunft von der neuen Technologie bedroht sehen. weiterlesen auf t3n.de",
-    "url": "https://t3n.de/news/die-offenheit-gegenueber-ki-inhalten-nimmt-zu-die-ablehnung-waechst-allerdings-noch-staerker-1779973/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-    "date": "2026-12-24T13:09:18.000Z",
-    "auchBei": [
-      "Deutsche Welle"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
-    "summary": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
-    "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
-    "date": "2026-12-24T13:02:08.000Z",
-    "auchBei": [
-      "NDR"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Santa Tracker: Das US-Militär hat den Weihnachtsmann auf dem Radar",
-    "summary": "Ja, wo fliegt er denn? Wenn Kinder aus aller Welt wissen wollen, wann der Weihnachtsmann die Geschenke bringt, können sie sich beim US-Kommando Norad informieren. Dessen »Santa Tracker« hat Tradition.",
-    "url": "https://www.spiegel.de/panorama/santa-tracker-das-us-militaer-hat-den-weihnachtsmann-auf-dem-radar-a-53067efb-64cc-4b29-a582-3d2e3b91f844#ref=rss",
-    "date": "2026-12-24T13:02:00.000Z",
-    "auchBei": [
-      "MDR"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "NS-Zeit \"komödiantisch erzählt\": Sunnyi Melles und Dani Levy über Gauleiter, Genuss und großes Kino",
-    "summary": "\"Sie hat sich hochgebumst zum Gauleiter\", sagt Sunnyi Melles über ihre Rolle in Dani Levys Tragikomödie \"Kochschule Schwarz\". Der Film spielt in der Nazi-Zeit, und trotz des dunklen Themas kommt der Humor nicht zu kurz. Auch nicht im Interview mit den beiden.",
-    "url": "https://www.n-tv.de/leute/film/Sunnyi-Melles-und-Dani-Levy-ueber-Gauleiter-Genuss-und-grosses-Kino-id31669469.html",
-    "date": "2026-12-24T12:54:38.000Z",
-    "auchBei": [
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Kurz nach Erdogan-Äußerung: Neues Strafverfahren soll Imamoglu weitere sieben Jahre Haft bringen",
-    "summary": "Noch immer wird Ekrem Imamoglu als Erdogans schärfster Konkurrent betrachtet. Dabei sitzt Ersterer im Gefängnis. Geht es nach der türkischen Staatsanwaltschaft, würde er dort noch länger bleiben. Sie prozessiert erneut gegen ihn - kurz zuvor meldet sich der türkische Präsident auf Social Media zu Wort.",
-    "url": "https://www.n-tv.de/politik/Neues-Strafverfahren-soll-Imamoglu-weitere-sieben-Jahre-Haft-bringen-id31677768.html",
-    "date": "2026-12-24T12:37:16.000Z",
-    "auchBei": [
-      "NDR"
-    ]
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "AfD: Sachsen-Anhalt stoppt Waffenentzug für Parteimitglieder - Erlass an Behörden",
-    "summary": "Behörden in Sachsen-Anhalt müssen ihre Verfahren unterbrechen, AfD-Anhängern den Waffenschein zu entziehen. Angesichts einschlägiger Gerichtsurteile bringt der Ministererlass den Rechtsextremen wohl hauptsächlich Zeit.",
-    "url": "https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder-erlass-an-behoerden-a-28806eaf-4756-41cc-ab2f-0a1b51a0d9e5#ref=rss",
-    "date": "2026-12-24T12:33:00.000Z",
-    "auchBei": [
-      "MDR"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "Hisbollah kündigt Protestpause über Weihnachten an",
-    "summary": "Seit Wochen mobilisiert die Hisbollah-Miliz im Libanon ihre Anhänger für Proteste und Blockadeaktionen und sorgt vor allem in Beirut für Chaos. Hintergrund ist ein Machtkampf mit der Regierung. Jetzt soll es zwei Tage ruhig bleiben.",
-    "url": "https://www.tagesschau.de/ausland/asien/hisbollah-proteste-weihnachten-100.html",
-    "date": "2026-12-24T12:20:31.000Z",
-    "auchBei": [
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Spenden mit System: Viel verdienen, um viel zu geben",
-    "summary": "M glichst viel Geld verdienen, um viel Gutes zu tun: Das ist die Idee des Effektiven Altruismus. Durch eine Netflix-Serie ist die Bewegung in vieler Munde. Was dahinter steckt.",
-    "url": "https://www.zdfheute.de/wirtschaft/geld-effektiver-altruismus-bankman-fried-mathematik-spenden-100.html",
-    "date": "2026-12-24T12:11:00.000Z",
-    "auchBei": [
-      "MDR"
-    ]
-  },
-  {
-    "source": "Deutsche Welle",
-    "schwerpunkt": null,
-    "title": "Forderungen nach Ausweitung der Waffenruhe im Ukraine-Krieg",
-    "summary": "Eigentlich sind nur drei kurze Feuerpausen über Weihnachten und den Jahrswechsel vereinbart. Doch der ukrainische Präsident Selenskyj und europäische Spitzenpolitiker wollen mehr, unter ihnen Kanzler Merz.",
-    "url": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-rdf",
-    "date": "2026-12-24T11:51:00.000Z",
+    "title": "„Du darfst nicht lügen“: Wie bringen wir der KI bei, was gut und was böse ist?",
+    "summary": "Große KI-Entwickler treiben viel Aufwand, damit ihre Modelle nicht Amok laufen. Trotzdem hacken ihre Agenten fremde Systeme, sabotieren ihre mögliche Abschaltun weiterlesen auf t3n.de",
+    "url": "https://t3n.de/news/du-darfst-nicht-luegen-wie-bringen-wir-der-ki-bei-was-gut-und-was-boese-ist-1779603/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "date": "2026-12-25T09:30:55.000Z",
     "auchBei": [
       "ZDFheute"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Streit mit Afghanistan als Grund: Mindestens 27 Tote bei Anschlag auf Trauergesellschaft in Pakistan",
-    "summary": "Innerhalb Pakistans gibt es Streit um die Provinz Khyber Pakhtunkhwa. Der Zentralregierung in Islamabad zufolge wird vor Ort zu wenig gegen Unterstützer der Taliban getan. Deshalb entzieht sie der Region die politische Hoheit. Nun erschüttert ein tödlicher Anschlag die Provinz.",
-    "url": "https://www.n-tv.de/politik/Mindestens-27-Tote-bei-Anschlag-auf-Trauergesellschaft-in-Pakistan-id31677651.html",
-    "date": "2026-12-24T11:48:00.000Z",
-    "auchBei": [
-      "tagesschau"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Neue MSC-Chefin mahnt: Top-Diplomatin sieht bei Putin keinerlei Verhandlungswillen",
-    "summary": "\"Es ist noch zu wenig präsent, wie groß die Gefahr ist\", warnt Helga Schmid mit Blick auf den von Russland angezettelten Krieg in der Ukraine und dessen mögliche Auswirkungen auf Europa. Die Top-Diplomatin mahnt, Putin nicht auf den Leim zu gehen.",
-    "url": "https://www.n-tv.de/politik/Top-Diplomatin-sieht-bei-Putin-keinerlei-Verhandlungswillen-id31677644.html",
-    "date": "2026-12-24T11:04:06.000Z",
-    "auchBei": [
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Trends im Nahen Osten 2027: Der Iran-Krieg ist keinesfalls vorüber",
-    "summary": "Fast alle künftigen Entwicklungen im Nahen Osten hängen eng mit der Zukunft des Iran zusammen. Das iranische Regime ist ideologisch noch stärker verhärtet und hat mit der Straße von Hormus eine entscheidende Waffe für sich entdeckt.",
-    "url": "https://www.n-tv.de/politik/Der-Iran-Krieg-ist-keinesfalls-vorueber-id31669212.html",
-    "date": "2026-12-24T10:36:58.000Z",
-    "auchBei": [
-      "ZDFheute"
-    ]
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "Bethlehem: Wieder mehr Besucher zu Weihnachten",
-    "summary": "Vor dem Gazakrieg kamen Zehntausende in Jesu Geburtsort im Westjordanland. Nur langsam erholt sich der Tourismus.",
-    "url": "https://www.ndr.de/nachrichten/info/bethlehem-wieder-mehr-besucher-zu-weihnachten,audio-3675866.html",
-    "date": "2026-12-24T10:24:49.000Z",
-    "auchBei": [
-      "Deutsche Welle"
-    ]
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "Ein bisschen Heimat auf hoher See - NDR sendet Gruß an Bord",
-    "summary": "Die Radiosendung soll Seeleuten an Heiligabend Freude schenken - und erreicht sie mitunter an ungewöhnlichen Orten.",
-    "url": "https://www.ndr.de/nachrichten/info/ein-bisschen-heimat-auf-hoher-see-ndr-sendet-gruss-an-bord,ndrinfo-21098.html",
-    "date": "2026-12-24T10:24:40.000Z",
-    "auchBei": [
-      "tagesschau"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "geld",
-    "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
-    "summary": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage.",
-    "url": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html",
-    "date": "2026-12-24T10:15:40.000Z",
-    "auchBei": [
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Video: Supermond an Heiligabend",
-    "summary": "Erstmals seit 239 Jahren hat in der Nacht zu Heiligabend wieder ein Supermond den Himmel erleuchtet. Wegen vieler Wolken war er vielerorts aber nur vorübergehend oder gar nicht zu sehen.",
-    "url": "https://www.mdr.de/nachrichten/welt/panorama/supermond-wenigerode-usa,video-1706502.html",
-    "date": "2026-12-24T10:10:38.000Z",
-    "auchBei": [
-      "ZDFheute"
-    ]
-  },
-  {
-    "source": "t3n",
-    "schwerpunkt": "digital",
-    "title": "Weihnachten 2026: In diesen Momenten ist das Smartphone für die meisten tabu",
-    "summary": "Egal, ob zum Fotografieren gemeinsamer Momente oder zum Versenden von Weihnachtsgrüßen – für viele gehört das Smartphone einfach dazu. Trotzdem sollte es in manchen Situationen lieber in der Tasche bleiben. weiterlesen auf t3n.de",
-    "url": "https://t3n.de/news/weihnachten-2026-in-diesen-momenten-ist-das-smartphone-fuer-die-meisten-tabu-1779965/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-    "date": "2026-12-24T09:55:00.000Z",
-    "auchBei": [
-      "MDR"
-    ]
-  },
-  {
-    "source": "Deutsche Welle",
-    "schwerpunkt": null,
-    "title": "UN bestätigen Catherine Pollard als Übergangschefin",
-    "summary": "Sie ist die erste Frau in diesem Amt. Die Ernennung von Catherine Pollard zur UN-Generalsekretärin ist allerdings auf zwei Monate befristet. Wer die Vereinten Nationen ab März 2027 führen wird, ist offen.",
-    "url": "https://www.dw.com/de/un-bestätigen-catherine-pollard-als-übergangschefin/a-80291294?maca=de-rss-de-all-1119-rdf",
-    "date": "2026-12-24T09:36:00.000Z",
-    "auchBei": [
-      "tagesschau"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "alltag",
-    "title": "Gemeinsames Festmahl gegen die Einsamkeit im Alter",
-    "summary": "Ein Weihnachtsfest in Hamburg bringt Seniorinnen und Senioren zusammen. Mit festlichem Essen, Musik und Geschenken soll ein Zeichen gegen Einsamkeit und Altersarmut gesetzt werden. Von Andreas Hilmer.",
-    "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html",
-    "date": "2026-12-24T09:24:41.000Z",
-    "auchBei": [
-      "NDR"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Zum 41. Mal spielt Silvio Bauer Weihnachtsmann",
-    "summary": "Silvio Bauer aus Hermsdorf geht wieder auf Mission: Zum 41. Mal schlüpft er in sein Weihnachtsmann-Kostüm und besucht die Kinder im Ort. Begonnen hat er mit 15 Jahren. Wie aus einem Gefallen eine lange Tradition wurde.",
-    "url": "https://www.mdr.de/nachrichten/thueringen/ost-thueringen/saale-holzland/kostuem-heiligabend-geschenke-kinder-hermsdorf-tradition,weihnachtsmann-240.html",
-    "date": "2026-12-24T09:11:53.000Z",
-    "auchBei": [
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "t3n",
-    "schwerpunkt": "digital",
-    "title": "„Figure it out” und Rückfragen: Diese Prompt-Tipps haben sich 2026 bewährt",
-    "summary": "Ein Jahr Prompten, viele Tests: Renate von RenateGPT blickt im MeisterPrompter-Podcast auf die Tipps zurück, die im Alltag wirklich helfen. Sie sind einfach, schnell umgesetzt und funktionieren mit jedem Chatbot. weiterlesen auf t3n.de",
-    "url": "https://t3n.de/news/figure-it-out-und-rueckfragen-diese-prompt-tipps-haben-sich-2026-bewaehrt-1779368/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-    "date": "2026-12-24T09:00:35.000Z",
-    "auchBei": [
-      "n-tv"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "alltag",
-    "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
-    "summary": "Der gewaltsame Tod eines Zugbegleiters im Februar hatte bundesweit Entsetzen ausgelöst. Nun zeigen neue Zahlen der deutschen Bahn: Bis Oktober dieses Jahres hat es mehr Angriffe auf Bahn-Beschäftigte gegeben als im Vorjahreszeitraum.",
-    "url": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
-    "date": "2026-12-24T08:48:06.000Z",
-    "auchBei": [
-      "Spiegel"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Warum Weihnachten kein Dickmacher sein muss",
-    "summary": "Die Feiertage sind häufig auch ein Fest der Kalorien. Doch ist Weihnachten wirklich ein Dickmacher? Und was hat die kalte Jahreszeit mit Winterspeck zu tun? Antworten auf wichtige Fragen. Von Doris Tromballa.",
-    "url": "https://www.tagesschau.de/wissen/weihnachtsvoellerei-gewichtszunahme-100.html",
-    "date": "2026-12-24T07:56:53.000Z",
-    "auchBei": [
-      "MDR"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Kassen prüfen Krankengeld-Fälle: Hausärzte beklagen wachsenden Druck auf Patienten",
-    "summary": "Ab dem kommenden Jahr dürfen Krankenkassen Versicherte, die Krankengeld beziehen, auch ohne Einwilligung kontaktieren und nachhaken. Doch schon jetzt kritisiert der Hausärzteverband, dass Patienten und Praxen unter Druck gesetzt werden. Die Mediziner wünschen sich eine Intervention des Gesetzgebers.",
-    "url": "https://www.n-tv.de/politik/Hausaerzte-beklagen-wachsenden-Druck-auf-Patienten-id31677320.html",
-    "date": "2026-12-24T07:56:37.000Z",
-    "auchBei": [
-      "ZDFheute"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Lesch: Warum sich die Energiewende wirklich lohnt",
-    "summary": "100 Milliarden Euro gibt Deutschland j hrlich f r l, Gas und Kohle aus. Physiker Harald Lesch erkl rt bei Lanz+Precht, warum sich die Energiewende langfristig rechnet.",
-    "url": "https://www.zdfheute.de/video/lup-energiewende-video-100.html",
-    "date": "2026-12-24T07:46:00.000Z",
-    "auchBei": [
-      "Deutschlandfunk"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Erfand Coca-Cola Weihnachtsmann?: 12 Fakten über Weihnachten zum Weitererzählen",
-    "summary": "Adventskranz, Stollen, Tannenbaum: Viele Weihnachtsbräuche wirken, als habe es sie schon immer gegeben. Doch hinter fast jedem steckt eine überraschende Geschichte - zwölf Fakten über Weihnachten zum Weitererzählen.",
-    "url": "https://www.n-tv.de/wissen/12-Fakten-ueber-Weihnachten-zum-Weitererzaehlen-id31671682.html",
-    "date": "2026-12-24T07:07:47.000Z",
-    "auchBei": [
-      "ZDFheute"
-    ]
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Kritik nach Personalentscheidung: AfD-Justizminister löst Sorgenfalten bei Richterbund aus",
-    "summary": "Er selbst hat eine Neonazi-Vergangenheit, sein neuer Büroleiter ist Berichten zufolge vorbestraft: Sachsen-Anhalts Justizminister Brämer lässt die Alarmglocken beim Deutschen Richterbund schrillen. Letzterer appelliert an die Bundesregierung.",
-    "url": "https://www.n-tv.de/politik/AfD-Justizminister-loest-Sorgenfalten-bei-Richterbund-aus-id31677295.html",
-    "date": "2026-12-24T06:54:29.000Z",
-    "auchBei": [
-      "tagesschau"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Bei Horst Lichter wird gewichtelt",
-    "summary": "Pers nliche Geschenke, bewegende Geschichten und ein Festmen von Nelson M ller: Die \"Bares f r Rares\"-Familie feiert Weihnachten mit Musik und berraschungen.",
-    "url": "https://www.zdfheute.de/panorama/prominente/horst-lichter-heiligabend-2026-100.html",
-    "date": "2026-12-24T06:37:00.000Z",
-    "auchBei": [
-      "n-tv"
-    ]
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "Psychologin: Wie wir Streit an der Festtafel vermeiden können",
-    "summary": "\"Bean dipping\" statt Grundsatzdiskussionen: Die Psychologin Franca Cerutti hat Tipps für ein friedvolles Weihnachten.",
-    "url": "https://www.ndr.de/nachrichten/info/wie-gelingt-uns-an-weihnachten-ein-gutes-miteinander,audio-3675732.html",
-    "date": "2026-12-24T06:34:54.000Z",
-    "auchBei": [
-      "ZDFheute"
-    ]
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "So hell strahlte der Supermond in der Nacht",
-    "summary": "Der Vollmond war in dieser Nacht der Erde so nah wie kein anderer in diesem Jahr und strahlte besonders hell. Auch in Teilen Deutschlands war der Supermond zu sehen.",
-    "url": "https://www.zdfheute.de/panorama/supermond-nacht-heiligabend-vollmond-100.html",
-    "date": "2026-12-24T06:19:00.000Z",
-    "auchBei": [
-      "MDR"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Jahresrückblick Januar 2026: Highlight ohne Happyend für die Dresdner Eislöwen",
-    "summary": "Im Januar stehen die Dresdner Eislöwen vor 32.248 Fans im Rudolf-Harbig-Stadion kurz vor einer Sensation gegen die Eisbären Berlin. Doch einmal mehr zahlt der DEL-Aufsteiger Lehrgeld. Teil 1 des SpiO-Jahresrückblicks.",
-    "url": "https://www.mdr.de/sport/eishockey/jahresrueckblick-highlight-ohne-happyend-fuer-dresdner-eisloewen,spio-januar-dresdner-eisloewen-100.html",
-    "date": "2026-12-24T06:00:00.000Z",
-    "auchBei": [
-      "n-tv"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Schöne Bescherung: ISS muss an Weihnachten repariert werden",
-    "summary": "Während die meisten hierzulande an Heiligabend gemütlich beisammensitzen, gehen 400 Kilometer über unseren Köpfen zwei Männer an die Arbeit. Astronauten der ISS müssen eine Reparatur an der Raumstation vornehmen.",
-    "url": "https://www.mdr.de/wissen/astronomie-raumfahrt/schoene-bescherung-iss-muss-an-weihnachten-repariert-werden,iss-reparatur-104.html",
-    "date": "2026-12-24T04:07:00.000Z",
-    "auchBei": [
-      "n-tv"
-    ]
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
-    "summary": "Die UN-Vollversammlung hat die Diplomatin Pollard als kommissarische Generalsekretärin der Vereinten Nationen bestätigt. Vom 1. Januar an hat sie das Amt zwei Monate lang inne.",
-    "url": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html",
-    "date": "2026-12-24T04:05:52.000Z",
-    "auchBei": [
-      "Deutsche Welle"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Wenn Weihnachten das letzte Fest sein könnte",
-    "summary": "Weihnachten im Hospiz ist anders. Für einige ist es das letzte Fest. In Saalfeld versucht das Team, den Menschen im Haus die Zeit so schön wie möglich zu gestalten.",
-    "url": "https://www.mdr.de/nachrichten/thueringen/ost-thueringen/saalfeld-rudolstadt/weihnachten-haus-am-saalebogen,hospiz-188.html",
-    "date": "2026-12-24T04:00:03.000Z",
-    "auchBei": [
-      "tagesschau"
-    ]
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "\"O du fröhliche\" war gar kein Weihnachtslied",
-    "summary": "Vor 210 Jahren entstand das vielleicht berühmteste Weihnachtslied. Doch \"O du fröhliche\" war gar nicht nur für Weihnachten gedacht. Gedichtet wurde das Lied in einer Zeit voller Krieg, Leid und Hunger.",
-    "url": "https://www.mdr.de/nachrichten/thueringen/mitte-thueringen/weimar/weihnachten-musik-lied-tradition-klassiker-,oh-du-froehliche-kultur-news-100.html",
-    "date": "2026-12-24T03:00:00.000Z",
-    "auchBei": [
-      "n-tv"
     ]
   },
   {
@@ -1568,7 +27,7 @@
     "title": "Entdecken Sie das ZDF-Nachrichtenstudio",
     "summary": "Nach 12 Jahren erscheinen die ZDF-Nachrichten im neuen Look. Werfen Sie einen Blick hinter die Kulissen und entdecken das neue Studio in unserer 3D-Story.",
     "url": "https://3d.zdf.de/nachrichten-studio-design/",
-    "date": "2026-12-25T05:15:45.000Z",
+    "date": "2026-12-26T05:15:31.000Z",
     "auchBei": []
   },
   {
@@ -1577,97 +36,457 @@
     "title": "Aktuelle Pressemitteilungen des ZDF",
     "summary": "Aktuelle Pressemitteilungen des ZDF",
     "url": "https://presseportal.zdf.de/pressemitteilungen/",
-    "date": "2026-12-25T05:15:45.000Z",
+    "date": "2026-12-26T05:15:31.000Z",
     "auchBei": []
   },
   {
-    "source": "n-tv",
+    "source": "ZDFheute",
     "schwerpunkt": null,
-    "title": "Aktien - die Aussichten für 2027: KI: Industrielle Revolution oder gibt es doch den großen Knall?",
-    "summary": "Seit mehr als drei Jahren steigen die Aktienkurse an der Wall Street – getrieben vor allem von der Fantasie bei Künstlicher Intelligenz (KI). Dabei könnte sich eine Blase gebildet haben. ntv.de hat bei vier Experten nachgefragt.",
-    "url": "https://www.n-tv.de/ratgeber/KI-Industrielle-Revolution-oder-gibt-es-doch-den-grossen-Knall-id31606971.html",
-    "date": "2026-12-25T05:13:29.000Z",
+    "title": "V gel richtig f ttern - mit Fettfutter, Meisenkn del und Co.",
+    "summary": "Viele Singv gel geraten durch Lebensraumverlust und Insektensterben in der kalten Jahreszeit in Not. Wie Futterstellen und selbst gemachtes Fettfutter ihr berleben sichern k nnen.",
+    "url": "https://www.zdfheute.de/ratgeber/voegel-fuettern-winter-fettfutter-100.html",
+    "date": "2026-12-26T05:08:00.000Z",
     "auchBei": []
   },
   {
-    "source": "Deutschlandfunk",
+    "source": "ZDFheute",
     "schwerpunkt": null,
-    "title": "Heiligabend - Weihnachtsfeiern für Wohnungslose und Bedürftige in mehreren Städten",
-    "summary": "In mehreren deutschen Städten haben zu Heiligabend Weihnachtsfeiern für wohnungslose, bedürftige oder einsame Menschen stattgefunden.",
-    "url": "https://www.deutschlandfunk.de/weihnachtsfeiern-fuer-wohnungslose-und-beduerftige-in-mehreren-staedten-102.html",
-    "date": "2026-12-25T05:11:56.000Z",
+    "title": "Verbraucherzentralen: Auch 2027 wird ein teures Jahr",
+    "summary": "Der Alltag ist f r viele Menschen teurer geworden - vom Einkaufen bis zu den Nebenkosten f r die Wohnung. Entlastung ist wohl vorerst nicht in Sicht.",
+    "url": "https://www.zdfheute.de/wirtschaft/verbraucherzentralen-2027-teures-jahr-100.html",
+    "date": "2026-12-26T04:34:00.000Z",
     "auchBei": []
   },
   {
-    "source": "Deutschlandfunk",
+    "source": "ZDFheute",
     "schwerpunkt": null,
-    "title": "Koalition - Hessens Ministerpräsident Rhein fordert bessere Kommunikation von Union und SPD",
-    "summary": "Hessens Ministerpräsident Rhein sieht bei der Kommunikation der Bundesregierung Nachbesserungsbedarf.",
-    "url": "https://www.deutschlandfunk.de/hessens-ministerpraesident-rhein-fordert-bessere-kommunikation-von-union-und-spd-100.html",
-    "date": "2026-12-25T05:11:56.000Z",
+    "title": "Jede Spur z hlt",
+    "summary": "Ein Mord auf der A9, zwei get tete Jugendliche und eine t dliche Fahrt: In Ermittler! Jede Spur z hlt bringen Handy-Chats, DNA-Spuren und Videos die Wahrheit ans Licht.",
+    "url": "https://www.zdf.de/video/dokus/ermittler-100/zdfinfo-ermittler-jede-spur-zaehlt-100",
+    "date": "2026-12-26T04:00:00.000Z",
     "auchBei": []
   },
   {
-    "source": "Deutschlandfunk",
+    "source": "ZDFheute",
     "schwerpunkt": null,
-    "title": "Wirtschaft - Arbeitsagentur: Thüringen und Sachsen-Anhalt auf Zuwanderung angewiesen",
-    "summary": "Die Bundesagentur für Arbeit hält Zuwanderung in Sachsen-Anhalt und Thüringen weiter für unverzichtbar.",
-    "url": "https://www.deutschlandfunk.de/arbeitsagentur-thueringen-und-sachsen-anhalt-auf-zuwanderung-angewiesen-100.html",
-    "date": "2026-12-25T05:11:56.000Z",
+    "title": "Aktuelles zum Krieg in der Ukraine",
+    "summary": "Seit Februar 2022 f hrt Russland einen Angriffskrieg gegen die Ukraine, die K mpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+    "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+    "date": "2026-12-26T01:11:00.000Z",
     "auchBei": []
   },
   {
-    "source": "Deutschlandfunk",
+    "source": "ZDFheute",
     "schwerpunkt": null,
-    "title": "Handelspolitik - KfW-Chefvolkswirt Schumacher fordert mehr Härte gegenüber China",
-    "summary": "Der Chefvolkswirt der staatlichen Förderbank KfW, Schumacher, fordert ‌im Handelskonflikt ⁠mit China ⁠ein härteres Vorgehen Europas.",
-    "url": "https://www.deutschlandfunk.de/kfw-chefvolkswirt-schumacher-fordert-mehr-haerte-gegenueber-china-100.html",
-    "date": "2026-12-25T05:11:56.000Z",
+    "title": "Finnland: Weitere Luftraumverletzung nach Raketenabschuss",
+    "summary": "Nach dem Abschuss eines mutma lich russischen Marschflugk rpers meldet Finnland einen weiteren Zwischenfall: Ein russisches Milit rflugzeug soll in den Luftraum eingedrungen sein.",
+    "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html",
+    "date": "2026-12-26T01:06:00.000Z",
     "auchBei": []
   },
   {
-    "source": "Deutschlandfunk",
+    "source": "ZDFheute",
     "schwerpunkt": null,
-    "title": "Handel - Kritik aus der EU an neuem US-Agrargesetz",
-    "summary": "Europäische Agrarvertreter haben ein neues US-Gesetz kritisiert, das den Schutz europäischer Herkunftsbezeichnungen aufweicht.",
-    "url": "https://www.deutschlandfunk.de/kritik-aus-der-eu-an-neuem-us-agrargesetz-102.html",
-    "date": "2026-12-25T05:11:56.000Z",
+    "title": "Eisenkot k ndigt regelm ige Treffen mit Netanjahu an",
+    "summary": "Israels Ministerpr sident trifft den Oppositionsf hrer: Diese Treffen sollen laut Eisenkot wieder regelm ig stattfinden. Netanjahu greift die Regierung indes scharf an.",
+    "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-netanjahu-treffen-100.html",
+    "date": "2026-12-26T01:00:00.000Z",
     "auchBei": []
   },
   {
-    "source": "Deutschlandfunk",
-    "schwerpunkt": null,
-    "title": "Spanien - König Felipe warnt in Weihnachtsansprache vor \"Konfrontation und Spaltung\"",
-    "summary": "Spaniens König Felipe hat vor einer weiteren politischen Spaltung seines Landes gewarnt.",
-    "url": "https://www.deutschlandfunk.de/koenig-felipe-warnt-in-weihnachtsansprache-vor-konfrontation-und-spaltung-102.html",
-    "date": "2026-12-25T05:11:56.000Z",
+    "source": "heise online",
+    "schwerpunkt": "digital",
+    "title": "Fehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll",
+    "summary": "Vor falscher Gefahr warnen E-Mails mit CCC-Absender. Über 5.000 Adressaten wurden bedrängt, nicht zum 40C3 nach Hamburg zu kommen. Im RT war eine API offen.",
+    "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+    "date": "2026-12-26T00:39:00.000Z",
     "auchBei": []
   },
   {
-    "source": "Deutschlandfunk",
+    "source": "ZDFheute",
     "schwerpunkt": null,
-    "title": "Raumfahrt - Astronauten absolvieren an Heiligabend Außeneinsatz zur Reparatur der ISS",
-    "summary": "Zwei Astronauten der Internationalen Raumstation haben an Heiligabend einen Außeneinsatz absolviert.",
-    "url": "https://www.deutschlandfunk.de/astronauten-absolvieren-an-heiligabend-ausseneinsatz-zur-reparatur-der-iss-104.html",
-    "date": "2026-12-25T05:11:56.000Z",
+    "title": "Weihnachts-Waffenruhe in der Ukraine beendet",
+    "summary": "Die zweit gige Feuerpause brachte dem ukrainischen Hinterland relative Ruhe. Rund eine Stunde nach ihrem Ende meldet Kiew neue Angriffe mit ballistischen Raketen.",
+    "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
+    "date": "2026-12-25T23:30:00.000Z",
     "auchBei": []
   },
   {
-    "source": "Deutschlandfunk",
+    "source": "ZDFheute",
     "schwerpunkt": null,
-    "title": "Alpen - Zweithöchste Lawinengefahr für Teile Bayerns, Österreichs und Südtirol ausgerufen",
-    "summary": "In den Alpen gilt erhöhte Lawinengefahr.",
-    "url": "https://www.deutschlandfunk.de/zweithoechste-lawinengefahr-fuer-teile-bayerns-oesterreichs-und-suedtirol-ausgerufen-104.html",
-    "date": "2026-12-25T05:11:56.000Z",
+    "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+    "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza pr sent - alle Entwicklungen im Liveblog.",
+    "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+    "date": "2026-12-25T22:42:00.000Z",
     "auchBei": []
   },
   {
-    "source": "Deutschlandfunk",
+    "source": "ZDFheute",
     "schwerpunkt": null,
-    "title": "Afrika - Libyens Hauptstadt-Flughafen nach über einem Jahrzehnt wiedereröffnet",
-    "summary": "​Der internationale Flughafen der libyschen Hauptstadt Tripolis ist nach mehr als einem Jahrzehnt ‌wieder für kommerzielle Flüge ⁠geöffnet worden.",
-    "url": "https://www.deutschlandfunk.de/libyens-hauptstadt-flughafen-nach-ueber-einem-jahrzehnt-wiedereroeffnet-104.html",
-    "date": "2026-12-25T05:11:56.000Z",
+    "title": "Crowdfunding soll ltestes Industrieunternehmen retten",
+    "summary": "661 Jahre stehen auf dem Spiel: Die H ttenwerke K nigsbronn brauchen dringend Geld. Jetzt sollen die Menschen aus der Region helfen, das Unternehmen zu retten.",
+    "url": "https://www.zdfheute.de/politik/deutschland/crowdfunding-huettenwerk-koenigsbronn-krise-100.html",
+    "date": "2026-12-25T20:56:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "t3n",
+    "schwerpunkt": "digital",
+    "title": "Dein alter iPod liegt in der Schublade? Mit diesen Tools holst du ihn zurück ins Leben",
+    "summary": "Alte iPods sind wieder in Mode. Doch sind die Mittel und Wege, Musik via Mac auf die MP3-Player zu spielen, beschränkt. Drei Apps lösen das Problem. Nicht alle weiterlesen auf t3n.de",
+    "url": "https://t3n.de/news/ipod-musik-uebertragen-mac-apps-1769213/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "date": "2026-12-25T19:00:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Weihnachtsgottesdienst ohne Queen Camilla",
+    "summary": "K niglicher Weihnachts-Gottesdienst ohne K nigin, Tennisspielerin bekommt Christkind und Stars und Sternchen bei Helene-Fischer-Show im ZDF - die aktuellen Promi-News in Bildern.",
+    "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html",
+    "date": "2026-12-25T17:52:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "Sportschau",
+    "schwerpunkt": "sport",
+    "title": "Jamie Edoka ist bereit für den Durchbruch",
+    "summary": "Jamie Edoka wurde dieses Jahr zum besten Spieler bei einem der renommiertesten Nachwuchs-Turniere der Welt gewählt. Beim Bundesliga-Team muss sich der 18-Jährige aber in Geduld üben.",
+    "url": "https://www.sportschau.de/regional/hr/hr-jamie-edoka-ist-bereit-fuer-den-durchbruch-bei-den-skyliners-frankfurt-100.html",
+    "date": "2026-12-25T17:25:40.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "Sportschau",
+    "schwerpunkt": "sport",
+    "title": "Being Uli Hoeneß: Seine komplizierte Beziehung zu Paul Breitner",
+    "summary": "In der Doku-Serie \"Being Uli Hoeneß\" macht Paul Breitner deutlich, was der Uli Hoeneß ihm bedeutet – und rührt ihn zu Tränen.",
+    "url": "https://www.sportschau.de/regional/br/br-innige-freundschaft-und-grosser-bruch-uli-hoeness--paul-breitner-102.html",
+    "date": "2026-12-25T17:18:21.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "Sportschau",
+    "schwerpunkt": "sport",
+    "title": "Eishockey-Bundestrainer André Rankel im Interview: \"Geheimnis war sehr gut gehütet\"",
+    "summary": "Ende August hat der Deutsche Eishockey-Bund überraschend André Rankel als neuen Bundestrainer vorgestellt. Der langjährige Eisbären-Spieler spricht über Spielstil und Ziele, etwa für die Heim-WM 2027.",
+    "url": "https://www.sportschau.de/regional/rbb/rbb-eishockey-bundestrainer-rankel-geheimnis-war-sehr-gut-gehuetet-100.html",
+    "date": "2026-12-25T17:13:34.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Besinnlich bis heiter: Weihnachtsimpressionen aus aller Welt",
+    "summary": "Ob im Schnee, am Strand oder auf dem Wasser: Weihnachten wird fast berall rund um den Globus gefeiert. Sehen Sie hier bunte Impressionen aus aller Welt.",
+    "url": "https://www.zdfheute.de/panorama/weihnachten-weihnachtsmann-impressionen-welt-bilder-100.html",
+    "date": "2026-12-25T16:46:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Wie Goethe zum Vorreiter f r die Ehe aus Liebe wurde",
+    "summary": "18 Jahre lebte Goethe mit Christiane Vulpius unverheiratet zusammen - und heiratete sie dann aus Liebe. Ein Skandal damals. Wann in Europa Liebe f r die Ehe wichtig wurde.",
+    "url": "https://www.zdfheute.de/wissen/goethe-liebe-ehe-christiane-vulpius-100.html",
+    "date": "2026-12-25T16:06:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "t3n",
+    "schwerpunkt": "digital",
+    "title": "Whatsapp-Speicher voll? So einfach schaffst du schnell wieder Platz",
+    "summary": "Neigt sich dein Smartphone-Speicher dem Ende zu? Dann könnte es helfen, in Whatsapp aufzuräumen. Denn der Messenger frisst im Zweifel viel Speicherkapazität, wenn du nicht darauf achtest. Wie du den Speicherhunger von Whatsapp bändigst. weiterlesen auf t3n.de",
+    "url": "https://t3n.de/news/whatsapp-speicher-voll-einfach-platz-1735667/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "date": "2026-12-25T16:00:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "Sportschau",
+    "schwerpunkt": "sport",
+    "title": "Hannawald über Burnout: \"Das hat mich am Ende kaputt gemacht\"",
+    "summary": "Nach einem Burnout beendete Sven Hannawald 2005 seine Skisprung-Karriere. Im BR24Sport-Podcast \"Pizza & Pommes\" spricht der 52-Jährige über seinen Weg aus der Krankheit.",
+    "url": "https://www.sportschau.de/regional/br/br-hannawald-ueber-burnout-das-hat-mich-am-ende-kaputt-gemacht-102.html",
+    "date": "2026-12-25T14:22:02.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Wetter zu Weihnachten: grau, tr b und regnerisch",
+    "summary": "Der Traum von wei en Weihnachten ist schon l nger Geschichte, drau en bleibt es wohl vor allem regnerisch und mild. Was das Wetter sonst zu den Feiertagen so macht.",
+    "url": "https://www.zdfheute.de/wissen/wetter-weihnachten-2026-mild-regen-100.html",
+    "date": "2026-12-25T14:10:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "US-Pr sident Trump telefoniert an Heiligabend mit Kindern",
+    "summary": "Donald Trump telefonierte an Heiligabend mit Kindern. Gemeinsam mit seiner Frau Melania verfolgte der US-Pr sident den fiktiven Standort des Weihnachtsmanns.",
+    "url": "https://www.zdfheute.de/video/trump-weihnachten-anrufe-100.html",
+    "date": "2026-12-25T13:26:45.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Obdachlose: Der letzte Wille in einem Chip am Handgelenk",
+    "summary": "Mindestens 22 Obdachlose sind 2026 in Hamburg auf der Stra e gestorben. Ein Winternotprogramm verlangt nach drei N chten Daten, viele bleiben weg. Ein Projekt sichert, was bleibt.",
+    "url": "https://www.zdfheute.de/panorama/obdachlos-winter-strasse-hamburg-erbschaft-nfc-chip-kaelte-100.html",
+    "date": "2026-12-25T13:25:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "t3n",
+    "schwerpunkt": "digital",
+    "title": "iPhone ohne Apple-Dienste: Alltagstest zeigt unerwartete Hürden",
+    "summary": "Es gibt genügend alternative Betriebssysteme, die es möglich machen, Android ohne Google-Dienste zu nutzen. Funktioniert so etwas auch beim iPhone? Wir haben ge weiterlesen auf t3n.de",
+    "url": "https://t3n.de/news/iphone-ohne-apple-dienste-alltagstest-1739202/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "date": "2026-12-25T13:00:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "Sportschau",
+    "schwerpunkt": "sport",
+    "title": "Leichtathletik: Gesa Krause will sich \"mehr Ruhepausen\" gönnen",
+    "summary": "Mit dem EM-Titel über 3.000-Meter-Hindernis in Birmingham sorgte Gesa Krause für eines der großen Sport-Highlights im Jahr 2026. Nun soll ein etwas ruhigeres Jahr folgen.",
+    "url": "https://www.sportschau.de/regional/swr/swr-europameisterin-gesa-krause-will-sich-mehr-ruhepausen-goennen-100.html",
+    "date": "2026-12-25T12:38:48.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Papst Leo XIV. prangert Leid von Kindern in Kriegen an",
+    "summary": "Zu Weihnachten zeigt sich Papst Leo in seiner Predigt besorgt ber das Leid der Kinder in Kriegsgebieten. Leo sprach zudem ber die Finsternis \"der Konflikte\".",
+    "url": "https://www.zdfheute.de/panorama/papst-leo-weihnachtspredigt-ki-gefahren-100.html",
+    "date": "2026-12-25T12:06:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Ursache f r Mers-Infektionen in China weiter unklar",
+    "summary": "n China wird weiter nach der Ursache f r die drei Infektionen mit dem Mers-Coronavirus gesucht. Virologe Christian Drosten sieht aber weiterhin keine Pandemie-Gefahr.",
+    "url": "https://www.zdfheute.de/panorama/china-mers-infektionen-drosten-who-100.html",
+    "date": "2026-12-25T11:27:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Studie: KI-Chatbots knicken bei medizinischen Notf llen ein",
+    "summary": "Dass K nstliche Intelligenz bei Widerworten einknickt, ist wahrscheinlich jedem User passiert. Doch wie sieht es bei einem medizinischen Notfall aus? Die Ergebnisse einer Studie.",
+    "url": "https://www.zdfheute.de/wissen/ki-notfaelle-schwaechelt-100.html",
+    "date": "2026-12-25T11:24:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "Sportschau",
+    "schwerpunkt": "sport",
+    "title": "Eintracht Frankfurts turbulentes 2026 - vom Volldesaster zur Wiedergeburt",
+    "summary": "Vier Trainer, ein alter Bekannter und angeblich auch Haie: Eintracht Frankfurt hat ein Jahr voller Irrungen und Wirrungen hinter sich. Auf die Turbulenzen um Albert Riera folgte ein versöhnlicher Ausklang.",
+    "url": "https://www.sportschau.de/regional/hr/hr-jahresrueckblick-eintracht-frankfurt-vom-volldesaster-zur-wiedergeburt-100.html",
+    "date": "2026-12-25T11:11:04.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "Sportschau",
+    "schwerpunkt": "sport",
+    "title": "\"Il gigante di Brema\" - Italiener feiern Woltemade mit eigenem Song",
+    "summary": "Schnurrbart, Locken und 1,98 Meter Körpergröße: Der Bremer Nick Woltemade avanciert in Italien immer mehr zum Kultkicker. Auch sportlich läuft es für ihn bei Juventus Turin.",
+    "url": "https://www.sportschau.de/regional/rb/rb-il-gigante-di-brema-italiener-feiern-woltemade-mit-eigenem-song-102.html",
+    "date": "2026-12-25T11:07:18.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "t3n",
+    "schwerpunkt": "digital",
+    "title": "Fritzbox als Werbeblocker: So blockst du nervige Banner auf deinem Smart-TV-Homescreen",
+    "summary": "Da bezahlen wir gutes Geld für unsere Smart-TVs, und müssen dann trotzdem Werbung im Hauptmenü sehen. Dank eines neuen Fritzbox-Features könnt ihr diese Anzeigen jetzt einfach blockieren. weiterlesen auf t3n.de",
+    "url": "https://t3n.de/news/fritzbox-werbeblocker-smart-tv-banner-blockieren-1763248/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "date": "2026-12-25T11:00:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "Sportschau",
+    "schwerpunkt": "sport",
+    "title": "Borussia Dortmund in der Einzelkritik: Kobel glänzt, Ryerson enttäuscht",
+    "summary": "Ein schlechtes letztes Spiel, aber ein gutes Jahr für Borussia Dortmund. Hier sind die Gewinner und Verlierer.",
+    "url": "https://www.sportschau.de/regional/wdr/wdr-kobel-glaenzt-ryerson-enttaeuscht-100.html",
+    "date": "2026-12-25T10:52:26.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "Sportschau",
+    "schwerpunkt": "sport",
+    "title": "Zeitplan mit TV-Sendern: Sport zwischen den Jahren",
+    "summary": "Die Bundesliga macht Pause. Für Sportfans gibt es bis Silvester trotzdem reichlich Programm, von der Darts-WM über die historische Vierschanzentournee bis zum Biathlon auf Schalke.",
+    "url": "https://www.sportschau.de/von-darts-bis-skispringen-dieser-sport-laeuft-zwischen-jahren,sportplan-zwischen-den-jahren-100.html",
+    "date": "2026-12-25T10:49:59.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Harry Potter boykottieren?",
+    "summary": "Am 25. Dezember startet die neue Harry-Potter-Serie. Doch die R ckkehr nach Hogwarts wird von einer kontroversen Debatte begleitet.",
+    "url": "https://www.zdfheute.de/video/panorama-harry-potter-serie-kontroverse-video-100.html",
+    "date": "2026-12-25T10:00:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "t3n",
+    "schwerpunkt": "digital",
+    "title": "GIFs suchen und finden: Hier findest du animierte Bilder für jeden Anlass",
+    "summary": "Ein animiertes GIF sagt mehr als tausend Worte. Deswegen haben wir euch die sechs besten Quellen für animierte GIFs herausgesucht. weiterlesen auf t3n.de",
+    "url": "https://t3n.de/news/gif-suchen-finden-679637/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "date": "2026-12-25T10:00:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "t3n",
+    "schwerpunkt": "digital",
+    "title": "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
+    "summary": "Lange hat sich OpenAI gegen eine staatliche Regulierung der KI-Entwicklung gesträubt. Das hat sich inzwischen geändert. Aber wie ernst meint der ChatGPT-Anbieter seine Sicherheitsbestrebungen wirklich? weiterlesen auf t3n.de",
+    "url": "https://t3n.de/news/zur-ueberwachung-von-ki-openai-ceo-sam-altman-schlaegt-neue-bundesbehoerde-vor-1779983/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "date": "2026-12-25T09:12:43.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Die Halbjahresbilanz der Fu ball-Bundesliga",
+    "summary": "Warum Leverkusen derzeit so gut ist, die Bayern stagnieren und Borussia M nchengladbach ein Abstiegskandidat ist - die Halbjahres-Bilanz der Fu ball-Bundesliga.",
+    "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-halbjahres-bilanz-100.html",
+    "date": "2026-12-25T09:06:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Vierschanzentournee 2026/27: Das m ssen Sie wissen",
+    "summary": "Novum zum 75. Geburtstag! Die Frauen springen auch an allen vier Schanzen. Wie sind die Deutschen in Form? Wer sind die Favoriten? Und was Sie noch zu der Tournee wissen m ssen.",
+    "url": "https://www.zdfheute.de/sport/wintersport/vierschanzentournee-2026-27-faq-100.html",
+    "date": "2026-12-25T09:05:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Papst Leo XIV.: Friede soll sich in der Welt ausbreiten",
+    "summary": "Zu Weihnachten ruft Papst Leo bei der Christmette im Petersdom zu Frieden und Mitmenschlichkeit auf. Auch in schwierigen Zeiten gebe es Hoffnung auf eine bessere Zukunft.",
+    "url": "https://www.zdfheute.de/panorama/papst-leo-christmette-predigt-weihnachten-100.html",
+    "date": "2026-12-25T09:02:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "Sportschau",
+    "schwerpunkt": "sport",
+    "title": "\"Boxing Day\" - Premier League wieder mit vollem Programm",
+    "summary": "2025 gab es nur ein Spiel am zweiten Weihnachtstag in der Premier League - 2026 finden sieben Partien am \"Boxing Day\" statt. Die TV-Verträge sorgen für die Unterschiede.",
+    "url": "https://www.sportschau.de/fussball/premier-league/premier-league-2026-wieder-mit-vollem-weihnachtsprogramm,premier-league-boxing-day-100.html",
+    "date": "2026-12-25T08:52:44.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "ISS: Astronauten reparieren K hlkreislauf an Weihnachten",
+    "summary": "Wegen eines defekten Pumpsystems haben ISS-Astronauten an Heilg Abend einen mehr als sechsst ndigen Au eneinsatz absolviert. Nun sollen Ingenieure von der Erde aus helfen.",
+    "url": "https://www.zdfheute.de/panorama/astronauten-ausseneinsatz-iss-weihnachten-100.html",
+    "date": "2026-12-25T08:40:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "t3n",
+    "schwerpunkt": "digital",
+    "title": "Frustrierende Jobsuche: Laut diesem Startup-Gründer sind etablierte Karriereplattformen ein Teil des Problems",
+    "summary": "Viele Arbeitsuchende starten mit gedämpften Erwartungen ins neue Jahr. Ihr Frust könnte allerdings nicht nur am derzeit angespannten Arbeitsmarkt liegen – sondern auch an den Jobbörsen, auf denen sie suchen. weiterlesen auf t3n.de",
+    "url": "https://t3n.de/news/frustrierende-jobsuche-laut-diesem-startup-gruender-sind-etablierte-karriereplattformen-ein-teil-des-problems-1779979/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "date": "2026-12-25T08:35:54.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Kuba: Trump will bald ber Milit reinsatz entscheiden",
+    "summary": "u erungen Donald Trumps deuten darauf hin, dass er vor Jahresende keinen Einsatz gegen Kuba plant. In den kommenden Wochen werde mehr Klarheit herrschen, sagte der US-Pr sident.",
+    "url": "https://www.zdfheute.de/politik/ausland/trump-kuba-militaer-einsatz-entscheidung-100.html",
+    "date": "2026-12-25T08:15:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "Sportschau",
+    "schwerpunkt": "sport",
+    "title": "Abstieg mit St. Pauli und Neubeginn in Wolfsburg: Hauke Wahls emotionales Fußball-Jahr",
+    "summary": "Für den Verteidiger war der FC St. Pauli mehr als ein Arbeitgeber. Eine Familie. Dennoch kehrte er den Hamburgern im Sommer den Rücken und wechselte nach Wolfsburg.",
+    "url": "https://www.sportschau.de/regional/ndr/zwischen-traenen-und-neubeginn-hauke-wahls-emotionales-fussball-jahr,wahl-666.html",
+    "date": "2026-12-25T08:09:45.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "USA: ber 740 Flugausf lle und Stromausf lle an Weihnachten",
+    "summary": "Ein heftiger Wintersturm st rzt die USA an Weihnachten ins Reisechaos: ber 740 Fl ge fallen aus, fast 195.000 Haushalte sind ohne Strom.",
+    "url": "https://www.zdfheute.de/panorama/usa-stromausfaelle-weihnachten-wintersturm-100.html",
+    "date": "2026-12-25T07:51:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Was w nschten sich Kinder 1967 zu Weihnachten?",
+    "summary": "Vom M ppchen bis zum eigenen Pferd: Was Kinder in Hessen sich 1967 zu Weihnachten auf ihre Wunschzettel geschrieben haben, haben sie damals dem ZDF erz hlt.",
+    "url": "https://www.zdfheute.de/video/panorama-kinderwuensche-weihnachten-video-100.html",
+    "date": "2026-12-25T07:46:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "\"Feminismus und Christentum passen total gut zusammen\"",
+    "summary": "Feministin und gleichzeitig Katholikin? F r Lisa ist das kein Widerspruch. Auch Vanessa und Elias leben Kirche neu. Wie glauben junge Christen heute an Gott - und warum?",
+    "url": "https://www.zdfheute.de/panorama/christentum-glaube-junge-christen-taize-pilgern-gemeinschaft-100.html",
+    "date": "2026-12-25T07:32:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "t3n",
+    "schwerpunkt": "digital",
+    "title": "Model-Routing erklärt: Wie automatisierte KI-Wahl bares Geld einspart",
+    "summary": "Welche Aufgabe ein teures Top-Modell erledigen soll, und welche an günstigere KI vergeben werden kann, wird beim Model-Routing automatisiert getroffen. Wir erkl weiterlesen auf t3n.de",
+    "url": "https://t3n.de/news/ki-model-routing-ai-1753742/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "date": "2026-12-25T07:00:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "Trotz Bedenken: Trump will strengeres Chip-Gesetz absegnen",
+    "summary": "US-Pr sident Trump will trotz Kritik ein Gesetz mit strengeren Kontrollen f r Chip-Exporte unterzeichnen. Die Ma nahmen zielen vor allem auf KI-Chips.",
+    "url": "https://www.zdfheute.de/wirtschaft/usa-trump-ki-chip-export-gesetz-unterschrift-china-100.html",
+    "date": "2026-12-25T06:56:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "t3n",
+    "schwerpunkt": "digital",
+    "title": "Google Fotos frisst Cloud-Speicher? Diese Einstellung schont dein Limit",
+    "summary": "Die Backup-Funktion von Google Fotos ist praktisch. Allerdings wird dein Cloud-Speicher dadurch schneller voll, als dir wahrscheinlich lieb ist. Ein Trick kann dabei helfen, deine Bilder und Videos zu behalten und trotzdem Speicher einzusparen. weiterlesen auf t3n.de",
+    "url": "https://t3n.de/news/google-fotos-speicher-sparen-1749330/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "date": "2026-12-25T06:20:00.000Z",
+    "auchBei": []
+  },
+  {
+    "source": "ZDFheute",
+    "schwerpunkt": null,
+    "title": "George Michael: Weitaus mehr als nur der \"Last Christmas\"-Hit",
+    "summary": "Ohne ihn h tten wir einen der beliebtesten Weihnachtsongs nicht zu Geh r bekommen: George Michael war aber weitaus mehr als \"Last Christmas\". Vor 10 Jahren ist er gestorben.",
+    "url": "https://www.zdfheute.de/panorama/prominente/george-michael-10-todestag-100.html",
+    "date": "2026-12-25T05:59:00.000Z",
     "auchBei": []
   },
   {
@@ -1680,957 +499,12 @@
     "auchBei": []
   },
   {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Genuss: Warum der erste Bissen immer am intensivsten schmeckt",
-    "summary": "Beim Essen ist der erste Moment oft am spannendsten. Danach schalten die Sinne zunehmend herunter. Doch mit nur wenigen Kniffen lässt sich das Vergnügen in die Länge ziehen.",
-    "url": "https://www.spiegel.de/effilee/genuss-warum-der-erste-bissen-immer-am-intensivsten-schmeckt-a-868e0e74-c665-47ae-8edd-9ee88aeb9108#ref=rss",
-    "date": "2026-12-25T04:30:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Weihnachten: Was Sie aus übrig gebliebenen Süßigkeiten machen können",
-    "summary": "Zehn Schokoweihnachtsmänner und diverse trockene Plätzchen übrig? Konditorin Theresa Knipschild verrät, wie Sie den Teilchen auf dem Adventsteller ein zweites Leben einhauchen.",
-    "url": "https://www.spiegel.de/effilee/weihnachten-was-sie-aus-uebrig-gebliebenen-suessigkeiten-machen-koennen-a-262982df-4bbe-4c10-b2f7-b3bfbbe3f929#ref=rss",
-    "date": "2026-12-25T04:30:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "tagesschau in 100 Sekunden",
-    "summary": "tagesschau in 100 Sekunden",
-    "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1706674.html",
-    "date": "2026-12-25T04:12:04.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Wenn der Staat verlassene Häuser erbt: \"Immer eine Wundertüte\"",
-    "summary": "Der Fiskus erbt regelmäßig Häuser und Grundstücke, die niemand mehr haben will. Fachleute erkunden und bewerten dann die Liegenschaften. Tatjana und Marco von der Landgesellschaft zeigen, was ihnen im Job begegnet.",
-    "url": "https://www.mdr.de/nachrichten/deutschland/gesellschaft/verlassene-haeuser-nachlass-versteigern,fiskalerbschaften-mifri-100.html",
-    "date": "2026-12-25T04:00:01.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Telefonseelsorge: Zuhören, wenn Menschen nicht mehr weiterwissen",
-    "summary": "Einsamkeit, Ängste oder familiäre Konflikte: Bei der Telefonseelsorge Ostthüringen finden Menschen ein offenes Ohr. Die Zahl der Anrufe hat sich binnen fünf Jahren verdoppelt.",
-    "url": "https://www.mdr.de/nachrichten/thueringen/ost-thueringen/gera/zuhoeren-einsamkeit,telefonseelsorge-ehrenamt-100.html",
-    "date": "2026-12-25T04:00:01.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Wie das Perlmutter-Museum neues Leben nach Adorf bringt",
-    "summary": "Das Perlmutter-Museum beschert Adorf im Vogtland deutlich mehr Besucher als erwartet. Eine Ausstellung präsentiert Modellschiffe und Instrumente aus Perlmutt. Auch die Innenstadt profitiert vom neuen Erlebnismuseum.",
-    "url": "https://www.mdr.de/nachrichten/sachsen/chemnitz/vogtland/perlmutter-ausstellung-museum-adorf-vogtland,perlmutter-100.html",
-    "date": "2026-12-25T04:00:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "TV-Premiere zur Weihnachten: Diese Produktion setzt Maßstäbe für Inklusion",
-    "summary": "Endlich im Fernsehen: In Thüringen wird eine Prinzessin entführt. Nur ein Glaskünstler ohne Gehör und mit besonderen Fähigkeiten kann sie retten. Pünktlich zu Weihnachten gibt es einen neuer Märchenfilm .",
-    "url": "https://www.mdr.de/nachrichten/thueringen/maerchen-film-glaskunst-taub-fernsehen,prinzessin-aus-glas-kultur-news-100.html",
-    "date": "2026-12-25T02:00:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "tagesschau",
-    "summary": "tagesschau",
-    "url": "https://www.tagesschau.de/tagesschau/ts-82850.html",
-    "date": "2026-12-24T22:33:35.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Verkürzter Handel: Wall Street verabschiedet sich mit Gewinnen in die Feiertage",
-    "summary": "An der Wall Street endet der verkürzte Handelstag mit Gewinnen. Vor allem die Verlängerung des Stillhalteabkommens zwischen Washington und Peking beflügelt die Kurse. Auch die Ölpreise reagieren auf Signale aus dem Weißen Haus.",
-    "url": "https://www.n-tv.de/wirtschaft/Wall-Street-verabschiedet-sich-mit-Gewinnen-in-die-Feiertage-id31678179.html",
-    "date": "2026-12-24T21:17:32.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Bugatti kommt unter den Hammer: Ehemaliger Sportwagen von Michael Schumacher wird versteigert",
-    "summary": "Ein gelber Traum aus Michael Schumachers erstem Titeljahr sucht einen neuen Besitzer. Für den seltenen Bugatti erwartet das Auktionshaus einen zweistelligen Millionenbetrag. In der Vita des Flitzers steht aber auch ein Unfall und ein Wasserschaden.",
-    "url": "https://www.n-tv.de/sport/Ehemaliger-Sportwagen-von-Michael-Schumacher-wird-versteigert-id31678148.html",
-    "date": "2026-12-24T20:22:19.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "tagesschau",
-    "summary": "tagesschau",
-    "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82810.html",
-    "date": "2026-12-24T19:53:28.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "Schlammlawinen und Überschwemmungen: Mehrere Länder in Südamerika kämpfen mit Extremwetter",
-    "summary": "Schlammlawinen und Überschwemmungen: Mehrere Länder in Südamerika kämpfen mit Extremwetter",
-    "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706636.html",
-    "date": "2026-12-24T19:46:48.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "Christen feiern Heiligabend in Bethlehem",
-    "summary": "Christen feiern Heiligabend in Bethlehem",
-    "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706640.html",
-    "date": "2026-12-24T19:42:23.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "Etwa 600 Wohnungslose feiern gemeinsam Heiligabend im Münchner Hofbräuhaus",
-    "summary": "Etwa 600 Wohnungslose feiern gemeinsam Heiligabend im Münchner Hofbräuhaus",
-    "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706642.html",
-    "date": "2026-12-24T19:37:30.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Zuversicht in Krisenzeiten: Die Welt ist schlecht. Na und?",
-    "summary": "Falls Sie sich fragen, wie man angesichts der Lage zuversichtlich bleiben kann: Ich habe dafür eine Formel erfunden – Scheiße plus X. Es lohnt sich, nach dem X zu suchen.",
-    "url": "https://www.spiegel.de/psychologie/zuversicht-in-krisenzeiten-die-welt-ist-schlecht-na-und-a-c3e102c0-550d-45a1-ad1b-72ab6683f62f#ref=rss",
-    "date": "2026-12-24T19:29:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "Viele Einzelhändler sind mit der Bilanz des Weihnachtsgeschäfts unzufrieden",
-    "summary": "Viele Einzelhändler sind mit der Bilanz des Weihnachtsgeschäfts unzufrieden",
-    "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706634.html",
-    "date": "2026-12-24T19:25:27.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "Weihnachten in der Ukraine: Hält die Waffenruhe?",
-    "summary": "Weihnachten in der Ukraine: Hält die Waffenruhe?",
-    "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706632.html",
-    "date": "2026-12-24T19:12:05.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Demenz schreitet voran: Bruce Willis kann seinen legendären Filmspruch nicht mehr sagen",
-    "summary": "\"Yippie-ya-yay, Schweinebacke!\" - mit diesem Spruch im Film \"Stirb Langsam\" wird Bruce Willis in den 80er Jahren Kult. Doch dem Hollywoodstar kommen die ikonischen Worte heute nicht mehr über die Lippen. Grund ist seine Demenzerkrankung.",
-    "url": "https://www.n-tv.de/leute/Bruce-Willis-kann-seinen-legendaeren-Filmspruch-nicht-mehr-sagen-id31678123.html",
-    "date": "2026-12-24T19:09:53.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Japan: »Sauna Mother« in Tokio – die Sauna, die die Wiedergeburt verspricht",
-    "summary": "In der »Sauna Mother« im Zentrum von Tokio sollen sich Gäste wie im Mutterleib fühlen. Was suchen die Gäste dort – und finden sie es?",
-    "url": "https://www.spiegel.de/ausland/japan-sauna-mother-in-tokio-die-sauna-die-die-wiedergeburt-verspricht-a-68013696-5fc5-4036-ac8b-906cd3b3bcf2#ref=rss",
-    "date": "2026-12-24T18:52:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Bevölkerung per SMS informiert: Luftalarm auf britischem Zypern-Stützpunkt Akrotiri",
-    "summary": "Ein Flugobjekt nähert sich der britischen Militärbasis Akrotiri auf Zypern. Die Behörden warnen die Bevölkerung per Kurznachricht. Inzwischen gibt die Regierung Entwarnung.",
-    "url": "https://www.n-tv.de/politik/Luftalarm-auf-britischem-Zypern-Stuetzpunkt-Akrotiri-id31678102.html",
-    "date": "2026-12-24T18:51:43.000Z",
-    "auchBei": []
-  },
-  {
     "source": "ZDFheute",
     "schwerpunkt": null,
-    "title": "Schlagzeilen",
-    "summary": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
-    "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-    "date": "2026-12-24T18:33:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "SPIEGEL-Protagonisten damals und heute: Was aus den Menschen hinter den Geschichten wurde",
-    "summary": "Ihre Geschichten standen im SPIEGEL, dann gingen ihre Leben weiter. Jetzt haben wir fünf Menschen wiedergetroffen. Sie erzählen von Neuanfängen, von Rückschlägen und davon, was sie heute antreibt.",
-    "url": "https://www.spiegel.de/ausland/spiegel-protagonisten-damals-und-heute-was-aus-den-menschen-hinter-den-geschichten-wurde-a-3bbf0a77-28d5-4089-b71c-25587551e010#ref=rss",
-    "date": "2026-12-24T18:24:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Israel: Jüdin dokumentiert zunehmende Gewalt gegen Christen",
-    "summary": "Ein verwüstetes Kloster, bespuckte Geistliche, beschmierte Kirchen: Die Reiseführerin Yisca Harani dokumentiert die Gewalt jüdischer Extremisten. Unterwegs mit einer Frau, die sich für die Täter schämt.",
-    "url": "https://www.spiegel.de/ausland/israel-reisefuehrerin-dokumentiert-zunehmende-gewalt-gegen-christen-a-c20470d9-1fed-4661-88b1-7e5aa43c9cdb#ref=rss",
-    "date": "2026-12-24T18:12:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
-    "summary": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nur ihr Hund. Von F. Kellermann.",
-    "url": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
-    "date": "2026-12-24T18:00:35.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Weihnachten in Bethlehem",
-    "summary": "In Bethlehem, der Ursprungsregion der Weihnachtsgeschichte, pr gen Konflikte, Siedlergewalt und Kriegsfolgen den Alltag. Heute an Heiligabend - kehrt ein kleines bisschen Normalit t zur ck.",
-    "url": "https://www.zdfheute.de/video/heute-nachrichten/bethlehem-weihnachten-heiligabend-video-100.html",
-    "date": "2026-12-24T18:00:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Austern unter Polizeischutz",
-    "summary": "Austern essen hat in Frankreich an Weihnachten und Silvester Tradition. Doch die Muscheln sind ein beliebtes Diebesgut. Kurz vor Weihnachten bekommt die Delikatesse Polizeischutz.",
-    "url": "https://www.zdfheute.de/politik/ausland/frankreich-austern-diebstahl-weihnachten-muscheln-tradition-100.html",
-    "date": "2026-12-24T17:34:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "AfD-Einstufung: Darf AfD-Minister Büttner seinen eigenen Landesverband entlasten?",
-    "summary": "Sachsen-Anhalts Innenminister Büttner (AfD) prüft, ob seine eigene Partei weiter als gesichert rechtsextremistisch gilt. Staatsrechtler sehen dafür hohe Hürden und warnen vor einem möglichen Interessenkonflikt.",
-    "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/staatsrechtler,afd-neubewertung-100.html",
-    "date": "2026-12-24T17:23:20.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Türkei: Journalistin Tuğba Tekerek und Aktivisten vorläufig aus U-Haft entlassen",
-    "summary": "Nach ihrer Festnahme im September kommt die Journalistin Tuğba Tekerek zusammen mit 16 weiteren Aktivisten erst einmal frei. Den Angeklagten wird unter anderem »Obszönität« vorgeworfen, weil sie sich für die Rechte von trans Menschen einsetzen.",
-    "url": "https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen-a-4da57496-534b-4ecc-91be-9bc333c5f00d#ref=rss",
-    "date": "2026-12-24T17:14:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Berti und Det w nschen frohe Weihnachten",
-    "summary": "Die Mainzelm nnchen senden festliche Gr e.",
-    "url": "https://www.zdfheute.de/video/mainzelmaennchen-weihnachten-gruesse-100.html",
-    "date": "2026-12-24T17:00:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "MDR SACHSEN-ANHALT: Unsere regionalen Tipps für das Wochenende",
-    "summary": "Hoch die Hände, Wochenende! Aber was unternehmen? Wir präsentieren handverlesene Tipps für einen gelungenen Ausflug am Weihnachtswochenende vom 25. bis 27. Dezember 2026.",
-    "url": "https://www.mdr.de/mdr-sachsen-anhalt/programm/ausfluege-feste-kultur,weihnachtswochenende-regional-tipps-100.html",
-    "date": "2026-12-24T17:00:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Süß, angebrannt, fettig – wie ungesund ist Weihnachten?",
-    "summary": "War die Weihnachtsgans zu lange im Ofen, ist die Haut schnell mal dunkel und Röstaromen begleiten den Braten. Wie ungesund sind solche angebrannten Stellen wirklich? Und welche Risiken schlummern noch im Weihnachtsessen?",
-    "url": "https://www.mdr.de/wissen/medizin-gesundheit/fett-zucker-acrylamid-risiko-braten-verbrannt-gesund-,weihnachtsessen-186.html",
-    "date": "2026-12-24T16:42:22.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "\"Hatten heute zwei Schutzengel\": Technischer Defekt - Flugzeug mit Cathy Hummels muss umdrehen",
-    "summary": "Cathy Hummels will mit Sohn Ludwig Weihnachten in Miami feiern. Ein technischer Defekt zwingt das Flugzeug an Heiligabend jedoch zur Umkehr. Nun plant die Moderatorin einen neuen Anlauf.",
-    "url": "https://www.n-tv.de/leute/Technischer-Defekt-Flugzeug-mit-Cathy-Hummels-muss-umdrehen-id31678069.html",
-    "date": "2026-12-24T16:39:40.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Parentifizierung: Wie man sich mit der eigenen Kindheit versöhnen kann",
-    "summary": "Wer in jungen Jahren viel Verantwortung tragen musste, denkt später mitunter: Ich habe meine Kindheit verloren. Wie wir uns mit der eigenen Geschichte versöhnen – und mit den Eltern.",
-    "url": "https://www.spiegel.de/psychologie/parentifizierung-wie-man-sich-mit-der-eigenen-kindheit-versoehnen-kann-a-67286b74-ec94-4ca8-aad1-791a7f4a58ae#ref=rss",
-    "date": "2026-12-24T16:05:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Grippewelle: Wie Sie ihre Familie nicht anstecken",
-    "summary": "Weihnachten ist das Fest der Liebe. Doch wenn in der Grippezeit die ganze Familie zusammenhockt, ist das auch ein Fest für Viren. Wie kommt man gut durch die Aerosol-Wolken? Was bringen Masken und wann brüte ich was aus?",
-    "url": "https://www.mdr.de/nachrichten/deutschland/panorama/weihnachten-krank-erkaeltung-anstecken-familie,grippe-252.html",
-    "date": "2026-12-24T15:58:26.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Warum der Grand Canyon nicht ewig bleibt",
-    "summary": "Der Grand Canyon z hlt zu den spektakul rsten Naturwundern dieser Erde. Dabei ist er aus geologischer Sicht noch jung - und nicht f r die Ewigkeit gemacht.",
-    "url": "https://www.zdfheute.de/wissen/grand-canyon-entstehung-erdgeschichte-erosion-100.html",
-    "date": "2026-12-24T15:52:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Weihnachtsbaby in Halle: Chiemerie Dennis kommt an Heiligabend zur Welt",
-    "summary": "Das Elisabeth-Krankenhaus kann sich Heiligabend bisher über zwei kleine \"Christkinder\" freuen. Das erste Baby – ein Junge – erblickte bereits um kurz vor 8 Uhr das Licht der Welt.",
-    "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/halle/halle/heiligabend-elisbath-krankenhaus,weihnachtsbaby-100.html",
-    "date": "2026-12-24T15:37:17.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Deutsche Welle",
-    "schwerpunkt": null,
-    "title": "Sudan und Äthiopien: Droht am Horn von Afrika ein neuer Krieg?",
-    "summary": "Machtkämpfe am Horn von Afrika drohen, die Region zu erschüttern. Die Lage gleicht einem komplexen Schachspiel, bei dem der Krieg im Sudan den Nachbarstaat Äthiopien in einen größeren regionalen Konflikt hineinzieht.",
-    "url": "https://www.dw.com/de/sudan-und-äthiopien-droht-am-horn-von-afrika-ein-neuer-krieg/a-80281085?maca=de-rss-de-all-1119-rdf",
-    "date": "2026-12-24T15:28:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Hochzeitstag auf den Malediven: Dieter Bohlen tanzt mit Carina im Inselparadies",
-    "summary": "Vor einem Jahr heiratet Dieter Bohlen seine Carina an Silvester. Den ersten Jahrestag begeht das Paar nun am Ort der Trauung auf den Malediven. Ein Instagram-Video zeigt die beiden ausgelassen am Pool.",
-    "url": "https://www.n-tv.de/leute/Dieter-Bohlen-tanzt-mit-Carina-im-Inselparadies-id31677952.html",
-    "date": "2026-12-24T15:01:31.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Bilanz zum Dresdner Striezelmarkt: Weniger Taschendiebe, dafür verlorene Ehemänner",
-    "summary": "Mehr als zwei Millionen Besucher, weniger Taschendiebe und Ehemänner, die plötzlich verschwinden: Der Striezelmarkt geht zu Ende. Polizei und Marktleitung ziehen Bilanz und erzählen von kuriosen und berührenden Momenten.",
-    "url": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/news-weihnachten-weihnachtsmarkt-,bilanz-striezelmarkt-100.html",
-    "date": "2026-12-24T15:00:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Klimaresistenter Hopfen - schmeckt das Bier bald anders?",
-    "summary": "Hopfen reagiert empfindlich auf die Erderwärmung. Die Branche setzt deshalb stärker auf hitzeresistente Neuzüchtungen. Für die Brauereien bedeutet das eine Umstellung. Hat das auch Auswirkungen auf den Geschmack? Von Simon Plentinger.",
-    "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
-    "date": "2026-12-24T14:46:07.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Von wegen Rudolph: Weihnachtsmann-Rentiere sind Weibchen – und im Frühjahr Einhörner",
-    "summary": "Wenn es um Rentiere und die Feiertage geht, bestehen immer noch allerhand Unsicherheiten. Vor allem ein alter Geschlechtermythos macht Rudolphs Truppe das Leben schwer. Dabei ist der ganz leicht aufzuklären.",
-    "url": "https://www.mdr.de/wissen/umwelt-klima/weihnachtsmann-schlitten-rudolph-ist-ein-maedchen-,rentier-174.html",
-    "date": "2026-12-24T14:46:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Jacky Liang: Der Koch, die Teenager und die 15 Sekunden, die New York erschüttern",
-    "summary": "Jacky Liang war nach langer Schicht auf dem Heimweg, als Jugendliche ihn in der U-Bahn erst verhöhnten, dann ins Koma prügelten. Warum der Tod des Einwanderers Zehntausende auf die Straße treibt – und in den USA Wunden aufreißt.",
-    "url": "https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern-a-aade8fad-3e28-4db9-8acc-30b427601bd0#ref=rss",
-    "date": "2026-12-24T14:46:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Stürmisches Weihnachtswetter in Sachsen: DWD warnt vor Böen und Dauerregen",
-    "summary": "An Heiligabend müssen sich die Menschen in Sachsen auf ungemütliches Wetter einstellen. Der Deutsche Wetterdienst (DWD) warnt vor starken bis stürmischen Windböen.",
-    "url": "https://www.mdr.de/nachrichten/sachsen/heiligabend-warnung-dwd,wetter-sturm-regen-100.html",
-    "date": "2026-12-24T14:30:48.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "OpenAI: »Kreative« KI-Agenten schreiben selbstständig Gedichte, eine Fabel und komponieren Musik",
-    "summary": "Nach einem Sicherheitsvorfall bei OpenAI zeigt ein Bericht neue Details: Der Konzern attestiert seinen KI-Agenten eine »Neigung zu kreativem und sozialem Verhalten«. Ganz ohne menschliche Hilfe sei es dazu jedoch nicht gekommen.",
-    "url": "https://www.spiegel.de/wissenschaft/openai-kreative-ki-agenten-schreiben-selbststaendig-gedichte-eine-fabel-und-komponieren-musik-a-ad751374-1b1b-488c-b609-2860814987d9#ref=rss",
-    "date": "2026-12-24T14:17:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Video: Weiße Weihnachten in den Kammlagen des Erzgebirges",
-    "summary": "Einheimische und Touristen können zumindest in den Kammlagen des Erzgebirges weiße Weihnachten feiern.",
-    "url": "https://www.mdr.de/nachrichten/sachsen/erzgebirge-schnee-weisse-weihnachten-,video-1706576.html",
-    "date": "2026-12-24T14:07:54.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Sportschau",
-    "schwerpunkt": "sport",
-    "title": "Younes Ebnoutalibs Eintracht-Jahr: Die Heldenreise",
-    "summary": "Anfang 2026 kam Younes Ebnoutalib aus der zweiten Liga. Ende 2026 ist er Topstürmer und Nationalspieler. Rückblick auf ein außergewöhnliches Jahr.",
-    "url": "https://www.sportschau.de/regional/hr/hr-younes-ebnoutalibs-eintracht-jahr-die-heldenreise-100.html",
-    "date": "2026-12-24T14:04:11.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "Weihnachten in Bethlehem: Die Pfadfinder trommeln wieder",
-    "summary": "Nach mehreren Jahren Krieg in der Region wird in Bethlehem wieder Weihnachten gefeiert. Einige Palästinenser fassen neue Zuversicht. Doch die christlichen Gemeinden in der Gegend schrumpfen. Von Bettina Meier.",
-    "url": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
-    "date": "2026-12-24T14:01:08.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Tegut-Aus in Thüringen: Zukunft von 15 Filialen weiter offen",
-    "summary": "Nach dem Aus von Tegut in Deutschland bleibt die Zukunft von 15 Filialen in Thüringen immer noch unklar. Gespräche mit potenziellen Käufern laufen weiter.",
-    "url": "https://www.mdr.de/nachrichten/thueringen/markt-aus-schliessung-filialen,tegut-114.html",
-    "date": "2026-12-24T13:53:16.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "Halsbandsittiche in Düsseldorf, Alpensicht in Oberschwaben, Supermond über London",
-    "summary": "Halsbandsittiche in Düsseldorf, Alpensicht in Oberschwaben, Supermond über London",
-    "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10646.html",
-    "date": "2026-12-24T13:45:45.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "t3n",
-    "schwerpunkt": "digital",
-    "title": "Gmail vereinfacht dein Leben: So nutzt du Punkte und Pluszeichen für mehr Kontrolle im Postfach",
-    "summary": "Benötigst du eine neue Gmail-Adresse, aber dir einen neuen Account zu erstellen, ist zu umständlich? Dann gibt es eine praktische Alternative, mit der du in wenigen Handgriffen eine enorme Anzahl an neuen Adressen erstellen kannst. weiterlesen auf t3n.de",
-    "url": "https://t3n.de/news/gmail-punkte-pluszeichen-trick-postfach-kontrolle-1746848/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-    "date": "2026-12-24T13:30:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "David Beckham ist bereit f r Heiligabend",
-    "summary": "David Beckham ist bereit f r die Feiertage, Nina Chuba traut sich allein zum Pilates und Florence Pugh sorgt f r gute Atmosph re am Set - die aktuellen Promi-News in Bildern.",
-    "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html",
-    "date": "2026-12-24T13:11:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Jahresrückblick Februar 2026: 2x Olympia-Gold für Rodler Taubitz und Langenhan - Rekord für Anschieber Margis",
-    "summary": "Bei den Olympischen Winterspielen in Italien war der Eiskanal in Cortina die deutsche Medaillenschmiede. Die Rodler Julia Taubitz und Max Langenhan jubelten gleich zweimal über Gold. Teil 2 des SpiO-Jahresrückblicks.",
-    "url": "https://www.mdr.de/sport/andere_sportarten/jahresrueckblick-olympische-winterspiele-mailand-cortina-d-ampezzo-julia-taubitz-thorsten-margis,spio-februar-olympia-100.html",
-    "date": "2026-12-24T13:00:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "\"Nahezu perfektes\" Jahr: DFB-Trainer Wück giert bereits jetzt auf \"besondere\" WM 2027",
-    "summary": "Der Bundestrainer der deutschen Fußballerinnen schwärmt vom Jahr 2026. Aber Christian Wück hat bereits große Ziele für die kommenden Monate. Vor der WM in Brasilien hat sogar noch ein anderes Ziel \"absolute Priorität\".",
-    "url": "https://www.n-tv.de/sport/fussball/DFB-Trainer-Wueck-giert-bereits-jetzt-auf-besondere-WM-2027-id31677776.html",
-    "date": "2026-12-24T12:46:49.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Israel: Gewerkschaften rufen nach Attacken auf Muslime, Christen und Drusen zum Streik auf",
-    "summary": "Busfahrer und Klinikpersonal sind besonders betroffen: In Israel machen aktuell extrem rechte Jugendliche auf arabische Männer und Frauen Jagd. Die Ärztevereinigung und der Dachverband der Gewerkschaften zeigen sich entsetzt.",
-    "url": "https://www.spiegel.de/ausland/israel-gewerkschaften-rufen-nach-attacken-auf-muslime-christen-und-drusen-zum-streik-auf-a-926fd003-b415-4ddf-b26e-253dca7bea2a#ref=rss",
-    "date": "2026-12-24T12:33:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Weihnachten: Warum Festessen so müde macht – und was dagegen hilft",
-    "summary": "Kaum ist die Gans verputzt, quält die Schläfrigkeit: Eine Ernährungswissenschaftlerin gibt Tipps, wie man dem Fresskoma entgeht.",
-    "url": "https://www.spiegel.de/wissenschaft/mensch/weihnachten-warum-festessen-so-muede-macht-und-was-dagegen-hilft-a-842a90d1-b91b-459b-b6c2-9156bc9cb27e#ref=rss",
-    "date": "2026-12-24T12:18:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Wenn Opa über Putin spricht: Ein kleiner Leitfaden für Ukraine-Debatten unterm Weihnachtsbaum",
-    "summary": "An den Feiertagen wird viel diskutiert, oft auch über Russland und die Ukraine. Viele Argumente klingen zunächst plausibel. Doch oft werden Ursache und Folge vertauscht. Hier finden Sie Argumente für die Feiertagsgespräche.",
-    "url": "https://www.n-tv.de/politik/Ein-kleiner-Leitfaden-fuer-Ukraine-Debatten-unterm-Weihnachtsbaum-id31677659.html",
-    "date": "2026-12-24T12:10:42.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "\"Buy now, pay later\" : Wie Inkasso-Fintechs mit kleinen Schulden Millionen verdienen",
-    "summary": "Wer beim Online-Shopping eine Kleinstrechnung vergisst, landet schnell beim Inkasso. Die Fallzahlen erreichen ein Rekordhoch, während die einzelnen Forderungen immer kleiner werden. Digitale Inkassounternehmen wie Pair Finance, Coeo und Debtist wollen kräftig mitverdienen.",
-    "url": "https://www.n-tv.de/wirtschaft/Online-Schulden-mischen-den-Inkasso-Markt-auf-id31661747.html",
-    "date": "2026-12-24T11:49:36.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Horror-Januar wartet: Ausgerechnet an Weihnachten droht Man United in den Abgrund zu stürzen",
-    "summary": "Für Manchester United ist es ein hartes Weihnachtsfest. Auf den letzten Tabellenplatz abgerutscht, droht dem England-Giganten ein Horrorszenario. Und nach den Feiertagen steht auch noch der härteste vorstellbare Januar vor der Tür.",
-    "url": "https://www.n-tv.de/sport/fussball/Ausgerechnet-an-Weihnachten-droht-Man-United-in-den-Abgrund-zu-stuerzen-id31677751.html",
-    "date": "2026-12-24T11:48:35.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "\"Viel besser als ein Heim\": Lüneburger als Vorbild für weitere Demenz-WGs?",
-    "summary": "In Lüneburg leben sieben demenzkranke Rentner in einer einzigartigen WG. Das Modell hat in den Niederlanden Schule gemacht, aber hierzulande gibt es das nur selten. Angehörige stehen vor Herausforderungen.",
-    "url": "https://www.n-tv.de/panorama/Lueneburger-als-Vorbild-fuer-weitere-Demenz-WGs-id31631090.html",
-    "date": "2026-12-24T11:47:17.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Die Helene-Fischer-Show: Helene Fischer feiert Weihnachten mit musikalischem Hochadel",
-    "summary": "Was wäre Weihnachten ohne Helene Fischer? Die Weihnachtsshow der Schlagerkönigin feiert mit zahlreichen Stars ein Comeback. Auch wagt sich Fischer mal wieder in schwindelerregende Höhen. Auf welche Überraschungen sich die Zuschauer freuen können.",
-    "url": "https://www.n-tv.de/leute/Helene-Fischer-feiert-Weihnachten-mit-musikalischem-Hochadel-id31659793.html",
-    "date": "2026-12-24T11:46:48.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Spiegel",
-    "schwerpunkt": null,
-    "title": "Rente: Beamte in die Rentenversicherung – hohe Hürden, Nutzen für spätere Generationen",
-    "summary": "Die Bundesregierung will neue Beamte in die gesetzliche Rentenversicherung einzahlen lassen. Die Hürden sind hoch, profitieren würden erst spätere Generationen. Kein Grund, es nicht zu tun.",
-    "url": "https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen-a-241c244b-a86d-4a01-8388-c08086fc8792#ref=rss",
-    "date": "2026-12-24T11:45:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Skispringer Raimund wirbt um Geduld",
-    "summary": "Philipp Raimund hat nach dem schwachen Saisonstart der DSV-Adler um Geduld mit dem neuen Bundestrainer Andreas Mitter geworben. Die Wintersport-News.",
-    "url": "https://www.zdfheute.de/sport/wintersport/blog-aktuelle-ergebnisse-news-124.html",
-    "date": "2026-12-24T11:31:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "heise online",
-    "schwerpunkt": "digital",
-    "title": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
-    "summary": "Admins mit Starface-Telefonanlagen müssen zügig aktiv werden und ihre Instanzen absichern. Temporär kostenlose Zusatzsoftware hilft.",
-    "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-    "date": "2026-12-24T11:01:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Original Werdaer Zuckermännel: Eine süße Weihnachtstradition aus dem Vogtland",
-    "summary": "Seit mehr als 200 Jahren werden in Werda im Vogtland Zuckermännel gebacken. Gitta Frank hält die Tradition lebendig und verschickt die süßen Weihnachtsfiguren inzwischen bis nach Südafrika.",
-    "url": "https://www.mdr.de/nachrichten/sachsen/chemnitz/vogtland/weihnachten-tradition,zuckermaennel-werda-backen-100.html",
-    "date": "2026-12-24T10:52:05.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "Produzieren Rüstungsfirmen bald auf Kölner Ford-Gelände?",
-    "summary": "Die Konzerne Lockheed Martin und Rafael denken offenbar über einen Produktionsstandort in Nordrhein-Westfalen nach. Dafür könnte laut einem Medienbericht das Ford-Gelände in Köln-Niehl in Frage kommen.",
-    "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fordgelaende-koeln-ruestungsindustrie-statt-autoproduktion-100.html",
-    "date": "2026-12-24T10:41:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Mit dem Bus durchs weihnachtliche Grimma",
-    "summary": "An Weihnachten sind viele unterwegs zu ihren Familien. Die weihnachtliche Stimmung ist in Danliels Steudes Bus mit dabei. Er fährt für die \"Regionalbus Leipzig GmbH\" an Heiligabend durchs Muldental.",
-    "url": "https://www.mdr.de/nachrichten/sachsen/leipzig/grimma-oschatz-wurzen/arbeit-weihnachten-beruf-muldental,busfahrer-heilabend-100.html",
-    "date": "2026-12-24T10:25:19.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Der Erde ganz nah: Supermond an Heiligabend",
-    "summary": "Zu Heiligabend leuchtete der letzte Supermond des Jahres. Laut dem Fachdienst Spaceweather kam er der Erde so nah wie seit Jahren nicht mehr.",
-    "url": "https://www.zdfheute.de/video/panorama-supermond-vollmond-heiligabend-video-100.html",
-    "date": "2026-12-24T10:09:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Training mit ihm \"tut weh\": \"Wahnsinn\": Edelhelfer Politt will nicht einen Tag in Pogacars \"Haut stecken\"",
-    "summary": "Tadej Pogacar ist der Radsport-Dominator, der alles gewinnt - und doch würde Nils Politt nicht mit ihm tauschen wollen. Der Edelhelfer spricht über den \"Wahnsinn\", der den fünfmaligen Tour-de-France-Sieger begleitet - und Trainingseinheiten des Horrors.",
-    "url": "https://www.n-tv.de/sport/Radsport/Wahnsinn-Edelhelfer-Politt-will-nicht-einen-Tag-in-Pogacars-Haut-stecken-id31677541.html",
-    "date": "2026-12-24T10:01:21.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Hollywood-Größen trauern um Idol: \"Sanftes Herz\": Tochter nimmt Abschied von Clint Eastwood",
-    "summary": "Für viele war er der harte Western-Star, für seine Tochter vor allem ein liebevoller Tierschützer: Nach dem Tod von Clint Eastwood erinnert Alison Eastwood an sein Vermächtnis abseits der Kamera. \"Ich liebe dich für immer und ewig, Dad\", schreibt sie in einem rührenden Post.",
-    "url": "https://www.n-tv.de/leute/Sanftes-Herz-Tochter-nimmt-Abschied-von-Clint-Eastwood-id31677481.html",
-    "date": "2026-12-24T10:00:47.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Italien: Das Krippenspiel in der Höhlenstadt",
-    "summary": "Matera in Süditalien ist bekannt für seine Höhlen, die noch in den 1950er-Jahren bewohnt waren. Heute ist die Stadt Touristenziel und Filmkulisse - zur Weihnachtszeit wird sie zu einem großen Krippenspiel. Von T. Kleinjung.",
-    "url": "https://www.tagesschau.de/ausland/europa/italien-matera-krippe-100.html",
-    "date": "2026-12-24T09:56:52.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Eislöwen, Füchse und Eispiraten beschenken sich selbst vor Heiligabend",
-    "summary": "Was ein Eishockey-Abend: Sowohl die Dresdner Eislöwen, als auch die Lausitzer Füchse und die Eispiraten Crimmitschau hatten einen Tag vor Heiligabend einiges zu feiern. Dabei machten es die Dresdner besonders spannend.",
-    "url": "https://www.mdr.de/sport/eishockey/eichokey-del-zwei-dresdner-eisloewen-ravensburg-towerstars-lausitzer-fuechse-ec-bad-nauheim-blue-devils-weiden-eispiraten-crimmitschau,del-zwei-222.html",
-    "date": "2026-12-24T09:56:19.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Sydney warnt vor ausufernden Weihnachtspartys am Strand",
-    "summary": "In Australien treffen sich jedes Jahr Tausende Rucksacktouristen zu Weihnachten am Strand. Zurück bleiben Müllberge und Exkremente. Derart ausufernde Feiern wollen die Behörden in Sydney in diesem Jahr verhindern. Von Jennifer Johnston.",
-    "url": "https://www.tagesschau.de/ausland/ozeanien/australien-weihnachtsfeiern-strand-100.html",
-    "date": "2026-12-24T09:52:06.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "Weihnachtsansprache: Bürgermeister Tschentscher hofft auf Frieden",
-    "summary": "Die Präambel der Verfassung beauftrage die Stadt Hamburg, eine Mittlerin zwischen den Völkern der Welt zu sein, so Peter Tschentscher.",
-    "url": "https://www.ndr.de/nachrichten/hamburg/weihnachtsansprache-buergermeister-tschentscher-hofft-auf-frieden,weihnachten-726.html",
-    "date": "2026-12-24T09:46:26.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "17-Jähriger surft auf ICE von Hamburg nach Hannover",
-    "summary": "Ein 17-Jähriger ist auf der Kupplung eines ICE rund 150 Kilometer von Hamburg nach Hannover mitgefahren. Dort nahm ihn die Bundespolizei zwischenzeitlich fest.",
-    "url": "https://www.ndr.de/nachrichten/hamburg/17-jaehriger-surft-auf-ice-von-hamburg-nach-hannover,ice-404.html",
-    "date": "2026-12-24T09:39:03.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Jedes Jahr Millioneneinnahmen: Das ist Deutschlands beliebtester Weihnachtssong",
-    "summary": "Forscher haben die deutschen Weihnachtscharts entschlüsselt. Auf die weihnachtliche Playlist schaffen es vor allem ältere Klassiker. Ein Song hat es den Deutschen besonders angetan - damit verdient die Sängerin bis heute Millionen.",
-    "url": "https://www.n-tv.de/leute/ifo-Institut-Das-ist-Deutschlands-beliebtester-Weihnachtssong-id31671345.html",
-    "date": "2026-12-24T09:31:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Nach Weihnachten geht's los: Die Welt ist nicht genug für Ozean-Gigant Boris Herrmann",
-    "summary": "Nur eine kurze Weihnachtspause: Boris Herrmann bleibt als Segler ein Wanderer zwischen den Welten. Gerade erst solo erfolgreich, startet Deutschlands bekanntester Segelprofi bereits im Januar mit \"Malizia 4\" ins Teamrennen um die Erde.",
-    "url": "https://www.n-tv.de/sport/Die-Welt-ist-nicht-genug-fuer-Ozean-Gigant-Boris-Herrmann-id31677493.html",
-    "date": "2026-12-24T09:30:27.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "AfD an der Regierung: Wer kontrolliert jetzt den Verfassungsschutz in Sachsen-Anhalt?",
-    "summary": "Die AfD regiert Sachsen-Anhalt und kontrolliert damit auch den Verfassungsschutz, der sie als rechtsextremistisch einstuft. Darf der Innenminister die Beobachtung beenden? Wir beantworten die Fragen der Community.",
-    "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/faq-verfassungsschutz-100.html",
-    "date": "2026-12-24T09:30:15.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "Feuer auf Pferdehof: Tiere gerettet, Stall muss abgerissen werden",
-    "summary": "In Todendorf auf Fehmarn ist an Heiligabend ein Stallgebäude niedergebrannt. Verletzt wurde niemand.",
-    "url": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/feuer-auf-pferdehof-tiere-gerettet-stall-muss-abgerissen-werden,pferdehof-112.html",
-    "date": "2026-12-24T09:28:11.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "In dieser Bahn sitzt der Weihnachtsmann",
-    "summary": "In Warschau ist zur Weihnachtszeit eine ganz besondere Stra enbahn unterwegs. Die kostenlose Tour ist hei begehrt und wer mitfahren m chte, muss beim Reservieren schnell sein.",
-    "url": "https://www.zdfheute.de/video/polen-weihnachtsmann-strassenbahn-video-100.html",
-    "date": "2026-12-24T09:02:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Sportschau",
-    "schwerpunkt": "sport",
-    "title": "VfL-Trainer Timo Schultz - Erst Aufstiegsparty, dann Abstiegskampf mit Osnabrück",
-    "summary": "Der Trainer hat den VfL zurück in die 2. Liga geführt und ist trotz der jüngsten Ergebniskrise überzeugt, den Club dort zu etablieren.",
-    "url": "https://www.sportschau.de/regional/ndr/Zweite-Liga-VfL-Osnabrueck-Timo-Schultz-Jahresrueckblick,osnabrueck-962.html",
-    "date": "2026-12-24T09:00:48.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Das war 2026 - Bilder eines Jahres",
-    "summary": "2026: ein Jahr, das noch lange nachhallen wird - politisch, gesellschaftlich, emotional. Der Jahresr ckblick ruft die pr genden Momente und Bilder noch einmal auf.",
-    "url": "https://www.zdfheute.de/video/heute-nachrichten/album-2026-jahresrueckblick-100.html",
-    "date": "2026-12-24T09:00:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Sportschau",
-    "schwerpunkt": "sport",
-    "title": "DEL: Kölner Haie stellen Trainer Berglund frei",
-    "summary": "Die Kölner Haie haben sich nach nur sechs Monaten von Trainer Thomas Berglund getrennt. Auch Co-Trainer Henrik Stridh muss gehen.",
-    "url": "https://www.sportschau.de/regional/wdr/wdr-koelner-haie-stellen-trainer-berglund-frei-100.html",
-    "date": "2026-12-24T08:48:14.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "Bahnstrecke bei Potsdam nach ICE-Unfall wieder frei",
-    "summary": "Nach der Kollision eines ICE mit einem Auto an einem Bahnübergang bei Potsdam sind die Reparaturen an der Strecke beendet. Rund 1.000 Schwellen mussten erneuert werden. Seit dem Morgen fahren die Züge laut Bahn wieder planmäßig.",
-    "url": "https://www.tagesschau.de/inland/regional/brandenburg/rbb-reparaturen-an-der-strecke-nach-ice-unfall-am-bahnuebergang-in-golm-abgeschlossen-102.html",
-    "date": "2026-12-24T08:42:30.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Mega-Projekt \"The Ellinikon\": Athens Mini-Dubai weckt Hoffnungen und Argwohn",
-    "summary": "Für die einen ist es schon jetzt ein Schandfleck, von dem nur Reiche profitieren. Für die anderen ist es ein lohnendes Investment, das Arbeitsplätze schafft und die griechische Konjunktur ankurbelt. Ein neues Luxus-Bauprojekt bewegt die Menschen in Athen.",
-    "url": "https://www.n-tv.de/wirtschaft/Athens-Mini-Dubai-weckt-Hoffnungen-und-Argwohn-id31677389.html",
-    "date": "2026-12-24T08:30:36.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "\"Wer erwischt wurde ...\": Victoria Carl pfeift auf harsche Kritik nach Dopingsperre",
-    "summary": "2025 wird Victoria Carl nach einem positiven Dopingtest gesperrt, doch nun startet die Langlauf-Olympiasiegerin wieder und siegt prompt im Weltcup. Die Konkurrenz schießt daraufhin Giftpfeile - doch Carl hat auch dafür eine Strategie.",
-    "url": "https://www.n-tv.de/sport/Wintersport/Victoria-Carl-pfeift-auf-harsche-Kritik-nach-Dopingsperre-id31677446.html",
-    "date": "2026-12-24T08:30:25.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Bundesregierung",
-    "schwerpunkt": "alltag",
-    "title": "Statement by the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Italian Republic, the Prime Minister of Poland, the Prime Minister of the United Kingdom, the President of the European Council and the President of the European Commission",
-    "summary": "We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and from January 6th to January 8th. We hope that they will bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine. We reiterate our solidarity and support to the Ukrainian people. This represents a unique opportunity to move towards a more permane",
-    "url": "https://www.bundesregierung.de/breg-de/aktuelles/statement-by-the-president-of-the-french-republic-the-federal-chancellor-of-germany-the-president-of-the-council-of-ministers-of-the-italian-republic-the-prime-minister-of-poland-the-prime-minister-of-the-united-kingdom-the-president-of-the-european-council-and-the-president-of-the-european-commission-2467724",
-    "date": "2026-12-24T08:15:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Durants \"unglückliche Lage\": NBA-Star beantwortet Nike-Rauswurf mit Topleistung und Liebeserklärung",
-    "summary": "Obwohl er einen Vertrag auf Lebenszeit hat, trennt sich die US-Marke Nike von Kevin Durant. Der Basketball-Star ist schwer getroffen, reagiert aber mit einer Topleistung auf dem NBA-Parkett - und schüttet sein Herz aus.",
-    "url": "https://www.n-tv.de/sport/basketball/NBA-Star-beantwortet-Nike-Rauswurf-mit-Topleistung-und-Liebeserklaerung-id31677362.html",
-    "date": "2026-12-24T07:57:20.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": null,
-    "title": "Was man über Weihnachten wissen muss",
-    "summary": "Was wird an Weihnachten gefeiert, woher stammt der Christbaum - und was hat Franz von Assisi mit der Krippe zu tun? Alles, was man zu Weihnachten wissen muss.",
-    "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-faq-100.html",
-    "date": "2026-12-24T07:31:25.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "geld",
-    "title": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
-    "summary": "Jedes Jahr hat in Tschechien ein neuer Weihnachtsfilm an Heiligabend Premiere - und fährt regelmäßig Rekordquoten ein. Die Produktionen sind aufwändig und Gesprächsstoff im ganzen Land. Von Marianne Allweiss.",
-    "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
-    "date": "2026-12-24T07:31:18.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "tagesschau",
-    "schwerpunkt": "welt",
-    "title": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
-    "summary": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth.",
-    "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
-    "date": "2026-12-24T07:24:37.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Sportschau",
-    "schwerpunkt": "sport",
-    "title": "Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
-    "summary": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
-    "url": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html",
-    "date": "2026-12-24T07:20:35.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "t3n",
-    "schwerpunkt": "digital",
-    "title": "Eigener CalDAV-Server: So geht Terminverwaltung ohne Cloud",
-    "summary": "Unsere Terminkalender enthalten teils extrem persönliche Informationen über uns. Dennoch vertrauen wir sie meist der Cloud an. Es geht auch anders – mit dem ric weiterlesen auf t3n.de",
-    "url": "https://t3n.de/news/caldav-server-einrichten-termine-kalender-1759947/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-    "date": "2026-12-24T07:00:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Warum wir Weihnachten feiern",
-    "summary": "Zwei Milliarden Christen auf der Welt feiern Weihnachten - aber was ist der Hintergrund des Festes? Und warum feiern nicht alle am gleichen Tag?",
-    "url": "https://www.zdfheute.de/wissen/weihnachten-fest-faq-100.html",
-    "date": "2026-12-24T06:34:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "Deutsche Welle",
-    "schwerpunkt": null,
-    "title": "Markuspassion: Eine Neukomposition in Bachs Tradition",
-    "summary": "Der Komponist Nikolaus Matthes hat das Unmögliche gewagt: Er hat die Markuspassion neu komponiert. Im kommenden Jahr wird sie auf dem Bachfest in Leipzig aufgeführt.",
-    "url": "https://www.dw.com/de/markuspassion-eine-neukomposition-in-bachs-tradition/a-80277822?maca=de-rss-de-all-1119-rdf",
-    "date": "2026-12-24T06:21:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "NDR",
-    "schwerpunkt": null,
-    "title": "Weihnachtsverkehr: Entspannter Start in die Festtage - bis Sonntag",
-    "summary": "In den nächsten Tagen erwartet der ADAC keine größeren Staus auf den Autobahnen.. Am Wochenende wird wieder viel Reiseverkehr erwartet.",
-    "url": "https://www.ndr.de/nachrichten/info/weihnachtsverkehr-entspannter-start-in-die-festtage-bis-sonntag,weihnachtsverkehr-106.html",
-    "date": "2026-12-24T06:20:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "25 Jahre Tournee-Grand-Slam: Als Sven Hannawald Geschichte schrieb - und ins tiefste Loch der Welt fiel",
-    "summary": "Sven Hannawald sprang vor 25 Jahren zum größtmöglichen Triumph und schrieb mit seinem \"Tournee-Grand-Slam\" Sportgeschichte. Anschließend geriet sein Leben komplett aus den Fugen.",
-    "url": "https://www.n-tv.de/sport/Wintersport/Als-Sven-Hannawald-Geschichte-schrieb-und-ins-tiefste-Loch-der-Welt-fiel-id31675430.html",
-    "date": "2026-12-24T06:16:21.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "\"Nicht tatenlos zusehen\": Investor Maschmeyer rettet Undav-Klub Havelse vor finanziellem Kollaps",
-    "summary": "Beim Drittligisten TSV Havelse klafft eine große finanzielle Lücke, es droht die Insolvenz. Mehrere Unternehmer helfen dem Klub, der einst Stuttgart-Star Deniz Undav ausbildete. Einer der Geldgeber: Investor und TV-Gesicht Carsten Maschmeyer.",
-    "url": "https://www.n-tv.de/sport/fussball/Investor-Maschmeyer-rettet-Undav-Klub-Havelse-vor-finanziellem-Kollaps-id31677268.html",
-    "date": "2026-12-24T05:59:35.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "\"Nicht der Anspruch\": Slalom-Star Straßer kassiert unter Flutlicht die nächste Enttäuschung",
-    "summary": "Der deutsche Skirennläufer Linus Straßer sucht kurz vor Weihnachten weiter verzweifelt seine Form. Beim Nachtslalom in Madonna di Campiglio fehlt ihm eine Ewigkeit auf die Spitze.",
-    "url": "https://www.n-tv.de/sport/Wintersport/Slalom-Star-Strasser-kassiert-unter-Flutlicht-die-naechste-Enttaeuschung-id31677261.html",
-    "date": "2026-12-24T05:45:56.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Verbraucherzentrale warnt: Vorsicht vor Chemie-Dampf beim Fest-Raclette",
-    "summary": "Wenn der Gemütlichkeit an Weihnachten und Silvester die \"Teflon-Grippe\" folgt, kann das an der Antihaftbeschichtung des Raclettegeräts liegen. Eine Expertin erklärt, wie Sie sicher brutzeln.",
-    "url": "https://www.n-tv.de/ratgeber/Vorsicht-vor-Chemie-Dampf-beim-Fest-Raclette-id31619284.html",
-    "date": "2026-12-24T05:32:54.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "Für längeres Leben der Benziner: Alternative Kraftstoffe - retten sie den Verbrenner?",
-    "summary": "Diesel aus altem Frittenfett, Benzin aus Windstrom und CO2: Alternative Kraftstoffe sollen dem Verbrennungsmotor eine Perspektive über 2035 hinaus eröffnen. Viele Fragen sind aber noch offen.",
-    "url": "https://www.n-tv.de/auto/Alternative-Kraftstoffe-retten-sie-den-Verbrenner-id31660463.html",
-    "date": "2026-12-24T05:31:50.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Menschenh ndlercamps in Thailand entdeckt",
-    "summary": "Thail ndische Beh rden haben in einer mehrt gigen Rettungsaktion mehr als 200 Menschen aus Lagern in der beliebten Urlaubsregion Krabi befreit.",
-    "url": "https://www.zdfheute.de/video/migranten-menschenhaendler-camps-befreit-video-100.html",
-    "date": "2026-12-24T05:21:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "ZDFheute",
-    "schwerpunkt": null,
-    "title": "Bayern M nchens berfliegerinnen - K lnerinnen berraschen",
-    "summary": "Die Frauen des FC Bayern M nchen ziehen in der Fu ball-Bundesliga einsame Kreise an der Spitze und bauen den Ungeschlagen-Rekord aus. K ln berrascht, ein Trainer ist schon weg.",
-    "url": "https://www.zdfheute.de/sport/fc-bayern-frauen-bundesliga-unbesiegbar-ungeschlagen-rekord-100.html",
-    "date": "2026-12-24T04:32:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Warum Heiligabend in Polen ganz anders ist als bei uns",
-    "summary": "Heu unter der Tischdecke und Gerichte, die es oft nur einmal im Jahr gibt: Heiligabend ist in Polen voller besonderer Rituale. Seit Dezember gehören die Bräuche zum immateriellen Kulturerbe der UNESCO.",
-    "url": "https://www.mdr.de/nachrichten/welt/osteuropa/land-leute/unesco-weltkulturerbe-braeuche,polen-weihnachten-heiligabend-110.html",
-    "date": "2026-12-24T04:00:02.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "Glasbläserinnen in Lauscha - wie Frauen ein traditionelles Handwerk prägen",
-    "summary": "Einst war Glasblasen Männersache. Heute lernen vor allem junge Frauen das Handwerk in Lauscha. Doch der Nachwuchs wird knapper.",
-    "url": "https://www.mdr.de/nachrichten/thueringen/sued-thueringen/sonneberg/glasblaeser-ausbildung-kugeln-weihnachten-handwerk,lauscha-176.html",
-    "date": "2026-12-24T04:00:02.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "MDR",
-    "schwerpunkt": null,
-    "title": "EU Kids Act: Neue Regeln für Chats in Online-Spielen",
-    "summary": "Fremde kontaktieren Kinder in Online-Spielen, teils mit sexuellen Absichten. Der EU Kids Act soll Betreiber stärker verpflichten. Was ist geplant?",
-    "url": "https://www.mdr.de/nachrichten/deutschland/politik/gaming-chats-online-cybergrooming,eu-kids-act-mifri-100.html",
-    "date": "2026-12-24T04:00:00.000Z",
-    "auchBei": []
-  },
-  {
-    "source": "n-tv",
-    "schwerpunkt": null,
-    "title": "KI teils \"schlauer als Menschen\": OpenAI-Chef Altman plädiert für staatliche KI-Kontrollbehörde",
-    "summary": "Der ChatGPT-Entwickler OpenAI sieht wachsende Risiken bei der KI-Entwicklung. Firmenchef Altman wirbt für eine US-Bundesbehörde. Diese solle festlegen, \"wie smart KI im Vergleich zu Menschen sein darf\". Andernfalls drohe ein \"katastrophaler Schaden\".",
-    "url": "https://www.n-tv.de/wirtschaft/OpenAI-Chef-Altman-plaediert-fuer-staatliche-KI-Kontrollbehoerde-id31677009.html",
-    "date": "2026-12-24T00:51:40.000Z",
+    "title": "Zahl der Opfer steigt nach Erdrutsch in Peru",
+    "summary": "Nach dem schweren Erdrutsch in den peruanischen Anden steigt die Zahl der Toten Medienberichten zufolge auf mindestens 64. Mehrere Dutzend Menschen werden noch vermisst.",
+    "url": "https://www.zdfheute.de/panorama/peru-opferzahl-erdrutsch-anden-100.html",
+    "date": "2026-12-25T04:23:00.000Z",
     "auchBei": []
   }
 ]
