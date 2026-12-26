@@ -31,21 +31,21 @@
     "headline": "Premiere: Frauen springen erstmals die Vierschanzentournee ⛷️",
     "voice": [
       "Die Vierschanzentournee bekommt am Montag etwas, das es noch nie gab.",
-      "Bei der fünfundsiebzigsten Ausgabe springen erstmals auch die Frauen um den Gesamtsieg.",
-      "Lange scheiterte das auch am Licht, denn in Innsbruck fehlte eine Flutlichtanlage.",
-      "Topfavoritin ist Nika Preuz aus Slowenien, erst einundzwanzig Jahre alt.",
+      "Es ist die fünfundsiebzigste Ausgabe, und erstmals springen auch die Frauen mit.",
+      "Lange fehlte dafür auch das Flutlicht an der Schanze in Innsbruck.",
+      "Große Favoritin ist Nika Preuz aus Slowenien, gerade einundzwanzig Jahre alt.",
       "Ihr Bruder Domen hat die Tournee der Männer im vergangenen Winter gewonnen.",
-      "Deutschlands Hoffnung ist Agnes Reisch, zuletzt Zweite beim Weltcup in Engelberg.",
+      "Aus Deutschland macht Agnes Reisch Hoffnung, zuletzt wurde sie Zweite in Engelberg.",
       "Beim Preisgeld bleibt ein Unterschied: dreißigtausend Euro für die Siegerin, hunderttausend für den Sieger.",
       "Was sagst du dazu: Ist das fair oder unfair?"
     ],
     "voiceText": [
       "Die Vierschanzentournee bekommt am Montag etwas, das es noch nie gab.",
-      "Bei der 75. Ausgabe springen erstmals auch die Frauen um den Gesamtsieg.",
-      "Lange scheiterte das auch am Licht, denn in Innsbruck fehlte eine Flutlichtanlage.",
-      "Topfavoritin ist Nika Prevc aus Slowenien, erst 21 Jahre alt.",
+      "Es ist die 75. Ausgabe, und erstmals springen auch die Frauen mit.",
+      "Lange fehlte dafür auch das Flutlicht an der Schanze in Innsbruck.",
+      "Große Favoritin ist Nika Prevc aus Slowenien, gerade 21 Jahre alt.",
       "Ihr Bruder Domen hat die Tournee der Männer im vergangenen Winter gewonnen.",
-      "Deutschlands Hoffnung ist Agnes Reisch, zuletzt Zweite beim Weltcup in Engelberg.",
+      "Aus Deutschland macht Agnes Reisch Hoffnung, zuletzt wurde sie Zweite in Engelberg.",
       "Beim Preisgeld bleibt ein Unterschied: 30.000 Euro für die Siegerin, 100.000 für den Sieger.",
       "Was sagst du dazu: Ist das fair oder unfair?"
     ],
@@ -125,7 +125,12 @@
         "big": "Fair oder unfair?",
         "sub": "Schreib es in die Kommentare"
       }
-    ]
+    ],
+    "credit": "eigene 3D-Visualisierung; Foto: Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons; Foto: Andrew Bone, CC BY 2.0, via Wikimedia Commons; Foto: Tournasol7, CC BY-SA 4.0, via Wikimedia Commons; Foto: Tournasol7, CC BY-SA 4.0, via Wikimedia Commons; Foto: Granada, CC BY-SA 4.0, via Wikimedia Commons; Foto: Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons",
+    "license": "eigene Erstellung",
+    "duration": 38.5,
+    "file": "out/2026-12-26-tournee/video-reel.mp4"
   },
-  "caption": "Vierschanzentournee der Frauen: Am Montag geht es zum allerersten Mal los, auf denselben vier Schanzen wie bei den Männern. ⛷️\n\nZur 75. Ausgabe springen auch die Frauen um den Gesamtsieg, jeweils einen Tag vor den Männern:\n📍 Oberstdorf: 28. Dezember (Männer 29.)\n📍 Garmisch-Partenkirchen: 31. Dezember (Männer 1. Januar)\n📍 Innsbruck: 2. Januar (Männer 3.)\n📍 Bischofshofen: 5. Januar (Männer 6.)\n\nTopfavoritin ist Nika Prevc aus Slowenien, Schwester von Vorjahressieger Domen Prevc. Die Gesamtsiegerin bekommt 30.000 Euro, der Gesamtsieger 100.000 Euro.\n\nFair oder unfair, was meinst du? Schick die Termine jemandem, der an Neujahr immer Skispringen schaut.\n\nQuellen: Sportschau, ZDFheute, web.de/SID\nText und Stimme mit KI erstellt.\nFotos (Symbol- und Archivbilder): Steffen Prößdorf, CC BY-SA 4.0; Andrew Bone, CC BY 2.0; Tournasol7, CC BY-SA 4.0; Granada, CC BY-SA 4.0; Arne Müseler, CC BY-SA 3.0 de; alle via Wikimedia Commons\n\n#vierschanzentournee #skispringen #nikaprevc #wintersport #nachrichten"
+  "caption": "Vierschanzentournee der Frauen: Am Montag geht es zum allerersten Mal los, auf denselben vier Schanzen wie bei den Männern. ⛷️\n\nZur 75. Ausgabe springen auch die Frauen um den Gesamtsieg, jeweils einen Tag vor den Männern:\n📍 Oberstdorf: 28. Dezember (Männer 29.)\n📍 Garmisch-Partenkirchen: 31. Dezember (Männer 1. Januar)\n📍 Innsbruck: 2. Januar (Männer 3.)\n📍 Bischofshofen: 5. Januar (Männer 6.)\n\nTopfavoritin ist Nika Prevc aus Slowenien, Schwester von Vorjahressieger Domen Prevc. Die Gesamtsiegerin bekommt 30.000 Euro, der Gesamtsieger 100.000 Euro.\n\nFair oder unfair, was meinst du? Schick die Termine jemandem, der an Neujahr immer Skispringen schaut.\n\nQuellen: Sportschau, ZDFheute, web.de/SID\nText und Stimme mit KI erstellt.\nFotos (Symbol- und Archivbilder): Steffen Prößdorf, CC BY-SA 4.0; Andrew Bone, CC BY 2.0; Tournasol7, CC BY-SA 4.0; Granada, CC BY-SA 4.0; Arne Müseler, CC BY-SA 3.0 de; alle via Wikimedia Commons\n\n#vierschanzentournee #skispringen #nikaprevc #wintersport #nachrichten",
+  "format": "video"
 }

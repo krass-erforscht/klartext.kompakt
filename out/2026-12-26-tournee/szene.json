@@ -1,0 +1,300 @@
+{
+ "duration": 38.50833333333334,
+ "fps": 30,
+ "shots": [
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-26-tournee.jpg",
+   "symbolbild": true,
+   "credit": "Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons",
+   "big": "Zum 1. Mal",
+   "sub": "Frauen-Tournee auf allen 4 Schanzen",
+   "start": 0,
+   "end": 3.958333333333333
+  },
+  {
+   "typ": "datum",
+   "tag": "28",
+   "monat": "Dezember",
+   "jahr": "2026",
+   "big": "75. Tournee",
+   "sub": "Montag: Start der Frauen in Oberstdorf",
+   "start": 3.958333333333333,
+   "end": 9.01666666666667
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-26-tournee-2.jpg",
+   "symbolbild": true,
+   "credit": "Andrew Bone, CC BY 2.0, via Wikimedia Commons",
+   "big": "4,8 Mio. €",
+   "sub": "kostet das Flutlicht in Innsbruck",
+   "start": 9.01666666666667,
+   "end": 13.341666666666669
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-26-tournee-3.jpg",
+   "symbolbild": true,
+   "credit": "Tournasol7, CC BY-SA 4.0, via Wikimedia Commons",
+   "big": "21 Jahre",
+   "sub": "Nika Prevc führt im Gesamtweltcup",
+   "start": 13.341666666666669,
+   "end": 19.183333333333334
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-26-tournee-4.jpg",
+   "symbolbild": true,
+   "credit": "Tournasol7, CC BY-SA 4.0, via Wikimedia Commons",
+   "big": "Geschwister",
+   "sub": "Nika und Domen Prevc aus Slowenien",
+   "start": 19.183333333333334,
+   "end": 23.358333333333334
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-26-tournee-5.jpg",
+   "symbolbild": true,
+   "credit": "Granada, CC BY-SA 4.0, via Wikimedia Commons",
+   "big": "Platz 7",
+   "sub": "Agnes Reisch im Gesamtweltcup",
+   "start": 23.358333333333334,
+   "end": 28.333333333333336
+  },
+  {
+   "typ": "balken",
+   "werte": [
+    {
+     "name": "Siegerin",
+     "wert": 30000,
+     "text": "30.000 €"
+    },
+    {
+     "name": "Sieger",
+     "wert": 100000,
+     "text": "100.000 €"
+    }
+   ],
+   "hervor": 0,
+   "big": "30.000 €",
+   "sub": "gegen 100.000 € für den Gesamtsieg",
+   "start": 28.333333333333336,
+   "end": 34.925
+  },
+  {
+   "typ": "foto",
+   "bild": "images/2026-12-26-tournee-6.jpg",
+   "symbolbild": true,
+   "credit": "Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons",
+   "big": "Fair oder unfair?",
+   "sub": "Schreib es in die Kommentare",
+   "start": 34.925,
+   "end": 38.50833333333334
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0.15,
+   "end": 3.958333333333333,
+   "big": "Zum 1. Mal",
+   "sub": "Frauen-Tournee auf allen 4 Schanzen"
+  },
+  {
+   "start": 4.158333333333333,
+   "end": 9.01666666666667,
+   "big": "75. Tournee",
+   "sub": "Montag: Start der Frauen in Oberstdorf"
+  },
+  {
+   "start": 9.216666666666669,
+   "end": 13.341666666666669,
+   "big": "4,8 Mio. €",
+   "sub": "kostet das Flutlicht in Innsbruck"
+  },
+  {
+   "start": 13.541666666666668,
+   "end": 19.183333333333334,
+   "big": "21 Jahre",
+   "sub": "Nika Prevc führt im Gesamtweltcup"
+  },
+  {
+   "start": 19.383333333333333,
+   "end": 23.358333333333334,
+   "big": "Geschwister",
+   "sub": "Nika und Domen Prevc aus Slowenien"
+  },
+  {
+   "start": 23.558333333333334,
+   "end": 28.333333333333336,
+   "big": "Platz 7",
+   "sub": "Agnes Reisch im Gesamtweltcup"
+  },
+  {
+   "start": 28.533333333333335,
+   "end": 34.925,
+   "big": "30.000 €",
+   "sub": "gegen 100.000 € für den Gesamtsieg"
+  },
+  {
+   "start": 35.125,
+   "end": 38.50833333333334,
+   "big": "Fair oder unfair?",
+   "sub": "Schreib es in die Kommentare"
+  }
+ ],
+ "captions": [
+  {
+   "text": "Die Vierschanzentournee bekommt am",
+   "start": 0.15,
+   "end": 2.021717171717172
+  },
+  {
+   "text": "Montag etwas,",
+   "start": 2.021717171717172,
+   "end": 2.7373737373737375
+  },
+  {
+   "text": "das es noch nie",
+   "start": 2.7373737373737375,
+   "end": 3.563131313131313
+  },
+  {
+   "text": "gab.",
+   "start": 3.563131313131313,
+   "end": 3.783333333333333
+  },
+  {
+   "text": "Es ist die 75.",
+   "start": 4.158333333333333,
+   "end": 5.199074074074074
+  },
+  {
+   "text": "Ausgabe,",
+   "start": 5.199074074074074,
+   "end": 5.793783068783069
+  },
+  {
+   "text": "und erstmals springen auch",
+   "start": 5.793783068783069,
+   "end": 7.726587301587302
+  },
+  {
+   "text": "die Frauen mit.",
+   "start": 7.726587301587302,
+   "end": 8.841666666666667
+  },
+  {
+   "text": "Lange fehlte dafür auch",
+   "start": 9.216666666666669,
+   "end": 10.636197916666667
+  },
+  {
+   "text": "das Flutlicht an der",
+   "start": 10.636197916666667,
+   "end": 11.870572916666667
+  },
+  {
+   "text": "Schanze in Innsbruck.",
+   "start": 11.870572916666667,
+   "end": 13.166666666666666
+  },
+  {
+   "text": "Große Favoritin ist Nika",
+   "start": 13.541666666666668,
+   "end": 15.591666666666667
+  },
+  {
+   "text": "Prevc aus Slowenien,",
+   "start": 15.591666666666667,
+   "end": 17.3
+  },
+  {
+   "text": "gerade 21 Jahre alt.",
+   "start": 17.3,
+   "end": 19.008333333333333
+  },
+  {
+   "text": "Ihr Bruder Domen hat",
+   "start": 19.383333333333333,
+   "end": 20.42442922374429
+  },
+  {
+   "text": "die Tournee der Männer",
+   "start": 20.42442922374429,
+   "end": 21.569634703196346
+  },
+  {
+   "text": "im vergangenen Winter gewonnen.",
+   "start": 21.569634703196346,
+   "end": 23.183333333333334
+  },
+  {
+   "text": "Aus Deutschland macht Agnes",
+   "start": 23.558333333333334,
+   "end": 25.110833333333332
+  },
+  {
+   "text": "Reisch Hoffnung,",
+   "start": 25.110833333333332,
+   "end": 26.03083333333333
+  },
+  {
+   "text": "zuletzt wurde sie Zweite",
+   "start": 26.03083333333333,
+   "end": 27.41083333333333
+  },
+  {
+   "text": "in Engelberg.",
+   "start": 27.41083333333333,
+   "end": 28.158333333333328
+  },
+  {
+   "text": "Beim Preisgeld bleibt ein",
+   "start": 28.533333333333335,
+   "end": 30.29943181818182
+  },
+  {
+   "text": "Unterschied:",
+   "start": 30.29943181818182,
+   "end": 31.147159090909092
+  },
+  {
+   "text": "30.000 Euro für die",
+   "start": 31.147159090909092,
+   "end": 32.48939393939394
+  },
+  {
+   "text": "Siegerin,",
+   "start": 32.48939393939394,
+   "end": 33.125189393939394
+  },
+  {
+   "text": "100.000 für den Sieger.",
+   "start": 33.125189393939394,
+   "end": 34.75
+  },
+  {
+   "text": "Was sagst du dazu:",
+   "start": 35.125,
+   "end": 36.31785714285714
+  },
+  {
+   "text": "Ist das fair oder",
+   "start": 36.31785714285714,
+   "end": 37.44444444444445
+  },
+  {
+   "text": "unfair?",
+   "start": 37.44444444444445,
+   "end": 37.90833333333334
+  }
+ ],
+ "handle": "@tagesbild.kompakt",
+ "colors": {
+  "accent": "#e8412c",
+  "mark": "#ffd23f"
+ },
+ "capColor": "rgba(232,65,44,.92)",
+ "source": "Quellen: ZDFheute, Sportschau, web.de"
+}
